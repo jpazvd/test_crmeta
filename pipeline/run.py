@@ -14,9 +14,11 @@ from dataclasses import asdict, dataclass, field
 from pathlib import Path
 
 from . import store, validate
-from .schema import key, sort_rows
+from .schema import COLUMNS, key, sort_rows
 
 SOURCES_DIR = "sources"
+REFERENCE_DIR = "reference"
+M49 = "m49"
 COMBINED = "country_groupings.csv"
 ALERTS = "alerts.json"
 PROVENANCE = "provenance.json"
@@ -59,6 +61,59 @@ def load_config(path: Path) -> dict:
         return tomllib.load(handle)
 
 
+def _m49_reference(settings: dict, data_dir: Path, fetch, today: str,
+                   alerts: dict, report: Report) -> tuple[dict, bool]:
+    """The UN M49 country list: ISO alpha-3 -> its M49 and ISO alpha-2 codes.
+
+    Queried once per run and kept at reference/m49.csv. It follows the same
+    rule as a source: if the query fails or comes back short, the published
+    list is used as it stands and the hold is recorded.
+    """
+    path = data_dir / REFERENCE_DIR / "m49.csv"
+    outcome = Outcome(source=M49, status="held")
+    wrote = False
+    try:
+        entries = sorted(fetch(settings), key=lambda e: e["country_iso3"])
+        if len(entries) < int(settings.get("min_rows", 1)):
+            raise ValueError(f"{len(entries)} countries, fewer than the minimum of "
+                             f"{settings.get('min_rows')}")
+        data = store.dumps_table(entries, M49_COLUMNS)
+        outcome.status = "unchanged" if path.is_file() else "new"
+        if store.write_if_changed(path, data):
+            wrote = True
+            if outcome.status == "unchanged":
+                outcome.status = "changed"
+        if M49 in alerts:
+            del alerts[M49]
+            report.recovered.append(M49)
+    except Exception as exc:
+        outcome.reasons = [f"fetch failed: {type(exc).__name__}: {exc}"]
+        if M49 not in alerts:
+            report.new_holds.append(M49)
+            alerts[M49] = {"since": today, "reasons": outcome.reasons,
+                           "published_rows": len(store.read(path) or [])}
+        else:
+            report.still_held.append(M49)
+    published = store.read(path) or []
+    outcome.rows = len(published)
+    report.outcomes.append(outcome)
+    return {e["country_iso3"]: e for e in published}, wrote
+
+
+M49_COLUMNS = ("country_iso3", "country_iso2", "country_m49", "name_en")
+
+
+def _stamp(rows: list[dict], reference: dict) -> list[dict]:
+    """Fill country_m49, and country_iso2 where the agency gave none."""
+    for row in rows:
+        entry = reference.get(row.get("country_iso3", ""))
+        if entry:
+            row["country_m49"] = entry["country_m49"]
+            if not row.get("country_iso2"):
+                row["country_iso2"] = entry["country_iso2"]
+    return rows
+
+
 def run(config: dict, data_dir: Path, fetchers: dict, today: str,
         accept: tuple[str, ...] = (), only: tuple[str, ...] = ()) -> Report:
     report = Report(date=today)
@@ -67,8 +122,15 @@ def run(config: dict, data_dir: Path, fetchers: dict, today: str,
     provenance = store.read_json(data_dir / PROVENANCE, {})
     wrote = False
 
+    reference: dict = {}
+    if config.get(M49, {}).get("enabled") and M49 in fetchers:
+        reference, wrote = _m49_reference(config[M49], data_dir, fetchers[M49], today,
+                                          alerts, report)
+
     for source in sorted(config):
         settings = config[source]
+        if source == M49:
+            continue
         if not settings.get("enabled") or (only and source not in only):
             continue
         path = sources_dir / f"{source}.csv"
@@ -76,9 +138,10 @@ def run(config: dict, data_dir: Path, fetchers: dict, today: str,
         outcome = Outcome(source=source, status="held", rows=len(previous or []))
 
         try:
-            if source not in fetchers:
+            fetch = fetchers.get(source) or (fetchers.get("static") if settings.get("file") else None)
+            if fetch is None:
                 raise LookupError("enabled in sources.toml but no fetcher is registered")
-            rows = sort_rows(fetchers[source](settings))
+            rows = sort_rows(_stamp(fetch(settings), reference))
             outcome.reasons = validate.structural(rows, int(settings.get("min_rows", 1)))
         except Exception as exc:                      # held, whatever went wrong
             rows = []
@@ -89,7 +152,16 @@ def run(config: dict, data_dir: Path, fetchers: dict, today: str,
                 previous, rows, float(settings.get("max_shrink", 0.05)))
 
         if outcome.reasons:
-            # HELD. The committed file stays exactly as it is.
+            # HELD. The memberships last published stay published. Only the
+            # codes stamped from the M49 list are refreshed, which also brings
+            # an older file up to the current columns; with no change in the
+            # list the file is byte for byte what it was.
+            if previous is not None:
+                data = store.dumps(_stamp([dict(r) for r in previous], reference))
+                if store.write_if_changed(path, data):
+                    wrote = True
+                    entry = provenance.setdefault(source, {})
+                    entry.update({"rows": len(previous), "sha256": store.sha256(data)})
             entry = alerts.get(source)
             if entry is None:
                 report.new_holds.append(source)
@@ -139,24 +211,42 @@ def run(config: dict, data_dir: Path, fetchers: dict, today: str,
     return report
 
 
+def _header(raw: bytes) -> tuple[str, ...]:
+    return tuple(raw.split(b"\n", 1)[0].decode("utf-8").strip("\r").split(","))
+
+
 def check(data_dir: Path) -> list[str]:
-    """Problems with what is committed. An empty list means none."""
+    """Problems with what is committed. An empty list means none.
+
+    A FILE WRITTEN BEFORE A COLUMN WAS ADDED IS IN AN OLDER LAYOUT, and that is
+    not a problem: the next run rewrites it. Its bytes are still verified
+    against provenance.json, so an edit by hand is caught either way. What it
+    is excused from is today's layout and today's required columns, which it
+    could not have known about.
+    """
     problems = []
     provenance = store.read_json(data_dir / PROVENANCE, {})
     combined = []
+    older_layout = False
     for path in sorted((data_dir / SOURCES_DIR).glob("*.csv")):
         source, raw = path.stem, path.read_bytes()
         rows = store.read(path) or []
         combined.extend(rows)
-        problems += [f"{source}: {p}" for p in validate.structural(sort_rows(rows))]
-        if store.dumps(rows) != raw:
-            problems.append(f"{source}: the file is not in the canonical form this pipeline writes")
+        if _header(raw) == COLUMNS:
+            problems += [f"{source}: {p}" for p in validate.structural(sort_rows(rows))]
+            if store.dumps(rows) != raw:
+                problems.append(
+                    f"{source}: the file is not in the canonical form this pipeline writes")
+        else:
+            older_layout = True
         recorded = provenance.get(source, {}).get("sha256")
         if recorded != store.sha256(raw):
             problems.append(f"{source}: sha256 differs from {PROVENANCE}")
     target = data_dir / COMBINED
     if not combined and not target.exists():
         return problems                      # nothing published yet
+    if older_layout:
+        return problems                      # the union is rebuilt by the next run
     if not target.is_file() or target.read_bytes() != store.dumps(combined):
         problems.append(f"{COMBINED} is not the union of the per-source files")
     return problems

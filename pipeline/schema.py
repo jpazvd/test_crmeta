@@ -12,19 +12,25 @@ COLUMNS = (
     "native_aggregate_name",
     "country_iso3",
     "country_iso2",
+    "country_m49",
     "native_country_name",
 )
 
 #: One row per classification, grouping and country.
 KEY = ("aggregate_type_id", "native_aggregate_code", "country_iso3")
 
-#: Columns that may never be blank. country_iso2 and the two names may be:
-#: not every agency publishes them.
+#: Columns that may never be blank. EVERY CLASSIFICATION AND EVERY GROUP HAS A
+#: CODE AND A LABEL: aggregate_type_id with aggregate_type, and
+#: native_aggregate_code with native_aggregate_name. A source that returns a
+#: group with no label fails its checks and is held.
+#: country_iso2, country_m49 and the country's name may be blank: not every
+#: agency publishes them, and not every area has an M49 code.
 REQUIRED = (
     "source_agency",
     "aggregate_type_id",
     "aggregate_type",
     "native_aggregate_code",
+    "native_aggregate_name",
     "country_iso3",
 )
 

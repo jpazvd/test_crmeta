@@ -15,7 +15,8 @@ sys.path.insert(0, str(ROOT))
 from pipeline import alerts, run as run_module, sqlite_build, store, validate  # noqa: E402
 from pipeline.http import FetchError  # noqa: E402
 from pipeline.schema import COLUMNS, sort_rows  # noqa: E402
-from pipeline.sources import oecd, uis, unicef, unsd, who, world_bank  # noqa: E402
+from pipeline.sources import (au, bis, fao, m49, oecd, static, uis, unctad, unicef, unsd,  # noqa: E402
+                              who, world_bank)
 
 FIXTURES = ROOT / "tests" / "fixtures"
 WB = world_bank.parse((FIXTURES / "world_bank.json").read_bytes())
@@ -48,6 +49,26 @@ class Parsers(unittest.TestCase):
         self.assertEqual(by_country["BRA"],
                          {"WB_REG_GLOBAL", "WB_INCOME", "WB_LENDING", "WB_ADMIN_REGION"})
         self.assertEqual(by_country["CHE"], {"WB_REG_GLOBAL", "WB_INCOME", "WB_LENDING"})
+
+    def test_world_bank_group_is_its_own_classification_with_the_apis_label(self):
+        labels = world_bank.parse_group_labels(json.dumps(
+            [{"page": 1}, [{"code": "FCV", "name": "Fragility, Conflict, and  Violence (FCV) situations"},
+                           {"code": "HPC", "name": "Heavily indebted poor countries (HIPC)"}]]).encode())
+        members = json.dumps([{"page": 1, "pages": 1},
+                              [{"id": "AFG", "iso2Code": "AF", "name": "Afghanistan"},
+                               {"id": "HTI", "iso2Code": "HT", "name": "Haiti"}]]).encode()
+        rows = world_bank.parse_group(members, "FCV", labels["FCV"])
+        self.assertEqual({(r["aggregate_type_id"], r["aggregate_type"], r["native_aggregate_code"],
+                           r["native_aggregate_name"]) for r in rows},
+                         {("WB_FCV", "Fragility, Conflict, and Violence (FCV) situations", "FCV",
+                           "Fragility, Conflict, and Violence (FCV) situations")})
+        self.assertEqual(sorted(r["country_iso3"] for r in rows), ["AFG", "HTI"])
+        with self.assertRaises(ValueError):
+            world_bank.parse_group(members, "XXX", labels.get("XXX", ""))
+
+    def test_a_group_with_no_label_fails_the_checks(self):
+        rows = sort_rows([dict(WHO[0], native_aggregate_name="")] + WHO[1:])
+        self.assertTrue(any("empty native_aggregate_name" in p for p in validate.structural(rows)))
 
     def test_namibias_alpha2_survives_as_text(self):
         with tempfile.TemporaryDirectory() as tmp:
@@ -140,7 +161,11 @@ UNSD_TREE = json.dumps([
     _region(432, "Land Locked Developing Countries (LLDC)", [
         _region(911, "LLDC Asia", [_country(4, "Afghanistan")])]),
     _region(722, "Small Island Developing States (SIDS)", []),
-    _region(1, "World (total) by MDG regions", [_country(404, "Kenya")]),
+    _region(1, "World (total) by MDG regions", [
+        _region(515, "Developing regions", [
+            _region(738, "Sub-Saharan Africa (inc. Sudan)", [_country(404, "Kenya")])])]),
+    _region(922, "Custom groupings of data providers", [
+        _region(593, "Development Assistance Committee members (DAC)", [])]),
 ]).encode()
 
 
@@ -196,14 +221,23 @@ class MoreParsers(unittest.TestCase):
         rows = unsd.parse(UNSD_TREE, unsd.parse_m49(M49))
         got = sorted((r["aggregate_type_id"], r["native_aggregate_code"]) for r in rows
                      if r["country_iso3"] == "AFG")
-        self.assertEqual(got, [("UNSD_LDC", "199"), ("UNSD_LLDC", "432"),
+        self.assertEqual(got, [("UNSD_LDC", "199"), ("UNSD_LDC", "910"),
+                               ("UNSD_LLDC", "432"), ("UNSD_LLDC", "911"),
                                ("UNSD_M49_REGION", "142"),
                                ("UNSD_SDG_REGION", "034"), ("UNSD_SDG_REGION", "062")])
+
+    def test_unsd_reads_the_mdg_tree_and_not_the_custom_one(self):
+        rows = unsd.parse(UNSD_TREE, unsd.parse_m49(M49))
+        mdg = sorted(r["native_aggregate_code"] for r in rows
+                     if r["aggregate_type_id"] == "UNSD_MDG_REGION" and r["country_iso3"] == "KEN")
+        self.assertEqual(mdg, ["515", "738"])
+        self.assertNotIn("593", {r["native_aggregate_code"] for r in rows})
+        self.assertEqual({r["aggregate_type"] for r in rows if r["aggregate_type_id"] == "UNSD_SDG_REGION"},
+                         {"World (total) by SDG regions"})
 
     def test_unsd_takes_iso_codes_from_the_m49_list_and_skips_other_trees(self):
         rows = unsd.parse(UNSD_TREE, unsd.parse_m49(M49))
         self.assertEqual({r["country_iso2"] for r in rows if r["country_iso3"] == "NAM"}, {"NA"})
-        self.assertNotIn("MDG", " ".join(r["aggregate_type"] for r in rows))
         self.assertEqual({r["country_iso3"] for r in rows}, {"AFG", "KEN", "NAM"})
 
     def test_unsd_refuses_when_too_many_areas_have_no_iso_code(self):
@@ -211,6 +245,98 @@ class MoreParsers(unittest.TestCase):
             unsd.parse(UNSD_TREE, unsd.parse_m49(M49), max_unmapped=1)
         with self.assertRaises(ValueError):
             unsd.parse(json.dumps([_region(1, "Something else", [])]).encode(), {})
+
+    def test_unicef_takes_names_from_the_country_list_when_given(self):
+        rows = unicef.parse(UNICEF_CSV, {"AFG": "Afghanistan", "UNICEF_ROSA": "South Asia"})
+        by = {(r["aggregate_type_id"], r["country_iso3"]): r for r in rows}
+        row = by[("UNICEF_PROG_REG_GLOBAL", "AFG")]
+        self.assertEqual((row["native_country_name"], row["native_aggregate_name"]),
+                         ("Afghanistan", "South Asia"))
+        self.assertEqual(by[("UNICEF_PROG_REG_GLOBAL", "KEN")]["native_country_name"], "")
+
+    def test_m49_keeps_countries_and_pads_the_code(self):
+        rows = m49.parse(M49)
+        self.assertEqual(sorted((r["country_iso3"], r["country_m49"], r["country_iso2"]) for r in rows),
+                         [("AFG", "004", "AF"), ("KEN", "404", "KE"), ("NAM", "516", "NA")])
+
+    def test_african_union_reads_each_table_under_its_region(self):
+        # Encoded as Windows-1252, which is how the page has been served.
+        page = ("<p>Central Africa</p><table><tr><th>Member State</th><th>Abbreviation</th></tr>"
+                "<tr><td>Republic of Burundi</td><td>Burundi</td></tr>"
+                "<tr><td>Democratic Republic of S\u00e3o Tom\u00e9 and Pr\u00edncipe</td>"
+                "<td>S\u00e3o Tom\u00e9 and Pr\u00edncipe</td></tr></table>"
+                "<p>Western Africa</p><table><tr><th>Member State</th><th>Abbreviation</th></tr>"
+                "<tr><td>Republic of C\u00f4te d\u2019Ivoire</td><td>C\u00f4te d\u2019Ivoire</td></tr>"
+                "<tr><td>Republic of Atlantis</td><td>Atlantis</td></tr></table>").encode("cp1252")
+        got = sorted((r["native_aggregate_code"], r["country_iso3"]) for r in au.parse(page))
+        self.assertEqual(got, [("Central Africa", "BDI"), ("Central Africa", "STP"),
+                               ("Western Africa", ""), ("Western Africa", "CIV")])
+        # The unknown name is kept with no code, so the checks hold the source.
+        self.assertTrue(any("empty country_iso3" in p for p in validate.structural(sort_rows(au.parse(page)))))
+        self.assertEqual(len(au.MEMBERS), 55)
+
+    def test_fao_takes_the_code_from_the_link_or_the_name_from_the_un_list(self):
+        page = (b'<div><h4>Asia</h4><p><a href="https://www.fao.org/countryprofiles/index/en/?iso3=AFG">'
+                b'Afghanistan</a></p><p><a href="https://www.fao.org/nepal">Nepal</a></p>'
+                b'<p><a href="https://www.fao.org/x">Atlantis</a></p></div>'
+                b'<div><h5>Links</h5><p><a href="https://www.un.org/?iso3=ZZZ">Not a country</a></p></div>')
+        m49_list = json.dumps([{"m49": "524", "isoAlpha3": "NPL", "nameEN": "Nepal"}]).encode()
+        rows = fao.parse(page, fao.names_to_iso3(m49_list))
+        self.assertEqual([(r["native_country_name"], r["country_iso3"]) for r in rows],
+                         [("Afghanistan", "AFG"), ("Nepal", "NPL"), ("Atlantis", "")])
+
+    def test_a_hand_kept_list_needs_its_columns(self):
+        good = "\n".join([
+            "source_agency,aggregate_type_id,aggregate_type,native_aggregate_code,"
+            "native_aggregate_name,country_iso3,native_country_name",
+            "X,X_LIST,A list,L,A list,KEN,Kenya", ""])
+        self.assertEqual(static.parse(good)[0]["country_iso3"], "KEN")
+        with self.assertRaises(ValueError):
+            static.parse("\n".join(["a,b", "1,2", ""]))
+
+    def test_a_world_bank_group_with_no_members_is_refused(self):
+        with self.assertRaises(ValueError):
+            world_bank.parse_group(json.dumps([{"page": 1, "pages": 1}, []]).encode(), "FCV", "x")
+
+    def test_bis_gives_a_row_per_group_above_the_country_and_skips_the_totals(self):
+        def node(code, children=()):
+            return {"code": "urn:sdmx:org.sdmx.infomodel.codelist.Code=BIS:CL(1.0)." + code,
+                    "hierarchicalCodes": list(children)}
+        tree = json.dumps({"data": {"hierarchicalCodelists": [{"hierarchies": [{"hierarchicalCodes": [
+            node("5J", [node("5Z", [node("5R", [node("4L", [node("AU"), node("1C")])]),
+                                    node("4T", [node("KE")])])])]}]}]}}).encode()
+        labels = bis.parse_labels(json.dumps({"data": {"codelists": [{"codes": [
+            {"id": "5R", "name": "Advanced economies"}, {"id": "4L", "name": "Other advanced"},
+            {"id": "4T", "names": {"en": "Emerging market and developing economies"}},
+            {"id": "AU", "name": "Australia"}]}]}}).encode())
+        countries = bis.iso2_to_country(json.dumps([
+            {"m49": "036", "isoAlpha2": "AU", "isoAlpha3": "AUS"},
+            {"m49": "404", "isoAlpha2": "KE", "isoAlpha3": "KEN"}]).encode())
+        rows = bis.parse(tree, labels, countries)
+        got = sorted((r["native_aggregate_code"], r["native_aggregate_name"], r["country_iso3"]) for r in rows)
+        self.assertEqual(got, [("4L", "Other advanced", "AUS"),
+                               ("4T", "Emerging market and developing economies", "KEN"),
+                               ("5R", "Advanced economies", "AUS")])
+        with self.assertRaises(bis.JoinError):
+            bis.parse(tree, labels, countries, max_unmapped=0)
+
+    def test_unctad_keeps_each_groups_members_and_drops_the_world_total(self):
+        table = "\n".join([
+            "Parent_Code,Parent_Label,Child_Code,Child_Label",
+            "0000,World,404,Kenya",
+            "1610,LDCs (Least developed countries),004,Afghanistan",
+            "3916,G20 (Group of Twenty),076,Brazil",
+            "3916,G20 (Group of Twenty),0000u,World n.e.s.", ""]).encode()
+        countries = unctad.m49_to_country(json.dumps([
+            {"m49": "004", "isoAlpha2": "AF", "isoAlpha3": "AFG"},
+            {"m49": "076", "isoAlpha2": "BR", "isoAlpha3": "BRA"},
+            {"m49": "404", "isoAlpha2": "KE", "isoAlpha3": "KEN"}]).encode())
+        rows = unctad.parse(table, countries)
+        got = sorted((r["native_aggregate_code"], r["native_aggregate_name"], r["country_iso3"]) for r in rows)
+        self.assertEqual(got, [("1610", "LDCs (Least developed countries)", "AFG"),
+                               ("3916", "G20 (Group of Twenty)", "BRA")])
+        with self.assertRaises(unctad.JoinError):
+            unctad.parse(table, countries, max_unmapped=0)
 
     def test_uis_keeps_only_unescos_own_groups(self):
         rows = uis.parse(uis_zip(UIS_TABLE))
@@ -304,6 +430,52 @@ class Runs(unittest.TestCase):
 
     def status(self, report):
         return {o.source: o.status for o in report.outcomes}
+
+    def with_m49(self, m49_fetch, who_fetch, day):
+        config = dict(CONFIG, m49={"agency": "UNSD", "enabled": True, "url": "m49://", "min_rows": 2})
+        fetchers = {"m49": m49_fetch, "who": who_fetch, "world_bank": returning(WB)}
+        return run_module.run(config, self.data, fetchers, day)
+
+    def test_every_row_is_stamped_with_the_m49_code(self):
+        self.with_m49(lambda s: m49.parse(M49), returning(WHO), "2026-01-01")
+        rows = store.read(self.data / "country_groupings.csv")
+        codes = {(r["source_agency"], r["country_iso3"]): r["country_m49"] for r in rows}
+        self.assertEqual(codes[("WHO", "KEN")], "404")
+        self.assertEqual(codes[("WORLD_BANK", "NAM")], "516")
+        self.assertEqual(codes[("WHO", "BRA")], "")          # not in this small list
+        # WHO gives no alpha-2, so it comes from the list; the World Bank's own is kept.
+        iso2 = {(r["source_agency"], r["country_iso3"]): r["country_iso2"] for r in rows}
+        self.assertEqual((iso2[("WHO", "NAM")], iso2[("WORLD_BANK", "NAM")]), ("NA", "NA"))
+        self.assertTrue((self.data / "reference" / "m49.csv").is_file())
+
+    def test_a_failed_m49_query_is_held_and_the_published_list_still_stamps(self):
+        self.with_m49(lambda s: m49.parse(M49), returning(WHO), "2026-01-01")
+        before = self.snapshot()
+
+        def down(settings):
+            raise FetchError("m49:// failed after 3 attempts (HTTP 503)")
+
+        report = self.with_m49(down, returning(WHO), "2026-01-02")
+        self.assertEqual(report.new_holds, ["m49"])
+        after = self.snapshot()
+        self.assertEqual(after["reference/m49.csv"], before["reference/m49.csv"])
+        self.assertEqual(after["sources/who.csv"], before["sources/who.csv"])
+        self.assertIn("m49", json.loads(after["alerts.json"]))
+        again = self.with_m49(lambda s: m49.parse(M49), returning(WHO), "2026-01-03")
+        self.assertEqual(again.recovered, ["m49"])
+
+    def test_a_held_source_is_restamped_but_its_memberships_do_not_move(self):
+        # Published before the M49 list was in use, then the source goes down
+        # on the day the list arrives.
+        self.go(returning(WHO))
+        keys_before = {(r["native_aggregate_code"], r["country_iso3"])
+                       for r in store.read(self.data / "sources" / "who.csv")}
+        report = self.with_m49(lambda s: m49.parse(M49), raising, "2026-01-02")
+        self.assertEqual(self.status(report)["who"], "held")
+        rows = store.read(self.data / "sources" / "who.csv")
+        self.assertEqual({(r["native_aggregate_code"], r["country_iso3"]) for r in rows}, keys_before)
+        self.assertEqual({r["country_m49"] for r in rows if r["country_iso3"] == "KEN"}, {"404"})
+        self.assertEqual(run_module.check(self.data), [])
 
     def test_first_run_writes_and_second_run_changes_nothing(self):
         first = self.go(returning(WHO))
@@ -417,6 +589,30 @@ class Runs(unittest.TestCase):
         path = self.data / "sources" / "who.csv"
         path.write_bytes(path.read_bytes().replace(b"Kenya", b"Kenia"))
         self.assertTrue(any("sha256" in p for p in run_module.check(self.data)))
+
+    def test_check_excuses_an_older_layout_but_still_catches_an_edit(self):
+        # A file published before a column existed: same rows, one column fewer.
+        import csv
+        import io
+        older = [c for c in COLUMNS if c != "country_m49"]
+        buffer = io.StringIO(newline="")
+        writer = csv.writer(buffer, lineterminator="\n")
+        writer.writerow(older)
+        for row in sort_rows(WHO):
+            writer.writerow([row[c] for c in older])
+        data = buffer.getvalue().encode("utf-8")
+        (self.data / "sources").mkdir(parents=True)
+        (self.data / "sources" / "who.csv").write_bytes(data)
+        (self.data / "country_groupings.csv").write_bytes(data)
+        (self.data / "provenance.json").write_bytes(
+            store.dumps_json({"who": {"sha256": store.sha256(data)}}))
+        self.assertEqual(run_module.check(self.data), [])
+        (self.data / "sources" / "who.csv").write_bytes(data.replace(b"Kenya", b"Kenia"))
+        self.assertTrue(any("sha256" in p for p in run_module.check(self.data)))
+        # And the next run brings it up to the current layout.
+        self.go(returning(WHO), day="2026-01-02")
+        self.assertEqual(run_module.check(self.data), [])
+        self.assertEqual(list(store.read(self.data / "sources" / "who.csv")[0]), list(COLUMNS))
 
     def test_the_sqlite_file_holds_the_same_rows(self):
         self.go(returning(WHO))
