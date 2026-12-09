@@ -187,6 +187,17 @@ url = "https://ghoapi.azureedge.net/api/DIMENSION/COUNTRY/DimensionValues"
 min_rows = 180
 max_shrink = 0.05
 
+# WHO's World malaria report, Annex 3A: the malaria-endemic countries and
+# areas. A spreadsheet at a fixed address; {edition} is the report's year,
+# tried for this year and then last year. See pipeline/sources/wmr.py.
+[wmr]
+agency = "WHO"
+enabled = true
+url = "https://worldhealthorg.shinyapps.io/world-malaria-report-data-explorer/database/annexes/wmr{edition}_annex_3a.xlsx"
+m49_url = "https://unstats.un.org/UNSDWebsiteAPI/Home/get-m49"
+min_rows = 60
+max_shrink = 0.15
+
 [world_bank]
 agency = "WORLD_BANK"
 enabled = true
