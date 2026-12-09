@@ -73,6 +73,17 @@ max_unmapped = 60
 min_rows = 2500
 max_shrink = 0.05
 
+[unfpa]
+agency = "UNFPA"
+enabled = true
+# Kept by hand: the file is the source. The pages it was read from are listed
+# in static/unfpa.md.
+file = "static/unfpa.csv"
+url = "https://www.unfpa.org/worldwide"
+rows = 153
+min_rows = 153
+max_shrink = 0.05
+
 [unicef]
 agency = "UNICEF"
 enabled = true
