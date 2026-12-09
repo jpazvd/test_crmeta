@@ -123,6 +123,8 @@ in `sources.toml` and delete its file from the `data` branch.
 | Islamic Development Bank | web page | member countries |
 | Caribbean Development Bank | web page | borrowing and non-borrowing members |
 | New Development Bank | web page | founding, new and prospective members |
+| Asian Development Bank | list kept by hand | regional and nonregional members |
+| African Development Bank | list kept by hand | regional and non-regional member countries |
 | FAO | web page | Low-Income Food-Deficit Countries |
 
 One more query runs every day: the **UN M49 country list**. It is not a
@@ -132,10 +134,10 @@ and it is kept at `reference/m49.csv`.
 Endpoints and thresholds are in [`sources.toml`](sources.toml). Every one is
 public and needs no key.
 
-**Not included: the Asian Development Bank and the African Development Bank.**
-Their sites answer a program with a browser check instead of the page.
-Getting past that would mean pretending to be a browser, which this pipeline
-does not do.
+**The Asian Development Bank and the African Development Bank are kept by
+hand.** Their sites answer a program with a browser check instead of the
+page. Getting past that would mean pretending to be a browser, which this
+pipeline does not do, so their member lists are hand-kept files (see below).
 
 **Sources that give names, not codes.** The bank pages, the African Union and
 FAO name countries without coding them. Names are matched to ISO codes by
@@ -148,11 +150,20 @@ own group, under the bank's own heading, and are not members.
 members, WTO members, ILO regions and others). The API lists those by name
 only, with no member countries.
 
-**Lists kept by hand.** A grouping that no agency publishes in a form a
-program can read (a table in a report, say) can be kept as
-`static/<name>.csv` beside a note of where it came from. It changes only
-through a pull request and goes through the same checks as a queried source.
-None is included yet.
+**Lists kept by hand.** A grouping that a program cannot read from the agency
+(a table in a report, a page behind a browser check) is kept as
+`static/<name>.csv`, beside `static/<name>.md`, a note of where it was read,
+on what date, and how to update it. Its country codes are written in by
+hand. It changes only through a pull request and goes through the same checks
+as a queried source. Its table in `sources.toml` states how many rows it has
+(`rows`), so a line lost or doubled in an edit holds it instead of being
+published. It does not follow the agency by itself: it is as current as the
+date in its note.
+
+| list | from | members | last checked |
+| --- | --- | --- | --- |
+| [`static/adb.csv`](static/adb.md) | ADB's members page (Internet Archive copy of 26 Nov 2026), plus Israel from the UN Treaty Collection | 69 | 9 Dec 2026 |
+| [`static/afdb.csv`](static/afdb.md) | AfDB's member countries page (Internet Archive copy of 4 Nov 2026) | 81 | 9 Dec 2026 |
 
 ## Branches
 
@@ -197,6 +208,7 @@ pipeline/run.py              one run: fetch, check, hold or write
 pipeline/validate.py         the checks
 pipeline/store.py            deterministic CSV and JSON
 pipeline/sources/            one module per source, plus the M49 list and hand-kept lists
+static/                      the hand-kept lists, each with a note of its origin
 pipeline/names.py            country names to ISO codes, by declared spellings only
 pipeline/alerts.py           holds as GitHub issues
 pipeline/sqlite_build.py     the SQLite file, built from the CSV

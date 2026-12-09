@@ -96,9 +96,29 @@ max_shrink = 0.05
 # Development banks. None has an API; each publishes its members on a public
 # page, read by pipeline/sources/dev_banks.py. Each is its own source, so one
 # page changing shape holds one bank. The Asian Development Bank and the
-# African Development Bank are absent: their sites answer a program with a
-# browser check instead of the page.
+# African Development Bank answer a program with a browser check instead of
+# the page, so their lists are kept by hand (see static/*.md).
 # ---------------------------------------------------------------------------
+
+[adb]
+agency = "ADB"
+enabled = true
+# Kept by hand: the file is the source. `url` is where it was read from.
+file = "static/adb.csv"
+url = "https://www.adb.org/who-we-are/about#members"
+rows = 69
+min_rows = 69
+max_shrink = 0.05
+
+[afdb]
+agency = "AFDB"
+enabled = true
+# Kept by hand: the file is the source. `url` is where it was read from.
+file = "static/afdb.csv"
+url = "https://www.afdb.org/en/about-us/corporate-information/members"
+rows = 81
+min_rows = 81
+max_shrink = 0.05
 
 [aiib]
 agency = "AIIB"

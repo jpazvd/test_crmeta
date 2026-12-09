@@ -20,6 +20,8 @@ Investment Bank). They are declared in NOT_COUNTRIES and left out.
 NOT HERE: the Asian Development Bank and the African Development Bank. Their
 sites answer a program with a browser check instead of the page. Getting past
 that would mean pretending to be a browser, which this pipeline does not do.
+Their member lists are kept by hand instead, in static/adb.csv and
+static/afdb.csv, each with a note of where it was read.
 """
 from __future__ import annotations
 

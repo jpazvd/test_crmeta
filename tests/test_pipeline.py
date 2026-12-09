@@ -294,6 +294,26 @@ class MoreParsers(unittest.TestCase):
         with self.assertRaises(ValueError):
             static.parse("\n".join(["a,b", "1,2", ""]))
 
+    def test_a_hand_kept_list_must_have_the_rows_its_table_states(self):
+        good = "\n".join([
+            "source_agency,aggregate_type_id,aggregate_type,native_aggregate_code,"
+            "native_aggregate_name,country_iso3,native_country_name",
+            "X,X_LIST,A list,L,A list,KEN,Kenya",
+            "X,X_LIST,A list,L,A list,UGA,Uganda", ""])
+        self.assertEqual(len(static.parse(good, stated=2)), 2)
+        with self.assertRaises(ValueError):      # a line lost in an edit
+            static.parse(good, stated=3)
+
+    def test_every_hand_kept_list_in_sources_toml_reads_and_passes_the_checks(self):
+        config = run_module.load_config(ROOT / "sources.toml")
+        kept = {s: c for s, c in config.items() if c.get("file")}
+        for source, settings in kept.items():
+            with self.subTest(source=source):
+                rows = sort_rows(static.fetch(settings))
+                self.assertEqual(validate.structural(rows, int(settings.get("min_rows", 1))), [])
+                self.assertEqual({r["source_agency"] for r in rows}, {settings["agency"]})
+                self.assertTrue((ROOT / settings["file"]).with_suffix(".md").is_file())
+
     def test_a_world_bank_group_with_no_members_is_refused(self):
         with self.assertRaises(ValueError):
             world_bank.parse_group(json.dumps([{"page": 1, "pages": 1}, []]).encode(), "FCV", "x")
