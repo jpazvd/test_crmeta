@@ -1,0 +1,61 @@
+source_agency,aggregate_type_id,aggregate_type,native_aggregate_code,native_aggregate_name,country_iso3,native_country_name
+ECLAC,ECLAC_MEMBERS,ECLAC member States and associate members,Associate members,Associate members,ABW,Aruba
+ECLAC,ECLAC_MEMBERS,ECLAC member States and associate members,Associate members,Associate members,AIA,Anguilla
+ECLAC,ECLAC_MEMBERS,ECLAC member States and associate members,Associate members,Associate members,BMU,Bermuda
+ECLAC,ECLAC_MEMBERS,ECLAC member States and associate members,Associate members,Associate members,CUW,Curaçao
+ECLAC,ECLAC_MEMBERS,ECLAC member States and associate members,Associate members,Associate members,CYM,Cayman Islands
+ECLAC,ECLAC_MEMBERS,ECLAC member States and associate members,Associate members,Associate members,GLP,Guadeloupe
+ECLAC,ECLAC_MEMBERS,ECLAC member States and associate members,Associate members,Associate members,GUF,French Guiana
+ECLAC,ECLAC_MEMBERS,ECLAC member States and associate members,Associate members,Associate members,MSR,Montserrat
+ECLAC,ECLAC_MEMBERS,ECLAC member States and associate members,Associate members,Associate members,MTQ,Martinique
+ECLAC,ECLAC_MEMBERS,ECLAC member States and associate members,Associate members,Associate members,PRI,Puerto Rico
+ECLAC,ECLAC_MEMBERS,ECLAC member States and associate members,Associate members,Associate members,SXM,Sint Maarten
+ECLAC,ECLAC_MEMBERS,ECLAC member States and associate members,Associate members,Associate members,TCA,Turks and Caicos Islands
+ECLAC,ECLAC_MEMBERS,ECLAC member States and associate members,Associate members,Associate members,VGB,British Virgin Islands
+ECLAC,ECLAC_MEMBERS,ECLAC member States and associate members,Associate members,Associate members,VIR,United States Virgin Islands
+ECLAC,ECLAC_MEMBERS,ECLAC member States and associate members,Member States,Member States,ARG,Argentina
+ECLAC,ECLAC_MEMBERS,ECLAC member States and associate members,Member States,Member States,ATG,Antigua and Barbuda
+ECLAC,ECLAC_MEMBERS,ECLAC member States and associate members,Member States,Member States,BHS,Bahamas
+ECLAC,ECLAC_MEMBERS,ECLAC member States and associate members,Member States,Member States,BLZ,Belize
+ECLAC,ECLAC_MEMBERS,ECLAC member States and associate members,Member States,Member States,BOL,Bolivia (Plurinational State of)
+ECLAC,ECLAC_MEMBERS,ECLAC member States and associate members,Member States,Member States,BRA,Brazil
+ECLAC,ECLAC_MEMBERS,ECLAC member States and associate members,Member States,Member States,BRB,Barbados
+ECLAC,ECLAC_MEMBERS,ECLAC member States and associate members,Member States,Member States,CAN,Canada
+ECLAC,ECLAC_MEMBERS,ECLAC member States and associate members,Member States,Member States,CHL,Chile
+ECLAC,ECLAC_MEMBERS,ECLAC member States and associate members,Member States,Member States,COL,Colombia
+ECLAC,ECLAC_MEMBERS,ECLAC member States and associate members,Member States,Member States,CRI,Costa Rica
+ECLAC,ECLAC_MEMBERS,ECLAC member States and associate members,Member States,Member States,CUB,Cuba
+ECLAC,ECLAC_MEMBERS,ECLAC member States and associate members,Member States,Member States,DEU,Germany
+ECLAC,ECLAC_MEMBERS,ECLAC member States and associate members,Member States,Member States,DMA,Dominica
+ECLAC,ECLAC_MEMBERS,ECLAC member States and associate members,Member States,Member States,DOM,Dominican Republic
+ECLAC,ECLAC_MEMBERS,ECLAC member States and associate members,Member States,Member States,ECU,Ecuador
+ECLAC,ECLAC_MEMBERS,ECLAC member States and associate members,Member States,Member States,ESP,Spain
+ECLAC,ECLAC_MEMBERS,ECLAC member States and associate members,Member States,Member States,FRA,France
+ECLAC,ECLAC_MEMBERS,ECLAC member States and associate members,Member States,Member States,GBR,United Kingdom of Great Britain and Northern Ireland
+ECLAC,ECLAC_MEMBERS,ECLAC member States and associate members,Member States,Member States,GRD,Grenada
+ECLAC,ECLAC_MEMBERS,ECLAC member States and associate members,Member States,Member States,GTM,Guatemala
+ECLAC,ECLAC_MEMBERS,ECLAC member States and associate members,Member States,Member States,GUY,Guyana
+ECLAC,ECLAC_MEMBERS,ECLAC member States and associate members,Member States,Member States,HND,Honduras
+ECLAC,ECLAC_MEMBERS,ECLAC member States and associate members,Member States,Member States,HTI,Haiti
+ECLAC,ECLAC_MEMBERS,ECLAC member States and associate members,Member States,Member States,ITA,Italy
+ECLAC,ECLAC_MEMBERS,ECLAC member States and associate members,Member States,Member States,JAM,Jamaica
+ECLAC,ECLAC_MEMBERS,ECLAC member States and associate members,Member States,Member States,JPN,Japan
+ECLAC,ECLAC_MEMBERS,ECLAC member States and associate members,Member States,Member States,KNA,Saint Kitts and Nevis
+ECLAC,ECLAC_MEMBERS,ECLAC member States and associate members,Member States,Member States,KOR,Republic of Korea
+ECLAC,ECLAC_MEMBERS,ECLAC member States and associate members,Member States,Member States,LCA,Saint Lucia
+ECLAC,ECLAC_MEMBERS,ECLAC member States and associate members,Member States,Member States,MEX,Mexico
+ECLAC,ECLAC_MEMBERS,ECLAC member States and associate members,Member States,Member States,NIC,Nicaragua
+ECLAC,ECLAC_MEMBERS,ECLAC member States and associate members,Member States,Member States,NLD,Netherlands
+ECLAC,ECLAC_MEMBERS,ECLAC member States and associate members,Member States,Member States,NOR,Norway
+ECLAC,ECLAC_MEMBERS,ECLAC member States and associate members,Member States,Member States,PAN,Panama
+ECLAC,ECLAC_MEMBERS,ECLAC member States and associate members,Member States,Member States,PER,Peru
+ECLAC,ECLAC_MEMBERS,ECLAC member States and associate members,Member States,Member States,PRT,Portugal
+ECLAC,ECLAC_MEMBERS,ECLAC member States and associate members,Member States,Member States,PRY,Paraguay
+ECLAC,ECLAC_MEMBERS,ECLAC member States and associate members,Member States,Member States,SLV,El Salvador
+ECLAC,ECLAC_MEMBERS,ECLAC member States and associate members,Member States,Member States,SUR,Suriname
+ECLAC,ECLAC_MEMBERS,ECLAC member States and associate members,Member States,Member States,TTO,Trinidad and Tobago
+ECLAC,ECLAC_MEMBERS,ECLAC member States and associate members,Member States,Member States,TUR,Türkiye
+ECLAC,ECLAC_MEMBERS,ECLAC member States and associate members,Member States,Member States,URY,Uruguay
+ECLAC,ECLAC_MEMBERS,ECLAC member States and associate members,Member States,Member States,USA,United States of America
+ECLAC,ECLAC_MEMBERS,ECLAC member States and associate members,Member States,Member States,VCT,Saint Vincent and the Grenadines
+ECLAC,ECLAC_MEMBERS,ECLAC member States and associate members,Member States,Member States,VEN,Venezuela (Bolivarian Republic of)

@@ -113,6 +113,7 @@ in `sources.toml` and delete its file from the `data` branch.
 | WHO World malaria report | file (Annex 3A of the latest edition) | malaria-endemic countries and areas, as a membership indicator |
 | UNFPA | list kept by hand | the six UNFPA regions |
 | UNICEF (nutrition) | list kept by hand | vitamin A supplementation priority countries, as a membership indicator |
+| UN regional commissions (ECA, ECE, ECLAC, ESCAP, ESCWA) | lists kept by hand | members and associate members of ECE, ECLAC, ESCAP and ESCWA; the subregions ECA, ESCAP and ESCWA publish |
 | UN Statistics Division | API | SDG regions, continental (M49) regions, the older MDG regions, LDC, LLDC, SIDS and their sub-groups |
 | UNICEF | API (data warehouse) | reporting regions, programme regions, two Strategic Plan groups |
 | OECD | API | fragile contexts |
@@ -170,6 +171,11 @@ date in its note.
 | [`static/afdb.csv`](static/afdb.md) | AfDB's member countries page (Internet Archive copy of 4 Nov 2026) | 81 | 9 Dec 2026 |
 | [`static/unfpa.csv`](static/unfpa.md) | the "Where we work" pages of UNFPA's six regional offices and two sub-regional offices | 153 | 9 Dec 2026 |
 | [`static/vas_priority.csv`](static/vas_priority.md) | UNICEF's vitamin A workbook on data.unicef.org (Internet Archive copy of 4 May 2026) | 64 | 9 Dec 2026 |
+| [`static/eca.csv`](static/eca.md) | ECA's subregional office pages (two live, two archived); West Africa not found | 39 | 9 Dec 2026 |
+| [`static/ece.csv`](static/ece.md) | UNECE's member States page (Internet Archive copy of 1 Oct 2025) | 56 | 9 Dec 2026 |
+| [`static/eclac.csv`](static/eclac.md) | ECLAC's member States page (Internet Archive copy of 6 Oct 2026) | 60 | 9 Dec 2026 |
+| [`static/escap.csv`](static/escap.md) | ESCAP's members page and its five subregional office pages | 119 | 9 Dec 2026 |
+| [`static/escwa.csv`](static/escwa.md) | ESCWA's member States page (Internet Archive copy of 14 May 2026) and the Arab Sustainable Development Report 2024 | 68 | 9 Dec 2026 |
 
 ## Branches
 

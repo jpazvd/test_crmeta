@@ -1,0 +1,40 @@
+source_agency,aggregate_type_id,aggregate_type,native_aggregate_code,native_aggregate_name,country_iso3,native_country_name
+ECA,ECA_SUBREGIONS,ECA subregions (subregional offices),Central Africa,Central Africa,CAF,Central African Republic
+ECA,ECA_SUBREGIONS,ECA subregions (subregional offices),Central Africa,Central Africa,CMR,Cameroon
+ECA,ECA_SUBREGIONS,ECA subregions (subregional offices),Central Africa,Central Africa,COG,Congo
+ECA,ECA_SUBREGIONS,ECA subregions (subregional offices),Central Africa,Central Africa,GAB,Gabon
+ECA,ECA_SUBREGIONS,ECA subregions (subregional offices),Central Africa,Central Africa,GNQ,Equatorial Guinea
+ECA,ECA_SUBREGIONS,ECA subregions (subregional offices),Central Africa,Central Africa,STP,Sao Tome and Principe
+ECA,ECA_SUBREGIONS,ECA subregions (subregional offices),Central Africa,Central Africa,TCD,Chad
+ECA,ECA_SUBREGIONS,ECA subregions (subregional offices),Eastern Africa,Eastern Africa,BDI,Burundi
+ECA,ECA_SUBREGIONS,ECA subregions (subregional offices),Eastern Africa,Eastern Africa,COD,Democratic Republic of Congo
+ECA,ECA_SUBREGIONS,ECA subregions (subregional offices),Eastern Africa,Eastern Africa,COM,Comoros
+ECA,ECA_SUBREGIONS,ECA subregions (subregional offices),Eastern Africa,Eastern Africa,DJI,Djibouti
+ECA,ECA_SUBREGIONS,ECA subregions (subregional offices),Eastern Africa,Eastern Africa,ERI,Eritrea
+ECA,ECA_SUBREGIONS,ECA subregions (subregional offices),Eastern Africa,Eastern Africa,ETH,Ethiopia
+ECA,ECA_SUBREGIONS,ECA subregions (subregional offices),Eastern Africa,Eastern Africa,KEN,Kenya
+ECA,ECA_SUBREGIONS,ECA subregions (subregional offices),Eastern Africa,Eastern Africa,MDG,Madagascar
+ECA,ECA_SUBREGIONS,ECA subregions (subregional offices),Eastern Africa,Eastern Africa,RWA,Rwanda
+ECA,ECA_SUBREGIONS,ECA subregions (subregional offices),Eastern Africa,Eastern Africa,SOM,Somalia
+ECA,ECA_SUBREGIONS,ECA subregions (subregional offices),Eastern Africa,Eastern Africa,SSD,South Sudan
+ECA,ECA_SUBREGIONS,ECA subregions (subregional offices),Eastern Africa,Eastern Africa,SYC,Seychelles
+ECA,ECA_SUBREGIONS,ECA subregions (subregional offices),Eastern Africa,Eastern Africa,TZA,Tanzania
+ECA,ECA_SUBREGIONS,ECA subregions (subregional offices),Eastern Africa,Eastern Africa,UGA,Uganda
+ECA,ECA_SUBREGIONS,ECA subregions (subregional offices),North Africa,North Africa,DZA,Algeria
+ECA,ECA_SUBREGIONS,ECA subregions (subregional offices),North Africa,North Africa,EGY,Egypt
+ECA,ECA_SUBREGIONS,ECA subregions (subregional offices),North Africa,North Africa,LBY,Libya
+ECA,ECA_SUBREGIONS,ECA subregions (subregional offices),North Africa,North Africa,MAR,Morocco
+ECA,ECA_SUBREGIONS,ECA subregions (subregional offices),North Africa,North Africa,MRT,Mauritania
+ECA,ECA_SUBREGIONS,ECA subregions (subregional offices),North Africa,North Africa,SDN,Sudan
+ECA,ECA_SUBREGIONS,ECA subregions (subregional offices),North Africa,North Africa,TUN,Tunisia
+ECA,ECA_SUBREGIONS,ECA subregions (subregional offices),Southern Africa,Southern Africa,AGO,Angola
+ECA,ECA_SUBREGIONS,ECA subregions (subregional offices),Southern Africa,Southern Africa,BWA,Botswana
+ECA,ECA_SUBREGIONS,ECA subregions (subregional offices),Southern Africa,Southern Africa,LSO,Lesotho
+ECA,ECA_SUBREGIONS,ECA subregions (subregional offices),Southern Africa,Southern Africa,MOZ,Mozambique
+ECA,ECA_SUBREGIONS,ECA subregions (subregional offices),Southern Africa,Southern Africa,MUS,Mauritius
+ECA,ECA_SUBREGIONS,ECA subregions (subregional offices),Southern Africa,Southern Africa,MWI,Malawi
+ECA,ECA_SUBREGIONS,ECA subregions (subregional offices),Southern Africa,Southern Africa,NAM,Namibia
+ECA,ECA_SUBREGIONS,ECA subregions (subregional offices),Southern Africa,Southern Africa,SWZ,Swaziland
+ECA,ECA_SUBREGIONS,ECA subregions (subregional offices),Southern Africa,Southern Africa,ZAF,South Africa
+ECA,ECA_SUBREGIONS,ECA subregions (subregional offices),Southern Africa,Southern Africa,ZMB,Zambia
+ECA,ECA_SUBREGIONS,ECA subregions (subregional offices),Southern Africa,Southern Africa,ZWE,Zimbabwe

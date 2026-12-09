@@ -1,0 +1,69 @@
+source_agency,aggregate_type_id,aggregate_type,native_aggregate_code,native_aggregate_name,country_iso3,native_country_name
+ESCWA,ESCWA_ASDR_SUBREGIONS,Arab region and subregions of the Arab Sustainable Development Report 2024,Arab region,Arab region,ARE,United Arab Emirates
+ESCWA,ESCWA_ASDR_SUBREGIONS,Arab region and subregions of the Arab Sustainable Development Report 2024,Arab region,Arab region,BHR,Bahrain
+ESCWA,ESCWA_ASDR_SUBREGIONS,Arab region and subregions of the Arab Sustainable Development Report 2024,Arab region,Arab region,COM,Comoros
+ESCWA,ESCWA_ASDR_SUBREGIONS,Arab region and subregions of the Arab Sustainable Development Report 2024,Arab region,Arab region,DJI,Djibouti
+ESCWA,ESCWA_ASDR_SUBREGIONS,Arab region and subregions of the Arab Sustainable Development Report 2024,Arab region,Arab region,DZA,Algeria
+ESCWA,ESCWA_ASDR_SUBREGIONS,Arab region and subregions of the Arab Sustainable Development Report 2024,Arab region,Arab region,EGY,Egypt
+ESCWA,ESCWA_ASDR_SUBREGIONS,Arab region and subregions of the Arab Sustainable Development Report 2024,Arab region,Arab region,IRQ,Iraq
+ESCWA,ESCWA_ASDR_SUBREGIONS,Arab region and subregions of the Arab Sustainable Development Report 2024,Arab region,Arab region,JOR,Jordan
+ESCWA,ESCWA_ASDR_SUBREGIONS,Arab region and subregions of the Arab Sustainable Development Report 2024,Arab region,Arab region,KWT,Kuwait
+ESCWA,ESCWA_ASDR_SUBREGIONS,Arab region and subregions of the Arab Sustainable Development Report 2024,Arab region,Arab region,LBN,Lebanon
+ESCWA,ESCWA_ASDR_SUBREGIONS,Arab region and subregions of the Arab Sustainable Development Report 2024,Arab region,Arab region,LBY,Libya
+ESCWA,ESCWA_ASDR_SUBREGIONS,Arab region and subregions of the Arab Sustainable Development Report 2024,Arab region,Arab region,MAR,Morocco
+ESCWA,ESCWA_ASDR_SUBREGIONS,Arab region and subregions of the Arab Sustainable Development Report 2024,Arab region,Arab region,MRT,Mauritania
+ESCWA,ESCWA_ASDR_SUBREGIONS,Arab region and subregions of the Arab Sustainable Development Report 2024,Arab region,Arab region,OMN,Oman
+ESCWA,ESCWA_ASDR_SUBREGIONS,Arab region and subregions of the Arab Sustainable Development Report 2024,Arab region,Arab region,PSE,State of Palestine
+ESCWA,ESCWA_ASDR_SUBREGIONS,Arab region and subregions of the Arab Sustainable Development Report 2024,Arab region,Arab region,QAT,Qatar
+ESCWA,ESCWA_ASDR_SUBREGIONS,Arab region and subregions of the Arab Sustainable Development Report 2024,Arab region,Arab region,SAU,Saudi Arabia
+ESCWA,ESCWA_ASDR_SUBREGIONS,Arab region and subregions of the Arab Sustainable Development Report 2024,Arab region,Arab region,SDN,Sudan
+ESCWA,ESCWA_ASDR_SUBREGIONS,Arab region and subregions of the Arab Sustainable Development Report 2024,Arab region,Arab region,SOM,Somalia
+ESCWA,ESCWA_ASDR_SUBREGIONS,Arab region and subregions of the Arab Sustainable Development Report 2024,Arab region,Arab region,SYR,Syrian Arab Republic
+ESCWA,ESCWA_ASDR_SUBREGIONS,Arab region and subregions of the Arab Sustainable Development Report 2024,Arab region,Arab region,TUN,Tunisia
+ESCWA,ESCWA_ASDR_SUBREGIONS,Arab region and subregions of the Arab Sustainable Development Report 2024,Arab region,Arab region,YEM,Yemen
+ESCWA,ESCWA_ASDR_SUBREGIONS,Arab region and subregions of the Arab Sustainable Development Report 2024,Countries in conflict subregion,Countries in conflict subregion,IRQ,Iraq
+ESCWA,ESCWA_ASDR_SUBREGIONS,Arab region and subregions of the Arab Sustainable Development Report 2024,Countries in conflict subregion,Countries in conflict subregion,LBY,Libya
+ESCWA,ESCWA_ASDR_SUBREGIONS,Arab region and subregions of the Arab Sustainable Development Report 2024,Countries in conflict subregion,Countries in conflict subregion,PSE,State of Palestine
+ESCWA,ESCWA_ASDR_SUBREGIONS,Arab region and subregions of the Arab Sustainable Development Report 2024,Countries in conflict subregion,Countries in conflict subregion,SDN,Sudan
+ESCWA,ESCWA_ASDR_SUBREGIONS,Arab region and subregions of the Arab Sustainable Development Report 2024,Countries in conflict subregion,Countries in conflict subregion,SOM,Somalia
+ESCWA,ESCWA_ASDR_SUBREGIONS,Arab region and subregions of the Arab Sustainable Development Report 2024,Countries in conflict subregion,Countries in conflict subregion,SYR,Syrian Arab Republic
+ESCWA,ESCWA_ASDR_SUBREGIONS,Arab region and subregions of the Arab Sustainable Development Report 2024,Countries in conflict subregion,Countries in conflict subregion,YEM,Yemen
+ESCWA,ESCWA_ASDR_SUBREGIONS,Arab region and subregions of the Arab Sustainable Development Report 2024,Gulf Cooperation Council (GCC) subregion,Gulf Cooperation Council (GCC) subregion,ARE,United Arab Emirates
+ESCWA,ESCWA_ASDR_SUBREGIONS,Arab region and subregions of the Arab Sustainable Development Report 2024,Gulf Cooperation Council (GCC) subregion,Gulf Cooperation Council (GCC) subregion,BHR,Bahrain
+ESCWA,ESCWA_ASDR_SUBREGIONS,Arab region and subregions of the Arab Sustainable Development Report 2024,Gulf Cooperation Council (GCC) subregion,Gulf Cooperation Council (GCC) subregion,KWT,Kuwait
+ESCWA,ESCWA_ASDR_SUBREGIONS,Arab region and subregions of the Arab Sustainable Development Report 2024,Gulf Cooperation Council (GCC) subregion,Gulf Cooperation Council (GCC) subregion,OMN,Oman
+ESCWA,ESCWA_ASDR_SUBREGIONS,Arab region and subregions of the Arab Sustainable Development Report 2024,Gulf Cooperation Council (GCC) subregion,Gulf Cooperation Council (GCC) subregion,QAT,Qatar
+ESCWA,ESCWA_ASDR_SUBREGIONS,Arab region and subregions of the Arab Sustainable Development Report 2024,Gulf Cooperation Council (GCC) subregion,Gulf Cooperation Council (GCC) subregion,SAU,Saudi Arabia
+ESCWA,ESCWA_ASDR_SUBREGIONS,Arab region and subregions of the Arab Sustainable Development Report 2024,Least developed countries (LDCs) subregion,Least developed countries (LDCs) subregion,COM,Comoros
+ESCWA,ESCWA_ASDR_SUBREGIONS,Arab region and subregions of the Arab Sustainable Development Report 2024,Least developed countries (LDCs) subregion,Least developed countries (LDCs) subregion,DJI,Djibouti
+ESCWA,ESCWA_ASDR_SUBREGIONS,Arab region and subregions of the Arab Sustainable Development Report 2024,Least developed countries (LDCs) subregion,Least developed countries (LDCs) subregion,MRT,Mauritania
+ESCWA,ESCWA_ASDR_SUBREGIONS,Arab region and subregions of the Arab Sustainable Development Report 2024,Least developed countries (LDCs) subregion,Least developed countries (LDCs) subregion,SDN,Sudan
+ESCWA,ESCWA_ASDR_SUBREGIONS,Arab region and subregions of the Arab Sustainable Development Report 2024,Least developed countries (LDCs) subregion,Least developed countries (LDCs) subregion,SOM,Somalia
+ESCWA,ESCWA_ASDR_SUBREGIONS,Arab region and subregions of the Arab Sustainable Development Report 2024,Least developed countries (LDCs) subregion,Least developed countries (LDCs) subregion,YEM,Yemen
+ESCWA,ESCWA_ASDR_SUBREGIONS,Arab region and subregions of the Arab Sustainable Development Report 2024,Middle-income countries (MICs) subregion,Middle-income countries (MICs) subregion,DZA,Algeria
+ESCWA,ESCWA_ASDR_SUBREGIONS,Arab region and subregions of the Arab Sustainable Development Report 2024,Middle-income countries (MICs) subregion,Middle-income countries (MICs) subregion,EGY,Egypt
+ESCWA,ESCWA_ASDR_SUBREGIONS,Arab region and subregions of the Arab Sustainable Development Report 2024,Middle-income countries (MICs) subregion,Middle-income countries (MICs) subregion,JOR,Jordan
+ESCWA,ESCWA_ASDR_SUBREGIONS,Arab region and subregions of the Arab Sustainable Development Report 2024,Middle-income countries (MICs) subregion,Middle-income countries (MICs) subregion,LBN,Lebanon
+ESCWA,ESCWA_ASDR_SUBREGIONS,Arab region and subregions of the Arab Sustainable Development Report 2024,Middle-income countries (MICs) subregion,Middle-income countries (MICs) subregion,MAR,Morocco
+ESCWA,ESCWA_ASDR_SUBREGIONS,Arab region and subregions of the Arab Sustainable Development Report 2024,Middle-income countries (MICs) subregion,Middle-income countries (MICs) subregion,TUN,Tunisia
+ESCWA,ESCWA_MEMBERS,ESCWA member States,Member States,Member States,ARE,United Arab Emirates
+ESCWA,ESCWA_MEMBERS,ESCWA member States,Member States,Member States,BHR,Kingdom of Bahrain
+ESCWA,ESCWA_MEMBERS,ESCWA member States,Member States,Member States,DJI,Republic of Djibouti
+ESCWA,ESCWA_MEMBERS,ESCWA member States,Member States,Member States,DZA,People’s Democratic Republic of Algeria
+ESCWA,ESCWA_MEMBERS,ESCWA member States,Member States,Member States,EGY,Arab Republic of Egypt
+ESCWA,ESCWA_MEMBERS,ESCWA member States,Member States,Member States,IRQ,Republic of Iraq
+ESCWA,ESCWA_MEMBERS,ESCWA member States,Member States,Member States,JOR,Hashemite Kingdom of Jordan
+ESCWA,ESCWA_MEMBERS,ESCWA member States,Member States,Member States,KWT,State of Kuwait
+ESCWA,ESCWA_MEMBERS,ESCWA member States,Member States,Member States,LBN,Lebanese Republic
+ESCWA,ESCWA_MEMBERS,ESCWA member States,Member States,Member States,LBY,State of Libya
+ESCWA,ESCWA_MEMBERS,ESCWA member States,Member States,Member States,MAR,Kingdom of Morocco
+ESCWA,ESCWA_MEMBERS,ESCWA member States,Member States,Member States,MRT,Islamic Republic of Mauritania
+ESCWA,ESCWA_MEMBERS,ESCWA member States,Member States,Member States,OMN,Sultanate of Oman
+ESCWA,ESCWA_MEMBERS,ESCWA member States,Member States,Member States,PSE,State of Palestine
+ESCWA,ESCWA_MEMBERS,ESCWA member States,Member States,Member States,QAT,State of Qatar
+ESCWA,ESCWA_MEMBERS,ESCWA member States,Member States,Member States,SAU,Kingdom of Saudi Arabia
+ESCWA,ESCWA_MEMBERS,ESCWA member States,Member States,Member States,SDN,Republic of Sudan
+ESCWA,ESCWA_MEMBERS,ESCWA member States,Member States,Member States,SOM,Federal Republic of Somalia
+ESCWA,ESCWA_MEMBERS,ESCWA member States,Member States,Member States,SYR,Syrian Arab Republic
+ESCWA,ESCWA_MEMBERS,ESCWA member States,Member States,Member States,TUN,Republic of Tunisia
+ESCWA,ESCWA_MEMBERS,ESCWA member States,Member States,Member States,YEM,Republic of Yemen

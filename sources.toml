@@ -238,3 +238,54 @@ groups_url = "https://api.worldbank.org/v2/region/{code}/country?format=json&per
 groups_list_url = "https://api.worldbank.org/v2/region?format=json&per_page=1000"
 min_rows = 1500
 max_shrink = 0.05
+
+# ---------------------------------------------------------------------------
+# The five UN regional commissions: their members and the subregions each
+# publishes. Kept by hand, one file per commission; each static/<id>.md says
+# which pages (or archived copies) the list was read from.
+# ---------------------------------------------------------------------------
+
+[eca]
+agency = "ECA"
+enabled = true
+file = "static/eca.csv"
+url = "https://www.uneca.org/our-work/subregional-offices"
+rows = 39
+min_rows = 39
+max_shrink = 0.05
+
+[ece]
+agency = "ECE"
+enabled = true
+file = "static/ece.csv"
+url = "https://unece.org/member-states"
+rows = 56
+min_rows = 56
+max_shrink = 0.05
+
+[eclac]
+agency = "ECLAC"
+enabled = true
+file = "static/eclac.csv"
+url = "https://www.cepal.org/en/about/member-states-and-associate-members"
+rows = 60
+min_rows = 60
+max_shrink = 0.05
+
+[escap]
+agency = "ESCAP"
+enabled = true
+file = "static/escap.csv"
+url = "https://www.unescap.org/about/member-states"
+rows = 119
+min_rows = 119
+max_shrink = 0.05
+
+[escwa]
+agency = "ESCWA"
+enabled = true
+file = "static/escwa.csv"
+url = "https://www.unescwa.org/about/member-states"
+rows = 68
+min_rows = 68
+max_shrink = 0.05
