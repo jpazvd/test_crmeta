@@ -590,6 +590,30 @@ class Runs(unittest.TestCase):
         path.write_bytes(path.read_bytes().replace(b"Kenya", b"Kenia"))
         self.assertTrue(any("sha256" in p for p in run_module.check(self.data)))
 
+    def test_check_excuses_an_older_layout_but_still_catches_an_edit(self):
+        # A file published before a column existed: same rows, one column fewer.
+        import csv
+        import io
+        older = [c for c in COLUMNS if c != "country_m49"]
+        buffer = io.StringIO(newline="")
+        writer = csv.writer(buffer, lineterminator="\n")
+        writer.writerow(older)
+        for row in sort_rows(WHO):
+            writer.writerow([row[c] for c in older])
+        data = buffer.getvalue().encode("utf-8")
+        (self.data / "sources").mkdir(parents=True)
+        (self.data / "sources" / "who.csv").write_bytes(data)
+        (self.data / "country_groupings.csv").write_bytes(data)
+        (self.data / "provenance.json").write_bytes(
+            store.dumps_json({"who": {"sha256": store.sha256(data)}}))
+        self.assertEqual(run_module.check(self.data), [])
+        (self.data / "sources" / "who.csv").write_bytes(data.replace(b"Kenya", b"Kenia"))
+        self.assertTrue(any("sha256" in p for p in run_module.check(self.data)))
+        # And the next run brings it up to the current layout.
+        self.go(returning(WHO), day="2026-01-02")
+        self.assertEqual(run_module.check(self.data), [])
+        self.assertEqual(list(store.read(self.data / "sources" / "who.csv")[0]), list(COLUMNS))
+
     def test_the_sqlite_file_holds_the_same_rows(self):
         self.go(returning(WHO))
         target = Path(self._tmp.name) / "out.db"
