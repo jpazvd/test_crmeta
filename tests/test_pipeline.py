@@ -15,7 +15,8 @@ sys.path.insert(0, str(ROOT))
 from pipeline import alerts, run as run_module, sqlite_build, store, validate  # noqa: E402
 from pipeline.http import FetchError  # noqa: E402
 from pipeline.schema import COLUMNS, sort_rows  # noqa: E402
-from pipeline.sources import au, fao, m49, oecd, static, uis, unicef, unsd, who, world_bank  # noqa: E402
+from pipeline.sources import (au, bis, fao, m49, oecd, static, uis, unctad, unicef, unsd,  # noqa: E402
+                              who, world_bank)
 
 FIXTURES = ROOT / "tests" / "fixtures"
 WB = world_bank.parse((FIXTURES / "world_bank.json").read_bytes())
@@ -292,6 +293,50 @@ class MoreParsers(unittest.TestCase):
         self.assertEqual(static.parse(good)[0]["country_iso3"], "KEN")
         with self.assertRaises(ValueError):
             static.parse("\n".join(["a,b", "1,2", ""]))
+
+    def test_a_world_bank_group_with_no_members_is_refused(self):
+        with self.assertRaises(ValueError):
+            world_bank.parse_group(json.dumps([{"page": 1, "pages": 1}, []]).encode(), "FCV", "x")
+
+    def test_bis_gives_a_row_per_group_above_the_country_and_skips_the_totals(self):
+        def node(code, children=()):
+            return {"code": "urn:sdmx:org.sdmx.infomodel.codelist.Code=BIS:CL(1.0)." + code,
+                    "hierarchicalCodes": list(children)}
+        tree = json.dumps({"data": {"hierarchicalCodelists": [{"hierarchies": [{"hierarchicalCodes": [
+            node("5J", [node("5Z", [node("5R", [node("4L", [node("AU"), node("1C")])]),
+                                    node("4T", [node("KE")])])])]}]}]}}).encode()
+        labels = bis.parse_labels(json.dumps({"data": {"codelists": [{"codes": [
+            {"id": "5R", "name": "Advanced economies"}, {"id": "4L", "name": "Other advanced"},
+            {"id": "4T", "names": {"en": "Emerging market and developing economies"}},
+            {"id": "AU", "name": "Australia"}]}]}}).encode())
+        countries = bis.iso2_to_country(json.dumps([
+            {"m49": "036", "isoAlpha2": "AU", "isoAlpha3": "AUS"},
+            {"m49": "404", "isoAlpha2": "KE", "isoAlpha3": "KEN"}]).encode())
+        rows = bis.parse(tree, labels, countries)
+        got = sorted((r["native_aggregate_code"], r["native_aggregate_name"], r["country_iso3"]) for r in rows)
+        self.assertEqual(got, [("4L", "Other advanced", "AUS"),
+                               ("4T", "Emerging market and developing economies", "KEN"),
+                               ("5R", "Advanced economies", "AUS")])
+        with self.assertRaises(bis.JoinError):
+            bis.parse(tree, labels, countries, max_unmapped=0)
+
+    def test_unctad_keeps_each_groups_members_and_drops_the_world_total(self):
+        table = "\n".join([
+            "Parent_Code,Parent_Label,Child_Code,Child_Label",
+            "0000,World,404,Kenya",
+            "1610,LDCs (Least developed countries),004,Afghanistan",
+            "3916,G20 (Group of Twenty),076,Brazil",
+            "3916,G20 (Group of Twenty),0000u,World n.e.s.", ""]).encode()
+        countries = unctad.m49_to_country(json.dumps([
+            {"m49": "004", "isoAlpha2": "AF", "isoAlpha3": "AFG"},
+            {"m49": "076", "isoAlpha2": "BR", "isoAlpha3": "BRA"},
+            {"m49": "404", "isoAlpha2": "KE", "isoAlpha3": "KEN"}]).encode())
+        rows = unctad.parse(table, countries)
+        got = sorted((r["native_aggregate_code"], r["native_aggregate_name"], r["country_iso3"]) for r in rows)
+        self.assertEqual(got, [("1610", "LDCs (Least developed countries)", "AFG"),
+                               ("3916", "G20 (Group of Twenty)", "BRA")])
+        with self.assertRaises(unctad.JoinError):
+            unctad.parse(table, countries, max_unmapped=0)
 
     def test_uis_keeps_only_unescos_own_groups(self):
         rows = uis.parse(uis_zip(UIS_TABLE))
