@@ -92,6 +92,74 @@ max_unmapped = 40
 min_rows = 1500
 max_shrink = 0.05
 
+# ---------------------------------------------------------------------------
+# Development banks. None has an API; each publishes its members on a public
+# page, read by pipeline/sources/dev_banks.py. Each is its own source, so one
+# page changing shape holds one bank. The Asian Development Bank and the
+# African Development Bank are absent: their sites answer a program with a
+# browser check instead of the page.
+# ---------------------------------------------------------------------------
+
+[aiib]
+agency = "AIIB"
+enabled = true
+# The data file behind the members page.
+url = "https://www.aiib.org/en/about-aiib/governance/members-of-bank/.content/voting-power.js"
+m49_url = "https://unstats.un.org/UNSDWebsiteAPI/Home/get-m49"
+min_rows = 90
+max_shrink = 0.05
+
+[cdb]
+agency = "CDB"
+enabled = true
+url = "https://www.caribank.org/countries-and-members/borrowing-members"
+non_borrowing_url = "https://www.caribank.org/countries-and-members/non-borrowing-members"
+m49_url = "https://unstats.un.org/UNSDWebsiteAPI/Home/get-m49"
+min_rows = 24
+max_shrink = 0.1
+
+[ebrd]
+agency = "EBRD"
+enabled = true
+url = "https://www.ebrd.com/home/who-we-are/our-organisation/shareholders.html"
+m49_url = "https://unstats.un.org/UNSDWebsiteAPI/Home/get-m49"
+min_rows = 70
+max_shrink = 0.05
+
+[idb]
+agency = "IDB"
+enabled = true
+url = "https://www.iadb.org/en/who-we-are/how-we-are-organized/borrowing-member-countries"
+non_borrowing_url = "https://www.iadb.org/en/who-we-are/how-we-are-organized/non-borrowing-member-countries"
+m49_url = "https://unstats.un.org/UNSDWebsiteAPI/Home/get-m49"
+min_rows = 44
+max_shrink = 0.05
+
+[isdb]
+agency = "ISDB"
+enabled = true
+url = "https://www.isdb.org/isdb-member-countries"
+m49_url = "https://unstats.un.org/UNSDWebsiteAPI/Home/get-m49"
+min_rows = 52
+max_shrink = 0.05
+
+[ndb]
+agency = "NDB"
+enabled = true
+url = "https://www.ndb.int/about-ndb/members/"
+m49_url = "https://unstats.un.org/UNSDWebsiteAPI/Home/get-m49"
+min_rows = 8
+max_shrink = 0.3
+
+[wbg]
+agency = "WORLD_BANK"
+enabled = true
+# Membership of the five World Bank Group institutions: IBRD, IDA, IFC, MIGA, ICSID.
+url = "https://www.worldbank.org/en/about/leadership/members"
+m49_url = "https://unstats.un.org/UNSDWebsiteAPI/Home/get-m49"
+min_rows = 850
+max_shrink = 0.02
+
 [who]
 agency = "WHO"
 enabled = true
