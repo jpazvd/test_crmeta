@@ -111,6 +111,7 @@ in `sources.toml` and delete its file from the `data` branch.
 | World Bank | API | region, income level, lending status (IBRD, Blend, IDA), administrative region, and 31 analytical groups as membership indicators: FCV situations, HIPC, small states, OECD members, European Union, euro area, Arab World, demographic-dividend groups and others |
 | WHO | API | the six WHO regions |
 | WHO | web page | the 194 WHO Member States, as a membership indicator (the regions also cover territories that are not Member States) |
+| WHO | list kept by hand | the three WHO Associate Members (Faroe Islands, Puerto Rico, Tokelau), as a membership indicator |
 | WHO World malaria report | file (Annex 3A of the latest edition) | malaria-endemic countries and areas, as a membership indicator |
 | Gavi, the Vaccine Alliance | web pages | countries eligible for Gavi support, by phase: initial self-financing, preparatory transition, accelerated transition; and Gavi's partner countries (eligible now or formerly), by region |
 | UNFPA | list kept by hand | the six UNFPA regions |
@@ -186,6 +187,7 @@ date in its note.
 | [`static/afdb.csv`](static/afdb.md) | AfDB's member countries page (Internet Archive copy of 4 Nov 2026) | 81 | 9 Dec 2026 |
 | [`static/unfpa.csv`](static/unfpa.md) | the "Where we work" pages of UNFPA's six regional offices and two sub-regional offices | 153 | 9 Dec 2026 |
 | [`static/vas_priority.csv`](static/vas_priority.md) | UNICEF's vitamin A workbook on data.unicef.org (Internet Archive copy of 4 May 2026) | 64 | 9 Dec 2026 |
+| [`static/who_associates.csv`](static/who_associates.md) | WHO Health Assembly resolutions WHA74.2 and WHA75.9, checked against the 2026–2027 scale of assessments (WHA78.19) | 3 | 9 Dec 2026 |
 | [`static/eca.csv`](static/eca.md) | ECA's subregional office pages (two live, two archived); West Africa not found | 39 | 9 Dec 2026 |
 | [`static/ece.csv`](static/ece.md) | UNECE's member States page (Internet Archive copy of 1 Oct 2025) | 56 | 9 Dec 2026 |
 | [`static/eclac.csv`](static/eclac.md) | ECLAC's member States page (Internet Archive copy of 6 Oct 2026) | 60 | 9 Dec 2026 |
