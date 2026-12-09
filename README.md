@@ -112,6 +112,7 @@ in `sources.toml` and delete its file from the `data` branch.
 | WHO | API | the six WHO regions |
 | WHO World malaria report | file (Annex 3A of the latest edition) | malaria-endemic countries and areas, as a membership indicator |
 | UNFPA | list kept by hand | the six UNFPA regions |
+| UNICEF (nutrition) | list kept by hand | vitamin A supplementation priority countries, as a membership indicator |
 | UN Statistics Division | API | SDG regions, continental (M49) regions, the older MDG regions, LDC, LLDC, SIDS and their sub-groups |
 | UNICEF | API (data warehouse) | reporting regions, programme regions, two Strategic Plan groups |
 | OECD | API | fragile contexts |
@@ -168,6 +169,7 @@ date in its note.
 | [`static/adb.csv`](static/adb.md) | ADB's members page (Internet Archive copy of 26 Nov 2026), plus Israel from the UN Treaty Collection | 69 | 9 Dec 2026 |
 | [`static/afdb.csv`](static/afdb.md) | AfDB's member countries page (Internet Archive copy of 4 Nov 2026) | 81 | 9 Dec 2026 |
 | [`static/unfpa.csv`](static/unfpa.md) | the "Where we work" pages of UNFPA's six regional offices and two sub-regional offices | 153 | 9 Dec 2026 |
+| [`static/vas_priority.csv`](static/vas_priority.md) | UNICEF's vitamin A workbook on data.unicef.org (Internet Archive copy of 4 May 2026) | 64 | 9 Dec 2026 |
 
 ## Branches
 

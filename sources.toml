@@ -191,6 +191,17 @@ m49_url = "https://unstats.un.org/UNSDWebsiteAPI/Home/get-m49"
 min_rows = 850
 max_shrink = 0.02
 
+[vas_priority]
+agency = "UNICEF"
+enabled = true
+# Kept by hand: the file is the source. `url` is where it was read from; see
+# static/vas_priority.md.
+file = "static/vas_priority.csv"
+url = "https://data.unicef.org/topic/nutrition/vitamin-a-deficiency/"
+rows = 64
+min_rows = 64
+max_shrink = 0.05
+
 [who]
 agency = "WHO"
 enabled = true
