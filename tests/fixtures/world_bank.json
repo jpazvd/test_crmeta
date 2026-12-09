@@ -1,0 +1,23 @@
+[{"page": 1, "pages": 1, "per_page": "1000", "total": 4},
+ [
+  {"id": "BRA", "iso2Code": "BR", "name": "Brazil",
+   "region": {"id": "LCN", "iso2code": "ZJ", "value": "Latin America & Caribbean "},
+   "adminregion": {"id": "LAC", "iso2code": "XJ", "value": "Latin America & Caribbean (excluding high income)"},
+   "incomeLevel": {"id": "UMC", "iso2code": "XT", "value": "Upper middle income"},
+   "lendingType": {"id": "IBD", "iso2code": "XF", "value": "IBRD"}},
+  {"id": "NAM", "iso2Code": "NA", "name": "Namibia",
+   "region": {"id": "SSF", "iso2code": "ZG", "value": "Sub-Saharan Africa "},
+   "adminregion": {"id": "SSA", "iso2code": "ZF", "value": "Sub-Saharan Africa (excluding high income)"},
+   "incomeLevel": {"id": "UMC", "iso2code": "XT", "value": "Upper middle income"},
+   "lendingType": {"id": "IBD", "iso2code": "XF", "value": "IBRD"}},
+  {"id": "CHE", "iso2Code": "CH", "name": "Switzerland",
+   "region": {"id": "ECS", "iso2code": "Z7", "value": "Europe & Central Asia"},
+   "adminregion": {"id": "", "iso2code": "", "value": ""},
+   "incomeLevel": {"id": "HIC", "iso2code": "XD", "value": "High income"},
+   "lendingType": {"id": "LNX", "iso2code": "XX", "value": "Not classified"}},
+  {"id": "WLD", "iso2Code": "1W", "name": "World",
+   "region": {"id": "NA", "iso2code": "NA", "value": "Aggregates"},
+   "adminregion": {"id": "", "iso2code": "", "value": ""},
+   "incomeLevel": {"id": "NA", "iso2code": "NA", "value": "Aggregates"},
+   "lendingType": {"id": "", "iso2code": "", "value": "Aggregates"}}
+ ]]

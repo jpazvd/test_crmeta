@@ -1,0 +1,461 @@
+"""Offline tests. No network: every fetch is replaced by a function in here.
+
+Run from the repository root:  python -m unittest discover -s tests
+"""
+import json
+import sqlite3
+import sys
+import tempfile
+import unittest
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT))
+
+from pipeline import alerts, run as run_module, sqlite_build, store, validate  # noqa: E402
+from pipeline.http import FetchError  # noqa: E402
+from pipeline.schema import COLUMNS, sort_rows  # noqa: E402
+from pipeline.sources import oecd, uis, unicef, unsd, who, world_bank  # noqa: E402
+
+FIXTURES = ROOT / "tests" / "fixtures"
+WB = world_bank.parse((FIXTURES / "world_bank.json").read_bytes())
+WHO = who.parse((FIXTURES / "who.json").read_bytes())
+
+CONFIG = {
+    "who": {"agency": "WHO", "enabled": True, "url": "who://", "min_rows": 2, "max_shrink": 0.3},
+    "world_bank": {"agency": "WORLD_BANK", "enabled": True, "url": "wb://", "min_rows": 2,
+                   "max_shrink": 0.3},
+    "planned": {"agency": "X", "enabled": False, "url": "x://"},
+}
+
+
+def returning(rows):
+    return lambda settings: [dict(r) for r in rows]
+
+
+def raising(settings):
+    raise FetchError("who:// failed after 3 attempts (HTTP 503)")
+
+
+class Parsers(unittest.TestCase):
+    def test_world_bank_leaves_out_the_banks_own_aggregates(self):
+        self.assertNotIn("WLD", {r["country_iso3"] for r in WB})
+
+    def test_world_bank_gives_four_classifications_and_skips_an_empty_one(self):
+        by_country = {}
+        for r in WB:
+            by_country.setdefault(r["country_iso3"], set()).add(r["aggregate_type_id"])
+        self.assertEqual(by_country["BRA"],
+                         {"WB_REG_GLOBAL", "WB_INCOME", "WB_LENDING", "WB_ADMIN_REGION"})
+        self.assertEqual(by_country["CHE"], {"WB_REG_GLOBAL", "WB_INCOME", "WB_LENDING"})
+
+    def test_namibias_alpha2_survives_as_text(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "wb.csv"
+            path.write_bytes(store.dumps(WB))
+            rows = store.read(path)
+        self.assertEqual({r["country_iso2"] for r in rows if r["country_iso3"] == "NAM"}, {"NA"})
+
+    def test_names_are_trimmed(self):
+        names = {r["native_aggregate_name"] for r in sort_rows(WB) if r["native_aggregate_code"] == "LCN"}
+        self.assertEqual(names, {"Latin America & Caribbean"})
+
+    def test_who_skips_a_country_with_no_region(self):
+        self.assertEqual(sorted(r["country_iso3"] for r in WHO), ["BRA", "CHE", "KEN", "NAM"])
+
+    def test_who_leaves_out_a_declared_former_entity(self):
+        self.assertNotIn("SDN736", {r["country_iso3"] for r in WHO})
+
+    def test_an_undeclared_odd_code_is_not_dropped_quietly(self):
+        payload = json.dumps({"value": [{"Code": "ABC999", "Title": "New oddity",
+                                         "ParentDimension": "REGION", "ParentCode": "AFR",
+                                         "ParentTitle": "Africa"}]}).encode()
+        rows = sort_rows(who.parse(payload))
+        self.assertTrue(any("not three characters" in p for p in validate.structural(rows)))
+
+    def test_a_payload_of_the_wrong_shape_raises(self):
+        with self.assertRaises(ValueError):
+            world_bank.parse(b'{"message": "error"}')
+        with self.assertRaises(ValueError):
+            who.parse(b'[]')
+
+
+UNICEF_CSV = b"""DATAFLOW,CLASSIFICATION_TYPE,CODE_PARENT,CODE_CHILD,TIME_PERIOD,OBS_VALUE
+UNICEF:X(1.0),UNICEF_PROG_REG_GLOBAL,UNICEF_ROSA,AFG,2020,1
+UNICEF:X(1.0),UNICEF_PROG_REG_GLOBAL,UNICEF_ESARO,KEN,2020,1
+UNICEF:X(1.0),UNICEF_PROG_REG_GLOBAL,UNICEF_ESARO,NAM,2019,1
+UNICEF:X(1.0),UNICEF_SP_HUMANITARIAN,UNICEF_SP_HUMANITARIAN,AFG,2020,1
+UNICEF:X(1.0),UNICEF_SP_HUMANITARIAN,UNICEF_SP_HUMANITARIAN,KEN,2020,0
+UNICEF:X(1.0),UNICEF_NEW_THING,UNICEF_NEW_GROUP,BRA,2020,1
+"""
+
+OECD_XML = b"""<?xml version="1.0"?>
+<m:Structure xmlns:m="urn:m" xmlns:s="urn:s" xmlns:c="urn:c">
+ <s:Hierarchy id="H">
+  <s:HierarchicalCode id="DPGC"><s:HierarchicalCode id="CHE"/></s:HierarchicalCode>
+  <s:HierarchicalCode id="FSCAC">
+   <s:HierarchicalCode id="AFG"><s:CodeID><Ref id="AFG"/></s:CodeID></s:HierarchicalCode>
+   <s:HierarchicalCode id="KEN"><s:CodeID><Ref id="KEN"/></s:CodeID></s:HierarchicalCode>
+  </s:HierarchicalCode>
+ </s:Hierarchy>
+</m:Structure>"""
+
+OECD_NAMES = b"""<?xml version="1.0"?>
+<m:Structure xmlns:m="urn:m" xmlns:s="urn:s" xmlns:c="urn:c">
+ <s:Codelist id="CL_AREA_ORG">
+  <s:Code id="AFG"><c:Name xml:lang="fr">Afghanistan (fr)</c:Name><c:Name xml:lang="en">Afghanistan</c:Name></s:Code>
+  <s:Code id="FSCAC"><c:Name xml:lang="en">Fragile contexts</c:Name></s:Code>
+ </s:Codelist>
+</m:Structure>"""
+
+M49 = json.dumps([
+    {"m49": "004", "isoAlpha2": "AF", "isoAlpha3": "AFG", "nameEN": "Afghanistan"},
+    {"m49": "404", "isoAlpha2": "KE", "isoAlpha3": "KEN", "nameEN": "Kenya"},
+    {"m49": "516", "isoAlpha2": "NA", "isoAlpha3": "NAM", "nameEN": "Namibia"},
+    {"m49": "002", "isoAlpha2": None, "isoAlpha3": None, "nameEN": "Africa"},
+]).encode()
+
+
+def _country(code, name):
+    return {"geoAreaCode": code, "geoAreaName": name, "type": "Country", "children": []}
+
+
+def _region(code, name, children):
+    return {"geoAreaCode": code, "geoAreaName": name, "type": "Region", "children": children}
+
+
+UNSD_TREE = json.dumps([
+    _region(1, "World (total) by SDG regions", [
+        _region(202, "Sub-Saharan Africa", [
+            _region(14, "Eastern Africa", [_country(404, "Kenya"), _country(836, "Zanzibar")]),
+            _region(18, "Southern Africa", [_country(516, "Namibia")])]),
+        _region(62, "Central and Southern Asia", [
+            _region(34, "Southern Asia", [_country(4, "Afghanistan")])])]),
+    _region(1, "World (total) by continental regions", [
+        _country(10, "Antarctica"),
+        _region(2, "Africa", [_country(404, "Kenya"), _country(516, "Namibia")]),
+        _region(142, "Asia", [_country(4, "Afghanistan")])]),
+    _region(199, "Least Developed Countries (LDC)", [
+        _region(910, "LDC Asia", [_country(4, "Afghanistan")])]),
+    _region(432, "Land Locked Developing Countries (LLDC)", [
+        _region(911, "LLDC Asia", [_country(4, "Afghanistan")])]),
+    _region(722, "Small Island Developing States (SIDS)", []),
+    _region(1, "World (total) by MDG regions", [_country(404, "Kenya")]),
+]).encode()
+
+
+def uis_zip(table: str) -> bytes:
+    import io
+    import zipfile
+    buffer = io.BytesIO()
+    with zipfile.ZipFile(buffer, "w") as archive:
+        archive.writestr("SCN-SDG_REGION.csv", table)
+        archive.writestr("SCN-SDG_DATA_REGIONAL.csv", "indicator_id,region_id\n1,x\n")
+    return buffer.getvalue()
+
+
+UIS_TABLE = """REGION_ID,COUNTRY_ID,COUNTRY_NAME_EN
+UIS: World,AFG,Afghanistan
+UIS: South and West Asia,AFG,Afghanistan
+UNESCO: SIDS,FJI,Fiji
+WB: Low income,AFG,Afghanistan
+UNFPA: Asia and the Pacific (AAP),AFG,Afghanistan
+CECC-SICA,CRI,Costa Rica
+"""
+
+
+class MoreParsers(unittest.TestCase):
+    def test_unicef_keeps_memberships_of_the_latest_year_only(self):
+        rows = unicef.parse(UNICEF_CSV)
+        got = sorted((r["aggregate_type_id"], r["native_aggregate_code"], r["country_iso3"]) for r in rows)
+        self.assertEqual(got, [
+            ("UNICEF_NEW_THING", "UNICEF_NEW_GROUP", "BRA"),
+            ("UNICEF_PROG_REG_GLOBAL", "UNICEF_ESARO", "KEN"),
+            ("UNICEF_PROG_REG_GLOBAL", "UNICEF_ROSA", "AFG"),
+            ("UNICEF_SP_HUMANITARIAN", "UNICEF_SP_HUMANITARIAN", "AFG"),
+        ])
+
+    def test_unicef_shows_an_unnamed_classification_under_its_id(self):
+        names = {r["aggregate_type_id"]: r["aggregate_type"] for r in unicef.parse(UNICEF_CSV)}
+        self.assertEqual(names["UNICEF_NEW_THING"], "UNICEF_NEW_THING")
+        self.assertEqual(names["UNICEF_PROG_REG_GLOBAL"], "Programme Region")
+
+    def test_oecd_takes_the_members_of_the_fragile_node_only(self):
+        rows = oecd.parse(OECD_XML, oecd.parse_names(OECD_NAMES))
+        self.assertEqual(sorted(r["country_iso3"] for r in rows), ["AFG", "KEN"])
+        by = {r["country_iso3"]: r for r in rows}
+        self.assertEqual(by["AFG"]["native_country_name"], "Afghanistan")
+        self.assertEqual(by["KEN"]["native_country_name"], "")
+        self.assertEqual(by["AFG"]["native_aggregate_name"], "Fragile contexts")
+
+    def test_oecd_without_the_node_raises(self):
+        with self.assertRaises(ValueError):
+            oecd.parse(OECD_XML.replace(b"FSCAC", b"OTHER"))
+
+    def test_unsd_gives_a_row_per_level_in_the_regional_trees(self):
+        rows = unsd.parse(UNSD_TREE, unsd.parse_m49(M49))
+        got = sorted((r["aggregate_type_id"], r["native_aggregate_code"]) for r in rows
+                     if r["country_iso3"] == "AFG")
+        self.assertEqual(got, [("UNSD_LDC", "199"), ("UNSD_LLDC", "432"),
+                               ("UNSD_M49_REGION", "142"),
+                               ("UNSD_SDG_REGION", "034"), ("UNSD_SDG_REGION", "062")])
+
+    def test_unsd_takes_iso_codes_from_the_m49_list_and_skips_other_trees(self):
+        rows = unsd.parse(UNSD_TREE, unsd.parse_m49(M49))
+        self.assertEqual({r["country_iso2"] for r in rows if r["country_iso3"] == "NAM"}, {"NA"})
+        self.assertNotIn("MDG", " ".join(r["aggregate_type"] for r in rows))
+        self.assertEqual({r["country_iso3"] for r in rows}, {"AFG", "KEN", "NAM"})
+
+    def test_unsd_refuses_when_too_many_areas_have_no_iso_code(self):
+        with self.assertRaises(unsd.JoinError):
+            unsd.parse(UNSD_TREE, unsd.parse_m49(M49), max_unmapped=1)
+        with self.assertRaises(ValueError):
+            unsd.parse(json.dumps([_region(1, "Something else", [])]).encode(), {})
+
+    def test_uis_keeps_only_unescos_own_groups(self):
+        rows = uis.parse(uis_zip(UIS_TABLE))
+        got = sorted((r["aggregate_type_id"], r["native_aggregate_code"], r["country_iso3"]) for r in rows)
+        self.assertEqual(got, [("unesco_uis_region", "South and West Asia", "AFG"),
+                               ("unesco_uis_region", "World", "AFG"),
+                               ("unesco_uis_sids", "SIDS", "FJI")])
+
+    def test_uis_tries_release_months_newest_first_and_not_the_future(self):
+        import datetime
+        versions = json.dumps([{"version": "20261207-ab"}, {"version": "20260507-cd"},
+                               {"version": "20270101-ef"}]).encode()
+        months = uis.candidate_months(versions, datetime.date(2026, 12, 9))
+        self.assertEqual(months[:3], ["202612", "202611", "202610"])
+        self.assertEqual(len(months), 25)
+        self.assertEqual(uis.candidate_months(b"not json", datetime.date(2026, 1, 15))[:2],
+                         ["202601", "202512"])
+
+    def test_uis_skips_a_missing_folder_but_not_an_outage(self):
+        import datetime
+        from pipeline.http import NotFound
+        day = datetime.date(2026, 12, 9)
+        config = {"url": "x/{month}/f.zip", "versions_url": "v"}
+        asked = []
+
+        def get(url):
+            asked.append(url)
+            if url == "v":
+                return b"[]"
+            if "202612" in url:
+                raise NotFound(url)
+            return uis_zip(UIS_TABLE)
+
+        self.assertEqual(len(uis.fetch(config, get=get, today=day)), 3)
+        self.assertEqual(asked, ["v", "x/202612/f.zip", "x/202611/f.zip"])
+
+        def outage(url):
+            if url == "v":
+                return b"[]"
+            raise FetchError("timed out")
+
+        with self.assertRaises(FetchError):
+            uis.fetch(config, get=outage, today=day)
+
+
+class Determinism(unittest.TestCase):
+    def test_row_order_does_not_change_the_bytes(self):
+        self.assertEqual(store.dumps(WB), store.dumps(list(reversed(WB))))
+
+    def test_files_use_lf_and_the_declared_columns(self):
+        data = store.dumps(WHO)
+        self.assertNotIn(b"\r", data)
+        self.assertEqual(data.split(b"\n")[0].decode(), ",".join(COLUMNS))
+
+
+class Checks(unittest.TestCase):
+    def test_no_rows_is_a_problem(self):
+        self.assertEqual(validate.structural([]), ["the source returned no rows"])
+
+    def test_a_repeated_membership_is_a_problem(self):
+        rows = sort_rows(WHO + WHO[:1])
+        self.assertTrue(any("more than once" in p for p in validate.structural(rows)))
+
+    def test_a_blank_required_column_is_a_problem(self):
+        rows = sort_rows([dict(WHO[0], country_iso3="")] + WHO[1:])
+        self.assertTrue(any("empty country_iso3" in p for p in validate.structural(rows)))
+
+    def test_a_small_change_passes_and_a_lost_grouping_does_not(self):
+        moved = [dict(r, native_aggregate_code="EUR", native_aggregate_name="Europe")
+                 if r["country_iso3"] == "BRA" else r for r in WHO]
+        problems = validate.against_previous(sort_rows(WHO), sort_rows(moved), 0.3)
+        self.assertTrue(any("AMR" in p for p in problems))
+        one_moved = [dict(r, native_aggregate_code="EUR", native_aggregate_name="Europe")
+                     if r["country_iso3"] == "KEN" else r for r in WHO]
+        self.assertEqual(validate.against_previous(sort_rows(WHO), sort_rows(one_moved), 0.3), [])
+
+
+class Runs(unittest.TestCase):
+    def setUp(self):
+        self._tmp = tempfile.TemporaryDirectory()
+        self.data = Path(self._tmp.name) / "data"
+        self.addCleanup(self._tmp.cleanup)
+
+    def go(self, who_fetch, wb_fetch=None, day="2026-01-01", **kwargs):
+        fetchers = {"who": who_fetch, "world_bank": wb_fetch or returning(WB)}
+        return run_module.run(CONFIG, self.data, fetchers, day, **kwargs)
+
+    def snapshot(self):
+        return {p.relative_to(self.data).as_posix(): p.read_bytes()
+                for p in sorted(self.data.rglob("*")) if p.is_file()}
+
+    def status(self, report):
+        return {o.source: o.status for o in report.outcomes}
+
+    def test_first_run_writes_and_second_run_changes_nothing(self):
+        first = self.go(returning(WHO))
+        self.assertEqual(self.status(first), {"who": "new", "world_bank": "new"})
+        self.assertTrue(first.files_changed)
+        before = self.snapshot()
+        second = self.go(returning(WHO), day="2026-01-02")
+        self.assertEqual(self.status(second), {"who": "unchanged", "world_bank": "unchanged"})
+        self.assertFalse(second.files_changed)
+        self.assertEqual(self.snapshot(), before)
+        self.assertEqual(run_module.check(self.data), [])
+
+    def test_a_disabled_source_is_not_fetched(self):
+        report = self.go(returning(WHO))
+        self.assertNotIn("planned", self.status(report))
+
+    def test_a_real_change_is_written_and_counted(self):
+        self.go(returning(WHO))
+        moved = [dict(r, native_aggregate_code="EUR", native_aggregate_name="Europe")
+                 if r["country_iso3"] == "KEN" else r for r in WHO]
+        report = self.go(returning(moved), day="2026-01-02")
+        who_outcome = next(o for o in report.outcomes if o.source == "who")
+        self.assertEqual((who_outcome.status, who_outcome.added, who_outcome.removed), ("changed", 1, 1))
+        self.assertTrue(report.data_changed)
+        provenance = json.loads((self.data / "provenance.json").read_text(encoding="utf-8"))
+        self.assertEqual(provenance["who"]["last_changed"], "2026-01-02")
+        self.assertEqual(provenance["world_bank"]["last_changed"], "2026-01-01")
+
+    def assert_held(self, failing_fetch, reason_part):
+        self.go(returning(WHO))
+        published = (self.data / "sources" / "who.csv").read_bytes()
+        combined = (self.data / "country_groupings.csv").read_bytes()
+
+        report = self.go(failing_fetch, day="2026-01-02")
+        self.assertEqual(self.status(report)["who"], "held")
+        self.assertEqual(report.new_holds, ["who"])
+        self.assertEqual(report.exit_code, run_module.EXIT_NEW_HOLD)
+        # What was published is still published, byte for byte.
+        self.assertEqual((self.data / "sources" / "who.csv").read_bytes(), published)
+        self.assertEqual((self.data / "country_groupings.csv").read_bytes(), combined)
+        alert = json.loads((self.data / "alerts.json").read_text(encoding="utf-8"))["who"]
+        self.assertEqual(alert["since"], "2026-01-02")
+        self.assertEqual(alert["published_rows"], len(WHO))
+        self.assertTrue(any(reason_part in r for r in alert["reasons"]), alert["reasons"])
+        return report
+
+    def test_no_rows_is_held_and_the_published_data_stays(self):
+        self.assert_held(returning([]), "returned no rows")
+
+    def test_a_failed_fetch_is_held_and_the_published_data_stays(self):
+        self.assert_held(raising, "fetch failed")
+
+    def test_a_large_shrink_is_held(self):
+        self.assert_held(returning(WHO[:2]), "rows fell from 4 to 2")
+
+    def test_a_lost_grouping_is_held_even_when_the_row_count_holds(self):
+        moved = [dict(r, native_aggregate_code="AFR", native_aggregate_name="Africa")
+                 if r["country_iso3"] == "CHE" else r for r in WHO]
+        self.assert_held(returning(moved), "lost every member")
+
+    def test_a_hold_is_reported_once_then_stays_quiet(self):
+        self.assert_held(raising, "fetch failed")
+        before = self.snapshot()
+        again = self.go(returning([]), day="2026-01-03")
+        self.assertEqual((again.new_holds, again.still_held), ([], ["who"]))
+        self.assertEqual(again.exit_code, 0)
+        self.assertFalse(again.files_changed)
+        self.assertEqual(self.snapshot(), before)
+
+    def test_recovery_clears_the_hold(self):
+        self.assert_held(raising, "fetch failed")
+        report = self.go(returning(WHO), day="2026-01-04")
+        self.assertEqual(report.recovered, ["who"])
+        self.assertEqual(json.loads((self.data / "alerts.json").read_text(encoding="utf-8")), {})
+        self.assertFalse(report.data_changed)
+        self.assertTrue(report.files_changed)
+
+    def test_one_source_held_does_not_stop_another(self):
+        self.go(returning(WHO))
+        # Namibia reclassified to high income: an ordinary change, no grouping emptied.
+        moved = [dict(r, native_aggregate_code="HIC", native_aggregate_name="High income")
+                 if (r["country_iso3"], r["aggregate_type_id"]) == ("NAM", "WB_INCOME") else r
+                 for r in WB]
+        report = self.go(raising, wb_fetch=returning(moved), day="2026-01-02")
+        self.assertEqual(self.status(report), {"who": "held", "world_bank": "changed"})
+        combined = store.read(self.data / "country_groupings.csv")
+        self.assertEqual(len(combined), len(WHO) + len(WB))
+        income = {r["country_iso3"]: r["native_aggregate_code"] for r in combined
+                  if r["aggregate_type_id"] == "WB_INCOME"}
+        self.assertEqual(income["NAM"], "HIC")
+        self.assertEqual(sum(1 for r in combined if r["source_agency"] == "WHO"), len(WHO))
+
+    def test_a_person_can_accept_a_shrink_for_one_run(self):
+        self.go(returning(WHO))
+        report = self.go(returning(WHO[:2]), day="2026-01-02", accept=("who",))
+        self.assertEqual(self.status(report)["who"], "changed")
+        self.assertEqual(report.new_holds, [])
+
+    def test_accepting_never_admits_an_empty_answer(self):
+        self.go(returning(WHO))
+        report = self.go(returning([]), day="2026-01-02", accept=("who",))
+        self.assertEqual(self.status(report)["who"], "held")
+
+    def test_a_source_that_fails_on_its_first_run_publishes_nothing(self):
+        report = self.go(raising)
+        self.assertEqual(self.status(report)["who"], "held")
+        self.assertFalse((self.data / "sources" / "who.csv").exists())
+
+    def test_check_notices_a_file_edited_by_hand(self):
+        self.go(returning(WHO))
+        path = self.data / "sources" / "who.csv"
+        path.write_bytes(path.read_bytes().replace(b"Kenya", b"Kenia"))
+        self.assertTrue(any("sha256" in p for p in run_module.check(self.data)))
+
+    def test_the_sqlite_file_holds_the_same_rows(self):
+        self.go(returning(WHO))
+        target = Path(self._tmp.name) / "out.db"
+        count = sqlite_build.build(self.data, target)
+        connection = sqlite3.connect(target)
+        try:
+            in_db = connection.execute("select count(*) from memberships").fetchone()[0]
+            sources = connection.execute("select count(*) from sources").fetchone()[0]
+        finally:
+            connection.close()
+        self.assertEqual((count, in_db, sources), (len(WHO) + len(WB),) * 2 + (2,))
+
+
+class Issues(unittest.TestCase):
+    def test_a_new_hold_opens_one_issue_and_a_recovery_closes_it(self):
+        calls = []
+
+        def gh(*args):
+            calls.append(args)
+            if args[:2] == ("issue", "list"):
+                return json.dumps([{"number": 7, "title": "Source held: world_bank"}])
+            return ""
+
+        report = {"date": "2026-01-02", "new_holds": ["who"], "recovered": ["world_bank"]}
+        current = {"who": {"since": "2026-01-02", "reasons": ["the source returned no rows"],
+                           "published_rows": 4}}
+        done = alerts.sync(report, current, gh=gh)
+        self.assertEqual(done, ["opened: who", "closed: world_bank"])
+        created = next(c for c in calls if c[:2] == ("issue", "create"))
+        self.assertIn("Source held: who", created)
+        self.assertIn("Nothing was removed", created[-1])
+        self.assertIn(("issue", "close", "7"), [c[:3] for c in calls])
+
+    def test_a_quiet_run_calls_nothing(self):
+        calls = []
+        alerts.sync({"date": "d", "new_holds": [], "recovered": []}, {}, gh=lambda *a: calls.append(a))
+        self.assertEqual(calls, [])
+
+
+if __name__ == "__main__":
+    unittest.main()

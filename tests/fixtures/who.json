@@ -1,0 +1,9 @@
+{"@odata.context": "https://ghoapi.azureedge.net/api/$metadata#DIMENSION_VALUES",
+ "value": [
+  {"Code": "BRA", "Title": "Brazil", "Dimension": "COUNTRY", "ParentDimension": "REGION", "ParentCode": "AMR", "ParentTitle": "Americas"},
+  {"Code": "NAM", "Title": "Namibia", "Dimension": "COUNTRY", "ParentDimension": "REGION", "ParentCode": "AFR", "ParentTitle": "Africa"},
+  {"Code": "KEN", "Title": "Kenya", "Dimension": "COUNTRY", "ParentDimension": "REGION", "ParentCode": "AFR", "ParentTitle": "Africa"},
+  {"Code": "CHE", "Title": "Switzerland", "Dimension": "COUNTRY", "ParentDimension": "REGION", "ParentCode": "EUR", "ParentTitle": "Europe"},
+  {"Code": "SDN736", "Title": "Sudan (former)", "Dimension": "COUNTRY", "ParentDimension": "REGION", "ParentCode": "EMR", "ParentTitle": "Eastern Mediterranean"},
+  {"Code": "XYZ", "Title": "A place in no region", "Dimension": "COUNTRY", "ParentDimension": null, "ParentCode": null, "ParentTitle": null}
+ ]}
