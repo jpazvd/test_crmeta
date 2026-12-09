@@ -1300,6 +1300,83 @@ GAVI,GAVI_ELIGIBILITY,Gavi eligibility and transition phase,Preparatory transiti
 GAVI,GAVI_ELIGIBILITY,Gavi eligibility and transition phase,Preparatory transition phase,Preparatory transition phase,TZA,TZ,834,UR Tanzania
 GAVI,GAVI_ELIGIBILITY,Gavi eligibility and transition phase,Preparatory transition phase,Preparatory transition phase,ZMB,ZM,894,Zambia
 GAVI,GAVI_ELIGIBILITY,Gavi eligibility and transition phase,Preparatory transition phase,Preparatory transition phase,ZWE,ZW,716,Zimbabwe
+GAVI,GAVI_PARTNER_COUNTRIES,"Gavi partner countries, by region",Africa,Africa,AGO,AO,024,Angola
+GAVI,GAVI_PARTNER_COUNTRIES,"Gavi partner countries, by region",Africa,Africa,BDI,BI,108,Burundi
+GAVI,GAVI_PARTNER_COUNTRIES,"Gavi partner countries, by region",Africa,Africa,BEN,BJ,204,Benin
+GAVI,GAVI_PARTNER_COUNTRIES,"Gavi partner countries, by region",Africa,Africa,BFA,BF,854,Burkina Faso
+GAVI,GAVI_PARTNER_COUNTRIES,"Gavi partner countries, by region",Africa,Africa,CAF,CF,140,Central African Republic
+GAVI,GAVI_PARTNER_COUNTRIES,"Gavi partner countries, by region",Africa,Africa,CIV,CI,384,Côte d’Ivoire
+GAVI,GAVI_PARTNER_COUNTRIES,"Gavi partner countries, by region",Africa,Africa,CMR,CM,120,Cameroon
+GAVI,GAVI_PARTNER_COUNTRIES,"Gavi partner countries, by region",Africa,Africa,COD,CD,180,"Congo, DR"
+GAVI,GAVI_PARTNER_COUNTRIES,"Gavi partner countries, by region",Africa,Africa,COG,CG,178,Congo
+GAVI,GAVI_PARTNER_COUNTRIES,"Gavi partner countries, by region",Africa,Africa,COM,KM,174,Comoros
+GAVI,GAVI_PARTNER_COUNTRIES,"Gavi partner countries, by region",Africa,Africa,ERI,ER,232,Eritrea
+GAVI,GAVI_PARTNER_COUNTRIES,"Gavi partner countries, by region",Africa,Africa,ETH,ET,231,Ethiopia
+GAVI,GAVI_PARTNER_COUNTRIES,"Gavi partner countries, by region",Africa,Africa,GHA,GH,288,Ghana
+GAVI,GAVI_PARTNER_COUNTRIES,"Gavi partner countries, by region",Africa,Africa,GIN,GN,324,Guinea
+GAVI,GAVI_PARTNER_COUNTRIES,"Gavi partner countries, by region",Africa,Africa,GMB,GM,270,Gambia
+GAVI,GAVI_PARTNER_COUNTRIES,"Gavi partner countries, by region",Africa,Africa,GNB,GW,624,Guinea-Bissau
+GAVI,GAVI_PARTNER_COUNTRIES,"Gavi partner countries, by region",Africa,Africa,KEN,KE,404,Kenya
+GAVI,GAVI_PARTNER_COUNTRIES,"Gavi partner countries, by region",Africa,Africa,LBR,LR,430,Liberia
+GAVI,GAVI_PARTNER_COUNTRIES,"Gavi partner countries, by region",Africa,Africa,LSO,LS,426,Lesotho
+GAVI,GAVI_PARTNER_COUNTRIES,"Gavi partner countries, by region",Africa,Africa,MDG,MG,450,Madagascar
+GAVI,GAVI_PARTNER_COUNTRIES,"Gavi partner countries, by region",Africa,Africa,MLI,ML,466,Mali
+GAVI,GAVI_PARTNER_COUNTRIES,"Gavi partner countries, by region",Africa,Africa,MOZ,MZ,508,Mozambique
+GAVI,GAVI_PARTNER_COUNTRIES,"Gavi partner countries, by region",Africa,Africa,MRT,MR,478,Mauritania
+GAVI,GAVI_PARTNER_COUNTRIES,"Gavi partner countries, by region",Africa,Africa,MWI,MW,454,Malawi
+GAVI,GAVI_PARTNER_COUNTRIES,"Gavi partner countries, by region",Africa,Africa,NER,NE,562,Niger
+GAVI,GAVI_PARTNER_COUNTRIES,"Gavi partner countries, by region",Africa,Africa,NGA,NG,566,Nigeria
+GAVI,GAVI_PARTNER_COUNTRIES,"Gavi partner countries, by region",Africa,Africa,RWA,RW,646,Rwanda
+GAVI,GAVI_PARTNER_COUNTRIES,"Gavi partner countries, by region",Africa,Africa,SEN,SN,686,Senegal
+GAVI,GAVI_PARTNER_COUNTRIES,"Gavi partner countries, by region",Africa,Africa,SLE,SL,694,Sierra Leone
+GAVI,GAVI_PARTNER_COUNTRIES,"Gavi partner countries, by region",Africa,Africa,SSD,SS,728,South Sudan
+GAVI,GAVI_PARTNER_COUNTRIES,"Gavi partner countries, by region",Africa,Africa,STP,ST,678,São Tomé and Príncipe
+GAVI,GAVI_PARTNER_COUNTRIES,"Gavi partner countries, by region",Africa,Africa,TCD,TD,148,Chad
+GAVI,GAVI_PARTNER_COUNTRIES,"Gavi partner countries, by region",Africa,Africa,TGO,TG,768,Togo
+GAVI,GAVI_PARTNER_COUNTRIES,"Gavi partner countries, by region",Africa,Africa,TZA,TZ,834,"Tanzania, UR"
+GAVI,GAVI_PARTNER_COUNTRIES,"Gavi partner countries, by region",Africa,Africa,UGA,UG,800,Uganda
+GAVI,GAVI_PARTNER_COUNTRIES,"Gavi partner countries, by region",Africa,Africa,ZMB,ZM,894,Zambia
+GAVI,GAVI_PARTNER_COUNTRIES,"Gavi partner countries, by region",Africa,Africa,ZWE,ZW,716,Zimbabwe
+GAVI,GAVI_PARTNER_COUNTRIES,"Gavi partner countries, by region",Americas,Americas,BOL,BO,068,Bolivia
+GAVI,GAVI_PARTNER_COUNTRIES,"Gavi partner countries, by region",Americas,Americas,CUB,CU,192,Cuba
+GAVI,GAVI_PARTNER_COUNTRIES,"Gavi partner countries, by region",Americas,Americas,GUY,GY,328,Guyana
+GAVI,GAVI_PARTNER_COUNTRIES,"Gavi partner countries, by region",Americas,Americas,HND,HN,340,Honduras
+GAVI,GAVI_PARTNER_COUNTRIES,"Gavi partner countries, by region",Americas,Americas,HTI,HT,332,Haiti
+GAVI,GAVI_PARTNER_COUNTRIES,"Gavi partner countries, by region",Americas,Americas,NIC,NI,558,Nicaragua
+GAVI,GAVI_PARTNER_COUNTRIES,"Gavi partner countries, by region",Eastern Mediterranean,Eastern Mediterranean,AFG,AF,004,Afghanistan
+GAVI,GAVI_PARTNER_COUNTRIES,"Gavi partner countries, by region",Eastern Mediterranean,Eastern Mediterranean,DJI,DJ,262,Djibouti
+GAVI,GAVI_PARTNER_COUNTRIES,"Gavi partner countries, by region",Eastern Mediterranean,Eastern Mediterranean,PAK,PK,586,Pakistan
+GAVI,GAVI_PARTNER_COUNTRIES,"Gavi partner countries, by region",Eastern Mediterranean,Eastern Mediterranean,SDN,SD,729,Sudan
+GAVI,GAVI_PARTNER_COUNTRIES,"Gavi partner countries, by region",Eastern Mediterranean,Eastern Mediterranean,SOM,SO,706,Somalia
+GAVI,GAVI_PARTNER_COUNTRIES,"Gavi partner countries, by region",Eastern Mediterranean,Eastern Mediterranean,YEM,YE,887,Yemen
+GAVI,GAVI_PARTNER_COUNTRIES,"Gavi partner countries, by region",Europe,Europe,ALB,AL,008,Albania
+GAVI,GAVI_PARTNER_COUNTRIES,"Gavi partner countries, by region",Europe,Europe,ARM,AM,051,Armenia
+GAVI,GAVI_PARTNER_COUNTRIES,"Gavi partner countries, by region",Europe,Europe,AZE,AZ,031,Azerbaijan
+GAVI,GAVI_PARTNER_COUNTRIES,"Gavi partner countries, by region",Europe,Europe,BIH,BA,070,Bosnia & Herzegovina
+GAVI,GAVI_PARTNER_COUNTRIES,"Gavi partner countries, by region",Europe,Europe,GEO,GE,268,Georgia
+GAVI,GAVI_PARTNER_COUNTRIES,"Gavi partner countries, by region",Europe,Europe,KGZ,KG,417,Kyrgyzstan
+GAVI,GAVI_PARTNER_COUNTRIES,"Gavi partner countries, by region",Europe,Europe,MDA,MD,498,Moldova
+GAVI,GAVI_PARTNER_COUNTRIES,"Gavi partner countries, by region",Europe,Europe,TJK,TJ,762,Tajikistan
+GAVI,GAVI_PARTNER_COUNTRIES,"Gavi partner countries, by region",Europe,Europe,TKM,TM,795,Turkmenistan
+GAVI,GAVI_PARTNER_COUNTRIES,"Gavi partner countries, by region",Europe,Europe,UKR,UA,804,Ukraine
+GAVI,GAVI_PARTNER_COUNTRIES,"Gavi partner countries, by region",Europe,Europe,UZB,UZ,860,Uzbekistan
+GAVI,GAVI_PARTNER_COUNTRIES,"Gavi partner countries, by region",South-East Asia,South-East Asia,BGD,BD,050,Bangladesh
+GAVI,GAVI_PARTNER_COUNTRIES,"Gavi partner countries, by region",South-East Asia,South-East Asia,BTN,BT,064,Bhutan
+GAVI,GAVI_PARTNER_COUNTRIES,"Gavi partner countries, by region",South-East Asia,South-East Asia,IND,IN,356,India
+GAVI,GAVI_PARTNER_COUNTRIES,"Gavi partner countries, by region",South-East Asia,South-East Asia,LKA,LK,144,Sri Lanka
+GAVI,GAVI_PARTNER_COUNTRIES,"Gavi partner countries, by region",South-East Asia,South-East Asia,MMR,MM,104,Myanmar
+GAVI,GAVI_PARTNER_COUNTRIES,"Gavi partner countries, by region",South-East Asia,South-East Asia,NPL,NP,524,Nepal
+GAVI,GAVI_PARTNER_COUNTRIES,"Gavi partner countries, by region",South-East Asia,South-East Asia,PRK,KP,408,"Korea, DPR"
+GAVI,GAVI_PARTNER_COUNTRIES,"Gavi partner countries, by region",South-East Asia,South-East Asia,TLS,TL,626,Timor Leste
+GAVI,GAVI_PARTNER_COUNTRIES,"Gavi partner countries, by region",Western Pacific,Western Pacific,CHN,CN,156,China
+GAVI,GAVI_PARTNER_COUNTRIES,"Gavi partner countries, by region",Western Pacific,Western Pacific,IDN,ID,360,Indonesia
+GAVI,GAVI_PARTNER_COUNTRIES,"Gavi partner countries, by region",Western Pacific,Western Pacific,KHM,KH,116,Cambodia
+GAVI,GAVI_PARTNER_COUNTRIES,"Gavi partner countries, by region",Western Pacific,Western Pacific,KIR,KI,296,Kiribati
+GAVI,GAVI_PARTNER_COUNTRIES,"Gavi partner countries, by region",Western Pacific,Western Pacific,LAO,LA,418,Lao PDR
+GAVI,GAVI_PARTNER_COUNTRIES,"Gavi partner countries, by region",Western Pacific,Western Pacific,MNG,MN,496,Mongolia
+GAVI,GAVI_PARTNER_COUNTRIES,"Gavi partner countries, by region",Western Pacific,Western Pacific,PNG,PG,598,Papua New Guinea
+GAVI,GAVI_PARTNER_COUNTRIES,"Gavi partner countries, by region",Western Pacific,Western Pacific,SLB,SB,090,Solomon Islands
+GAVI,GAVI_PARTNER_COUNTRIES,"Gavi partner countries, by region",Western Pacific,Western Pacific,VNM,VN,704,Viet Nam
 IDB,IDB_MEMBERS,IDB member countries,Borrowing Member Countries,Borrowing Member Countries,ARG,AR,032,Argentina
 IDB,IDB_MEMBERS,IDB member countries,Borrowing Member Countries,Borrowing Member Countries,BHS,BS,044,the Bahamas
 IDB,IDB_MEMBERS,IDB member countries,Borrowing Member Countries,Borrowing Member Countries,BLZ,BZ,084,Belize

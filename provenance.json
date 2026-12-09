@@ -97,6 +97,13 @@
     "sha256": "94b443013b3e725cb78f7eda0d70a9a021b0d41384ecc6968e75ac3dbdd37993",
     "url": "https://www.gavi.org/partner-countries/programmatic-policies/eligibility-policy"
   },
+  "gavi_partners": {
+    "agency": "GAVI",
+    "last_changed": "2026-12-09",
+    "rows": 77,
+    "sha256": "84524067379d1f0a041c2520d4f96d02fa253bc2a1b4acebc27b51e18d216200",
+    "url": "https://www.gavi.org/programmes-impact/country-hub"
+  },
   "idb": {
     "agency": "IDB",
     "last_changed": "2026-12-09",
