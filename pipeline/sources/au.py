@@ -17,9 +17,8 @@ from __future__ import annotations
 
 import html
 import re
-import unicodedata
 
-from .. import http
+from .. import http, names
 
 AGENCY = "AU"
 TYPE_ID = "AU_AFRICA"
@@ -52,10 +51,7 @@ ROW = re.compile(r"<tr.*?</tr>", re.S | re.I)
 CELL = re.compile(r"<t[dh].*?</t[dh]>", re.S | re.I)
 
 
-def fold(name: str) -> str:
-    """Letters only, unaccented, lower case: how two spellings are compared."""
-    plain = unicodedata.normalize("NFKD", name).encode("ascii", "ignore").decode("ascii")
-    return re.sub(r"[^a-z]", "", plain.lower())
+fold = names.fold
 
 
 _BY_FOLDED = {fold(name): code for name, code in MEMBERS.items()}
