@@ -1,0 +1,157 @@
+# country-groupings
+
+Which groupings each country belongs to, as the agencies that define them
+publish it: World Bank income level and region, WHO region, SDG region, least
+developed countries, UNICEF region and more. One long table, refreshed daily
+from the agencies' public APIs.
+
+> **Prototype.** This is not an official product of any agency. Each grouping
+> belongs to the agency that publishes it; this repository only collects them.
+
+## What you get
+
+The data is on the [`data`](../../tree/data) branch, which only the daily run
+writes to.
+
+| file on the `data` branch | what it is |
+| --- | --- |
+| `country_groupings.csv` | every source in one table |
+| `sources/<source>.csv` | the same rows, one file per source |
+| `provenance.json` | per source: URL, row count, sha256, date it last changed |
+| `alerts.json` | sources currently held, with the reason and the start date |
+
+The table can be read straight from its address, with no account or key:
+
+```
+https://raw.githubusercontent.com/jpazvd/test_crmeta/data/country_groupings.csv
+```
+
+Each release also carries the table as a SQLite file, built from the CSV.
+
+Columns:
+
+| column | meaning |
+| --- | --- |
+| `source_agency` | who publishes the grouping |
+| `aggregate_type_id`, `aggregate_type` | the classification, as an id and as a name |
+| `native_aggregate_code`, `native_aggregate_name` | the group, in the agency's own code and words |
+| `country_iso3`, `country_iso2` | the country; `country_iso2` is empty where the agency does not give one |
+| `native_country_name` | the country's name as the agency writes it |
+
+Every value is text. Read the file with type guessing switched off, or
+Namibia's `NA` becomes a missing value.
+
+## How the daily run behaves
+
+**It commits only when something changed.** Files are written in a fixed
+column and row order with no timestamp inside, so an unchanged source gives
+byte-identical files and no commit. The history of the `data` branch is
+therefore the history of real changes, and each one is a readable diff.
+
+**A source that does not answer is held, not removed.** If a source errors,
+returns nothing, or returns something that fails a check, then:
+
+1. its published file is left exactly as it was, so the rows it last
+   published are still published;
+2. `alerts.json` records the source, the reason and the date;
+3. an issue labelled `source-alert` is opened, and that day's run goes red.
+
+The hold stays quiet after the first day. When the source passes its checks
+again, the entry is removed and the issue closes by itself. No answer is an
+alert about the source. It is never read as "these groupings no longer exist".
+
+**The checks** a new extraction must pass before it replaces the published
+file:
+
+- it has rows, at least `min_rows` of them;
+- no required column is blank, country codes are three characters, and no
+  membership appears twice;
+- it has not lost more than `max_shrink` of its rows;
+- no classification, and no single group, has lost every member.
+
+The last two can be real: an agency does retire a group. A person accepts
+that by running the workflow by hand and naming the source in `accept`. An
+empty answer can never be accepted. To retire a source, set `enabled = false`
+in `sources.toml` and delete its file from the `data` branch.
+
+## Sources
+
+| source | groupings |
+| --- | --- |
+| World Bank | region, income level, lending type, administrative region |
+| WHO | the six WHO regions |
+| UN Statistics Division | SDG regions, M49 geographic regions, LDC, LLDC, SIDS |
+| UNICEF | reporting regions, programme regions, two Strategic Plan groups |
+| OECD | fragile contexts |
+| UNESCO Institute for Statistics | UIS regions, UNESCO's SIDS list |
+
+Endpoints and thresholds are in [`sources.toml`](sources.toml). Every
+endpoint is public and needs no key.
+
+## Branches
+
+| branch | holds | who writes to it |
+| --- | --- | --- |
+| `main` | the code; the daily run executes from here | pull requests only |
+| `dev` | work in progress, merged into `main` by pull request | contributors |
+| `data` | the published files and their history | the daily run only |
+
+## Running it yourself
+
+Python 3.11 or later; no packages to install.
+
+```
+git worktree add data data               # attach the data branch at ./data
+python -m unittest discover -s tests     # offline, no network
+python -m pipeline check                 # the published data is intact
+python -m pipeline run                   # fetch and write what changed
+python -m pipeline build-db build/country_groupings.db
+```
+
+`run` exits 3 on the day a hold starts and 0 otherwise. Without the first
+line it starts from an empty `data/` folder and writes everything afresh.
+
+## Adding a source
+
+1. Add `pipeline/sources/<id>.py` with `parse(payload)` and `fetch(config)`,
+   returning rows with the columns above.
+2. Register it in `pipeline/sources/__init__.py`.
+3. Add its table to `sources.toml` with `min_rows` and `max_shrink`.
+4. Add a small recorded payload under `tests/fixtures/` and a test of `parse`.
+
+Entries an agency lists that are not current countries are excluded by a
+declared list in the source's module, never by guessing from the shape of a
+code. An entry nobody has declared fails the checks and holds the source.
+
+## Layout
+
+```
+sources.toml                 the sources, their endpoints and thresholds
+pipeline/run.py              one run: fetch, check, hold or write
+pipeline/validate.py         the checks
+pipeline/store.py            deterministic CSV and JSON
+pipeline/sources/            one module per source
+pipeline/alerts.py           holds as GitHub issues
+pipeline/sqlite_build.py     the SQLite file, built from the CSV
+tests/                       offline tests and recorded payloads
+.github/workflows/daily.yml  the daily run
+```
+
+## Licence and citation
+
+The code is under the [MIT licence](LICENSE). To cite it, use
+[`CITATION.cff`](CITATION.cff), or the "Cite this repository" button on
+GitHub.
+
+The licence covers the code only. The groupings on the `data` branch remain
+the work of the agency named in `source_agency`, under that agency's own
+terms of use. Cite the agency for any grouping you use.
+
+## Open points
+
+- **Each agency's terms of use** have not yet been reviewed one by one.
+- **Names of ids.** `WB_LENDING` and `WB_ADMIN_REGION` are this repository's
+  choice and may need aligning with ids used elsewhere.
+- **Schedules pause on quiet repositories.** GitHub disables a scheduled
+  workflow in a public repository after 60 days without repository activity.
+  Since this one commits only on change, a long quiet stretch can trigger it.

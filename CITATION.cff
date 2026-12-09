@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software or the table it produces, please cite it as below, and cite the agency that publishes each grouping you use."
+type: software
+title: "country-groupings: country groupings as published by international agencies, refreshed daily"
+abstract: "A pipeline that queries international agencies' public APIs every day and records which groupings each country belongs to. It commits a new extraction only when it differs from the published one, and holds a source that fails instead of removing its data."
+authors:
+  - family-names: Azevedo
+    given-names: "João Pedro"
+    orcid: "https://orcid.org/0000-0003-3347-7066"
+version: 0.1.0
+date-released: "2026-12-09"
+license: MIT
+repository-code: "https://github.com/jpazvd/test_crmeta"
+keywords:
+  - country classifications
+  - country groupings
+  - official statistics
+  - reproducibility

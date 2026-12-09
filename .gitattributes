@@ -1,0 +1,6 @@
+# Line endings are decided here, not by each machine's core.autocrlf.
+* text=auto eol=lf
+
+# data/provenance.json records a sha256 for every data file, so the bytes
+# that are committed must be the bytes that land on disk on every platform.
+data/** -text
