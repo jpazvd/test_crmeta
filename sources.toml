@@ -10,6 +10,32 @@
 #
 # Every endpoint here is public and needs no key.
 
+[au]
+agency = "AU"
+enabled = true
+# A web page, not an API: the African Union publishes its regions only here.
+url = "https://au.int/en/member_states/countryprofiles2"
+min_rows = 50
+max_shrink = 0.05
+
+[fao]
+agency = "FAO"
+enabled = true
+# A web page, not an API: FAO's statistics API does not answer a program.
+url = "https://www.fao.org/countryprofiles/lifdc/en/"
+m49_url = "https://unstats.un.org/UNSDWebsiteAPI/Home/get-m49"
+min_rows = 25
+max_shrink = 0.25
+
+# The UN M49 country list. A reference, not a grouping: it is queried once per
+# run and stamps every row of every source with the country's M49 code. It is
+# held like a source if the query fails.
+[m49]
+agency = "UNSD"
+enabled = true
+url = "https://unstats.un.org/UNSDWebsiteAPI/Home/get-m49"
+min_rows = 200
+
 [oecd]
 agency = "OECD"
 enabled = true
@@ -31,6 +57,7 @@ max_shrink = 0.05
 agency = "UNICEF"
 enabled = true
 url = "https://sdmx.data.unicef.org/sdmx/v2/data/dataflow/UNICEF/UNICEF_REGIONS_CLASSIFICATION/1.0/?format=sdmx-csv-1.0.0"
+names_url = "https://sdmx.data.unicef.org/ws/public/sdmxapi/rest/codelist/UNICEF/CL_COUNTRY/latest/"
 min_rows = 400
 max_shrink = 0.05
 
@@ -42,7 +69,7 @@ m49_url = "https://unstats.un.org/UNSDWebsiteAPI/Home/get-m49"
 # Tree areas with no ISO code in the M49 list (former states, parts of
 # countries). More than this many and the source is held.
 max_unmapped = 40
-min_rows = 900
+min_rows = 1500
 max_shrink = 0.05
 
 [who]
