@@ -66,7 +66,8 @@ country has a row if it is a member and no row if it is not. To turn one into
 a 0/1 column, mark the countries that have a row. For the World Bank each
 such group is its own classification (`WB_FCV`, `WB_HPC`, `WB_OED`); for
 UNCTAD they are groups within `UNCTAD_GROUP`, picked by
-`native_aggregate_code` (`3916` is the G20).
+`native_aggregate_code` (`3916` is the G20). The World malaria report's
+endemic countries are one too: `WMR_ENDEMIC`.
 
 Labels are kept exactly as the agency publishes them.
 
@@ -109,6 +110,10 @@ in `sources.toml` and delete its file from the `data` branch.
 | --- | --- | --- |
 | World Bank | API | region, income level, lending status (IBRD, Blend, IDA), administrative region, and 31 analytical groups as membership indicators: FCV situations, HIPC, small states, OECD members, European Union, euro area, Arab World, demographic-dividend groups and others |
 | WHO | API | the six WHO regions |
+| WHO World malaria report | file (Annex 3A of the latest edition) | malaria-endemic countries and areas, as a membership indicator |
+| UNFPA | list kept by hand | the six UNFPA regions |
+| UNICEF (nutrition) | list kept by hand | vitamin A supplementation priority countries, as a membership indicator |
+| UN regional commissions (ECA, ECE, ECLAC, ESCAP, ESCWA) | lists kept by hand | members and associate members of ECE, ECLAC, ESCAP and ESCWA; the subregions ECA, ESCAP and ESCWA publish |
 | UN Statistics Division | API | SDG regions, continental (M49) regions, the older MDG regions, LDC, LLDC, SIDS and their sub-groups |
 | UNICEF | API (data warehouse) | reporting regions, programme regions, two Strategic Plan groups |
 | OECD | API | fragile contexts |
@@ -139,8 +144,8 @@ hand.** Their sites answer a program with a browser check instead of the
 page. Getting past that would mean pretending to be a browser, which this
 pipeline does not do, so their member lists are hand-kept files (see below).
 
-**Sources that give names, not codes.** The bank pages, the African Union and
-FAO name countries without coding them. Names are matched to ISO codes by
+**Sources that give names, not codes.** The bank pages, the African Union,
+FAO and the World malaria report name countries without coding them. Names are matched to ISO codes by
 `pipeline/names.py`, which never guesses: a spelling it has not been told
 about leaves the country code empty, the checks fail, and the source is held
 until a person declares the spelling. "Prospective members" are kept as their
@@ -164,6 +169,13 @@ date in its note.
 | --- | --- | --- | --- |
 | [`static/adb.csv`](static/adb.md) | ADB's members page (Internet Archive copy of 26 Nov 2026), plus Israel from the UN Treaty Collection | 69 | 9 Dec 2026 |
 | [`static/afdb.csv`](static/afdb.md) | AfDB's member countries page (Internet Archive copy of 4 Nov 2026) | 81 | 9 Dec 2026 |
+| [`static/unfpa.csv`](static/unfpa.md) | the "Where we work" pages of UNFPA's six regional offices and two sub-regional offices | 153 | 9 Dec 2026 |
+| [`static/vas_priority.csv`](static/vas_priority.md) | UNICEF's vitamin A workbook on data.unicef.org (Internet Archive copy of 4 May 2026) | 64 | 9 Dec 2026 |
+| [`static/eca.csv`](static/eca.md) | ECA's subregional office pages (two live, two archived); West Africa not found | 39 | 9 Dec 2026 |
+| [`static/ece.csv`](static/ece.md) | UNECE's member States page (Internet Archive copy of 1 Oct 2025) | 56 | 9 Dec 2026 |
+| [`static/eclac.csv`](static/eclac.md) | ECLAC's member States page (Internet Archive copy of 6 Oct 2026) | 60 | 9 Dec 2026 |
+| [`static/escap.csv`](static/escap.md) | ESCAP's members page and its five subregional office pages | 119 | 9 Dec 2026 |
+| [`static/escwa.csv`](static/escwa.md) | ESCWA's member States page (Internet Archive copy of 14 May 2026) and the Arab Sustainable Development Report 2024 | 68 | 9 Dec 2026 |
 
 ## Branches
 

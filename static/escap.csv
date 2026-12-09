@@ -1,0 +1,120 @@
+source_agency,aggregate_type_id,aggregate_type,native_aggregate_code,native_aggregate_name,country_iso3,native_country_name
+ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,Associate Members,Associate Members,ASM,American Samoa
+ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,Associate Members,Associate Members,COK,Cook Islands (the)
+ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,Associate Members,Associate Members,GUM,Guam
+ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,Associate Members,Associate Members,HKG,"Hong Kong, China"
+ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,Associate Members,Associate Members,MAC,"Macao, China"
+ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,Associate Members,Associate Members,MNP,Northern Mariana Islands (the)
+ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,Associate Members,Associate Members,NCL,New Caledonia
+ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,Associate Members,Associate Members,NIU,Niue
+ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,Associate Members,Associate Members,PYF,French Polynesia
+ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,Members,Members,AFG,Afghanistan
+ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,Members,Members,ARM,Armenia
+ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,Members,Members,AUS,Australia
+ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,Members,Members,AZE,Azerbaijan
+ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,Members,Members,BGD,Bangladesh
+ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,Members,Members,BRN,Brunei Darussalam
+ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,Members,Members,BTN,Bhutan
+ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,Members,Members,CHN,China
+ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,Members,Members,FJI,Fiji
+ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,Members,Members,FRA,France
+ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,Members,Members,FSM,Micronesia (Federated States of)
+ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,Members,Members,GBR,United Kingdom of Great Britain and Northern Ireland (the)
+ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,Members,Members,GEO,Georgia
+ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,Members,Members,IDN,Indonesia
+ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,Members,Members,IND,India
+ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,Members,Members,IRN,Iran (Islamic Republic of)
+ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,Members,Members,JPN,Japan
+ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,Members,Members,KAZ,Kazakhstan
+ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,Members,Members,KGZ,Kyrgyzstan
+ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,Members,Members,KHM,Cambodia
+ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,Members,Members,KIR,Kiribati
+ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,Members,Members,KOR,Republic of Korea (the)
+ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,Members,Members,LAO,Lao People's Democratic Republic
+ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,Members,Members,LKA,Sri Lanka
+ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,Members,Members,MDV,Maldives
+ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,Members,Members,MHL,Marshall Islands (the)
+ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,Members,Members,MMR,Myanmar
+ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,Members,Members,MNG,Mongolia
+ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,Members,Members,MYS,Malaysia
+ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,Members,Members,NLD,Netherlands (Kingdom of the)
+ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,Members,Members,NPL,Nepal
+ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,Members,Members,NRU,Naoero
+ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,Members,Members,NZL,New Zealand
+ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,Members,Members,PAK,Pakistan
+ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,Members,Members,PHL,Philippines (the)
+ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,Members,Members,PLW,Palau
+ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,Members,Members,PNG,Papua New Guinea
+ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,Members,Members,PRK,Democratic People’s Republic of Korea
+ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,Members,Members,RUS,Russian Federation (the)
+ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,Members,Members,SGP,Singapore
+ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,Members,Members,SLB,Solomon Islands
+ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,Members,Members,THA,Thailand
+ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,Members,Members,TJK,Tajikistan
+ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,Members,Members,TKM,Turkmenistan
+ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,Members,Members,TLS,Timor-Leste
+ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,Members,Members,TON,Tonga
+ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,Members,Members,TUR,Türkiye
+ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,Members,Members,TUV,Tuvalu
+ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,Members,Members,UZB,Uzbekistan
+ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,Members,Members,VNM,Viet Nam
+ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,Members,Members,VUT,Vanuatu
+ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,Members,Members,WSM,Samoa
+ESCAP,ESCAP_SUBREGIONS,ESCAP subregions (subregional offices),East and North-East Asia,East and North-East Asia,CHN,China
+ESCAP,ESCAP_SUBREGIONS,ESCAP subregions (subregional offices),East and North-East Asia,East and North-East Asia,HKG,"Hong Kong, China"
+ESCAP,ESCAP_SUBREGIONS,ESCAP subregions (subregional offices),East and North-East Asia,East and North-East Asia,JPN,Japan
+ESCAP,ESCAP_SUBREGIONS,ESCAP subregions (subregional offices),East and North-East Asia,East and North-East Asia,KOR,Republic of Korea
+ESCAP,ESCAP_SUBREGIONS,ESCAP subregions (subregional offices),East and North-East Asia,East and North-East Asia,MAC,"Macao, China"
+ESCAP,ESCAP_SUBREGIONS,ESCAP subregions (subregional offices),East and North-East Asia,East and North-East Asia,MNG,Mongolia
+ESCAP,ESCAP_SUBREGIONS,ESCAP subregions (subregional offices),East and North-East Asia,East and North-East Asia,PRK,Democratic People's Republic of Korea
+ESCAP,ESCAP_SUBREGIONS,ESCAP subregions (subregional offices),North and Central Asia,North and Central Asia,ARM,Armenia
+ESCAP,ESCAP_SUBREGIONS,ESCAP subregions (subregional offices),North and Central Asia,North and Central Asia,AZE,Azerbaijan
+ESCAP,ESCAP_SUBREGIONS,ESCAP subregions (subregional offices),North and Central Asia,North and Central Asia,GEO,Georgia
+ESCAP,ESCAP_SUBREGIONS,ESCAP subregions (subregional offices),North and Central Asia,North and Central Asia,KAZ,Kazakhstan
+ESCAP,ESCAP_SUBREGIONS,ESCAP subregions (subregional offices),North and Central Asia,North and Central Asia,KGZ,Kyrgyzstan
+ESCAP,ESCAP_SUBREGIONS,ESCAP subregions (subregional offices),North and Central Asia,North and Central Asia,RUS,Russian Federation
+ESCAP,ESCAP_SUBREGIONS,ESCAP subregions (subregional offices),North and Central Asia,North and Central Asia,TJK,Tajikistan
+ESCAP,ESCAP_SUBREGIONS,ESCAP subregions (subregional offices),North and Central Asia,North and Central Asia,TKM,Turkmenistan
+ESCAP,ESCAP_SUBREGIONS,ESCAP subregions (subregional offices),North and Central Asia,North and Central Asia,UZB,Uzbekistan
+ESCAP,ESCAP_SUBREGIONS,ESCAP subregions (subregional offices),Pacific,Pacific,ASM,American Samoa
+ESCAP,ESCAP_SUBREGIONS,ESCAP subregions (subregional offices),Pacific,Pacific,AUS,Australia
+ESCAP,ESCAP_SUBREGIONS,ESCAP subregions (subregional offices),Pacific,Pacific,COK,Cook Islands
+ESCAP,ESCAP_SUBREGIONS,ESCAP subregions (subregional offices),Pacific,Pacific,FJI,Fiji
+ESCAP,ESCAP_SUBREGIONS,ESCAP subregions (subregional offices),Pacific,Pacific,FSM,Micronesia (Federated States of)
+ESCAP,ESCAP_SUBREGIONS,ESCAP subregions (subregional offices),Pacific,Pacific,GUM,Guam
+ESCAP,ESCAP_SUBREGIONS,ESCAP subregions (subregional offices),Pacific,Pacific,KIR,Kiribati
+ESCAP,ESCAP_SUBREGIONS,ESCAP subregions (subregional offices),Pacific,Pacific,MHL,Marshall Islands
+ESCAP,ESCAP_SUBREGIONS,ESCAP subregions (subregional offices),Pacific,Pacific,MNP,Northern Mariana Islands
+ESCAP,ESCAP_SUBREGIONS,ESCAP subregions (subregional offices),Pacific,Pacific,NCL,New Caledonia
+ESCAP,ESCAP_SUBREGIONS,ESCAP subregions (subregional offices),Pacific,Pacific,NIU,Niue
+ESCAP,ESCAP_SUBREGIONS,ESCAP subregions (subregional offices),Pacific,Pacific,NRU,Naoero
+ESCAP,ESCAP_SUBREGIONS,ESCAP subregions (subregional offices),Pacific,Pacific,NZL,New Zealand
+ESCAP,ESCAP_SUBREGIONS,ESCAP subregions (subregional offices),Pacific,Pacific,PLW,Palau
+ESCAP,ESCAP_SUBREGIONS,ESCAP subregions (subregional offices),Pacific,Pacific,PNG,Papua New Guinea
+ESCAP,ESCAP_SUBREGIONS,ESCAP subregions (subregional offices),Pacific,Pacific,PYF,French Polynesia
+ESCAP,ESCAP_SUBREGIONS,ESCAP subregions (subregional offices),Pacific,Pacific,SLB,Solomon Islands
+ESCAP,ESCAP_SUBREGIONS,ESCAP subregions (subregional offices),Pacific,Pacific,TON,Tonga
+ESCAP,ESCAP_SUBREGIONS,ESCAP subregions (subregional offices),Pacific,Pacific,TUV,Tuvalu
+ESCAP,ESCAP_SUBREGIONS,ESCAP subregions (subregional offices),Pacific,Pacific,VUT,Vanuatu
+ESCAP,ESCAP_SUBREGIONS,ESCAP subregions (subregional offices),Pacific,Pacific,WSM,Samoa
+ESCAP,ESCAP_SUBREGIONS,ESCAP subregions (subregional offices),South and South-West Asia,South and South-West Asia,AFG,Afghanistan
+ESCAP,ESCAP_SUBREGIONS,ESCAP subregions (subregional offices),South and South-West Asia,South and South-West Asia,BGD,Bangladesh
+ESCAP,ESCAP_SUBREGIONS,ESCAP subregions (subregional offices),South and South-West Asia,South and South-West Asia,BTN,Bhutan
+ESCAP,ESCAP_SUBREGIONS,ESCAP subregions (subregional offices),South and South-West Asia,South and South-West Asia,IND,India
+ESCAP,ESCAP_SUBREGIONS,ESCAP subregions (subregional offices),South and South-West Asia,South and South-West Asia,IRN,Islamic Republic of Iran
+ESCAP,ESCAP_SUBREGIONS,ESCAP subregions (subregional offices),South and South-West Asia,South and South-West Asia,LKA,Sri Lanka
+ESCAP,ESCAP_SUBREGIONS,ESCAP subregions (subregional offices),South and South-West Asia,South and South-West Asia,MDV,Maldives
+ESCAP,ESCAP_SUBREGIONS,ESCAP subregions (subregional offices),South and South-West Asia,South and South-West Asia,NPL,Nepal
+ESCAP,ESCAP_SUBREGIONS,ESCAP subregions (subregional offices),South and South-West Asia,South and South-West Asia,PAK,Pakistan
+ESCAP,ESCAP_SUBREGIONS,ESCAP subregions (subregional offices),South and South-West Asia,South and South-West Asia,TUR,Türkiye
+ESCAP,ESCAP_SUBREGIONS,ESCAP subregions (subregional offices),South-East Asia,South-East Asia,BRN,Brunei Darussalam
+ESCAP,ESCAP_SUBREGIONS,ESCAP subregions (subregional offices),South-East Asia,South-East Asia,IDN,Indonesia
+ESCAP,ESCAP_SUBREGIONS,ESCAP subregions (subregional offices),South-East Asia,South-East Asia,KHM,Cambodia
+ESCAP,ESCAP_SUBREGIONS,ESCAP subregions (subregional offices),South-East Asia,South-East Asia,LAO,Lao PDR
+ESCAP,ESCAP_SUBREGIONS,ESCAP subregions (subregional offices),South-East Asia,South-East Asia,MMR,Myanmar
+ESCAP,ESCAP_SUBREGIONS,ESCAP subregions (subregional offices),South-East Asia,South-East Asia,MYS,Malaysia
+ESCAP,ESCAP_SUBREGIONS,ESCAP subregions (subregional offices),South-East Asia,South-East Asia,PHL,Philippines
+ESCAP,ESCAP_SUBREGIONS,ESCAP subregions (subregional offices),South-East Asia,South-East Asia,SGP,Singapore
+ESCAP,ESCAP_SUBREGIONS,ESCAP subregions (subregional offices),South-East Asia,South-East Asia,THA,Thailand
+ESCAP,ESCAP_SUBREGIONS,ESCAP subregions (subregional offices),South-East Asia,South-East Asia,TLS,Timor-Leste
+ESCAP,ESCAP_SUBREGIONS,ESCAP subregions (subregional offices),South-East Asia,South-East Asia,VNM,Viet Nam
