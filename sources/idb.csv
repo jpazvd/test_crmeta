@@ -1,0 +1,49 @@
+source_agency,aggregate_type_id,aggregate_type,native_aggregate_code,native_aggregate_name,country_iso3,country_iso2,country_m49,native_country_name
+IDB,IDB_MEMBERS,IDB member countries,Borrowing Member Countries,Borrowing Member Countries,ARG,AR,032,Argentina
+IDB,IDB_MEMBERS,IDB member countries,Borrowing Member Countries,Borrowing Member Countries,BHS,BS,044,the Bahamas
+IDB,IDB_MEMBERS,IDB member countries,Borrowing Member Countries,Borrowing Member Countries,BLZ,BZ,084,Belize
+IDB,IDB_MEMBERS,IDB member countries,Borrowing Member Countries,Borrowing Member Countries,BOL,BO,068,Bolivia
+IDB,IDB_MEMBERS,IDB member countries,Borrowing Member Countries,Borrowing Member Countries,BRA,BR,076,Brazil
+IDB,IDB_MEMBERS,IDB member countries,Borrowing Member Countries,Borrowing Member Countries,BRB,BB,052,Barbados
+IDB,IDB_MEMBERS,IDB member countries,Borrowing Member Countries,Borrowing Member Countries,CHL,CL,152,Chile
+IDB,IDB_MEMBERS,IDB member countries,Borrowing Member Countries,Borrowing Member Countries,COL,CO,170,Colombia
+IDB,IDB_MEMBERS,IDB member countries,Borrowing Member Countries,Borrowing Member Countries,CRI,CR,188,Costa Rica
+IDB,IDB_MEMBERS,IDB member countries,Borrowing Member Countries,Borrowing Member Countries,DOM,DO,214,the Dominican Republic
+IDB,IDB_MEMBERS,IDB member countries,Borrowing Member Countries,Borrowing Member Countries,ECU,EC,218,Ecuador
+IDB,IDB_MEMBERS,IDB member countries,Borrowing Member Countries,Borrowing Member Countries,GTM,GT,320,Guatemala
+IDB,IDB_MEMBERS,IDB member countries,Borrowing Member Countries,Borrowing Member Countries,GUY,GY,328,Guyana
+IDB,IDB_MEMBERS,IDB member countries,Borrowing Member Countries,Borrowing Member Countries,HND,HN,340,Honduras
+IDB,IDB_MEMBERS,IDB member countries,Borrowing Member Countries,Borrowing Member Countries,HTI,HT,332,Haiti
+IDB,IDB_MEMBERS,IDB member countries,Borrowing Member Countries,Borrowing Member Countries,JAM,JM,388,Jamaica
+IDB,IDB_MEMBERS,IDB member countries,Borrowing Member Countries,Borrowing Member Countries,MEX,MX,484,Mexico
+IDB,IDB_MEMBERS,IDB member countries,Borrowing Member Countries,Borrowing Member Countries,NIC,NI,558,Nicaragua
+IDB,IDB_MEMBERS,IDB member countries,Borrowing Member Countries,Borrowing Member Countries,PAN,PA,591,Panama
+IDB,IDB_MEMBERS,IDB member countries,Borrowing Member Countries,Borrowing Member Countries,PER,PE,604,Peru
+IDB,IDB_MEMBERS,IDB member countries,Borrowing Member Countries,Borrowing Member Countries,PRY,PY,600,Paraguay
+IDB,IDB_MEMBERS,IDB member countries,Borrowing Member Countries,Borrowing Member Countries,SLV,SV,222,El Salvador
+IDB,IDB_MEMBERS,IDB member countries,Borrowing Member Countries,Borrowing Member Countries,SUR,SR,740,Suriname
+IDB,IDB_MEMBERS,IDB member countries,Borrowing Member Countries,Borrowing Member Countries,TTO,TT,780,Trinidad and Tobago
+IDB,IDB_MEMBERS,IDB member countries,Borrowing Member Countries,Borrowing Member Countries,URY,UY,858,Uruguay
+IDB,IDB_MEMBERS,IDB member countries,Borrowing Member Countries,Borrowing Member Countries,VEN,VE,862,Venezuela
+IDB,IDB_MEMBERS,IDB member countries,Non-Borrowing Member Countries,Non-Borrowing Member Countries,AUT,AT,040,Austria
+IDB,IDB_MEMBERS,IDB member countries,Non-Borrowing Member Countries,Non-Borrowing Member Countries,BEL,BE,056,Belgium
+IDB,IDB_MEMBERS,IDB member countries,Non-Borrowing Member Countries,Non-Borrowing Member Countries,CAN,CA,124,Canada
+IDB,IDB_MEMBERS,IDB member countries,Non-Borrowing Member Countries,Non-Borrowing Member Countries,CHE,CH,756,Switzerland
+IDB,IDB_MEMBERS,IDB member countries,Non-Borrowing Member Countries,Non-Borrowing Member Countries,CHN,CN,156,People's Republic of China
+IDB,IDB_MEMBERS,IDB member countries,Non-Borrowing Member Countries,Non-Borrowing Member Countries,DEU,DE,276,Germany
+IDB,IDB_MEMBERS,IDB member countries,Non-Borrowing Member Countries,Non-Borrowing Member Countries,DNK,DK,208,Denmark
+IDB,IDB_MEMBERS,IDB member countries,Non-Borrowing Member Countries,Non-Borrowing Member Countries,ESP,ES,724,Spain
+IDB,IDB_MEMBERS,IDB member countries,Non-Borrowing Member Countries,Non-Borrowing Member Countries,FIN,FI,246,Finland
+IDB,IDB_MEMBERS,IDB member countries,Non-Borrowing Member Countries,Non-Borrowing Member Countries,FRA,FR,250,France
+IDB,IDB_MEMBERS,IDB member countries,Non-Borrowing Member Countries,Non-Borrowing Member Countries,GBR,GB,826,the United Kingdom
+IDB,IDB_MEMBERS,IDB member countries,Non-Borrowing Member Countries,Non-Borrowing Member Countries,HRV,HR,191,Croatia
+IDB,IDB_MEMBERS,IDB member countries,Non-Borrowing Member Countries,Non-Borrowing Member Countries,ISR,IL,376,Israel
+IDB,IDB_MEMBERS,IDB member countries,Non-Borrowing Member Countries,Non-Borrowing Member Countries,ITA,IT,380,Italy
+IDB,IDB_MEMBERS,IDB member countries,Non-Borrowing Member Countries,Non-Borrowing Member Countries,JPN,JP,392,Japan
+IDB,IDB_MEMBERS,IDB member countries,Non-Borrowing Member Countries,Non-Borrowing Member Countries,KOR,KR,410,the Republic of Korea
+IDB,IDB_MEMBERS,IDB member countries,Non-Borrowing Member Countries,Non-Borrowing Member Countries,NLD,NL,528,The Netherlands
+IDB,IDB_MEMBERS,IDB member countries,Non-Borrowing Member Countries,Non-Borrowing Member Countries,NOR,NO,578,Norway
+IDB,IDB_MEMBERS,IDB member countries,Non-Borrowing Member Countries,Non-Borrowing Member Countries,PRT,PT,620,Portugal
+IDB,IDB_MEMBERS,IDB member countries,Non-Borrowing Member Countries,Non-Borrowing Member Countries,SVN,SI,705,Slovenia
+IDB,IDB_MEMBERS,IDB member countries,Non-Borrowing Member Countries,Non-Borrowing Member Countries,SWE,SE,752,Sweden
+IDB,IDB_MEMBERS,IDB member countries,Non-Borrowing Member Countries,Non-Borrowing Member Countries,USA,US,840,the United States

@@ -1,0 +1,108 @@
+source_agency,aggregate_type_id,aggregate_type,native_aggregate_code,native_aggregate_name,country_iso3,country_iso2,country_m49,native_country_name
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Non-Regional Members,Non-Regional Members,ARG,AR,032,Argentina
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Non-Regional Members,Non-Regional Members,AUT,AT,040,Austria
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Non-Regional Members,Non-Regional Members,BEL,BE,056,Belgium
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Non-Regional Members,Non-Regional Members,BEN,BJ,204,Benin
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Non-Regional Members,Non-Regional Members,BLR,BY,112,Belarus
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Non-Regional Members,Non-Regional Members,BRA,BR,076,Brazil
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Non-Regional Members,Non-Regional Members,CAN,CA,124,Canada
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Non-Regional Members,Non-Regional Members,CHE,CH,756,Switzerland
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Non-Regional Members,Non-Regional Members,CHL,CL,152,Chile
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Non-Regional Members,Non-Regional Members,CIV,CI,384,Côte d'Ivoire
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Non-Regional Members,Non-Regional Members,DEU,DE,276,Germany
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Non-Regional Members,Non-Regional Members,DJI,DJ,262,Djibouti
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Non-Regional Members,Non-Regional Members,DNK,DK,208,Denmark
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Non-Regional Members,Non-Regional Members,DZA,DZ,012,Algeria
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Non-Regional Members,Non-Regional Members,ECU,EC,218,Ecuador
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Non-Regional Members,Non-Regional Members,EGY,EG,818,Egypt
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Non-Regional Members,Non-Regional Members,ESP,ES,724,Spain
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Non-Regional Members,Non-Regional Members,ETH,ET,231,Ethiopia
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Non-Regional Members,Non-Regional Members,FIN,FI,246,Finland
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Non-Regional Members,Non-Regional Members,FRA,FR,250,France
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Non-Regional Members,Non-Regional Members,GBR,GB,826,United Kingdom
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Non-Regional Members,Non-Regional Members,GHA,GH,288,Ghana
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Non-Regional Members,Non-Regional Members,GIN,GN,324,Guinea
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Non-Regional Members,Non-Regional Members,GRC,GR,300,Greece
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Non-Regional Members,Non-Regional Members,HRV,HR,191,Croatia
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Non-Regional Members,Non-Regional Members,HUN,HU,348,Hungary
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Non-Regional Members,Non-Regional Members,IRL,IE,372,Ireland
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Non-Regional Members,Non-Regional Members,ISL,IS,352,Iceland
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Non-Regional Members,Non-Regional Members,ITA,IT,380,Italy
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Non-Regional Members,Non-Regional Members,KEN,KE,404,Kenya
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Non-Regional Members,Non-Regional Members,LBR,LR,430,Liberia
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Non-Regional Members,Non-Regional Members,LBY,LY,434,Libya
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Non-Regional Members,Non-Regional Members,LUX,LU,442,Luxembourg
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Non-Regional Members,Non-Regional Members,MAR,MA,504,Morocco
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Non-Regional Members,Non-Regional Members,MDG,MG,450,Madagascar
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Non-Regional Members,Non-Regional Members,MLT,MT,470,Malta
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Non-Regional Members,Non-Regional Members,MRT,MR,478,Mauritania
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Non-Regional Members,Non-Regional Members,NLD,NL,528,Netherlands
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Non-Regional Members,Non-Regional Members,NOR,NO,578,Norway
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Non-Regional Members,Non-Regional Members,PER,PE,604,Peru
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Non-Regional Members,Non-Regional Members,POL,PL,616,Poland
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Non-Regional Members,Non-Regional Members,PRT,PT,620,Portugal
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Non-Regional Members,Non-Regional Members,ROU,RO,642,Romania
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Non-Regional Members,Non-Regional Members,RWA,RW,646,Rwanda
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Non-Regional Members,Non-Regional Members,SDN,SD,729,Sudan
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Non-Regional Members,Non-Regional Members,SEN,SN,686,Senegal
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Non-Regional Members,Non-Regional Members,SLV,SV,222,El Salvador
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Non-Regional Members,Non-Regional Members,SRB,RS,688,Serbia
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Non-Regional Members,Non-Regional Members,SWE,SE,752,Sweden
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Non-Regional Members,Non-Regional Members,TGO,TG,768,Togo
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Non-Regional Members,Non-Regional Members,TUN,TN,788,Tunisia
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Non-Regional Members,Non-Regional Members,TZA,TZ,834,Tanzania
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Non-Regional Members,Non-Regional Members,URY,UY,858,Uruguay
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Non-Regional Members,Non-Regional Members,ZAF,ZA,710,South Africa
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Prospective Members,Prospective Members,LBN,LB,422,Lebanon
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Regional Members,Regional Members,AFG,AF,004,Afghanistan
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Regional Members,Regional Members,ARE,AE,784,UAE
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Regional Members,Regional Members,ARM,AM,051,Armenia
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Regional Members,Regional Members,AUS,AU,036,Australia
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Regional Members,Regional Members,AZE,AZ,031,Azerbaijan
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Regional Members,Regional Members,BGD,BD,050,Bangladesh
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Regional Members,Regional Members,BHR,BH,048,Bahrain
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Regional Members,Regional Members,BRN,BN,096,Brunei Darussalam
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Regional Members,Regional Members,CHN,CN,156,China
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Regional Members,Regional Members,COK,CK,184,Cook Islands
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Regional Members,Regional Members,CYP,CY,196,Cyprus
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Regional Members,Regional Members,FJI,FJ,242,Fiji
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Regional Members,Regional Members,GEO,GE,268,Georgia
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Regional Members,Regional Members,HKG,HK,344,"Hong Kong, China"
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Regional Members,Regional Members,IDN,ID,360,Indonesia
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Regional Members,Regional Members,IND,IN,356,India
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Regional Members,Regional Members,IRN,IR,364,Iran
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Regional Members,Regional Members,IRQ,IQ,368,Iraq
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Regional Members,Regional Members,ISR,IL,376,Israel
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Regional Members,Regional Members,JOR,JO,400,Jordan
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Regional Members,Regional Members,KAZ,KZ,398,Kazakhstan
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Regional Members,Regional Members,KGZ,KG,417,Kyrgyzstan
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Regional Members,Regional Members,KHM,KH,116,Cambodia
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Regional Members,Regional Members,KOR,KR,410,Korea
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Regional Members,Regional Members,KWT,KW,414,Kuwait
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Regional Members,Regional Members,LAO,LA,418,Lao PDR
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Regional Members,Regional Members,LKA,LK,144,Sri Lanka
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Regional Members,Regional Members,MDV,MV,462,Maldives
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Regional Members,Regional Members,MMR,MM,104,Myanmar
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Regional Members,Regional Members,MNG,MN,496,Mongolia
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Regional Members,Regional Members,MYS,MY,458,Malaysia
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Regional Members,Regional Members,NPL,NP,524,Nepal
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Regional Members,Regional Members,NRU,NR,520,Naoero
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Regional Members,Regional Members,NZL,NZ,554,New Zealand
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Regional Members,Regional Members,OMN,OM,512,Oman
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Regional Members,Regional Members,PAK,PK,586,Pakistan
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Regional Members,Regional Members,PHL,PH,608,Philippines
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Regional Members,Regional Members,PNG,PG,598,Papua New Guinea
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Regional Members,Regional Members,QAT,QA,634,Qatar
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Regional Members,Regional Members,RUS,RU,643,Russia
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Regional Members,Regional Members,SAU,SA,682,Saudi Arabia
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Regional Members,Regional Members,SGP,SG,702,Singapore
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Regional Members,Regional Members,SLB,SB,090,Solomon Islands
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Regional Members,Regional Members,THA,TH,764,Thailand
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Regional Members,Regional Members,TJK,TJ,762,Tajikistan
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Regional Members,Regional Members,TLS,TL,626,Timor-Leste
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Regional Members,Regional Members,TON,TO,776,Tonga
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Regional Members,Regional Members,TUR,TR,792,Türkiye
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Regional Members,Regional Members,UZB,UZ,860,Uzbekistan
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Regional Members,Regional Members,VNM,VN,704,Viet Nam
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Regional Members,Regional Members,VUT,VU,548,Vanuatu
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Regional Members,Regional Members,WSM,WS,882,Samoa

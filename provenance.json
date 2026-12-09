@@ -1,4 +1,11 @@
 {
+  "aiib": {
+    "agency": "AIIB",
+    "last_changed": "2026-12-09",
+    "rows": 107,
+    "sha256": "ce9ff89ebf588ce7e31dc97c622638e28952f8c1c035750e08e10c896230c855",
+    "url": "https://www.aiib.org/en/about-aiib/governance/members-of-bank/.content/voting-power.js"
+  },
   "au": {
     "agency": "AU",
     "last_changed": "2026-12-09",
@@ -13,12 +20,47 @@
     "sha256": "de10c44b61107f5eeede10ca4138c7b911410185ee4d23ea51baf383b00d8ef2",
     "url": "https://stats.bis.org/api/v2/structure/hierarchicalcodelist/BIS/WS_BS_CTPY_COUNTRY_HIERARCHY_COUNTRY/+"
   },
+  "cdb": {
+    "agency": "CDB",
+    "last_changed": "2026-12-09",
+    "rows": 28,
+    "sha256": "70a8656bcb0bfd4277e42089c9921e80fdbcce22b4387293a9c539adf6c6e51f",
+    "url": "https://www.caribank.org/countries-and-members/borrowing-members"
+  },
+  "ebrd": {
+    "agency": "EBRD",
+    "last_changed": "2026-12-09",
+    "rows": 77,
+    "sha256": "f75a29d1d38e6c3a9d251cf2ee3d77d127a41bc778abeb9c6aab29cab0f9b457",
+    "url": "https://www.ebrd.com/home/who-we-are/our-organisation/shareholders.html"
+  },
   "fao": {
     "agency": "FAO",
     "last_changed": "2026-12-09",
     "rows": 39,
     "sha256": "12c40bbb41ebfa844d6b26798ac13f914d293353844cd508d063989f0817c63a",
     "url": "https://www.fao.org/countryprofiles/lifdc/en/"
+  },
+  "idb": {
+    "agency": "IDB",
+    "last_changed": "2026-12-09",
+    "rows": 48,
+    "sha256": "f956ef55770b74dab9626899610f2cee6762a97c2baf2518994f9b99914a8f89",
+    "url": "https://www.iadb.org/en/who-we-are/how-we-are-organized/borrowing-member-countries"
+  },
+  "isdb": {
+    "agency": "ISDB",
+    "last_changed": "2026-12-09",
+    "rows": 57,
+    "sha256": "2c7a90a9907091ae73a13bd19ee232c4a192572b45b0772a2d588ce0f7233e66",
+    "url": "https://www.isdb.org/isdb-member-countries"
+  },
+  "ndb": {
+    "agency": "NDB",
+    "last_changed": "2026-12-09",
+    "rows": 16,
+    "sha256": "c9110000b75c31864620052996be0a13babc1ad9de59c18713c95b3d9d0701b6",
+    "url": "https://www.ndb.int/about-ndb/members/"
   },
   "oecd": {
     "agency": "OECD",
@@ -54,6 +96,13 @@
     "rows": 1886,
     "sha256": "3db7852c3ce9c749097b8309948c473594044984c14bfa1447082f885dd51183",
     "url": "https://unstats.un.org/sdgs/UNSDGAPIV5/v1/sdg/GeoArea/Tree"
+  },
+  "wbg": {
+    "agency": "WORLD_BANK",
+    "last_changed": "2026-12-09",
+    "rows": 891,
+    "sha256": "0a1a01ae455490155d405a6895182f1a7a959505e58206f6035604298b9602d2",
+    "url": "https://www.worldbank.org/en/about/leadership/members"
   },
   "who": {
     "agency": "WHO",

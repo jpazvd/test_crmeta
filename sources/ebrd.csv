@@ -1,0 +1,78 @@
+source_agency,aggregate_type_id,aggregate_type,native_aggregate_code,native_aggregate_name,country_iso3,country_iso2,country_m49,native_country_name
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,ALB,AL,008,Albania
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,ARE,AE,784,United Arab Emirates
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,ARM,AM,051,Armenia
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,AUS,AU,036,Australia
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,AUT,AT,040,Austria
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,AZE,AZ,031,Azerbaijan
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,BEL,BE,056,Belgium
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,BEN,BJ,204,Benin
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,BGR,BG,100,Bulgaria
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,BIH,BA,070,Bosnia and Herzegovina
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,BLR,BY,112,Belarus
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,CAN,CA,124,Canada
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,CHE,CH,756,Switzerland
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,CHN,CN,156,China
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,CIV,CI,384,Cote d’Ivoire
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,CYP,CY,196,Cyprus
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,CZE,CZ,203,Czechia
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,DEU,DE,276,Germany
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,DNK,DK,208,Denmark
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,DZA,DZ,012,Algeria
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,EGY,EG,818,Egypt
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,ESP,ES,724,Spain
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,EST,EE,233,Estonia
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,FIN,FI,246,Finland
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,FRA,FR,250,France
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,GBR,GB,826,United Kingdom
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,GEO,GE,268,Georgia
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,GRC,GR,300,Greece
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,HRV,HR,191,Croatia
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,HUN,HU,348,Hungary
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,IND,IN,356,India
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,IRL,IE,372,Ireland
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,IRQ,IQ,368,Iraq
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,ISL,IS,352,Iceland
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,ISR,IL,376,Israel
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,ITA,IT,380,Italy
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,JOR,JO,400,Jordan
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,JPN,JP,392,Japan
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,KAZ,KZ,398,Kazakhstan
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,KEN,KE,404,Kenya
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,KGZ,KG,417,Kyrgyz Republic
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,KOR,KR,410,"Korea, Republic of"
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,LBN,LB,422,Lebanon
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,LBY,LY,434,Libya
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,LIE,LI,438,Liechtenstein
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,LTU,LT,440,Lithuania
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,LUX,LU,442,Luxembourg
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,LVA,LV,428,Latvia
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,MAR,MA,504,Morocco
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,MDA,MD,498,Moldova
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,MEX,MX,484,Mexico
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,MKD,MK,807,North Macedonia
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,MLT,MT,470,Malta
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,MNE,ME,499,Montenegro
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,MNG,MN,496,Mongolia
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,NGA,NG,566,Nigeria
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,NLD,NL,528,Netherlands
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,NOR,NO,578,Norway
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,NZL,NZ,554,New Zealand
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,POL,PL,616,Poland
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,PRT,PT,620,Portugal
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,ROU,RO,642,Romania
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,RUS,RU,643,Russian Federation
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,SEN,SN,686,Senegal
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,SMR,SM,674,San Marino
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,SRB,RS,688,Serbia
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,SVK,SK,703,Slovak Republic
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,SVN,SI,705,Slovenia
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,SWE,SE,752,Sweden
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,TJK,TJ,762,Tajikistan
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,TKM,TM,795,Turkmenistan
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,TUN,TN,788,Tunisia
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,TUR,TR,792,Türkiye
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,UKR,UA,804,Ukraine
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,USA,US,840,United States of America
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,UZB,UZ,860,Uzbekistan
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,XKX,,,Kosovo

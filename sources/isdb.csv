@@ -1,0 +1,58 @@
+source_agency,aggregate_type_id,aggregate_type,native_aggregate_code,native_aggregate_name,country_iso3,country_iso2,country_m49,native_country_name
+ISDB,ISDB_MEMBERS,Islamic Development Bank member countries,Member Countries,Member Countries,AFG,AF,004,Islamic Republic of Afghanistan
+ISDB,ISDB_MEMBERS,Islamic Development Bank member countries,Member Countries,Member Countries,ALB,AL,008,Republic of Albania
+ISDB,ISDB_MEMBERS,Islamic Development Bank member countries,Member Countries,Member Countries,ARE,AE,784,United Arab Emirates
+ISDB,ISDB_MEMBERS,Islamic Development Bank member countries,Member Countries,Member Countries,AZE,AZ,031,Republic of Azerbaijan
+ISDB,ISDB_MEMBERS,Islamic Development Bank member countries,Member Countries,Member Countries,BEN,BJ,204,Republic of Benin
+ISDB,ISDB_MEMBERS,Islamic Development Bank member countries,Member Countries,Member Countries,BFA,BF,854,Burkina Faso
+ISDB,ISDB_MEMBERS,Islamic Development Bank member countries,Member Countries,Member Countries,BGD,BD,050,People's Republic of Bangladesh
+ISDB,ISDB_MEMBERS,Islamic Development Bank member countries,Member Countries,Member Countries,BHR,BH,048,Kingdom of Bahrain
+ISDB,ISDB_MEMBERS,Islamic Development Bank member countries,Member Countries,Member Countries,BRN,BN,096,Brunei Darussalam
+ISDB,ISDB_MEMBERS,Islamic Development Bank member countries,Member Countries,Member Countries,CIV,CI,384,Republic of Côte d’Ivoire
+ISDB,ISDB_MEMBERS,Islamic Development Bank member countries,Member Countries,Member Countries,CMR,CM,120,Republic of Cameroon
+ISDB,ISDB_MEMBERS,Islamic Development Bank member countries,Member Countries,Member Countries,COM,KM,174,Union of Comoros
+ISDB,ISDB_MEMBERS,Islamic Development Bank member countries,Member Countries,Member Countries,DJI,DJ,262,Republic of Djibouti
+ISDB,ISDB_MEMBERS,Islamic Development Bank member countries,Member Countries,Member Countries,DZA,DZ,012,People's Democratic Republic of Algeria
+ISDB,ISDB_MEMBERS,Islamic Development Bank member countries,Member Countries,Member Countries,EGY,EG,818,Arab Republic of Egypt
+ISDB,ISDB_MEMBERS,Islamic Development Bank member countries,Member Countries,Member Countries,GAB,GA,266,Gabonese Republic
+ISDB,ISDB_MEMBERS,Islamic Development Bank member countries,Member Countries,Member Countries,GIN,GN,324,Republic of Guinea
+ISDB,ISDB_MEMBERS,Islamic Development Bank member countries,Member Countries,Member Countries,GMB,GM,270,Republic of the Gambia
+ISDB,ISDB_MEMBERS,Islamic Development Bank member countries,Member Countries,Member Countries,GNB,GW,624,Republic of Guinea-Bissau
+ISDB,ISDB_MEMBERS,Islamic Development Bank member countries,Member Countries,Member Countries,GUY,GY,328,Co-operative Republic of Guyana
+ISDB,ISDB_MEMBERS,Islamic Development Bank member countries,Member Countries,Member Countries,IDN,ID,360,Republic of Indonesia
+ISDB,ISDB_MEMBERS,Islamic Development Bank member countries,Member Countries,Member Countries,IRN,IR,364,Islamic Republic of Iran
+ISDB,ISDB_MEMBERS,Islamic Development Bank member countries,Member Countries,Member Countries,IRQ,IQ,368,Republic of Iraq
+ISDB,ISDB_MEMBERS,Islamic Development Bank member countries,Member Countries,Member Countries,JOR,JO,400,Hashemite Kingdom of Jordan
+ISDB,ISDB_MEMBERS,Islamic Development Bank member countries,Member Countries,Member Countries,KAZ,KZ,398,Republic of Kazakhstan
+ISDB,ISDB_MEMBERS,Islamic Development Bank member countries,Member Countries,Member Countries,KGZ,KG,417,Kyrgyz Republic
+ISDB,ISDB_MEMBERS,Islamic Development Bank member countries,Member Countries,Member Countries,KWT,KW,414,State of Kuwait
+ISDB,ISDB_MEMBERS,Islamic Development Bank member countries,Member Countries,Member Countries,LBN,LB,422,Republic of Lebanon
+ISDB,ISDB_MEMBERS,Islamic Development Bank member countries,Member Countries,Member Countries,LBY,LY,434,State of Libya
+ISDB,ISDB_MEMBERS,Islamic Development Bank member countries,Member Countries,Member Countries,MAR,MA,504,Kingdom of Morocco
+ISDB,ISDB_MEMBERS,Islamic Development Bank member countries,Member Countries,Member Countries,MDV,MV,462,Republic of Maldives
+ISDB,ISDB_MEMBERS,Islamic Development Bank member countries,Member Countries,Member Countries,MLI,ML,466,Republic of Mali
+ISDB,ISDB_MEMBERS,Islamic Development Bank member countries,Member Countries,Member Countries,MOZ,MZ,508,Republic of Mozambique
+ISDB,ISDB_MEMBERS,Islamic Development Bank member countries,Member Countries,Member Countries,MRT,MR,478,Islamic Republic of Mauritania
+ISDB,ISDB_MEMBERS,Islamic Development Bank member countries,Member Countries,Member Countries,MYS,MY,458,Malaysia
+ISDB,ISDB_MEMBERS,Islamic Development Bank member countries,Member Countries,Member Countries,NER,NE,562,Republic of Niger
+ISDB,ISDB_MEMBERS,Islamic Development Bank member countries,Member Countries,Member Countries,NGA,NG,566,Federal Republic of Nigeria
+ISDB,ISDB_MEMBERS,Islamic Development Bank member countries,Member Countries,Member Countries,OMN,OM,512,Sultanate of Oman
+ISDB,ISDB_MEMBERS,Islamic Development Bank member countries,Member Countries,Member Countries,PAK,PK,586,Islamic Republic of Pakistan
+ISDB,ISDB_MEMBERS,Islamic Development Bank member countries,Member Countries,Member Countries,PSE,PS,275,State of Palestine
+ISDB,ISDB_MEMBERS,Islamic Development Bank member countries,Member Countries,Member Countries,QAT,QA,634,State of Qatar
+ISDB,ISDB_MEMBERS,Islamic Development Bank member countries,Member Countries,Member Countries,SAU,SA,682,Kingdom of Saudi Arabia
+ISDB,ISDB_MEMBERS,Islamic Development Bank member countries,Member Countries,Member Countries,SDN,SD,729,Republic of Sudan
+ISDB,ISDB_MEMBERS,Islamic Development Bank member countries,Member Countries,Member Countries,SEN,SN,686,Republic of Senegal
+ISDB,ISDB_MEMBERS,Islamic Development Bank member countries,Member Countries,Member Countries,SLE,SL,694,Republic of Sierra Leone
+ISDB,ISDB_MEMBERS,Islamic Development Bank member countries,Member Countries,Member Countries,SOM,SO,706,Federal Republic of Somalia
+ISDB,ISDB_MEMBERS,Islamic Development Bank member countries,Member Countries,Member Countries,SUR,SR,740,Republic of Suriname
+ISDB,ISDB_MEMBERS,Islamic Development Bank member countries,Member Countries,Member Countries,SYR,SY,760,Syrian Arab Republic
+ISDB,ISDB_MEMBERS,Islamic Development Bank member countries,Member Countries,Member Countries,TCD,TD,148,Republic of Chad
+ISDB,ISDB_MEMBERS,Islamic Development Bank member countries,Member Countries,Member Countries,TGO,TG,768,Togolese Republic
+ISDB,ISDB_MEMBERS,Islamic Development Bank member countries,Member Countries,Member Countries,TJK,TJ,762,Republic of Tajikistan
+ISDB,ISDB_MEMBERS,Islamic Development Bank member countries,Member Countries,Member Countries,TKM,TM,795,Turkmenistan
+ISDB,ISDB_MEMBERS,Islamic Development Bank member countries,Member Countries,Member Countries,TUN,TN,788,Republic of Tunisia
+ISDB,ISDB_MEMBERS,Islamic Development Bank member countries,Member Countries,Member Countries,TUR,TR,792,Republic of Türkiye
+ISDB,ISDB_MEMBERS,Islamic Development Bank member countries,Member Countries,Member Countries,UGA,UG,800,Republic of Uganda
+ISDB,ISDB_MEMBERS,Islamic Development Bank member countries,Member Countries,Member Countries,UZB,UZ,860,Republic of Uzbekistan
+ISDB,ISDB_MEMBERS,Islamic Development Bank member countries,Member Countries,Member Countries,YEM,YE,887,Republic of Yemen

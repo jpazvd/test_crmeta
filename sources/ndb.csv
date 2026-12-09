@@ -1,0 +1,17 @@
+source_agency,aggregate_type_id,aggregate_type,native_aggregate_code,native_aggregate_name,country_iso3,country_iso2,country_m49,native_country_name
+NDB,NDB_MEMBERS,New Development Bank members,Founding Member Countries,Founding Member Countries,BRA,BR,076,Brazil
+NDB,NDB_MEMBERS,New Development Bank members,Founding Member Countries,Founding Member Countries,CHN,CN,156,China
+NDB,NDB_MEMBERS,New Development Bank members,Founding Member Countries,Founding Member Countries,IND,IN,356,India
+NDB,NDB_MEMBERS,New Development Bank members,Founding Member Countries,Founding Member Countries,RUS,RU,643,Russia
+NDB,NDB_MEMBERS,New Development Bank members,Founding Member Countries,Founding Member Countries,ZAF,ZA,710,South Africa
+NDB,NDB_MEMBERS,New Development Bank members,New Members,New Members,ARE,AE,784,United Arab Emirates
+NDB,NDB_MEMBERS,New Development Bank members,New Members,New Members,BGD,BD,050,Bangladesh
+NDB,NDB_MEMBERS,New Development Bank members,New Members,New Members,DZA,DZ,012,Algeria
+NDB,NDB_MEMBERS,New Development Bank members,New Members,New Members,EGY,EG,818,Egypt
+NDB,NDB_MEMBERS,New Development Bank members,New Members,New Members,UZB,UZ,860,Uzbekistan
+NDB,NDB_MEMBERS,New Development Bank members,Prospective Members,Prospective Members,AGO,AO,024,Angola
+NDB,NDB_MEMBERS,New Development Bank members,Prospective Members,Prospective Members,BLR,BY,112,Belarus
+NDB,NDB_MEMBERS,New Development Bank members,Prospective Members,Prospective Members,ETH,ET,231,Ethiopia
+NDB,NDB_MEMBERS,New Development Bank members,Prospective Members,Prospective Members,IDN,ID,360,Indonesia
+NDB,NDB_MEMBERS,New Development Bank members,Prospective Members,Prospective Members,URY,UY,858,Uruguay
+NDB,NDB_MEMBERS,New Development Bank members,Prospective Members,Prospective Members,ZWE,ZW,716,Zimbabwe

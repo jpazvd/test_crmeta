@@ -1,4 +1,111 @@
 source_agency,aggregate_type_id,aggregate_type,native_aggregate_code,native_aggregate_name,country_iso3,country_iso2,country_m49,native_country_name
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Non-Regional Members,Non-Regional Members,ARG,AR,032,Argentina
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Non-Regional Members,Non-Regional Members,AUT,AT,040,Austria
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Non-Regional Members,Non-Regional Members,BEL,BE,056,Belgium
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Non-Regional Members,Non-Regional Members,BEN,BJ,204,Benin
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Non-Regional Members,Non-Regional Members,BLR,BY,112,Belarus
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Non-Regional Members,Non-Regional Members,BRA,BR,076,Brazil
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Non-Regional Members,Non-Regional Members,CAN,CA,124,Canada
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Non-Regional Members,Non-Regional Members,CHE,CH,756,Switzerland
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Non-Regional Members,Non-Regional Members,CHL,CL,152,Chile
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Non-Regional Members,Non-Regional Members,CIV,CI,384,Côte d'Ivoire
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Non-Regional Members,Non-Regional Members,DEU,DE,276,Germany
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Non-Regional Members,Non-Regional Members,DJI,DJ,262,Djibouti
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Non-Regional Members,Non-Regional Members,DNK,DK,208,Denmark
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Non-Regional Members,Non-Regional Members,DZA,DZ,012,Algeria
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Non-Regional Members,Non-Regional Members,ECU,EC,218,Ecuador
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Non-Regional Members,Non-Regional Members,EGY,EG,818,Egypt
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Non-Regional Members,Non-Regional Members,ESP,ES,724,Spain
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Non-Regional Members,Non-Regional Members,ETH,ET,231,Ethiopia
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Non-Regional Members,Non-Regional Members,FIN,FI,246,Finland
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Non-Regional Members,Non-Regional Members,FRA,FR,250,France
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Non-Regional Members,Non-Regional Members,GBR,GB,826,United Kingdom
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Non-Regional Members,Non-Regional Members,GHA,GH,288,Ghana
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Non-Regional Members,Non-Regional Members,GIN,GN,324,Guinea
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Non-Regional Members,Non-Regional Members,GRC,GR,300,Greece
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Non-Regional Members,Non-Regional Members,HRV,HR,191,Croatia
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Non-Regional Members,Non-Regional Members,HUN,HU,348,Hungary
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Non-Regional Members,Non-Regional Members,IRL,IE,372,Ireland
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Non-Regional Members,Non-Regional Members,ISL,IS,352,Iceland
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Non-Regional Members,Non-Regional Members,ITA,IT,380,Italy
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Non-Regional Members,Non-Regional Members,KEN,KE,404,Kenya
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Non-Regional Members,Non-Regional Members,LBR,LR,430,Liberia
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Non-Regional Members,Non-Regional Members,LBY,LY,434,Libya
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Non-Regional Members,Non-Regional Members,LUX,LU,442,Luxembourg
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Non-Regional Members,Non-Regional Members,MAR,MA,504,Morocco
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Non-Regional Members,Non-Regional Members,MDG,MG,450,Madagascar
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Non-Regional Members,Non-Regional Members,MLT,MT,470,Malta
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Non-Regional Members,Non-Regional Members,MRT,MR,478,Mauritania
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Non-Regional Members,Non-Regional Members,NLD,NL,528,Netherlands
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Non-Regional Members,Non-Regional Members,NOR,NO,578,Norway
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Non-Regional Members,Non-Regional Members,PER,PE,604,Peru
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Non-Regional Members,Non-Regional Members,POL,PL,616,Poland
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Non-Regional Members,Non-Regional Members,PRT,PT,620,Portugal
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Non-Regional Members,Non-Regional Members,ROU,RO,642,Romania
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Non-Regional Members,Non-Regional Members,RWA,RW,646,Rwanda
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Non-Regional Members,Non-Regional Members,SDN,SD,729,Sudan
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Non-Regional Members,Non-Regional Members,SEN,SN,686,Senegal
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Non-Regional Members,Non-Regional Members,SLV,SV,222,El Salvador
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Non-Regional Members,Non-Regional Members,SRB,RS,688,Serbia
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Non-Regional Members,Non-Regional Members,SWE,SE,752,Sweden
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Non-Regional Members,Non-Regional Members,TGO,TG,768,Togo
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Non-Regional Members,Non-Regional Members,TUN,TN,788,Tunisia
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Non-Regional Members,Non-Regional Members,TZA,TZ,834,Tanzania
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Non-Regional Members,Non-Regional Members,URY,UY,858,Uruguay
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Non-Regional Members,Non-Regional Members,ZAF,ZA,710,South Africa
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Prospective Members,Prospective Members,LBN,LB,422,Lebanon
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Regional Members,Regional Members,AFG,AF,004,Afghanistan
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Regional Members,Regional Members,ARE,AE,784,UAE
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Regional Members,Regional Members,ARM,AM,051,Armenia
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Regional Members,Regional Members,AUS,AU,036,Australia
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Regional Members,Regional Members,AZE,AZ,031,Azerbaijan
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Regional Members,Regional Members,BGD,BD,050,Bangladesh
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Regional Members,Regional Members,BHR,BH,048,Bahrain
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Regional Members,Regional Members,BRN,BN,096,Brunei Darussalam
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Regional Members,Regional Members,CHN,CN,156,China
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Regional Members,Regional Members,COK,CK,184,Cook Islands
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Regional Members,Regional Members,CYP,CY,196,Cyprus
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Regional Members,Regional Members,FJI,FJ,242,Fiji
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Regional Members,Regional Members,GEO,GE,268,Georgia
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Regional Members,Regional Members,HKG,HK,344,"Hong Kong, China"
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Regional Members,Regional Members,IDN,ID,360,Indonesia
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Regional Members,Regional Members,IND,IN,356,India
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Regional Members,Regional Members,IRN,IR,364,Iran
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Regional Members,Regional Members,IRQ,IQ,368,Iraq
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Regional Members,Regional Members,ISR,IL,376,Israel
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Regional Members,Regional Members,JOR,JO,400,Jordan
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Regional Members,Regional Members,KAZ,KZ,398,Kazakhstan
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Regional Members,Regional Members,KGZ,KG,417,Kyrgyzstan
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Regional Members,Regional Members,KHM,KH,116,Cambodia
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Regional Members,Regional Members,KOR,KR,410,Korea
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Regional Members,Regional Members,KWT,KW,414,Kuwait
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Regional Members,Regional Members,LAO,LA,418,Lao PDR
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Regional Members,Regional Members,LKA,LK,144,Sri Lanka
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Regional Members,Regional Members,MDV,MV,462,Maldives
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Regional Members,Regional Members,MMR,MM,104,Myanmar
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Regional Members,Regional Members,MNG,MN,496,Mongolia
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Regional Members,Regional Members,MYS,MY,458,Malaysia
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Regional Members,Regional Members,NPL,NP,524,Nepal
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Regional Members,Regional Members,NRU,NR,520,Naoero
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Regional Members,Regional Members,NZL,NZ,554,New Zealand
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Regional Members,Regional Members,OMN,OM,512,Oman
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Regional Members,Regional Members,PAK,PK,586,Pakistan
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Regional Members,Regional Members,PHL,PH,608,Philippines
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Regional Members,Regional Members,PNG,PG,598,Papua New Guinea
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Regional Members,Regional Members,QAT,QA,634,Qatar
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Regional Members,Regional Members,RUS,RU,643,Russia
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Regional Members,Regional Members,SAU,SA,682,Saudi Arabia
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Regional Members,Regional Members,SGP,SG,702,Singapore
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Regional Members,Regional Members,SLB,SB,090,Solomon Islands
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Regional Members,Regional Members,THA,TH,764,Thailand
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Regional Members,Regional Members,TJK,TJ,762,Tajikistan
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Regional Members,Regional Members,TLS,TL,626,Timor-Leste
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Regional Members,Regional Members,TON,TO,776,Tonga
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Regional Members,Regional Members,TUR,TR,792,Türkiye
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Regional Members,Regional Members,UZB,UZ,860,Uzbekistan
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Regional Members,Regional Members,VNM,VN,704,Viet Nam
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Regional Members,Regional Members,VUT,VU,548,Vanuatu
+AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,Regional Members,Regional Members,WSM,WS,882,Samoa
 AU,AU_AFRICA,African Union Regions,Central Africa,Central Africa,BDI,BI,108,Republic of Burundi
 AU,AU_AFRICA,African Union Regions,Central Africa,Central Africa,CAF,CF,140,Central African Republic
 AU,AU_AFRICA,African Union Regions,Central Africa,Central Africa,CMR,CM,120,Republic of Cameroon
@@ -501,6 +608,111 @@ BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),5R,A
 BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),5R,Advanced economies,SWE,SE,752,Sweden
 BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),5R,Advanced economies,USA,US,840,United States
 BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),5R,Advanced economies,VAT,VA,336,Vatican City State
+CDB,CDB_MEMBERS,Caribbean Development Bank members,Borrowing Members,Borrowing Members,AIA,AI,660,Anguilla
+CDB,CDB_MEMBERS,Caribbean Development Bank members,Borrowing Members,Borrowing Members,ATG,AG,028,Antigua and Barbuda
+CDB,CDB_MEMBERS,Caribbean Development Bank members,Borrowing Members,Borrowing Members,BHS,BS,044,The Bahamas
+CDB,CDB_MEMBERS,Caribbean Development Bank members,Borrowing Members,Borrowing Members,BLZ,BZ,084,Belize
+CDB,CDB_MEMBERS,Caribbean Development Bank members,Borrowing Members,Borrowing Members,BRB,BB,052,Barbados
+CDB,CDB_MEMBERS,Caribbean Development Bank members,Borrowing Members,Borrowing Members,CYM,KY,136,Cayman Islands
+CDB,CDB_MEMBERS,Caribbean Development Bank members,Borrowing Members,Borrowing Members,DMA,DM,212,Dominica
+CDB,CDB_MEMBERS,Caribbean Development Bank members,Borrowing Members,Borrowing Members,GRD,GD,308,Grenada
+CDB,CDB_MEMBERS,Caribbean Development Bank members,Borrowing Members,Borrowing Members,GUY,GY,328,Guyana
+CDB,CDB_MEMBERS,Caribbean Development Bank members,Borrowing Members,Borrowing Members,HTI,HT,332,Haiti
+CDB,CDB_MEMBERS,Caribbean Development Bank members,Borrowing Members,Borrowing Members,JAM,JM,388,Jamaica
+CDB,CDB_MEMBERS,Caribbean Development Bank members,Borrowing Members,Borrowing Members,KNA,KN,659,Saint Kitts and Nevis
+CDB,CDB_MEMBERS,Caribbean Development Bank members,Borrowing Members,Borrowing Members,LCA,LC,662,Saint Lucia
+CDB,CDB_MEMBERS,Caribbean Development Bank members,Borrowing Members,Borrowing Members,MSR,MS,500,Montserrat
+CDB,CDB_MEMBERS,Caribbean Development Bank members,Borrowing Members,Borrowing Members,SUR,SR,740,Suriname
+CDB,CDB_MEMBERS,Caribbean Development Bank members,Borrowing Members,Borrowing Members,TCA,TC,796,Turks and Caicos Islands
+CDB,CDB_MEMBERS,Caribbean Development Bank members,Borrowing Members,Borrowing Members,TTO,TT,780,Trinidad and Tobago
+CDB,CDB_MEMBERS,Caribbean Development Bank members,Borrowing Members,Borrowing Members,VCT,VC,670,Saint Vincent and the Grenadines
+CDB,CDB_MEMBERS,Caribbean Development Bank members,Borrowing Members,Borrowing Members,VGB,VG,092,British Virgin Islands
+CDB,CDB_MEMBERS,Caribbean Development Bank members,Non-Borrowing Members,Non-Borrowing Members,BRA,BR,076,Brazil
+CDB,CDB_MEMBERS,Caribbean Development Bank members,Non-Borrowing Members,Non-Borrowing Members,CAN,CA,124,Canada
+CDB,CDB_MEMBERS,Caribbean Development Bank members,Non-Borrowing Members,Non-Borrowing Members,CHN,CN,156,China
+CDB,CDB_MEMBERS,Caribbean Development Bank members,Non-Borrowing Members,Non-Borrowing Members,COL,CO,170,Colombia
+CDB,CDB_MEMBERS,Caribbean Development Bank members,Non-Borrowing Members,Non-Borrowing Members,DEU,DE,276,Germany
+CDB,CDB_MEMBERS,Caribbean Development Bank members,Non-Borrowing Members,Non-Borrowing Members,GBR,GB,826,United Kingdom
+CDB,CDB_MEMBERS,Caribbean Development Bank members,Non-Borrowing Members,Non-Borrowing Members,ITA,IT,380,Italy
+CDB,CDB_MEMBERS,Caribbean Development Bank members,Non-Borrowing Members,Non-Borrowing Members,MEX,MX,484,Mexico
+CDB,CDB_MEMBERS,Caribbean Development Bank members,Non-Borrowing Members,Non-Borrowing Members,VEN,VE,862,Venezuela
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,ALB,AL,008,Albania
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,ARE,AE,784,United Arab Emirates
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,ARM,AM,051,Armenia
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,AUS,AU,036,Australia
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,AUT,AT,040,Austria
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,AZE,AZ,031,Azerbaijan
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,BEL,BE,056,Belgium
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,BEN,BJ,204,Benin
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,BGR,BG,100,Bulgaria
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,BIH,BA,070,Bosnia and Herzegovina
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,BLR,BY,112,Belarus
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,CAN,CA,124,Canada
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,CHE,CH,756,Switzerland
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,CHN,CN,156,China
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,CIV,CI,384,Cote d’Ivoire
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,CYP,CY,196,Cyprus
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,CZE,CZ,203,Czechia
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,DEU,DE,276,Germany
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,DNK,DK,208,Denmark
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,DZA,DZ,012,Algeria
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,EGY,EG,818,Egypt
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,ESP,ES,724,Spain
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,EST,EE,233,Estonia
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,FIN,FI,246,Finland
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,FRA,FR,250,France
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,GBR,GB,826,United Kingdom
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,GEO,GE,268,Georgia
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,GRC,GR,300,Greece
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,HRV,HR,191,Croatia
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,HUN,HU,348,Hungary
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,IND,IN,356,India
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,IRL,IE,372,Ireland
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,IRQ,IQ,368,Iraq
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,ISL,IS,352,Iceland
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,ISR,IL,376,Israel
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,ITA,IT,380,Italy
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,JOR,JO,400,Jordan
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,JPN,JP,392,Japan
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,KAZ,KZ,398,Kazakhstan
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,KEN,KE,404,Kenya
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,KGZ,KG,417,Kyrgyz Republic
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,KOR,KR,410,"Korea, Republic of"
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,LBN,LB,422,Lebanon
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,LBY,LY,434,Libya
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,LIE,LI,438,Liechtenstein
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,LTU,LT,440,Lithuania
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,LUX,LU,442,Luxembourg
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,LVA,LV,428,Latvia
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,MAR,MA,504,Morocco
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,MDA,MD,498,Moldova
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,MEX,MX,484,Mexico
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,MKD,MK,807,North Macedonia
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,MLT,MT,470,Malta
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,MNE,ME,499,Montenegro
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,MNG,MN,496,Mongolia
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,NGA,NG,566,Nigeria
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,NLD,NL,528,Netherlands
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,NOR,NO,578,Norway
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,NZL,NZ,554,New Zealand
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,POL,PL,616,Poland
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,PRT,PT,620,Portugal
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,ROU,RO,642,Romania
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,RUS,RU,643,Russian Federation
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,SEN,SN,686,Senegal
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,SMR,SM,674,San Marino
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,SRB,RS,688,Serbia
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,SVK,SK,703,Slovak Republic
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,SVN,SI,705,Slovenia
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,SWE,SE,752,Sweden
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,TJK,TJ,762,Tajikistan
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,TKM,TM,795,Turkmenistan
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,TUN,TN,788,Tunisia
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,TUR,TR,792,Türkiye
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,UKR,UA,804,Ukraine
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,USA,US,840,United States of America
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,UZB,UZ,860,Uzbekistan
+EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,XKX,,,Kosovo
 FAO,FAO_LIFDC,Low Income Food Deficit Countries (LIFDCs),LIFDC,Low Income Food Deficit Countries (LIFDCs),AFG,AF,004,Afghanistan
 FAO,FAO_LIFDC,Low Income Food Deficit Countries (LIFDCs),LIFDC,Low Income Food Deficit Countries (LIFDCs),BDI,BI,108,Burundi
 FAO,FAO_LIFDC,Low Income Food Deficit Countries (LIFDCs),LIFDC,Low Income Food Deficit Countries (LIFDCs),BEN,BJ,204,Benin
@@ -540,6 +752,127 @@ FAO,FAO_LIFDC,Low Income Food Deficit Countries (LIFDCs),LIFDC,Low Income Food D
 FAO,FAO_LIFDC,Low Income Food Deficit Countries (LIFDCs),LIFDC,Low Income Food Deficit Countries (LIFDCs),TJK,TJ,762,Tajikistan
 FAO,FAO_LIFDC,Low Income Food Deficit Countries (LIFDCs),LIFDC,Low Income Food Deficit Countries (LIFDCs),UGA,UG,800,Uganda
 FAO,FAO_LIFDC,Low Income Food Deficit Countries (LIFDCs),LIFDC,Low Income Food Deficit Countries (LIFDCs),YEM,YE,887,Yemen
+IDB,IDB_MEMBERS,IDB member countries,Borrowing Member Countries,Borrowing Member Countries,ARG,AR,032,Argentina
+IDB,IDB_MEMBERS,IDB member countries,Borrowing Member Countries,Borrowing Member Countries,BHS,BS,044,the Bahamas
+IDB,IDB_MEMBERS,IDB member countries,Borrowing Member Countries,Borrowing Member Countries,BLZ,BZ,084,Belize
+IDB,IDB_MEMBERS,IDB member countries,Borrowing Member Countries,Borrowing Member Countries,BOL,BO,068,Bolivia
+IDB,IDB_MEMBERS,IDB member countries,Borrowing Member Countries,Borrowing Member Countries,BRA,BR,076,Brazil
+IDB,IDB_MEMBERS,IDB member countries,Borrowing Member Countries,Borrowing Member Countries,BRB,BB,052,Barbados
+IDB,IDB_MEMBERS,IDB member countries,Borrowing Member Countries,Borrowing Member Countries,CHL,CL,152,Chile
+IDB,IDB_MEMBERS,IDB member countries,Borrowing Member Countries,Borrowing Member Countries,COL,CO,170,Colombia
+IDB,IDB_MEMBERS,IDB member countries,Borrowing Member Countries,Borrowing Member Countries,CRI,CR,188,Costa Rica
+IDB,IDB_MEMBERS,IDB member countries,Borrowing Member Countries,Borrowing Member Countries,DOM,DO,214,the Dominican Republic
+IDB,IDB_MEMBERS,IDB member countries,Borrowing Member Countries,Borrowing Member Countries,ECU,EC,218,Ecuador
+IDB,IDB_MEMBERS,IDB member countries,Borrowing Member Countries,Borrowing Member Countries,GTM,GT,320,Guatemala
+IDB,IDB_MEMBERS,IDB member countries,Borrowing Member Countries,Borrowing Member Countries,GUY,GY,328,Guyana
+IDB,IDB_MEMBERS,IDB member countries,Borrowing Member Countries,Borrowing Member Countries,HND,HN,340,Honduras
+IDB,IDB_MEMBERS,IDB member countries,Borrowing Member Countries,Borrowing Member Countries,HTI,HT,332,Haiti
+IDB,IDB_MEMBERS,IDB member countries,Borrowing Member Countries,Borrowing Member Countries,JAM,JM,388,Jamaica
+IDB,IDB_MEMBERS,IDB member countries,Borrowing Member Countries,Borrowing Member Countries,MEX,MX,484,Mexico
+IDB,IDB_MEMBERS,IDB member countries,Borrowing Member Countries,Borrowing Member Countries,NIC,NI,558,Nicaragua
+IDB,IDB_MEMBERS,IDB member countries,Borrowing Member Countries,Borrowing Member Countries,PAN,PA,591,Panama
+IDB,IDB_MEMBERS,IDB member countries,Borrowing Member Countries,Borrowing Member Countries,PER,PE,604,Peru
+IDB,IDB_MEMBERS,IDB member countries,Borrowing Member Countries,Borrowing Member Countries,PRY,PY,600,Paraguay
+IDB,IDB_MEMBERS,IDB member countries,Borrowing Member Countries,Borrowing Member Countries,SLV,SV,222,El Salvador
+IDB,IDB_MEMBERS,IDB member countries,Borrowing Member Countries,Borrowing Member Countries,SUR,SR,740,Suriname
+IDB,IDB_MEMBERS,IDB member countries,Borrowing Member Countries,Borrowing Member Countries,TTO,TT,780,Trinidad and Tobago
+IDB,IDB_MEMBERS,IDB member countries,Borrowing Member Countries,Borrowing Member Countries,URY,UY,858,Uruguay
+IDB,IDB_MEMBERS,IDB member countries,Borrowing Member Countries,Borrowing Member Countries,VEN,VE,862,Venezuela
+IDB,IDB_MEMBERS,IDB member countries,Non-Borrowing Member Countries,Non-Borrowing Member Countries,AUT,AT,040,Austria
+IDB,IDB_MEMBERS,IDB member countries,Non-Borrowing Member Countries,Non-Borrowing Member Countries,BEL,BE,056,Belgium
+IDB,IDB_MEMBERS,IDB member countries,Non-Borrowing Member Countries,Non-Borrowing Member Countries,CAN,CA,124,Canada
+IDB,IDB_MEMBERS,IDB member countries,Non-Borrowing Member Countries,Non-Borrowing Member Countries,CHE,CH,756,Switzerland
+IDB,IDB_MEMBERS,IDB member countries,Non-Borrowing Member Countries,Non-Borrowing Member Countries,CHN,CN,156,People's Republic of China
+IDB,IDB_MEMBERS,IDB member countries,Non-Borrowing Member Countries,Non-Borrowing Member Countries,DEU,DE,276,Germany
+IDB,IDB_MEMBERS,IDB member countries,Non-Borrowing Member Countries,Non-Borrowing Member Countries,DNK,DK,208,Denmark
+IDB,IDB_MEMBERS,IDB member countries,Non-Borrowing Member Countries,Non-Borrowing Member Countries,ESP,ES,724,Spain
+IDB,IDB_MEMBERS,IDB member countries,Non-Borrowing Member Countries,Non-Borrowing Member Countries,FIN,FI,246,Finland
+IDB,IDB_MEMBERS,IDB member countries,Non-Borrowing Member Countries,Non-Borrowing Member Countries,FRA,FR,250,France
+IDB,IDB_MEMBERS,IDB member countries,Non-Borrowing Member Countries,Non-Borrowing Member Countries,GBR,GB,826,the United Kingdom
+IDB,IDB_MEMBERS,IDB member countries,Non-Borrowing Member Countries,Non-Borrowing Member Countries,HRV,HR,191,Croatia
+IDB,IDB_MEMBERS,IDB member countries,Non-Borrowing Member Countries,Non-Borrowing Member Countries,ISR,IL,376,Israel
+IDB,IDB_MEMBERS,IDB member countries,Non-Borrowing Member Countries,Non-Borrowing Member Countries,ITA,IT,380,Italy
+IDB,IDB_MEMBERS,IDB member countries,Non-Borrowing Member Countries,Non-Borrowing Member Countries,JPN,JP,392,Japan
+IDB,IDB_MEMBERS,IDB member countries,Non-Borrowing Member Countries,Non-Borrowing Member Countries,KOR,KR,410,the Republic of Korea
+IDB,IDB_MEMBERS,IDB member countries,Non-Borrowing Member Countries,Non-Borrowing Member Countries,NLD,NL,528,The Netherlands
+IDB,IDB_MEMBERS,IDB member countries,Non-Borrowing Member Countries,Non-Borrowing Member Countries,NOR,NO,578,Norway
+IDB,IDB_MEMBERS,IDB member countries,Non-Borrowing Member Countries,Non-Borrowing Member Countries,PRT,PT,620,Portugal
+IDB,IDB_MEMBERS,IDB member countries,Non-Borrowing Member Countries,Non-Borrowing Member Countries,SVN,SI,705,Slovenia
+IDB,IDB_MEMBERS,IDB member countries,Non-Borrowing Member Countries,Non-Borrowing Member Countries,SWE,SE,752,Sweden
+IDB,IDB_MEMBERS,IDB member countries,Non-Borrowing Member Countries,Non-Borrowing Member Countries,USA,US,840,the United States
+ISDB,ISDB_MEMBERS,Islamic Development Bank member countries,Member Countries,Member Countries,AFG,AF,004,Islamic Republic of Afghanistan
+ISDB,ISDB_MEMBERS,Islamic Development Bank member countries,Member Countries,Member Countries,ALB,AL,008,Republic of Albania
+ISDB,ISDB_MEMBERS,Islamic Development Bank member countries,Member Countries,Member Countries,ARE,AE,784,United Arab Emirates
+ISDB,ISDB_MEMBERS,Islamic Development Bank member countries,Member Countries,Member Countries,AZE,AZ,031,Republic of Azerbaijan
+ISDB,ISDB_MEMBERS,Islamic Development Bank member countries,Member Countries,Member Countries,BEN,BJ,204,Republic of Benin
+ISDB,ISDB_MEMBERS,Islamic Development Bank member countries,Member Countries,Member Countries,BFA,BF,854,Burkina Faso
+ISDB,ISDB_MEMBERS,Islamic Development Bank member countries,Member Countries,Member Countries,BGD,BD,050,People's Republic of Bangladesh
+ISDB,ISDB_MEMBERS,Islamic Development Bank member countries,Member Countries,Member Countries,BHR,BH,048,Kingdom of Bahrain
+ISDB,ISDB_MEMBERS,Islamic Development Bank member countries,Member Countries,Member Countries,BRN,BN,096,Brunei Darussalam
+ISDB,ISDB_MEMBERS,Islamic Development Bank member countries,Member Countries,Member Countries,CIV,CI,384,Republic of Côte d’Ivoire
+ISDB,ISDB_MEMBERS,Islamic Development Bank member countries,Member Countries,Member Countries,CMR,CM,120,Republic of Cameroon
+ISDB,ISDB_MEMBERS,Islamic Development Bank member countries,Member Countries,Member Countries,COM,KM,174,Union of Comoros
+ISDB,ISDB_MEMBERS,Islamic Development Bank member countries,Member Countries,Member Countries,DJI,DJ,262,Republic of Djibouti
+ISDB,ISDB_MEMBERS,Islamic Development Bank member countries,Member Countries,Member Countries,DZA,DZ,012,People's Democratic Republic of Algeria
+ISDB,ISDB_MEMBERS,Islamic Development Bank member countries,Member Countries,Member Countries,EGY,EG,818,Arab Republic of Egypt
+ISDB,ISDB_MEMBERS,Islamic Development Bank member countries,Member Countries,Member Countries,GAB,GA,266,Gabonese Republic
+ISDB,ISDB_MEMBERS,Islamic Development Bank member countries,Member Countries,Member Countries,GIN,GN,324,Republic of Guinea
+ISDB,ISDB_MEMBERS,Islamic Development Bank member countries,Member Countries,Member Countries,GMB,GM,270,Republic of the Gambia
+ISDB,ISDB_MEMBERS,Islamic Development Bank member countries,Member Countries,Member Countries,GNB,GW,624,Republic of Guinea-Bissau
+ISDB,ISDB_MEMBERS,Islamic Development Bank member countries,Member Countries,Member Countries,GUY,GY,328,Co-operative Republic of Guyana
+ISDB,ISDB_MEMBERS,Islamic Development Bank member countries,Member Countries,Member Countries,IDN,ID,360,Republic of Indonesia
+ISDB,ISDB_MEMBERS,Islamic Development Bank member countries,Member Countries,Member Countries,IRN,IR,364,Islamic Republic of Iran
+ISDB,ISDB_MEMBERS,Islamic Development Bank member countries,Member Countries,Member Countries,IRQ,IQ,368,Republic of Iraq
+ISDB,ISDB_MEMBERS,Islamic Development Bank member countries,Member Countries,Member Countries,JOR,JO,400,Hashemite Kingdom of Jordan
+ISDB,ISDB_MEMBERS,Islamic Development Bank member countries,Member Countries,Member Countries,KAZ,KZ,398,Republic of Kazakhstan
+ISDB,ISDB_MEMBERS,Islamic Development Bank member countries,Member Countries,Member Countries,KGZ,KG,417,Kyrgyz Republic
+ISDB,ISDB_MEMBERS,Islamic Development Bank member countries,Member Countries,Member Countries,KWT,KW,414,State of Kuwait
+ISDB,ISDB_MEMBERS,Islamic Development Bank member countries,Member Countries,Member Countries,LBN,LB,422,Republic of Lebanon
+ISDB,ISDB_MEMBERS,Islamic Development Bank member countries,Member Countries,Member Countries,LBY,LY,434,State of Libya
+ISDB,ISDB_MEMBERS,Islamic Development Bank member countries,Member Countries,Member Countries,MAR,MA,504,Kingdom of Morocco
+ISDB,ISDB_MEMBERS,Islamic Development Bank member countries,Member Countries,Member Countries,MDV,MV,462,Republic of Maldives
+ISDB,ISDB_MEMBERS,Islamic Development Bank member countries,Member Countries,Member Countries,MLI,ML,466,Republic of Mali
+ISDB,ISDB_MEMBERS,Islamic Development Bank member countries,Member Countries,Member Countries,MOZ,MZ,508,Republic of Mozambique
+ISDB,ISDB_MEMBERS,Islamic Development Bank member countries,Member Countries,Member Countries,MRT,MR,478,Islamic Republic of Mauritania
+ISDB,ISDB_MEMBERS,Islamic Development Bank member countries,Member Countries,Member Countries,MYS,MY,458,Malaysia
+ISDB,ISDB_MEMBERS,Islamic Development Bank member countries,Member Countries,Member Countries,NER,NE,562,Republic of Niger
+ISDB,ISDB_MEMBERS,Islamic Development Bank member countries,Member Countries,Member Countries,NGA,NG,566,Federal Republic of Nigeria
+ISDB,ISDB_MEMBERS,Islamic Development Bank member countries,Member Countries,Member Countries,OMN,OM,512,Sultanate of Oman
+ISDB,ISDB_MEMBERS,Islamic Development Bank member countries,Member Countries,Member Countries,PAK,PK,586,Islamic Republic of Pakistan
+ISDB,ISDB_MEMBERS,Islamic Development Bank member countries,Member Countries,Member Countries,PSE,PS,275,State of Palestine
+ISDB,ISDB_MEMBERS,Islamic Development Bank member countries,Member Countries,Member Countries,QAT,QA,634,State of Qatar
+ISDB,ISDB_MEMBERS,Islamic Development Bank member countries,Member Countries,Member Countries,SAU,SA,682,Kingdom of Saudi Arabia
+ISDB,ISDB_MEMBERS,Islamic Development Bank member countries,Member Countries,Member Countries,SDN,SD,729,Republic of Sudan
+ISDB,ISDB_MEMBERS,Islamic Development Bank member countries,Member Countries,Member Countries,SEN,SN,686,Republic of Senegal
+ISDB,ISDB_MEMBERS,Islamic Development Bank member countries,Member Countries,Member Countries,SLE,SL,694,Republic of Sierra Leone
+ISDB,ISDB_MEMBERS,Islamic Development Bank member countries,Member Countries,Member Countries,SOM,SO,706,Federal Republic of Somalia
+ISDB,ISDB_MEMBERS,Islamic Development Bank member countries,Member Countries,Member Countries,SUR,SR,740,Republic of Suriname
+ISDB,ISDB_MEMBERS,Islamic Development Bank member countries,Member Countries,Member Countries,SYR,SY,760,Syrian Arab Republic
+ISDB,ISDB_MEMBERS,Islamic Development Bank member countries,Member Countries,Member Countries,TCD,TD,148,Republic of Chad
+ISDB,ISDB_MEMBERS,Islamic Development Bank member countries,Member Countries,Member Countries,TGO,TG,768,Togolese Republic
+ISDB,ISDB_MEMBERS,Islamic Development Bank member countries,Member Countries,Member Countries,TJK,TJ,762,Republic of Tajikistan
+ISDB,ISDB_MEMBERS,Islamic Development Bank member countries,Member Countries,Member Countries,TKM,TM,795,Turkmenistan
+ISDB,ISDB_MEMBERS,Islamic Development Bank member countries,Member Countries,Member Countries,TUN,TN,788,Republic of Tunisia
+ISDB,ISDB_MEMBERS,Islamic Development Bank member countries,Member Countries,Member Countries,TUR,TR,792,Republic of Türkiye
+ISDB,ISDB_MEMBERS,Islamic Development Bank member countries,Member Countries,Member Countries,UGA,UG,800,Republic of Uganda
+ISDB,ISDB_MEMBERS,Islamic Development Bank member countries,Member Countries,Member Countries,UZB,UZ,860,Republic of Uzbekistan
+ISDB,ISDB_MEMBERS,Islamic Development Bank member countries,Member Countries,Member Countries,YEM,YE,887,Republic of Yemen
+NDB,NDB_MEMBERS,New Development Bank members,Founding Member Countries,Founding Member Countries,BRA,BR,076,Brazil
+NDB,NDB_MEMBERS,New Development Bank members,Founding Member Countries,Founding Member Countries,CHN,CN,156,China
+NDB,NDB_MEMBERS,New Development Bank members,Founding Member Countries,Founding Member Countries,IND,IN,356,India
+NDB,NDB_MEMBERS,New Development Bank members,Founding Member Countries,Founding Member Countries,RUS,RU,643,Russia
+NDB,NDB_MEMBERS,New Development Bank members,Founding Member Countries,Founding Member Countries,ZAF,ZA,710,South Africa
+NDB,NDB_MEMBERS,New Development Bank members,New Members,New Members,ARE,AE,784,United Arab Emirates
+NDB,NDB_MEMBERS,New Development Bank members,New Members,New Members,BGD,BD,050,Bangladesh
+NDB,NDB_MEMBERS,New Development Bank members,New Members,New Members,DZA,DZ,012,Algeria
+NDB,NDB_MEMBERS,New Development Bank members,New Members,New Members,EGY,EG,818,Egypt
+NDB,NDB_MEMBERS,New Development Bank members,New Members,New Members,UZB,UZ,860,Uzbekistan
+NDB,NDB_MEMBERS,New Development Bank members,Prospective Members,Prospective Members,AGO,AO,024,Angola
+NDB,NDB_MEMBERS,New Development Bank members,Prospective Members,Prospective Members,BLR,BY,112,Belarus
+NDB,NDB_MEMBERS,New Development Bank members,Prospective Members,Prospective Members,ETH,ET,231,Ethiopia
+NDB,NDB_MEMBERS,New Development Bank members,Prospective Members,Prospective Members,IDN,ID,360,Indonesia
+NDB,NDB_MEMBERS,New Development Bank members,Prospective Members,Prospective Members,URY,UY,858,Uruguay
+NDB,NDB_MEMBERS,New Development Bank members,Prospective Members,Prospective Members,ZWE,ZW,716,Zimbabwe
 OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,AFG,AF,004,Afghanistan
 OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,AGO,AO,024,Angola
 OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,BDI,BI,108,Burundi
@@ -6726,6 +7059,897 @@ WHO,WHO_REG_GLOBAL,WHO regions,WPR,Western Pacific,VNM,VN,704,Viet Nam
 WHO,WHO_REG_GLOBAL,WHO regions,WPR,Western Pacific,VUT,VU,548,Vanuatu
 WHO,WHO_REG_GLOBAL,WHO regions,WPR,Western Pacific,WLF,WF,876,Wallis and Futuna Islands
 WHO,WHO_REG_GLOBAL,WHO regions,WPR,Western Pacific,WSM,WS,882,Samoa
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,AFG,AF,004,Afghanistan
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,AGO,AO,024,Angola
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,ALB,AL,008,Albania
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,ARE,AE,784,United Arab Emirates
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,ARG,AR,032,Argentina
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,ARM,AM,051,Armenia
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,ATG,AG,028,Antigua and Barbuda
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,AUS,AU,036,Australia
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,AUT,AT,040,Austria
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,AZE,AZ,031,Azerbaijan
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,BDI,BI,108,Burundi
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,BEL,BE,056,Belgium
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,BEN,BJ,204,Benin
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,BFA,BF,854,Burkina Faso
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,BGD,BD,050,Bangladesh
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,BGR,BG,100,Bulgaria
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,BHR,BH,048,Bahrain
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,BHS,BS,044,"Bahamas , The"
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,BIH,BA,070,Bosnia and Herzegovina
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,BLR,BY,112,Belarus
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,BLZ,BZ,084,Belize
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,BOL,BO,068,Bolivia
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,BRA,BR,076,Brazil
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,BRB,BB,052,Barbados
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,BRN,BN,096,Brunei Darussalam
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,BTN,BT,064,Bhutan
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,BWA,BW,072,Botswana
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,CAF,CF,140,Central African Republic
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,CAN,CA,124,Canada
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,CHE,CH,756,Switzerland
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,CHL,CL,152,Chile
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,CHN,CN,156,China
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,CIV,CI,384,Cote d'Ivoire
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,CMR,CM,120,Cameroon
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,COD,CD,180,"Congo, Democratic Republic of"
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,COG,CG,178,"Congo, Republic of"
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,COL,CO,170,Colombia
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,COM,KM,174,Comoros
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,CPV,CV,132,Cabo Verde
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,CRI,CR,188,Costa Rica
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,CYP,CY,196,Cyprus
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,CZE,CZ,203,Czechia
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,DEU,DE,276,Germany
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,DJI,DJ,262,Djibouti
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,DMA,DM,212,Dominica
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,DNK,DK,208,Denmark
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,DOM,DO,214,Dominican Republic
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,DZA,DZ,012,Algeria
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,ECU,EC,218,Ecuador
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,EGY,EG,818,"Egypt, Arab Republic of"
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,ERI,ER,232,Eritrea
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,ESP,ES,724,Spain
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,EST,EE,233,Estonia
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,ETH,ET,231,Ethiopia
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,FIN,FI,246,Finland
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,FJI,FJ,242,Fiji
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,FRA,FR,250,France
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,FSM,FM,583,"Micronesia, Federated States of"
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,GAB,GA,266,Gabon
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,GBR,GB,826,United Kingdom
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,GEO,GE,268,Georgia
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,GHA,GH,288,Ghana
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,GIN,GN,324,Guinea
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,GMB,GM,270,"Gambia , The"
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,GNB,GW,624,Guinea-Bissau
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,GNQ,GQ,226,Equatorial Guinea
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,GRC,GR,300,Greece
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,GRD,GD,308,Grenada
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,GTM,GT,320,Guatemala
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,GUY,GY,328,Guyana
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,HND,HN,340,Honduras
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,HRV,HR,191,Croatia
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,HTI,HT,332,Haiti
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,HUN,HU,348,Hungary
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,IDN,ID,360,Indonesia
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,IND,IN,356,India
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,IRL,IE,372,Ireland
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,IRN,IR,364,"Iran, Islamic Republic of"
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,IRQ,IQ,368,Iraq
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,ISL,IS,352,Iceland
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,ISR,IL,376,Israel
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,ITA,IT,380,Italy
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,JAM,JM,388,Jamaica
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,JOR,JO,400,Jordan
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,JPN,JP,392,Japan
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,KAZ,KZ,398,Kazakhstan
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,KEN,KE,404,Kenya
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,KGZ,KG,417,Kyrgyz Republic
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,KHM,KH,116,Cambodia
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,KIR,KI,296,Kiribati
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,KNA,KN,659,St. Kitts and Nevis
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,KOR,KR,410,"Korea, Republic of"
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,KWT,KW,414,Kuwait
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,LAO,LA,418,Lao People's Democratic Republic
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,LBN,LB,422,Lebanon
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,LBR,LR,430,Liberia
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,LBY,LY,434,Libya
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,LCA,LC,662,St. Lucia
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,LKA,LK,144,Sri Lanka
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,LSO,LS,426,Lesotho
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,LTU,LT,440,Lithuania
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,LUX,LU,442,Luxembourg
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,LVA,LV,428,Latvia
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,MAR,MA,504,Morocco
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,MDA,MD,498,Moldova
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,MDG,MG,450,Madagascar
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,MDV,MV,462,Maldives
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,MEX,MX,484,Mexico
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,MHL,MH,584,Marshall Islands
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,MKD,MK,807,North Macedonia
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,MLI,ML,466,Mali
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,MLT,MT,470,Malta
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,MMR,MM,104,Myanmar
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,MNE,ME,499,Montenegro
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,MNG,MN,496,Mongolia
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,MOZ,MZ,508,Mozambique
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,MRT,MR,478,Mauritania
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,MUS,MU,480,Mauritius
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,MWI,MW,454,Malawi
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,MYS,MY,458,Malaysia
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,NAM,NA,516,Namibia
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,NER,NE,562,Niger
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,NGA,NG,566,Nigeria
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,NIC,NI,558,Nicaragua
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,NLD,NL,528,Netherlands
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,NOR,NO,578,Norway
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,NPL,NP,524,Nepal
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,NRU,NR,520,Naoero
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,NZL,NZ,554,New Zealand
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,OMN,OM,512,Oman
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,PAK,PK,586,Pakistan
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,PAN,PA,591,Panama
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,PER,PE,604,Peru
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,PHL,PH,608,Philippines
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,PLW,PW,585,Palau
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,PNG,PG,598,Papua New Guinea
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,POL,PL,616,Poland
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,PRT,PT,620,Portugal
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,PRY,PY,600,Paraguay
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,QAT,QA,634,Qatar
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,ROU,RO,642,Romania
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,RUS,RU,643,Russian Federation
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,RWA,RW,646,Rwanda
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,SAU,SA,682,Saudi Arabia
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,SDN,SD,729,Sudan
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,SEN,SN,686,Senegal
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,SGP,SG,702,Singapore
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,SLB,SB,090,Solomon Islands
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,SLE,SL,694,Sierra Leone
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,SLV,SV,222,El Salvador
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,SMR,SM,674,San Marino
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,SOM,SO,706,"Somalia , Federal Republic of"
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,SRB,RS,688,Serbia
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,SSD,SS,728,South Sudan
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,STP,ST,678,Sao Tome and Principe
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,SUR,SR,740,Suriname
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,SVK,SK,703,Slovak Republic
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,SVN,SI,705,Slovenia
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,SWE,SE,752,Sweden
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,SWZ,SZ,748,Eswatini
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,SYC,SC,690,Seychelles
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,SYR,SY,760,Syrian Arab Republic
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,TCD,TD,148,Chad
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,TGO,TG,768,Togo
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,THA,TH,764,Thailand
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,TJK,TJ,762,Tajikistan
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,TKM,TM,795,Turkmenistan
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,TLS,TL,626,Timor-Leste
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,TON,TO,776,Tonga
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,TTO,TT,780,Trinidad and Tobago
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,TUN,TN,788,Tunisia
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,TUR,TR,792,Türkiye
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,TUV,TV,798,Tuvalu
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,TZA,TZ,834,Tanzania
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,UGA,UG,800,Uganda
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,UKR,UA,804,Ukraine
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,URY,UY,858,Uruguay
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,USA,US,840,United States
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,UZB,UZ,860,Uzbekistan
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,VCT,VC,670,St. Vincent and the Grenadines
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,VEN,VE,862,"Venezuela, Republica Bolivariana de"
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,VNM,VN,704,Viet Nam
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,VUT,VU,548,Vanuatu
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,WSM,WS,882,Samoa
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,XKX,,,Kosovo
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,YEM,YE,887,"Yemen, Republic of"
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,ZAF,ZA,710,South Africa
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,ZMB,ZM,894,Zambia
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,ZWE,ZW,716,Zimbabwe
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),AFG,AF,004,Afghanistan
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),AGO,AO,024,Angola
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),ALB,AL,008,Albania
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),ARE,AE,784,United Arab Emirates
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),ARG,AR,032,Argentina
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),ARM,AM,051,Armenia
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),AUS,AU,036,Australia
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),AUT,AT,040,Austria
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),AZE,AZ,031,Azerbaijan
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),BDI,BI,108,Burundi
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),BEL,BE,056,Belgium
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),BEN,BJ,204,Benin
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),BFA,BF,854,Burkina Faso
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),BGD,BD,050,Bangladesh
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),BGR,BG,100,Bulgaria
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),BHR,BH,048,Bahrain
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),BHS,BS,044,"Bahamas, The"
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),BIH,BA,070,Bosnia and Herzegovina
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),BLR,BY,112,Belarus
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),BRB,BB,052,Barbados
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),BRN,BN,096,Brunei Darussalam
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),BWA,BW,072,Botswana
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),CAF,CF,140,Central African Republic
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),CAN,CA,124,Canada
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),CHE,CH,756,Switzerland
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),CHL,CL,152,Chile
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),CHN,CN,156,China
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),CIV,CI,384,Cote d'Ivoire
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),CMR,CM,120,Cameroon
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),COD,CD,180,"Congo, Democratic Republic of"
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),COG,CG,178,"Congo, Republic of"
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),COL,CO,170,Colombia
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),COM,KM,174,Comoros
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),CPV,CV,132,Cabo Verde
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),CRI,CR,188,Costa Rica
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),CYP,CY,196,Cyprus
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),CZE,CZ,203,Czechia
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),DEU,DE,276,Germany
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),DJI,DJ,262,Djibouti
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),DNK,DK,208,Denmark
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),DZA,DZ,012,Algeria
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),ECU,EC,218,Ecuador
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),EGY,EG,818,"Egypt, Arab Republic of"
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),ESP,ES,724,Spain
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),EST,EE,233,Estonia
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),FIN,FI,246,Finland
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),FJI,FJ,242,Fiji
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),FRA,FR,250,France
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),FSM,FM,583,"Micronesia, Federated States of"
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),GAB,GA,266,Gabon
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),GBR,GB,826,United Kingdom
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),GEO,GE,268,Georgia
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),GHA,GH,288,Ghana
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),GIN,GN,324,Guinea
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),GMB,GM,270,"Gambia , The"
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),GNQ,GQ,226,Equatorial Guinea
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),GRC,GR,300,Greece
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),GRD,GD,308,Grenada
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),GTM,GT,320,Guatemala
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),GUY,GY,328,Guyana
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),HND,HN,340,Honduras
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),HRV,HR,191,Croatia
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),HTI,HT,332,Haiti
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),HUN,HU,348,Hungary
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),IDN,ID,360,Indonesia
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),IRL,IE,372,Ireland
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),IRQ,IQ,368,Iraq
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),ISL,IS,352,Iceland
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),ISR,IL,376,Israel
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),ITA,IT,380,Italy
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),JAM,JM,388,Jamaica
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),JOR,JO,400,Jordan
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),JPN,JP,392,Japan
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),KAZ,KZ,398,Kazakhstan
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),KEN,KE,404,Kenya
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),KGZ,KG,417,Kyrgyz Republic
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),KHM,KH,116,Cambodia
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),KNA,KN,659,St. Kitts and Nevis
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),KOR,KR,410,"Korea, Republic of"
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),KWT,KW,414,Kuwait
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),LBN,LB,422,Lebanon
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),LBR,LR,430,Liberia
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),LCA,LC,662,St. Lucia
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),LKA,LK,144,Sri Lanka
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),LSO,LS,426,Lesotho
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),LTU,LT,440,Lithuania
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),LUX,LU,442,Luxembourg
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),LVA,LV,428,Latvia
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),MAR,MA,504,Morocco
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),MDA,MD,498,Moldova
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),MDG,MG,450,Madagascar
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),MEX,MX,484,Mexico
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),MKD,MK,807,North Macedonia
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),MLI,ML,466,Mali
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),MLT,MT,470,Malta
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),MNE,ME,499,Montenegro
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),MNG,MN,496,Mongolia
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),MOZ,MZ,508,Mozambique
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),MRT,MR,478,Mauritania
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),MUS,MU,480,Mauritius
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),MWI,MW,454,Malawi
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),MYS,MY,458,Malaysia
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),NER,NE,562,Niger
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),NGA,NG,566,Nigeria
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),NIC,NI,558,Nicaragua
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),NLD,NL,528,Netherlands
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),NOR,NO,578,Norway
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),NPL,NP,524,Nepal
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),NRU,NR,520,Naoero
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),NZL,NZ,554,New Zealand
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),OMN,OM,512,Oman
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),PAK,PK,586,Pakistan
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),PAN,PA,591,Panama
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),PER,PE,604,Peru
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),PHL,PH,608,Philippines
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),PNG,PG,598,Papua New Guinea
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),PRT,PT,620,Portugal
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),PRY,PY,600,Paraguay
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),QAT,QA,634,Qatar
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),ROU,RO,642,Romania
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),RWA,RW,646,Rwanda
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),SAU,SA,682,Saudi Arabia
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),SDN,SD,729,Sudan
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),SEN,SN,686,Senegal
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),SGP,SG,702,Singapore
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),SLB,SB,090,Solomon Islands
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),SLE,SL,694,Sierra Leone
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),SLV,SV,222,El Salvador
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),SMR,SM,674,San Marino
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),SOM,SO,706,"Somalia , Federal Republic of"
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),SRB,RS,688,Serbia
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),SSD,SS,728,South Sudan
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),STP,ST,678,Sao Tome and Principe
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),SVK,SK,703,Slovak Republic
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),SVN,SI,705,Slovenia
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),SWE,SE,752,Sweden
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),SWZ,SZ,748,Eswatini
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),SYC,SC,690,Seychelles
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),SYR,SY,760,Syrian Arab Republic
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),TCD,TD,148,Chad
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),TGO,TG,768,Togo
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),TKM,TM,795,Turkmenistan
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),TLS,TL,626,Timor-Leste
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),TON,TO,776,Tonga
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),TTO,TT,780,Trinidad and Tobago
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),TUN,TN,788,Tunisia
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),TUR,TR,792,Türkiye
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),TZA,TZ,834,Tanzania
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),UGA,UG,800,Uganda
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),UKR,UA,804,Ukraine
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),URY,UY,858,Uruguay
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),USA,US,840,United States
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),UZB,UZ,860,Uzbekistan
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),VCT,VC,670,St. Vincent and the Grenadines
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),WSM,WS,882,Samoa
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),XKX,,,Kosovo
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),YEM,YE,887,"Yemen, Republic of"
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),ZMB,ZM,894,Zambia
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,ICSID,International Centre for Settlement of Investment Disputes (ICSID),ZWE,ZW,716,Zimbabwe
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),AFG,AF,004,Afghanistan
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),AGO,AO,024,Angola
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),ALB,AL,008,Albania
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),ARE,AE,784,United Arab Emirates
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),ARG,AR,032,Argentina
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),ARM,AM,051,Armenia
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),AUS,AU,036,Australia
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),AUT,AT,040,Austria
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),AZE,AZ,031,Azerbaijan
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),BDI,BI,108,Burundi
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),BEL,BE,056,Belgium
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),BEN,BJ,204,Benin
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),BFA,BF,854,Burkina Faso
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),BGD,BD,050,Bangladesh
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),BGR,BG,100,Bulgaria
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),BHS,BS,044,"Bahamas , The"
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),BIH,BA,070,Bosnia and Herzegovina
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),BLZ,BZ,084,Belize
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),BOL,BO,068,Bolivia
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),BRA,BR,076,Brazil
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),BRB,BB,052,Barbados
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),BTN,BT,064,Bhutan
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),BWA,BW,072,Botswana
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),CAF,CF,140,Central African Republic
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),CAN,CA,124,Canada
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),CHE,CH,756,Switzerland
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),CHL,CL,152,Chile
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),CHN,CN,156,China
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),CIV,CI,384,Cote d'Ivoire
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),CMR,CM,120,Cameroon
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),COD,CD,180,"Congo, Democratic Republic of"
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),COG,CG,178,"Congo, Republic of"
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),COL,CO,170,Colombia
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),COM,KM,174,Comoros
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),CPV,CV,132,Cabo Verde
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),CRI,CR,188,Costa Rica
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),CYP,CY,196,Cyprus
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),CZE,CZ,203,Czechia
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),DEU,DE,276,Germany
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),DJI,DJ,262,Djibouti
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),DMA,DM,212,Dominica
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),DNK,DK,208,Denmark
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),DOM,DO,214,Dominican Republic
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),DZA,DZ,012,Algeria
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),ECU,EC,218,Ecuador
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),EGY,EG,818,"Egypt, Arab Republic of"
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),ERI,ER,232,Eritrea
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),ESP,ES,724,Spain
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),EST,EE,233,Estonia
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),ETH,ET,231,Ethiopia
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),FIN,FI,246,Finland
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),FJI,FJ,242,Fiji
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),FRA,FR,250,France
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),FSM,FM,583,"Micronesia, Federated States of"
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),GAB,GA,266,Gabon
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),GBR,GB,826,United Kingdom
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),GEO,GE,268,Georgia
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),GHA,GH,288,Ghana
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),GIN,GN,324,Guinea
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),GMB,GM,270,"Gambia , The"
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),GNB,GW,624,Guinea-Bissau
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),GNQ,GQ,226,Equatorial Guinea
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),GRC,GR,300,Greece
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),GRD,GD,308,Grenada
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),GTM,GT,320,Guatemala
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),GUY,GY,328,Guyana
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),HND,HN,340,Honduras
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),HRV,HR,191,Croatia
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),HTI,HT,332,Haiti
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),HUN,HU,348,Hungary
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),IDN,ID,360,Indonesia
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),IND,IN,356,India
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),IRL,IE,372,Ireland
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),IRN,IR,364,"Iran, Islamic Republic of"
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),IRQ,IQ,368,Iraq
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),ISL,IS,352,Iceland
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),ISR,IL,376,Israel
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),ITA,IT,380,Italy
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),JOR,JO,400,Jordan
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),JPN,JP,392,Japan
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),KAZ,KZ,398,Kazakhstan
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),KEN,KE,404,K enya
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),KGZ,KG,417,Kyrgyz Republic
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),KHM,KH,116,Cambodia
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),KIR,KI,296,Kiribati
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),KNA,KN,659,St. Kitts and Nevis
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),KOR,KR,410,"Korea, Republic of"
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),KWT,KW,414,Kuwait
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),LAO,LA,418,Lao People's Democratic Republic
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),LBN,LB,422,Lebanon
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),LBR,LR,430,Liberia
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),LBY,LY,434,Libya
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),LCA,LC,662,St. Lucia
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),LKA,LK,144,Sri Lanka
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),LSO,LS,426,Lesotho
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),LTU,LT,440,Lithuania
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),LUX,LU,442,Luxembourg
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),LVA,LV,428,Latvia
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),MAR,MA,504,Morocco
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),MDA,MD,498,Moldova
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),MDG,MG,450,Madagascar
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),MDV,MV,462,Maldives
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),MEX,MX,484,Mexico
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),MHL,MH,584,Marshall Islands
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),MKD,MK,807,North Macedonia
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),MLI,ML,466,Mali
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),MMR,MM,104,Myanmar
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),MNE,ME,499,Montenegro
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),MNG,MN,496,Mongolia
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),MOZ,MZ,508,Mozambique
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),MRT,MR,478,Mauritania
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),MUS,MU,480,Mauritius
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),MWI,MW,454,Malawi
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),MYS,MY,458,Malaysia
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),NER,NE,562,Niger
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),NGA,NG,566,Nigeria
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),NIC,NI,558,Nicaragua
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),NLD,NL,528,Netherlands
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),NOR,NO,578,Norway
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),NPL,NP,524,Nepal
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),NZL,NZ,554,New Zealand
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),OMN,OM,512,Oman
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),PAK,PK,586,Pakistan
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),PAN,PA,591,Panama
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),PER,PE,604,Peru
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),PHL,PH,608,Philippines
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),PLW,PW,585,Palau
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),PNG,PG,598,Papua New Guinea
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),POL,PL,616,Poland
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),PRT,PT,620,Portugal
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),PRY,PY,600,Paraguay
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),ROU,RO,642,Romania
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),RUS,RU,643,Russian Federation
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),RWA,RW,646,Rwanda
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),SAU,SA,682,Saudi Arabia
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),SDN,SD,729,Sudan
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),SEN,SN,686,Senegal
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),SGP,SG,702,Singapore
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),SLB,SB,090,Solomon Islands
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),SLE,SL,694,Sierra Leone
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),SLV,SV,222,El Salvador
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),SOM,SO,706,"Somalia , Federal Republic of"
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),SRB,RS,688,Serbia
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),SSD,SS,728,South Sudan
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),STP,ST,678,Sao Tome and Principe
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),SUR,SR,740,Suriname
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),SVK,SK,703,Slovak Republic
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),SVN,SI,705,Slovenia
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),SWE,SE,752,Sweden
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),SWZ,SZ,748,Eswatini
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),SYR,SY,760,Syrian Arab Republic
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),TCD,TD,148,Chad
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),TGO,TG,768,Togo
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),THA,TH,764,Thailand
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),TJK,TJ,762,Tajikistan
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),TLS,TL,626,Timor-Leste
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),TON,TO,776,Tonga
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),TTO,TT,780,Trinidad and Tobago
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),TUN,TN,788,Tunisia
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),TUR,TR,792,Türkiye
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),TUV,TV,798,Tuvalu
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),TZA,TZ,834,Tanzania
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),UGA,UG,800,Uganda
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),UKR,UA,804,Ukraine
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),USA,US,840,United States
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),UZB,UZ,860,Uzbekistan
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),VCT,VC,670,St. Vincent and the Grenadines
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),VNM,VN,704,Viet Nam
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),VUT,VU,548,Vanuatu
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),WSM,WS,882,Samoa
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),XKX,,,Kosovo
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),YEM,YE,887,"Yemen, Republic of"
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),ZAF,ZA,710,South Africa
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),ZMB,ZM,894,Zambia
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IDA,International Development Association (IDA),ZWE,ZW,716,Zimbabwe
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),AFG,AF,004,Afghanistan
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),AGO,AO,024,Angola
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),ALB,AL,008,Albania
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),ARE,AE,784,United Arab Emirates
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),ARG,AR,032,Argentina
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),ARM,AM,051,Armenia
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),ATG,AG,028,Antigua and Barbuda
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),AUS,AU,036,Australia
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),AUT,AT,040,Austria
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),AZE,AZ,031,Azerbaijan
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),BDI,BI,108,Burundi
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),BEL,BE,056,Belgium
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),BEN,BJ,204,Benin
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),BFA,BF,854,Burkina Faso
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),BGD,BD,050,Bangladesh
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),BGR,BG,100,Bulgaria
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),BHR,BH,048,Bahrain
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),BHS,BS,044,"Bahamas , The"
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),BIH,BA,070,Bosnia and Herzegovina
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),BLR,BY,112,Belarus
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),BLZ,BZ,084,Belize
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),BOL,BO,068,Bolivia
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),BRA,BR,076,Brazil
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),BRB,BB,052,Barbados
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),BRN,BN,096,Brunei Darussalam
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),BTN,BT,064,Bhutan
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),BWA,BW,072,Botswana
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),CAF,CF,140,Central African Republic
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),CAN,CA,124,Canada
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),CHE,CH,756,Switzerland
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),CHL,CL,152,Chile
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),CHN,CN,156,China
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),CIV,CI,384,Cote d'Ivoire
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),CMR,CM,120,Cameroon
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),COD,CD,180,"Congo, Democratic Republic of"
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),COG,CG,178,"Congo, Republic of"
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),COL,CO,170,Colombia
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),COM,KM,174,Comoros
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),CPV,CV,132,Cabo Verde
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),CRI,CR,188,Costa Rica
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),CYP,CY,196,Cyprus
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),CZE,CZ,203,Czechia
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),DEU,DE,276,Germany
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),DJI,DJ,262,Djibouti
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),DMA,DM,212,Dominica
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),DNK,DK,208,Denmark
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),DOM,DO,214,Dominican Republic
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),DZA,DZ,012,Algeria
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),ECU,EC,218,Ecuador
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),EGY,EG,818,"Egypt, Arab Republic of"
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),ERI,ER,232,Eritrea
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),ESP,ES,724,Spain
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),EST,EE,233,Estonia
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),ETH,ET,231,Ethiopia
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),FIN,FI,246,Finland
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),FJI,FJ,242,Fiji
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),FRA,FR,250,France
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),FSM,FM,583,"Micronesia, Federated States of"
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),GAB,GA,266,Gabon
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),GBR,GB,826,United Kingdom
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),GEO,GE,268,Georgia
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),GHA,GH,288,Ghana
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),GIN,GN,324,Guinea
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),GMB,GM,270,"Gambia, The"
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),GNB,GW,624,Guinea-Bissau
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),GNQ,GQ,226,Equatorial Guinea
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),GRC,GR,300,Greece
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),GRD,GD,308,Grenada
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),GTM,GT,320,Guatemala
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),GUY,GY,328,Guyana
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),HND,HN,340,Honduras
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),HRV,HR,191,Croatia
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),HTI,HT,332,Haiti
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),HUN,HU,348,Hungary
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),IDN,ID,360,Indonesia
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),IND,IN,356,India
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),IRL,IE,372,Ireland
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),IRN,IR,364,"Iran, Islamic Republic of"
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),IRQ,IQ,368,Iraq
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),ISL,IS,352,Iceland
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),ISR,IL,376,Israel
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),ITA,IT,380,Italy
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),JAM,JM,388,Jamaica
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),JOR,JO,400,Jordan
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),JPN,JP,392,Japan
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),KAZ,KZ,398,Kazakhstan
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),KEN,KE,404,Kenya
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),KGZ,KG,417,Kyrgyz Republic
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),KHM,KH,116,Cambodia
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),KIR,KI,296,Kiribati
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),KNA,KN,659,St. Kitts and Nevis
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),KOR,KR,410,"Korea, Republic of"
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),KWT,KW,414,Kuwait
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),LAO,LA,418,Lao People's Democratic Republic
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),LBN,LB,422,Lebanon
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),LBR,LR,430,Liberia
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),LBY,LY,434,Libya
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),LCA,LC,662,St. Lucia
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),LKA,LK,144,Sri Lanka
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),LSO,LS,426,Lesotho
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),LTU,LT,440,Lithuania
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),LUX,LU,442,Luxembourg
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),LVA,LV,428,Latvia
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),MAR,MA,504,Morocco
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),MDA,MD,498,Moldova
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),MDG,MG,450,Madagascar
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),MDV,MV,462,Maldives
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),MEX,MX,484,Mexico
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),MHL,MH,584,Marshall Islands
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),MKD,MK,807,North Macedonia
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),MLI,ML,466,Mali
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),MLT,MT,470,Malta
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),MMR,MM,104,Myanmar
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),MNE,ME,499,Montenegro
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),MNG,MN,496,Mongolia
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),MOZ,MZ,508,Mozambique
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),MRT,MR,478,Mauritania
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),MUS,MU,480,Mauritius
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),MWI,MW,454,Malawi
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),MYS,MY,458,Malaysia
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),NAM,NA,516,Namibia
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),NER,NE,562,Niger
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),NGA,NG,566,Nigeria
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),NIC,NI,558,Nicaragua
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),NLD,NL,528,Netherlands
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),NOR,NO,578,Norway
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),NPL,NP,524,Nepal
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),NZL,NZ,554,New Zealand
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),OMN,OM,512,Oman
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),PAK,PK,586,Pakistan
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),PAN,PA,591,Panama
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),PER,PE,604,Peru
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),PHL,PH,608,Philippines
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),PLW,PW,585,Palau
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),PNG,PG,598,Papua New Guinea
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),POL,PL,616,Poland
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),PRT,PT,620,Portugal
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),PRY,PY,600,Paraguay
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),QAT,QA,634,Qatar
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),ROU,RO,642,Romania
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),RUS,RU,643,Russian Federation
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),RWA,RW,646,Rwanda
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),SAU,SA,682,Saudi Arabia
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),SDN,SD,729,Sudan
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),SEN,SN,686,Senegal
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),SGP,SG,702,Singapore
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),SLB,SB,090,Solomon Islands
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),SLE,SL,694,Sierra Leone
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),SLV,SV,222,El Salvador
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),SOM,SO,706,"Somalia , Federal Republic of"
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),SRB,RS,688,Serbia
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),SSD,SS,728,South Sudan
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),STP,ST,678,Sao Tome and Principe
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),SUR,SR,740,Suriname
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),SVK,SK,703,Slovak Republic
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),SVN,SI,705,Slovenia
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),SWE,SE,752,Sweden
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),SWZ,SZ,748,Eswatini
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),SYC,SC,690,Seychelles
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),SYR,SY,760,Syrian Arab Republic
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),TCD,TD,148,Chad
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),TGO,TG,768,Togo
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),THA,TH,764,Thailand
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),TJK,TJ,762,Tajikistan
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),TKM,TM,795,Turkmenistan
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),TLS,TL,626,Timor-Leste
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),TON,TO,776,Tonga
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),TTO,TT,780,Trinidad and Tobago
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),TUN,TN,788,Tunisia
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),TUR,TR,792,Türkiye
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),TUV,TV,798,Tuvalu
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),TZA,TZ,834,Tanzania
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),UGA,UG,800,Uganda
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),UKR,UA,804,Ukraine
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),URY,UY,858,Uruguay
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),USA,US,840,United States
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),UZB,UZ,860,Uzbekistan
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),VEN,VE,862,"Venezuela, Republica Bolivariana de"
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),VNM,VN,704,Viet Nam
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),VUT,VU,548,Vanuatu
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),WSM,WS,882,Samoa
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),XKX,,,Kosovo
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),YEM,YE,887,"Yemen, Republic of"
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),ZAF,ZA,710,South Africa
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),ZMB,ZM,894,Zambia
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IFC,International Finance Corporation (IFC),ZWE,ZW,716,Zimbabwe
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),AFG,AF,004,Afghanistan
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),AGO,AO,024,Angola
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),ALB,AL,008,Albania
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),ARE,AE,784,United Arab Emirates
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),ARG,AR,032,Argentina
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),ARM,AM,051,Armenia
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),ATG,AG,028,Antigua and Barbuda
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),AUS,AU,036,Australia
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),AUT,AT,040,Austria
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),AZE,AZ,031,Azerbaijan
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),BDI,BI,108,Burundi
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),BEL,BE,056,Belgium
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),BEN,BJ,204,Benin
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),BFA,BF,854,Burkina Faso
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),BGD,BD,050,Bangladesh
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),BGR,BG,100,Bulgaria
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),BHR,BH,048,Bahrain
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),BHS,BS,044,"Bahamas , The"
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),BIH,BA,070,Bosnia and Herzegovina
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),BLR,BY,112,Belarus
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),BLZ,BZ,084,Belize
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),BOL,BO,068,Bolivia
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),BRA,BR,076,Brazil
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),BRB,BB,052,Barbados
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),BTN,BT,064,Bhutan
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),BWA,BW,072,Botswana
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),CAF,CF,140,Central African Republic
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),CAN,CA,124,Canada
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),CHE,CH,756,Switzerland
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),CHL,CL,152,Chile
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),CHN,CN,156,China
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),CIV,CI,384,Cote d'Ivoire
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),CMR,CM,120,Cameroon
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),COD,CD,180,"Congo, Democratic Republic of"
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),COG,CG,178,"Congo, Republic of"
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),COL,CO,170,Colombia
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),COM,KM,174,Comoros
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),CPV,CV,132,Cabo Verde
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),CRI,CR,188,Costa Rica
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),CYP,CY,196,Cyprus
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),CZE,CZ,203,Czechia
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),DEU,DE,276,Germany
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),DJI,DJ,262,Djibouti
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),DMA,DM,212,Dominica
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),DNK,DK,208,Denmark
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),DOM,DO,214,Dominican Republic
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),DZA,DZ,012,Algeria
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),ECU,EC,218,Ecuador
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),EGY,EG,818,"Egypt, Arab Republic of"
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),ERI,ER,232,Eritrea
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),ESP,ES,724,Spain
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),EST,EE,233,Estonia
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),ETH,ET,231,Ethiopia
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),FIN,FI,246,Finland
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),FJI,FJ,242,Fiji
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),FRA,FR,250,France
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),FSM,FM,583,"Micronesia, Federated States of"
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),GAB,GA,266,Gabon
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),GBR,GB,826,United Kingdom
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),GEO,GE,268,Georgia
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),GHA,GH,288,Ghana
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),GIN,GN,324,Guinea
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),GMB,GM,270,"Gambia , The"
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),GNB,GW,624,Guinea - Bissau
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),GNQ,GQ,226,Equatorial Guinea
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),GRC,GR,300,Greece
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),GRD,GD,308,Grenada
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),GTM,GT,320,Guatemala
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),GUY,GY,328,Guyana
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),HND,HN,340,Honduras
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),HRV,HR,191,Croatia
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),HTI,HT,332,Haiti
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),HUN,HU,348,Hungary
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),IDN,ID,360,Indonesia
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),IND,IN,356,India
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),IRL,IE,372,Ireland
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),IRN,IR,364,"Iran, Islamic Republic of"
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),IRQ,IQ,368,Iraq
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),ISL,IS,352,Iceland
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),ISR,IL,376,Israel
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),ITA,IT,380,Italy
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),JAM,JM,388,Jamaica
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),JOR,JO,400,Jordan
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),JPN,JP,392,Japan
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),KAZ,KZ,398,Kazakhstan
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),KEN,KE,404,Kenya
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),KGZ,KG,417,Kyrgyz Republic
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),KHM,KH,116,Cambodia
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),KNA,KN,659,St. Kitts and Nevis
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),KOR,KR,410,"Korea, Republic of"
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),KWT,KW,414,Kuwait
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),LAO,LA,418,Lao People's Democratic Republic
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),LBN,LB,422,Lebanon
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),LBR,LR,430,Liberia
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),LBY,LY,434,Libya
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),LCA,LC,662,St. Lucia
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),LKA,LK,144,Sri Lanka
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),LSO,LS,426,Lesotho
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),LTU,LT,440,Lithuania
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),LUX,LU,442,Luxembourg
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),LVA,LV,428,Latvia
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),MAR,MA,504,Morocco
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),MDA,MD,498,Moldova
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),MDG,MG,450,Madagascar
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),MDV,MV,462,Maldives
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),MEX,MX,484,Mexico
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),MKD,MK,807,North Macedonia
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),MLI,ML,466,Mali
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),MLT,MT,470,Malta
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),MMR,MM,104,Myanmar
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),MNE,ME,499,Montenegro
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),MNG,MN,496,Mongolia
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),MOZ,MZ,508,Mozambique
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),MRT,MR,478,Mauritania
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),MUS,MU,480,Mauritius
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),MWI,MW,454,Malawi
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),MYS,MY,458,Malaysia
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),NAM,NA,516,Namibia
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),NER,NE,562,Niger
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),NGA,NG,566,Nigeria
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),NIC,NI,558,Nicaragua
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),NLD,NL,528,Netherlands
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),NOR,NO,578,Norway
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),NPL,NP,524,Nepal
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),NZL,NZ,554,New Zealand
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),OMN,OM,512,Oman
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),PAK,PK,586,Pakistan
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),PAN,PA,591,Panama
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),PER,PE,604,Peru
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),PHL,PH,608,Philippines
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),PLW,PW,585,Palau
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),PNG,PG,598,Papua New Guinea
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),POL,PL,616,Poland
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),PRT,PT,620,Portugal
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),PRY,PY,600,Paraguay
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),QAT,QA,634,Qatar
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),ROU,RO,642,Romania
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),RUS,RU,643,Russian Federation
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),RWA,RW,646,Rwanda
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),SAU,SA,682,Saudi Arabia
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),SDN,SD,729,Sudan
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),SEN,SN,686,Senegal
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),SGP,SG,702,Singapore
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),SLB,SB,090,Solomon Islands
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),SLE,SL,694,Sierra Leone
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),SLV,SV,222,El Salvador
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),SOM,SO,706,"Somalia , Federal Republic of"
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),SRB,RS,688,Serbia
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),SSD,SS,728,South Sudan
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),STP,ST,678,Sao Tome and Principe
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),SUR,SR,740,Suriname
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),SVK,SK,703,Slovak Republic
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),SVN,SI,705,Slovenia
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),SWE,SE,752,Sweden
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),SWZ,SZ,748,Eswatini
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),SYC,SC,690,Seychelles
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),SYR,SY,760,Syrian Arab Republic
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),TCD,TD,148,Chad
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),TGO,TG,768,Togo
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),THA,TH,764,Thailand
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),TJK,TJ,762,Tajikistan
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),TKM,TM,795,Turkmenistan
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),TLS,TL,626,Timor-Leste
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),TTO,TT,780,Trinidad and Tobago
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),TUN,TN,788,Tunisia
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),TUR,TR,792,Türkiye
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),TZA,TZ,834,Tanzania
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),UGA,UG,800,Uganda
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),UKR,UA,804,Ukraine
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),URY,UY,858,Uruguay
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),USA,US,840,United States
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),UZB,UZ,860,Uzbekistan
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),VCT,VC,670,St. Vincent and the Grenadines
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),VEN,VE,862,"Venezuela, Republica Bolivariana de"
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),VNM,VN,704,Viet Nam
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),VUT,VU,548,Vanuatu
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),WSM,WS,882,Samoa
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),XKX,,,Kosovo
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),YEM,YE,887,"Yemen, Republic of"
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),ZAF,ZA,710,South Africa
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),ZMB,ZM,894,Zambia
+WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,MIGA,Multilateral Investment Guarantee Agency (MIGA),ZWE,ZW,716,Zimbabwe
 WORLD_BANK,WB_ADMIN_REGION,Administrative Region,EAP,East Asia & Pacific (excluding high income),CHN,CN,156,China
 WORLD_BANK,WB_ADMIN_REGION,Administrative Region,EAP,East Asia & Pacific (excluding high income),FJI,FJ,242,Fiji
 WORLD_BANK,WB_ADMIN_REGION,Administrative Region,EAP,East Asia & Pacific (excluding high income),FSM,FM,583,"Micronesia, Fed. Sts."

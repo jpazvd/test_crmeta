@@ -1,0 +1,29 @@
+source_agency,aggregate_type_id,aggregate_type,native_aggregate_code,native_aggregate_name,country_iso3,country_iso2,country_m49,native_country_name
+CDB,CDB_MEMBERS,Caribbean Development Bank members,Borrowing Members,Borrowing Members,AIA,AI,660,Anguilla
+CDB,CDB_MEMBERS,Caribbean Development Bank members,Borrowing Members,Borrowing Members,ATG,AG,028,Antigua and Barbuda
+CDB,CDB_MEMBERS,Caribbean Development Bank members,Borrowing Members,Borrowing Members,BHS,BS,044,The Bahamas
+CDB,CDB_MEMBERS,Caribbean Development Bank members,Borrowing Members,Borrowing Members,BLZ,BZ,084,Belize
+CDB,CDB_MEMBERS,Caribbean Development Bank members,Borrowing Members,Borrowing Members,BRB,BB,052,Barbados
+CDB,CDB_MEMBERS,Caribbean Development Bank members,Borrowing Members,Borrowing Members,CYM,KY,136,Cayman Islands
+CDB,CDB_MEMBERS,Caribbean Development Bank members,Borrowing Members,Borrowing Members,DMA,DM,212,Dominica
+CDB,CDB_MEMBERS,Caribbean Development Bank members,Borrowing Members,Borrowing Members,GRD,GD,308,Grenada
+CDB,CDB_MEMBERS,Caribbean Development Bank members,Borrowing Members,Borrowing Members,GUY,GY,328,Guyana
+CDB,CDB_MEMBERS,Caribbean Development Bank members,Borrowing Members,Borrowing Members,HTI,HT,332,Haiti
+CDB,CDB_MEMBERS,Caribbean Development Bank members,Borrowing Members,Borrowing Members,JAM,JM,388,Jamaica
+CDB,CDB_MEMBERS,Caribbean Development Bank members,Borrowing Members,Borrowing Members,KNA,KN,659,Saint Kitts and Nevis
+CDB,CDB_MEMBERS,Caribbean Development Bank members,Borrowing Members,Borrowing Members,LCA,LC,662,Saint Lucia
+CDB,CDB_MEMBERS,Caribbean Development Bank members,Borrowing Members,Borrowing Members,MSR,MS,500,Montserrat
+CDB,CDB_MEMBERS,Caribbean Development Bank members,Borrowing Members,Borrowing Members,SUR,SR,740,Suriname
+CDB,CDB_MEMBERS,Caribbean Development Bank members,Borrowing Members,Borrowing Members,TCA,TC,796,Turks and Caicos Islands
+CDB,CDB_MEMBERS,Caribbean Development Bank members,Borrowing Members,Borrowing Members,TTO,TT,780,Trinidad and Tobago
+CDB,CDB_MEMBERS,Caribbean Development Bank members,Borrowing Members,Borrowing Members,VCT,VC,670,Saint Vincent and the Grenadines
+CDB,CDB_MEMBERS,Caribbean Development Bank members,Borrowing Members,Borrowing Members,VGB,VG,092,British Virgin Islands
+CDB,CDB_MEMBERS,Caribbean Development Bank members,Non-Borrowing Members,Non-Borrowing Members,BRA,BR,076,Brazil
+CDB,CDB_MEMBERS,Caribbean Development Bank members,Non-Borrowing Members,Non-Borrowing Members,CAN,CA,124,Canada
+CDB,CDB_MEMBERS,Caribbean Development Bank members,Non-Borrowing Members,Non-Borrowing Members,CHN,CN,156,China
+CDB,CDB_MEMBERS,Caribbean Development Bank members,Non-Borrowing Members,Non-Borrowing Members,COL,CO,170,Colombia
+CDB,CDB_MEMBERS,Caribbean Development Bank members,Non-Borrowing Members,Non-Borrowing Members,DEU,DE,276,Germany
+CDB,CDB_MEMBERS,Caribbean Development Bank members,Non-Borrowing Members,Non-Borrowing Members,GBR,GB,826,United Kingdom
+CDB,CDB_MEMBERS,Caribbean Development Bank members,Non-Borrowing Members,Non-Borrowing Members,ITA,IT,380,Italy
+CDB,CDB_MEMBERS,Caribbean Development Bank members,Non-Borrowing Members,Non-Borrowing Members,MEX,MX,484,Mexico
+CDB,CDB_MEMBERS,Caribbean Development Bank members,Non-Borrowing Members,Non-Borrowing Members,VEN,VE,862,Venezuela
