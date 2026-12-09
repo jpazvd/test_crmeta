@@ -1,0 +1,123 @@
+# Daily refresh: query every enabled source, commit only what changed.
+#
+# Runs on a schedule and on manual dispatch only. Never on push or pull
+# request, so a fork or a branch cannot start it.
+#
+# The code runs from main, which takes changes by pull request only. The
+# published files live on the data branch, checked out at ./data; this
+# workflow is the only thing that writes to it.
+#
+# A source that fails its checks is HELD: its published file is not touched,
+# alerts.json records the hold, and an issue is opened. The job goes red on
+# the day a hold starts and stays green after that until it is resolved.
+
+name: Daily refresh
+
+on:
+  schedule:
+    - cron: "23 5 * * *"        # 05:23 UTC, off the hour on purpose
+  workflow_dispatch:
+    inputs:
+      accept:
+        description: "Source ids whose shrink or lost groupings to accept for this run (space separated)"
+        required: false
+        default: ""
+      only:
+        description: "Run only these source ids (space separated); empty runs all"
+        required: false
+        default: ""
+
+permissions:
+  contents: write               # push to the data branch, create the data release
+  issues: write                 # open and close source-alert issues
+
+concurrency:
+  group: daily-refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Check out the code
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1         # v7.0.1
+
+      - name: Check out the published data at ./data
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1         # v7.0.1
+        with:
+          ref: data
+          path: data
+
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0     # v7.1.0
+        with:
+          python-version: "3.12"
+
+      - name: Offline tests
+        run: python -m unittest discover -s tests
+
+      - name: Published data is intact
+        run: python -m pipeline check
+
+      # Inputs reach the shell through the environment, never by being pasted
+      # into the script, so their text cannot become a command.
+      - name: Fetch, check, write
+        id: run
+        env:
+          ACCEPT: ${{ inputs.accept }}
+          ONLY: ${{ inputs.only }}
+        run: |
+          set +e
+          python -m pipeline run \
+            --accept "$ACCEPT" --only "$ONLY" \
+            --report build/report.json \
+            --summary build/summary.md \
+            --github-output "$GITHUB_OUTPUT"
+          status=$?
+          set -e
+          # Each step has its own summary file, so keep a copy the release
+          # step can read.
+          if [ -f build/summary.md ]; then cat build/summary.md >> "$GITHUB_STEP_SUMMARY"; fi
+          # 0 = fine, 3 = a hold started. Anything else is a broken pipeline:
+          # stop here, before anything is committed.
+          if [ "$status" -ne 0 ] && [ "$status" -ne 3 ]; then exit "$status"; fi
+
+      - name: Commit to the data branch, only if something changed
+        id: commit
+        working-directory: data
+        run: |
+          git add -A
+          if git diff --cached --quiet; then
+            echo "committed=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "$(python -c "import json; print(json.load(open('../build/report.json', encoding='utf-8'))['commit_message'])")"
+          git push origin HEAD:data
+          echo "committed=true" >> "$GITHUB_OUTPUT"
+
+      # A release only when the DATA changed. A hold starting or ending
+      # changes alerts.json and is committed, but it is not a new release.
+      - name: Release the new data
+        if: steps.run.outputs.data_changed == 'true' && steps.commit.outputs.committed == 'true'
+        run: |
+          python -m pipeline build-db build/country_groupings.db
+          tag="data-$(date -u +%Y-%m-%d)"
+          files="data/country_groupings.csv build/country_groupings.db data/provenance.json data/alerts.json"
+          if gh release view "$tag" >/dev/null 2>&1; then
+            gh release upload "$tag" $files --clobber
+          else
+            gh release create "$tag" $files --target data --title "$tag" --notes-file build/summary.md
+          fi
+
+      - name: Open or close source alerts
+        run: python -m pipeline alerts build/report.json
+
+      - name: Red on the day a hold starts
+        if: steps.run.outputs.exit_code != '0'
+        run: |
+          echo "::error::A source was held today. Its last good data is still published. See the open source-alert issue."
+          exit 1
