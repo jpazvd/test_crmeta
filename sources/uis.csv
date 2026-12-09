@@ -1,476 +1,476 @@
-source_agency,aggregate_type_id,aggregate_type,native_aggregate_code,native_aggregate_name,country_iso3,country_iso2,native_country_name
-UNESCO_UIS,unesco_uis_region,UIS,Arab States,Arab States,ARE,,United Arab Emirates
-UNESCO_UIS,unesco_uis_region,UIS,Arab States,Arab States,BHR,,Bahrain
-UNESCO_UIS,unesco_uis_region,UIS,Arab States,Arab States,DJI,,Djibouti
-UNESCO_UIS,unesco_uis_region,UIS,Arab States,Arab States,DZA,,Algeria
-UNESCO_UIS,unesco_uis_region,UIS,Arab States,Arab States,EGY,,Egypt
-UNESCO_UIS,unesco_uis_region,UIS,Arab States,Arab States,IRQ,,Iraq
-UNESCO_UIS,unesco_uis_region,UIS,Arab States,Arab States,JOR,,Jordan
-UNESCO_UIS,unesco_uis_region,UIS,Arab States,Arab States,KWT,,Kuwait
-UNESCO_UIS,unesco_uis_region,UIS,Arab States,Arab States,LBN,,Lebanon
-UNESCO_UIS,unesco_uis_region,UIS,Arab States,Arab States,LBY,,Libya
-UNESCO_UIS,unesco_uis_region,UIS,Arab States,Arab States,MAR,,Morocco
-UNESCO_UIS,unesco_uis_region,UIS,Arab States,Arab States,MRT,,Mauritania
-UNESCO_UIS,unesco_uis_region,UIS,Arab States,Arab States,OMN,,Oman
-UNESCO_UIS,unesco_uis_region,UIS,Arab States,Arab States,PSE,,Palestine
-UNESCO_UIS,unesco_uis_region,UIS,Arab States,Arab States,QAT,,Qatar
-UNESCO_UIS,unesco_uis_region,UIS,Arab States,Arab States,SAU,,Saudi Arabia
-UNESCO_UIS,unesco_uis_region,UIS,Arab States,Arab States,SDN,,Sudan
-UNESCO_UIS,unesco_uis_region,UIS,Arab States,Arab States,SYR,,Syrian Arab Republic
-UNESCO_UIS,unesco_uis_region,UIS,Arab States,Arab States,TUN,,Tunisia
-UNESCO_UIS,unesco_uis_region,UIS,Arab States,Arab States,XDN,,Sudan (pre-secession)
-UNESCO_UIS,unesco_uis_region,UIS,Arab States,Arab States,YEM,,Yemen
-UNESCO_UIS,unesco_uis_region,UIS,Central Asia,Central Asia,ARM,,Armenia
-UNESCO_UIS,unesco_uis_region,UIS,Central Asia,Central Asia,AZE,,Azerbaijan
-UNESCO_UIS,unesco_uis_region,UIS,Central Asia,Central Asia,GEO,,Georgia
-UNESCO_UIS,unesco_uis_region,UIS,Central Asia,Central Asia,KAZ,,Kazakhstan
-UNESCO_UIS,unesco_uis_region,UIS,Central Asia,Central Asia,KGZ,,Kyrgyzstan
-UNESCO_UIS,unesco_uis_region,UIS,Central Asia,Central Asia,MNG,,Mongolia
-UNESCO_UIS,unesco_uis_region,UIS,Central Asia,Central Asia,TJK,,Tajikistan
-UNESCO_UIS,unesco_uis_region,UIS,Central Asia,Central Asia,TKM,,Turkmenistan
-UNESCO_UIS,unesco_uis_region,UIS,Central Asia,Central Asia,UZB,,Uzbekistan
-UNESCO_UIS,unesco_uis_region,UIS,Central and Eastern Europe,Central and Eastern Europe,ALB,,Albania
-UNESCO_UIS,unesco_uis_region,UIS,Central and Eastern Europe,Central and Eastern Europe,BGR,,Bulgaria
-UNESCO_UIS,unesco_uis_region,UIS,Central and Eastern Europe,Central and Eastern Europe,BIH,,Bosnia and Herzegovina
-UNESCO_UIS,unesco_uis_region,UIS,Central and Eastern Europe,Central and Eastern Europe,BLR,,Belarus
-UNESCO_UIS,unesco_uis_region,UIS,Central and Eastern Europe,Central and Eastern Europe,CZE,,Czechia
-UNESCO_UIS,unesco_uis_region,UIS,Central and Eastern Europe,Central and Eastern Europe,EST,,Estonia
-UNESCO_UIS,unesco_uis_region,UIS,Central and Eastern Europe,Central and Eastern Europe,HRV,,Croatia
-UNESCO_UIS,unesco_uis_region,UIS,Central and Eastern Europe,Central and Eastern Europe,HUN,,Hungary
-UNESCO_UIS,unesco_uis_region,UIS,Central and Eastern Europe,Central and Eastern Europe,LTU,,Lithuania
-UNESCO_UIS,unesco_uis_region,UIS,Central and Eastern Europe,Central and Eastern Europe,LVA,,Latvia
-UNESCO_UIS,unesco_uis_region,UIS,Central and Eastern Europe,Central and Eastern Europe,MDA,,Republic of Moldova
-UNESCO_UIS,unesco_uis_region,UIS,Central and Eastern Europe,Central and Eastern Europe,MKD,,North Macedonia
-UNESCO_UIS,unesco_uis_region,UIS,Central and Eastern Europe,Central and Eastern Europe,MNE,,Montenegro
-UNESCO_UIS,unesco_uis_region,UIS,Central and Eastern Europe,Central and Eastern Europe,POL,,Poland
-UNESCO_UIS,unesco_uis_region,UIS,Central and Eastern Europe,Central and Eastern Europe,ROU,,Romania
-UNESCO_UIS,unesco_uis_region,UIS,Central and Eastern Europe,Central and Eastern Europe,RUS,,Russian Federation
-UNESCO_UIS,unesco_uis_region,UIS,Central and Eastern Europe,Central and Eastern Europe,SRB,,Serbia
-UNESCO_UIS,unesco_uis_region,UIS,Central and Eastern Europe,Central and Eastern Europe,SVK,,Slovakia
-UNESCO_UIS,unesco_uis_region,UIS,Central and Eastern Europe,Central and Eastern Europe,SVN,,Slovenia
-UNESCO_UIS,unesco_uis_region,UIS,Central and Eastern Europe,Central and Eastern Europe,TUR,,Türkiye
-UNESCO_UIS,unesco_uis_region,UIS,Central and Eastern Europe,Central and Eastern Europe,UKR,,Ukraine
-UNESCO_UIS,unesco_uis_region,UIS,East Asia and the Pacific,East Asia and the Pacific,AUS,,Australia
-UNESCO_UIS,unesco_uis_region,UIS,East Asia and the Pacific,East Asia and the Pacific,BRN,,Brunei Darussalam
-UNESCO_UIS,unesco_uis_region,UIS,East Asia and the Pacific,East Asia and the Pacific,CHN,,China
-UNESCO_UIS,unesco_uis_region,UIS,East Asia and the Pacific,East Asia and the Pacific,COK,,Cook Islands
-UNESCO_UIS,unesco_uis_region,UIS,East Asia and the Pacific,East Asia and the Pacific,FJI,,Fiji
-UNESCO_UIS,unesco_uis_region,UIS,East Asia and the Pacific,East Asia and the Pacific,FSM,,Micronesia (Federated States of)
-UNESCO_UIS,unesco_uis_region,UIS,East Asia and the Pacific,East Asia and the Pacific,HKG,,"China, Hong Kong Special Administrative Region"
-UNESCO_UIS,unesco_uis_region,UIS,East Asia and the Pacific,East Asia and the Pacific,IDN,,Indonesia
-UNESCO_UIS,unesco_uis_region,UIS,East Asia and the Pacific,East Asia and the Pacific,JPN,,Japan
-UNESCO_UIS,unesco_uis_region,UIS,East Asia and the Pacific,East Asia and the Pacific,KHM,,Cambodia
-UNESCO_UIS,unesco_uis_region,UIS,East Asia and the Pacific,East Asia and the Pacific,KIR,,Kiribati
-UNESCO_UIS,unesco_uis_region,UIS,East Asia and the Pacific,East Asia and the Pacific,KOR,,Republic of Korea
-UNESCO_UIS,unesco_uis_region,UIS,East Asia and the Pacific,East Asia and the Pacific,LAO,,Lao People's Democratic Republic
-UNESCO_UIS,unesco_uis_region,UIS,East Asia and the Pacific,East Asia and the Pacific,MAC,,"China, Macao Special Administrative Region"
-UNESCO_UIS,unesco_uis_region,UIS,East Asia and the Pacific,East Asia and the Pacific,MHL,,Marshall Islands
-UNESCO_UIS,unesco_uis_region,UIS,East Asia and the Pacific,East Asia and the Pacific,MMR,,Myanmar
-UNESCO_UIS,unesco_uis_region,UIS,East Asia and the Pacific,East Asia and the Pacific,MYS,,Malaysia
-UNESCO_UIS,unesco_uis_region,UIS,East Asia and the Pacific,East Asia and the Pacific,NIU,,Niue
-UNESCO_UIS,unesco_uis_region,UIS,East Asia and the Pacific,East Asia and the Pacific,NRU,,the Republic of Naoero
-UNESCO_UIS,unesco_uis_region,UIS,East Asia and the Pacific,East Asia and the Pacific,NZL,,New Zealand
-UNESCO_UIS,unesco_uis_region,UIS,East Asia and the Pacific,East Asia and the Pacific,PHL,,Philippines
-UNESCO_UIS,unesco_uis_region,UIS,East Asia and the Pacific,East Asia and the Pacific,PLW,,Palau
-UNESCO_UIS,unesco_uis_region,UIS,East Asia and the Pacific,East Asia and the Pacific,PNG,,Papua New Guinea
-UNESCO_UIS,unesco_uis_region,UIS,East Asia and the Pacific,East Asia and the Pacific,PRK,,Democratic People's Republic of Korea
-UNESCO_UIS,unesco_uis_region,UIS,East Asia and the Pacific,East Asia and the Pacific,SGP,,Singapore
-UNESCO_UIS,unesco_uis_region,UIS,East Asia and the Pacific,East Asia and the Pacific,SLB,,Solomon Islands
-UNESCO_UIS,unesco_uis_region,UIS,East Asia and the Pacific,East Asia and the Pacific,THA,,Thailand
-UNESCO_UIS,unesco_uis_region,UIS,East Asia and the Pacific,East Asia and the Pacific,TKL,,Tokelau
-UNESCO_UIS,unesco_uis_region,UIS,East Asia and the Pacific,East Asia and the Pacific,TLS,,Timor-Leste
-UNESCO_UIS,unesco_uis_region,UIS,East Asia and the Pacific,East Asia and the Pacific,TON,,Tonga
-UNESCO_UIS,unesco_uis_region,UIS,East Asia and the Pacific,East Asia and the Pacific,TUV,,Tuvalu
-UNESCO_UIS,unesco_uis_region,UIS,East Asia and the Pacific,East Asia and the Pacific,VNM,,Viet Nam
-UNESCO_UIS,unesco_uis_region,UIS,East Asia and the Pacific,East Asia and the Pacific,VUT,,Vanuatu
-UNESCO_UIS,unesco_uis_region,UIS,East Asia and the Pacific,East Asia and the Pacific,WSM,,Samoa
-UNESCO_UIS,unesco_uis_region,UIS,Latin America and the Caribbean,Latin America and the Caribbean,ABW,,Aruba
-UNESCO_UIS,unesco_uis_region,UIS,Latin America and the Caribbean,Latin America and the Caribbean,AIA,,Anguilla
-UNESCO_UIS,unesco_uis_region,UIS,Latin America and the Caribbean,Latin America and the Caribbean,ARG,,Argentina
-UNESCO_UIS,unesco_uis_region,UIS,Latin America and the Caribbean,Latin America and the Caribbean,ATG,,Antigua and Barbuda
-UNESCO_UIS,unesco_uis_region,UIS,Latin America and the Caribbean,Latin America and the Caribbean,BHS,,Bahamas
-UNESCO_UIS,unesco_uis_region,UIS,Latin America and the Caribbean,Latin America and the Caribbean,BLZ,,Belize
-UNESCO_UIS,unesco_uis_region,UIS,Latin America and the Caribbean,Latin America and the Caribbean,BMU,,Bermuda
-UNESCO_UIS,unesco_uis_region,UIS,Latin America and the Caribbean,Latin America and the Caribbean,BOL,,Bolivia (Plurinational State of)
-UNESCO_UIS,unesco_uis_region,UIS,Latin America and the Caribbean,Latin America and the Caribbean,BRA,,Brazil
-UNESCO_UIS,unesco_uis_region,UIS,Latin America and the Caribbean,Latin America and the Caribbean,BRB,,Barbados
-UNESCO_UIS,unesco_uis_region,UIS,Latin America and the Caribbean,Latin America and the Caribbean,CHL,,Chile
-UNESCO_UIS,unesco_uis_region,UIS,Latin America and the Caribbean,Latin America and the Caribbean,COL,,Colombia
-UNESCO_UIS,unesco_uis_region,UIS,Latin America and the Caribbean,Latin America and the Caribbean,CRI,,Costa Rica
-UNESCO_UIS,unesco_uis_region,UIS,Latin America and the Caribbean,Latin America and the Caribbean,CUB,,Cuba
-UNESCO_UIS,unesco_uis_region,UIS,Latin America and the Caribbean,Latin America and the Caribbean,CUW,,Curaçao
-UNESCO_UIS,unesco_uis_region,UIS,Latin America and the Caribbean,Latin America and the Caribbean,CYM,,Cayman Islands
-UNESCO_UIS,unesco_uis_region,UIS,Latin America and the Caribbean,Latin America and the Caribbean,DMA,,Dominica
-UNESCO_UIS,unesco_uis_region,UIS,Latin America and the Caribbean,Latin America and the Caribbean,DOM,,Dominican Republic
-UNESCO_UIS,unesco_uis_region,UIS,Latin America and the Caribbean,Latin America and the Caribbean,ECU,,Ecuador
-UNESCO_UIS,unesco_uis_region,UIS,Latin America and the Caribbean,Latin America and the Caribbean,GRD,,Grenada
-UNESCO_UIS,unesco_uis_region,UIS,Latin America and the Caribbean,Latin America and the Caribbean,GTM,,Guatemala
-UNESCO_UIS,unesco_uis_region,UIS,Latin America and the Caribbean,Latin America and the Caribbean,GUY,,Guyana
-UNESCO_UIS,unesco_uis_region,UIS,Latin America and the Caribbean,Latin America and the Caribbean,HND,,Honduras
-UNESCO_UIS,unesco_uis_region,UIS,Latin America and the Caribbean,Latin America and the Caribbean,HTI,,Haiti
-UNESCO_UIS,unesco_uis_region,UIS,Latin America and the Caribbean,Latin America and the Caribbean,JAM,,Jamaica
-UNESCO_UIS,unesco_uis_region,UIS,Latin America and the Caribbean,Latin America and the Caribbean,KNA,,Saint Kitts and Nevis
-UNESCO_UIS,unesco_uis_region,UIS,Latin America and the Caribbean,Latin America and the Caribbean,LCA,,Saint Lucia
-UNESCO_UIS,unesco_uis_region,UIS,Latin America and the Caribbean,Latin America and the Caribbean,MEX,,Mexico
-UNESCO_UIS,unesco_uis_region,UIS,Latin America and the Caribbean,Latin America and the Caribbean,MSR,,Montserrat
-UNESCO_UIS,unesco_uis_region,UIS,Latin America and the Caribbean,Latin America and the Caribbean,NIC,,Nicaragua
-UNESCO_UIS,unesco_uis_region,UIS,Latin America and the Caribbean,Latin America and the Caribbean,PAN,,Panama
-UNESCO_UIS,unesco_uis_region,UIS,Latin America and the Caribbean,Latin America and the Caribbean,PER,,Peru
-UNESCO_UIS,unesco_uis_region,UIS,Latin America and the Caribbean,Latin America and the Caribbean,PRI,,Puerto Rico
-UNESCO_UIS,unesco_uis_region,UIS,Latin America and the Caribbean,Latin America and the Caribbean,PRY,,Paraguay
-UNESCO_UIS,unesco_uis_region,UIS,Latin America and the Caribbean,Latin America and the Caribbean,SLV,,El Salvador
-UNESCO_UIS,unesco_uis_region,UIS,Latin America and the Caribbean,Latin America and the Caribbean,SUR,,Suriname
-UNESCO_UIS,unesco_uis_region,UIS,Latin America and the Caribbean,Latin America and the Caribbean,SXM,,Sint Maarten (Dutch part)
-UNESCO_UIS,unesco_uis_region,UIS,Latin America and the Caribbean,Latin America and the Caribbean,TCA,,Turks and Caicos Islands
-UNESCO_UIS,unesco_uis_region,UIS,Latin America and the Caribbean,Latin America and the Caribbean,TTO,,Trinidad and Tobago
-UNESCO_UIS,unesco_uis_region,UIS,Latin America and the Caribbean,Latin America and the Caribbean,URY,,Uruguay
-UNESCO_UIS,unesco_uis_region,UIS,Latin America and the Caribbean,Latin America and the Caribbean,VCT,,Saint Vincent and the Grenadines
-UNESCO_UIS,unesco_uis_region,UIS,Latin America and the Caribbean,Latin America and the Caribbean,VEN,,Venezuela (Bolivarian Republic of)
-UNESCO_UIS,unesco_uis_region,UIS,Latin America and the Caribbean,Latin America and the Caribbean,VGB,,British Virgin Islands
-UNESCO_UIS,unesco_uis_region,UIS,North America and Western Europe,North America and Western Europe,AND,,Andorra
-UNESCO_UIS,unesco_uis_region,UIS,North America and Western Europe,North America and Western Europe,AUT,,Austria
-UNESCO_UIS,unesco_uis_region,UIS,North America and Western Europe,North America and Western Europe,BEL,,Belgium
-UNESCO_UIS,unesco_uis_region,UIS,North America and Western Europe,North America and Western Europe,CAN,,Canada
-UNESCO_UIS,unesco_uis_region,UIS,North America and Western Europe,North America and Western Europe,CHE,,Switzerland
-UNESCO_UIS,unesco_uis_region,UIS,North America and Western Europe,North America and Western Europe,CYP,,Cyprus
-UNESCO_UIS,unesco_uis_region,UIS,North America and Western Europe,North America and Western Europe,DEU,,Germany
-UNESCO_UIS,unesco_uis_region,UIS,North America and Western Europe,North America and Western Europe,DNK,,Denmark
-UNESCO_UIS,unesco_uis_region,UIS,North America and Western Europe,North America and Western Europe,ESP,,Spain
-UNESCO_UIS,unesco_uis_region,UIS,North America and Western Europe,North America and Western Europe,FIN,,Finland
-UNESCO_UIS,unesco_uis_region,UIS,North America and Western Europe,North America and Western Europe,FRA,,France
-UNESCO_UIS,unesco_uis_region,UIS,North America and Western Europe,North America and Western Europe,FRO,,Faeroe Islands
-UNESCO_UIS,unesco_uis_region,UIS,North America and Western Europe,North America and Western Europe,GBR,,United Kingdom of Great Britain and Northern Ireland
-UNESCO_UIS,unesco_uis_region,UIS,North America and Western Europe,North America and Western Europe,GIB,,Gibraltar
-UNESCO_UIS,unesco_uis_region,UIS,North America and Western Europe,North America and Western Europe,GRC,,Greece
-UNESCO_UIS,unesco_uis_region,UIS,North America and Western Europe,North America and Western Europe,GRL,,Greenland
-UNESCO_UIS,unesco_uis_region,UIS,North America and Western Europe,North America and Western Europe,IRL,,Ireland
-UNESCO_UIS,unesco_uis_region,UIS,North America and Western Europe,North America and Western Europe,ISL,,Iceland
-UNESCO_UIS,unesco_uis_region,UIS,North America and Western Europe,North America and Western Europe,ISR,,Israel
-UNESCO_UIS,unesco_uis_region,UIS,North America and Western Europe,North America and Western Europe,ITA,,Italy
-UNESCO_UIS,unesco_uis_region,UIS,North America and Western Europe,North America and Western Europe,LIE,,Liechtenstein
-UNESCO_UIS,unesco_uis_region,UIS,North America and Western Europe,North America and Western Europe,LUX,,Luxembourg
-UNESCO_UIS,unesco_uis_region,UIS,North America and Western Europe,North America and Western Europe,MCO,,Monaco
-UNESCO_UIS,unesco_uis_region,UIS,North America and Western Europe,North America and Western Europe,MLT,,Malta
-UNESCO_UIS,unesco_uis_region,UIS,North America and Western Europe,North America and Western Europe,NLD,,Netherlands (Kingdom of the)
-UNESCO_UIS,unesco_uis_region,UIS,North America and Western Europe,North America and Western Europe,NOR,,Norway
-UNESCO_UIS,unesco_uis_region,UIS,North America and Western Europe,North America and Western Europe,PRT,,Portugal
-UNESCO_UIS,unesco_uis_region,UIS,North America and Western Europe,North America and Western Europe,SMR,,San Marino
-UNESCO_UIS,unesco_uis_region,UIS,North America and Western Europe,North America and Western Europe,SWE,,Sweden
-UNESCO_UIS,unesco_uis_region,UIS,North America and Western Europe,North America and Western Europe,USA,,United States of America
-UNESCO_UIS,unesco_uis_region,UIS,North America and Western Europe,North America and Western Europe,VAT,,Holy See
-UNESCO_UIS,unesco_uis_region,UIS,South and West Asia,South and West Asia,AFG,,Afghanistan
-UNESCO_UIS,unesco_uis_region,UIS,South and West Asia,South and West Asia,BGD,,Bangladesh
-UNESCO_UIS,unesco_uis_region,UIS,South and West Asia,South and West Asia,BTN,,Bhutan
-UNESCO_UIS,unesco_uis_region,UIS,South and West Asia,South and West Asia,IND,,India
-UNESCO_UIS,unesco_uis_region,UIS,South and West Asia,South and West Asia,IRN,,Iran (Islamic Republic of)
-UNESCO_UIS,unesco_uis_region,UIS,South and West Asia,South and West Asia,LKA,,Sri Lanka
-UNESCO_UIS,unesco_uis_region,UIS,South and West Asia,South and West Asia,MDV,,Maldives
-UNESCO_UIS,unesco_uis_region,UIS,South and West Asia,South and West Asia,NPL,,Nepal
-UNESCO_UIS,unesco_uis_region,UIS,South and West Asia,South and West Asia,PAK,,Pakistan
-UNESCO_UIS,unesco_uis_region,UIS,Sub-Saharan Africa,Sub-Saharan Africa,AGO,,Angola
-UNESCO_UIS,unesco_uis_region,UIS,Sub-Saharan Africa,Sub-Saharan Africa,BDI,,Burundi
-UNESCO_UIS,unesco_uis_region,UIS,Sub-Saharan Africa,Sub-Saharan Africa,BEN,,Benin
-UNESCO_UIS,unesco_uis_region,UIS,Sub-Saharan Africa,Sub-Saharan Africa,BFA,,Burkina Faso
-UNESCO_UIS,unesco_uis_region,UIS,Sub-Saharan Africa,Sub-Saharan Africa,BWA,,Botswana
-UNESCO_UIS,unesco_uis_region,UIS,Sub-Saharan Africa,Sub-Saharan Africa,CAF,,Central African Republic
-UNESCO_UIS,unesco_uis_region,UIS,Sub-Saharan Africa,Sub-Saharan Africa,CIV,,Côte d'Ivoire
-UNESCO_UIS,unesco_uis_region,UIS,Sub-Saharan Africa,Sub-Saharan Africa,CMR,,Cameroon
-UNESCO_UIS,unesco_uis_region,UIS,Sub-Saharan Africa,Sub-Saharan Africa,COD,,Democratic Republic of the Congo
-UNESCO_UIS,unesco_uis_region,UIS,Sub-Saharan Africa,Sub-Saharan Africa,COG,,Congo
-UNESCO_UIS,unesco_uis_region,UIS,Sub-Saharan Africa,Sub-Saharan Africa,COM,,Comoros
-UNESCO_UIS,unesco_uis_region,UIS,Sub-Saharan Africa,Sub-Saharan Africa,CPV,,Cabo Verde
-UNESCO_UIS,unesco_uis_region,UIS,Sub-Saharan Africa,Sub-Saharan Africa,ERI,,Eritrea
-UNESCO_UIS,unesco_uis_region,UIS,Sub-Saharan Africa,Sub-Saharan Africa,ETH,,Ethiopia
-UNESCO_UIS,unesco_uis_region,UIS,Sub-Saharan Africa,Sub-Saharan Africa,GAB,,Gabon
-UNESCO_UIS,unesco_uis_region,UIS,Sub-Saharan Africa,Sub-Saharan Africa,GHA,,Ghana
-UNESCO_UIS,unesco_uis_region,UIS,Sub-Saharan Africa,Sub-Saharan Africa,GIN,,Guinea
-UNESCO_UIS,unesco_uis_region,UIS,Sub-Saharan Africa,Sub-Saharan Africa,GMB,,Gambia
-UNESCO_UIS,unesco_uis_region,UIS,Sub-Saharan Africa,Sub-Saharan Africa,GNB,,Guinea-Bissau
-UNESCO_UIS,unesco_uis_region,UIS,Sub-Saharan Africa,Sub-Saharan Africa,GNQ,,Equatorial Guinea
-UNESCO_UIS,unesco_uis_region,UIS,Sub-Saharan Africa,Sub-Saharan Africa,KEN,,Kenya
-UNESCO_UIS,unesco_uis_region,UIS,Sub-Saharan Africa,Sub-Saharan Africa,LBR,,Liberia
-UNESCO_UIS,unesco_uis_region,UIS,Sub-Saharan Africa,Sub-Saharan Africa,LSO,,Lesotho
-UNESCO_UIS,unesco_uis_region,UIS,Sub-Saharan Africa,Sub-Saharan Africa,MDG,,Madagascar
-UNESCO_UIS,unesco_uis_region,UIS,Sub-Saharan Africa,Sub-Saharan Africa,MLI,,Mali
-UNESCO_UIS,unesco_uis_region,UIS,Sub-Saharan Africa,Sub-Saharan Africa,MOZ,,Mozambique
-UNESCO_UIS,unesco_uis_region,UIS,Sub-Saharan Africa,Sub-Saharan Africa,MUS,,Mauritius
-UNESCO_UIS,unesco_uis_region,UIS,Sub-Saharan Africa,Sub-Saharan Africa,MWI,,Malawi
-UNESCO_UIS,unesco_uis_region,UIS,Sub-Saharan Africa,Sub-Saharan Africa,NAM,,Namibia
-UNESCO_UIS,unesco_uis_region,UIS,Sub-Saharan Africa,Sub-Saharan Africa,NER,,Niger
-UNESCO_UIS,unesco_uis_region,UIS,Sub-Saharan Africa,Sub-Saharan Africa,NGA,,Nigeria
-UNESCO_UIS,unesco_uis_region,UIS,Sub-Saharan Africa,Sub-Saharan Africa,RWA,,Rwanda
-UNESCO_UIS,unesco_uis_region,UIS,Sub-Saharan Africa,Sub-Saharan Africa,SEN,,Senegal
-UNESCO_UIS,unesco_uis_region,UIS,Sub-Saharan Africa,Sub-Saharan Africa,SLE,,Sierra Leone
-UNESCO_UIS,unesco_uis_region,UIS,Sub-Saharan Africa,Sub-Saharan Africa,SOM,,Somalia
-UNESCO_UIS,unesco_uis_region,UIS,Sub-Saharan Africa,Sub-Saharan Africa,SSD,,South Sudan
-UNESCO_UIS,unesco_uis_region,UIS,Sub-Saharan Africa,Sub-Saharan Africa,STP,,Sao Tome and Principe
-UNESCO_UIS,unesco_uis_region,UIS,Sub-Saharan Africa,Sub-Saharan Africa,SWZ,,Eswatini
-UNESCO_UIS,unesco_uis_region,UIS,Sub-Saharan Africa,Sub-Saharan Africa,SYC,,Seychelles
-UNESCO_UIS,unesco_uis_region,UIS,Sub-Saharan Africa,Sub-Saharan Africa,TCD,,Chad
-UNESCO_UIS,unesco_uis_region,UIS,Sub-Saharan Africa,Sub-Saharan Africa,TGO,,Togo
-UNESCO_UIS,unesco_uis_region,UIS,Sub-Saharan Africa,Sub-Saharan Africa,TZA,,United Republic of Tanzania
-UNESCO_UIS,unesco_uis_region,UIS,Sub-Saharan Africa,Sub-Saharan Africa,UGA,,Uganda
-UNESCO_UIS,unesco_uis_region,UIS,Sub-Saharan Africa,Sub-Saharan Africa,ZAF,,South Africa
-UNESCO_UIS,unesco_uis_region,UIS,Sub-Saharan Africa,Sub-Saharan Africa,ZMB,,Zambia
-UNESCO_UIS,unesco_uis_region,UIS,Sub-Saharan Africa,Sub-Saharan Africa,ZWE,,Zimbabwe
-UNESCO_UIS,unesco_uis_region,UIS,World,World,ABW,,Aruba
-UNESCO_UIS,unesco_uis_region,UIS,World,World,AFG,,Afghanistan
-UNESCO_UIS,unesco_uis_region,UIS,World,World,AGO,,Angola
-UNESCO_UIS,unesco_uis_region,UIS,World,World,AIA,,Anguilla
-UNESCO_UIS,unesco_uis_region,UIS,World,World,ALB,,Albania
-UNESCO_UIS,unesco_uis_region,UIS,World,World,AND,,Andorra
-UNESCO_UIS,unesco_uis_region,UIS,World,World,ARE,,United Arab Emirates
-UNESCO_UIS,unesco_uis_region,UIS,World,World,ARG,,Argentina
-UNESCO_UIS,unesco_uis_region,UIS,World,World,ARM,,Armenia
-UNESCO_UIS,unesco_uis_region,UIS,World,World,ATG,,Antigua and Barbuda
-UNESCO_UIS,unesco_uis_region,UIS,World,World,AUS,,Australia
-UNESCO_UIS,unesco_uis_region,UIS,World,World,AUT,,Austria
-UNESCO_UIS,unesco_uis_region,UIS,World,World,AZE,,Azerbaijan
-UNESCO_UIS,unesco_uis_region,UIS,World,World,BDI,,Burundi
-UNESCO_UIS,unesco_uis_region,UIS,World,World,BEL,,Belgium
-UNESCO_UIS,unesco_uis_region,UIS,World,World,BEN,,Benin
-UNESCO_UIS,unesco_uis_region,UIS,World,World,BFA,,Burkina Faso
-UNESCO_UIS,unesco_uis_region,UIS,World,World,BGD,,Bangladesh
-UNESCO_UIS,unesco_uis_region,UIS,World,World,BGR,,Bulgaria
-UNESCO_UIS,unesco_uis_region,UIS,World,World,BHR,,Bahrain
-UNESCO_UIS,unesco_uis_region,UIS,World,World,BHS,,Bahamas
-UNESCO_UIS,unesco_uis_region,UIS,World,World,BIH,,Bosnia and Herzegovina
-UNESCO_UIS,unesco_uis_region,UIS,World,World,BLR,,Belarus
-UNESCO_UIS,unesco_uis_region,UIS,World,World,BLZ,,Belize
-UNESCO_UIS,unesco_uis_region,UIS,World,World,BMU,,Bermuda
-UNESCO_UIS,unesco_uis_region,UIS,World,World,BOL,,Bolivia (Plurinational State of)
-UNESCO_UIS,unesco_uis_region,UIS,World,World,BRA,,Brazil
-UNESCO_UIS,unesco_uis_region,UIS,World,World,BRB,,Barbados
-UNESCO_UIS,unesco_uis_region,UIS,World,World,BRN,,Brunei Darussalam
-UNESCO_UIS,unesco_uis_region,UIS,World,World,BTN,,Bhutan
-UNESCO_UIS,unesco_uis_region,UIS,World,World,BWA,,Botswana
-UNESCO_UIS,unesco_uis_region,UIS,World,World,CAF,,Central African Republic
-UNESCO_UIS,unesco_uis_region,UIS,World,World,CAN,,Canada
-UNESCO_UIS,unesco_uis_region,UIS,World,World,CHE,,Switzerland
-UNESCO_UIS,unesco_uis_region,UIS,World,World,CHL,,Chile
-UNESCO_UIS,unesco_uis_region,UIS,World,World,CHN,,China
-UNESCO_UIS,unesco_uis_region,UIS,World,World,CIV,,Côte d'Ivoire
-UNESCO_UIS,unesco_uis_region,UIS,World,World,CMR,,Cameroon
-UNESCO_UIS,unesco_uis_region,UIS,World,World,COD,,Democratic Republic of the Congo
-UNESCO_UIS,unesco_uis_region,UIS,World,World,COG,,Congo
-UNESCO_UIS,unesco_uis_region,UIS,World,World,COK,,Cook Islands
-UNESCO_UIS,unesco_uis_region,UIS,World,World,COL,,Colombia
-UNESCO_UIS,unesco_uis_region,UIS,World,World,COM,,Comoros
-UNESCO_UIS,unesco_uis_region,UIS,World,World,CPV,,Cabo Verde
-UNESCO_UIS,unesco_uis_region,UIS,World,World,CRI,,Costa Rica
-UNESCO_UIS,unesco_uis_region,UIS,World,World,CUB,,Cuba
-UNESCO_UIS,unesco_uis_region,UIS,World,World,CUW,,Curaçao
-UNESCO_UIS,unesco_uis_region,UIS,World,World,CYM,,Cayman Islands
-UNESCO_UIS,unesco_uis_region,UIS,World,World,CYP,,Cyprus
-UNESCO_UIS,unesco_uis_region,UIS,World,World,CZE,,Czechia
-UNESCO_UIS,unesco_uis_region,UIS,World,World,DEU,,Germany
-UNESCO_UIS,unesco_uis_region,UIS,World,World,DJI,,Djibouti
-UNESCO_UIS,unesco_uis_region,UIS,World,World,DMA,,Dominica
-UNESCO_UIS,unesco_uis_region,UIS,World,World,DNK,,Denmark
-UNESCO_UIS,unesco_uis_region,UIS,World,World,DOM,,Dominican Republic
-UNESCO_UIS,unesco_uis_region,UIS,World,World,DZA,,Algeria
-UNESCO_UIS,unesco_uis_region,UIS,World,World,ECU,,Ecuador
-UNESCO_UIS,unesco_uis_region,UIS,World,World,EGY,,Egypt
-UNESCO_UIS,unesco_uis_region,UIS,World,World,ERI,,Eritrea
-UNESCO_UIS,unesco_uis_region,UIS,World,World,ESP,,Spain
-UNESCO_UIS,unesco_uis_region,UIS,World,World,EST,,Estonia
-UNESCO_UIS,unesco_uis_region,UIS,World,World,ETH,,Ethiopia
-UNESCO_UIS,unesco_uis_region,UIS,World,World,FIN,,Finland
-UNESCO_UIS,unesco_uis_region,UIS,World,World,FJI,,Fiji
-UNESCO_UIS,unesco_uis_region,UIS,World,World,FRA,,France
-UNESCO_UIS,unesco_uis_region,UIS,World,World,FRO,,Faeroe Islands
-UNESCO_UIS,unesco_uis_region,UIS,World,World,FSM,,Micronesia (Federated States of)
-UNESCO_UIS,unesco_uis_region,UIS,World,World,GAB,,Gabon
-UNESCO_UIS,unesco_uis_region,UIS,World,World,GBR,,United Kingdom of Great Britain and Northern Ireland
-UNESCO_UIS,unesco_uis_region,UIS,World,World,GEO,,Georgia
-UNESCO_UIS,unesco_uis_region,UIS,World,World,GHA,,Ghana
-UNESCO_UIS,unesco_uis_region,UIS,World,World,GIB,,Gibraltar
-UNESCO_UIS,unesco_uis_region,UIS,World,World,GIN,,Guinea
-UNESCO_UIS,unesco_uis_region,UIS,World,World,GMB,,Gambia
-UNESCO_UIS,unesco_uis_region,UIS,World,World,GNB,,Guinea-Bissau
-UNESCO_UIS,unesco_uis_region,UIS,World,World,GNQ,,Equatorial Guinea
-UNESCO_UIS,unesco_uis_region,UIS,World,World,GRC,,Greece
-UNESCO_UIS,unesco_uis_region,UIS,World,World,GRD,,Grenada
-UNESCO_UIS,unesco_uis_region,UIS,World,World,GRL,,Greenland
-UNESCO_UIS,unesco_uis_region,UIS,World,World,GTM,,Guatemala
-UNESCO_UIS,unesco_uis_region,UIS,World,World,GUY,,Guyana
-UNESCO_UIS,unesco_uis_region,UIS,World,World,HKG,,"China, Hong Kong Special Administrative Region"
-UNESCO_UIS,unesco_uis_region,UIS,World,World,HND,,Honduras
-UNESCO_UIS,unesco_uis_region,UIS,World,World,HRV,,Croatia
-UNESCO_UIS,unesco_uis_region,UIS,World,World,HTI,,Haiti
-UNESCO_UIS,unesco_uis_region,UIS,World,World,HUN,,Hungary
-UNESCO_UIS,unesco_uis_region,UIS,World,World,IDN,,Indonesia
-UNESCO_UIS,unesco_uis_region,UIS,World,World,IND,,India
-UNESCO_UIS,unesco_uis_region,UIS,World,World,IRL,,Ireland
-UNESCO_UIS,unesco_uis_region,UIS,World,World,IRN,,Iran (Islamic Republic of)
-UNESCO_UIS,unesco_uis_region,UIS,World,World,IRQ,,Iraq
-UNESCO_UIS,unesco_uis_region,UIS,World,World,ISL,,Iceland
-UNESCO_UIS,unesco_uis_region,UIS,World,World,ISR,,Israel
-UNESCO_UIS,unesco_uis_region,UIS,World,World,ITA,,Italy
-UNESCO_UIS,unesco_uis_region,UIS,World,World,JAM,,Jamaica
-UNESCO_UIS,unesco_uis_region,UIS,World,World,JOR,,Jordan
-UNESCO_UIS,unesco_uis_region,UIS,World,World,JPN,,Japan
-UNESCO_UIS,unesco_uis_region,UIS,World,World,KAZ,,Kazakhstan
-UNESCO_UIS,unesco_uis_region,UIS,World,World,KEN,,Kenya
-UNESCO_UIS,unesco_uis_region,UIS,World,World,KGZ,,Kyrgyzstan
-UNESCO_UIS,unesco_uis_region,UIS,World,World,KHM,,Cambodia
-UNESCO_UIS,unesco_uis_region,UIS,World,World,KIR,,Kiribati
-UNESCO_UIS,unesco_uis_region,UIS,World,World,KNA,,Saint Kitts and Nevis
-UNESCO_UIS,unesco_uis_region,UIS,World,World,KOR,,Republic of Korea
-UNESCO_UIS,unesco_uis_region,UIS,World,World,KWT,,Kuwait
-UNESCO_UIS,unesco_uis_region,UIS,World,World,LAO,,Lao People's Democratic Republic
-UNESCO_UIS,unesco_uis_region,UIS,World,World,LBN,,Lebanon
-UNESCO_UIS,unesco_uis_region,UIS,World,World,LBR,,Liberia
-UNESCO_UIS,unesco_uis_region,UIS,World,World,LBY,,Libya
-UNESCO_UIS,unesco_uis_region,UIS,World,World,LCA,,Saint Lucia
-UNESCO_UIS,unesco_uis_region,UIS,World,World,LIE,,Liechtenstein
-UNESCO_UIS,unesco_uis_region,UIS,World,World,LKA,,Sri Lanka
-UNESCO_UIS,unesco_uis_region,UIS,World,World,LSO,,Lesotho
-UNESCO_UIS,unesco_uis_region,UIS,World,World,LTU,,Lithuania
-UNESCO_UIS,unesco_uis_region,UIS,World,World,LUX,,Luxembourg
-UNESCO_UIS,unesco_uis_region,UIS,World,World,LVA,,Latvia
-UNESCO_UIS,unesco_uis_region,UIS,World,World,MAC,,"China, Macao Special Administrative Region"
-UNESCO_UIS,unesco_uis_region,UIS,World,World,MAR,,Morocco
-UNESCO_UIS,unesco_uis_region,UIS,World,World,MCO,,Monaco
-UNESCO_UIS,unesco_uis_region,UIS,World,World,MDA,,Republic of Moldova
-UNESCO_UIS,unesco_uis_region,UIS,World,World,MDG,,Madagascar
-UNESCO_UIS,unesco_uis_region,UIS,World,World,MDV,,Maldives
-UNESCO_UIS,unesco_uis_region,UIS,World,World,MEX,,Mexico
-UNESCO_UIS,unesco_uis_region,UIS,World,World,MHL,,Marshall Islands
-UNESCO_UIS,unesco_uis_region,UIS,World,World,MKD,,North Macedonia
-UNESCO_UIS,unesco_uis_region,UIS,World,World,MLI,,Mali
-UNESCO_UIS,unesco_uis_region,UIS,World,World,MLT,,Malta
-UNESCO_UIS,unesco_uis_region,UIS,World,World,MMR,,Myanmar
-UNESCO_UIS,unesco_uis_region,UIS,World,World,MNE,,Montenegro
-UNESCO_UIS,unesco_uis_region,UIS,World,World,MNG,,Mongolia
-UNESCO_UIS,unesco_uis_region,UIS,World,World,MOZ,,Mozambique
-UNESCO_UIS,unesco_uis_region,UIS,World,World,MRT,,Mauritania
-UNESCO_UIS,unesco_uis_region,UIS,World,World,MSR,,Montserrat
-UNESCO_UIS,unesco_uis_region,UIS,World,World,MUS,,Mauritius
-UNESCO_UIS,unesco_uis_region,UIS,World,World,MWI,,Malawi
-UNESCO_UIS,unesco_uis_region,UIS,World,World,MYS,,Malaysia
-UNESCO_UIS,unesco_uis_region,UIS,World,World,NAM,,Namibia
-UNESCO_UIS,unesco_uis_region,UIS,World,World,NER,,Niger
-UNESCO_UIS,unesco_uis_region,UIS,World,World,NGA,,Nigeria
-UNESCO_UIS,unesco_uis_region,UIS,World,World,NIC,,Nicaragua
-UNESCO_UIS,unesco_uis_region,UIS,World,World,NIU,,Niue
-UNESCO_UIS,unesco_uis_region,UIS,World,World,NLD,,Netherlands (Kingdom of the)
-UNESCO_UIS,unesco_uis_region,UIS,World,World,NOR,,Norway
-UNESCO_UIS,unesco_uis_region,UIS,World,World,NPL,,Nepal
-UNESCO_UIS,unesco_uis_region,UIS,World,World,NRU,,the Republic of Naoero
-UNESCO_UIS,unesco_uis_region,UIS,World,World,NZL,,New Zealand
-UNESCO_UIS,unesco_uis_region,UIS,World,World,OMN,,Oman
-UNESCO_UIS,unesco_uis_region,UIS,World,World,PAK,,Pakistan
-UNESCO_UIS,unesco_uis_region,UIS,World,World,PAN,,Panama
-UNESCO_UIS,unesco_uis_region,UIS,World,World,PER,,Peru
-UNESCO_UIS,unesco_uis_region,UIS,World,World,PHL,,Philippines
-UNESCO_UIS,unesco_uis_region,UIS,World,World,PLW,,Palau
-UNESCO_UIS,unesco_uis_region,UIS,World,World,PNG,,Papua New Guinea
-UNESCO_UIS,unesco_uis_region,UIS,World,World,POL,,Poland
-UNESCO_UIS,unesco_uis_region,UIS,World,World,PRI,,Puerto Rico
-UNESCO_UIS,unesco_uis_region,UIS,World,World,PRK,,Democratic People's Republic of Korea
-UNESCO_UIS,unesco_uis_region,UIS,World,World,PRT,,Portugal
-UNESCO_UIS,unesco_uis_region,UIS,World,World,PRY,,Paraguay
-UNESCO_UIS,unesco_uis_region,UIS,World,World,PSE,,Palestine
-UNESCO_UIS,unesco_uis_region,UIS,World,World,QAT,,Qatar
-UNESCO_UIS,unesco_uis_region,UIS,World,World,ROU,,Romania
-UNESCO_UIS,unesco_uis_region,UIS,World,World,RUS,,Russian Federation
-UNESCO_UIS,unesco_uis_region,UIS,World,World,RWA,,Rwanda
-UNESCO_UIS,unesco_uis_region,UIS,World,World,SAU,,Saudi Arabia
-UNESCO_UIS,unesco_uis_region,UIS,World,World,SDN,,Sudan
-UNESCO_UIS,unesco_uis_region,UIS,World,World,SEN,,Senegal
-UNESCO_UIS,unesco_uis_region,UIS,World,World,SGP,,Singapore
-UNESCO_UIS,unesco_uis_region,UIS,World,World,SLB,,Solomon Islands
-UNESCO_UIS,unesco_uis_region,UIS,World,World,SLE,,Sierra Leone
-UNESCO_UIS,unesco_uis_region,UIS,World,World,SLV,,El Salvador
-UNESCO_UIS,unesco_uis_region,UIS,World,World,SMR,,San Marino
-UNESCO_UIS,unesco_uis_region,UIS,World,World,SOM,,Somalia
-UNESCO_UIS,unesco_uis_region,UIS,World,World,SRB,,Serbia
-UNESCO_UIS,unesco_uis_region,UIS,World,World,SSD,,South Sudan
-UNESCO_UIS,unesco_uis_region,UIS,World,World,STP,,Sao Tome and Principe
-UNESCO_UIS,unesco_uis_region,UIS,World,World,SUR,,Suriname
-UNESCO_UIS,unesco_uis_region,UIS,World,World,SVK,,Slovakia
-UNESCO_UIS,unesco_uis_region,UIS,World,World,SVN,,Slovenia
-UNESCO_UIS,unesco_uis_region,UIS,World,World,SWE,,Sweden
-UNESCO_UIS,unesco_uis_region,UIS,World,World,SWZ,,Eswatini
-UNESCO_UIS,unesco_uis_region,UIS,World,World,SXM,,Sint Maarten (Dutch part)
-UNESCO_UIS,unesco_uis_region,UIS,World,World,SYC,,Seychelles
-UNESCO_UIS,unesco_uis_region,UIS,World,World,SYR,,Syrian Arab Republic
-UNESCO_UIS,unesco_uis_region,UIS,World,World,TCA,,Turks and Caicos Islands
-UNESCO_UIS,unesco_uis_region,UIS,World,World,TCD,,Chad
-UNESCO_UIS,unesco_uis_region,UIS,World,World,TGO,,Togo
-UNESCO_UIS,unesco_uis_region,UIS,World,World,THA,,Thailand
-UNESCO_UIS,unesco_uis_region,UIS,World,World,TJK,,Tajikistan
-UNESCO_UIS,unesco_uis_region,UIS,World,World,TKL,,Tokelau
-UNESCO_UIS,unesco_uis_region,UIS,World,World,TKM,,Turkmenistan
-UNESCO_UIS,unesco_uis_region,UIS,World,World,TLS,,Timor-Leste
-UNESCO_UIS,unesco_uis_region,UIS,World,World,TON,,Tonga
-UNESCO_UIS,unesco_uis_region,UIS,World,World,TTO,,Trinidad and Tobago
-UNESCO_UIS,unesco_uis_region,UIS,World,World,TUN,,Tunisia
-UNESCO_UIS,unesco_uis_region,UIS,World,World,TUR,,Türkiye
-UNESCO_UIS,unesco_uis_region,UIS,World,World,TUV,,Tuvalu
-UNESCO_UIS,unesco_uis_region,UIS,World,World,TZA,,United Republic of Tanzania
-UNESCO_UIS,unesco_uis_region,UIS,World,World,UGA,,Uganda
-UNESCO_UIS,unesco_uis_region,UIS,World,World,UKR,,Ukraine
-UNESCO_UIS,unesco_uis_region,UIS,World,World,URY,,Uruguay
-UNESCO_UIS,unesco_uis_region,UIS,World,World,USA,,United States of America
-UNESCO_UIS,unesco_uis_region,UIS,World,World,UZB,,Uzbekistan
-UNESCO_UIS,unesco_uis_region,UIS,World,World,VAT,,Holy See
-UNESCO_UIS,unesco_uis_region,UIS,World,World,VCT,,Saint Vincent and the Grenadines
-UNESCO_UIS,unesco_uis_region,UIS,World,World,VEN,,Venezuela (Bolivarian Republic of)
-UNESCO_UIS,unesco_uis_region,UIS,World,World,VGB,,British Virgin Islands
-UNESCO_UIS,unesco_uis_region,UIS,World,World,VNM,,Viet Nam
-UNESCO_UIS,unesco_uis_region,UIS,World,World,VUT,,Vanuatu
-UNESCO_UIS,unesco_uis_region,UIS,World,World,WSM,,Samoa
-UNESCO_UIS,unesco_uis_region,UIS,World,World,XDN,,Sudan (pre-secession)
-UNESCO_UIS,unesco_uis_region,UIS,World,World,YEM,,Yemen
-UNESCO_UIS,unesco_uis_region,UIS,World,World,ZAF,,South Africa
-UNESCO_UIS,unesco_uis_region,UIS,World,World,ZMB,,Zambia
-UNESCO_UIS,unesco_uis_region,UIS,World,World,ZWE,,Zimbabwe
-UNESCO_UIS,unesco_uis_sids,UNESCO,SIDS,SIDS,ABW,,Aruba
-UNESCO_UIS,unesco_uis_sids,UNESCO,SIDS,SIDS,AIA,,Anguilla
-UNESCO_UIS,unesco_uis_sids,UNESCO,SIDS,SIDS,ATG,,Antigua and Barbuda
-UNESCO_UIS,unesco_uis_sids,UNESCO,SIDS,SIDS,BHS,,Bahamas
-UNESCO_UIS,unesco_uis_sids,UNESCO,SIDS,SIDS,BLZ,,Belize
-UNESCO_UIS,unesco_uis_sids,UNESCO,SIDS,SIDS,BRB,,Barbados
-UNESCO_UIS,unesco_uis_sids,UNESCO,SIDS,SIDS,COK,,Cook Islands
-UNESCO_UIS,unesco_uis_sids,UNESCO,SIDS,SIDS,COM,,Comoros
-UNESCO_UIS,unesco_uis_sids,UNESCO,SIDS,SIDS,CPV,,Cabo Verde
-UNESCO_UIS,unesco_uis_sids,UNESCO,SIDS,SIDS,CUB,,Cuba
-UNESCO_UIS,unesco_uis_sids,UNESCO,SIDS,SIDS,CUW,,Curaçao
-UNESCO_UIS,unesco_uis_sids,UNESCO,SIDS,SIDS,CYM,,Cayman Islands
-UNESCO_UIS,unesco_uis_sids,UNESCO,SIDS,SIDS,DMA,,Dominica
-UNESCO_UIS,unesco_uis_sids,UNESCO,SIDS,SIDS,DOM,,Dominican Republic
-UNESCO_UIS,unesco_uis_sids,UNESCO,SIDS,SIDS,FJI,,Fiji
-UNESCO_UIS,unesco_uis_sids,UNESCO,SIDS,SIDS,FSM,,Micronesia (Federated States of)
-UNESCO_UIS,unesco_uis_sids,UNESCO,SIDS,SIDS,GNB,,Guinea-Bissau
-UNESCO_UIS,unesco_uis_sids,UNESCO,SIDS,SIDS,GRD,,Grenada
-UNESCO_UIS,unesco_uis_sids,UNESCO,SIDS,SIDS,GUY,,Guyana
-UNESCO_UIS,unesco_uis_sids,UNESCO,SIDS,SIDS,HTI,,Haiti
-UNESCO_UIS,unesco_uis_sids,UNESCO,SIDS,SIDS,JAM,,Jamaica
-UNESCO_UIS,unesco_uis_sids,UNESCO,SIDS,SIDS,KIR,,Kiribati
-UNESCO_UIS,unesco_uis_sids,UNESCO,SIDS,SIDS,KNA,,Saint Kitts and Nevis
-UNESCO_UIS,unesco_uis_sids,UNESCO,SIDS,SIDS,LCA,,Saint Lucia
-UNESCO_UIS,unesco_uis_sids,UNESCO,SIDS,SIDS,MDV,,Maldives
-UNESCO_UIS,unesco_uis_sids,UNESCO,SIDS,SIDS,MHL,,Marshall Islands
-UNESCO_UIS,unesco_uis_sids,UNESCO,SIDS,SIDS,MSR,,Montserrat
-UNESCO_UIS,unesco_uis_sids,UNESCO,SIDS,SIDS,MUS,,Mauritius
-UNESCO_UIS,unesco_uis_sids,UNESCO,SIDS,SIDS,NIU,,Niue
-UNESCO_UIS,unesco_uis_sids,UNESCO,SIDS,SIDS,NRU,,the Republic of Naoero
-UNESCO_UIS,unesco_uis_sids,UNESCO,SIDS,SIDS,PLW,,Palau
-UNESCO_UIS,unesco_uis_sids,UNESCO,SIDS,SIDS,PNG,,Papua New Guinea
-UNESCO_UIS,unesco_uis_sids,UNESCO,SIDS,SIDS,SGP,,Singapore
-UNESCO_UIS,unesco_uis_sids,UNESCO,SIDS,SIDS,SLB,,Solomon Islands
-UNESCO_UIS,unesco_uis_sids,UNESCO,SIDS,SIDS,STP,,Sao Tome and Principe
-UNESCO_UIS,unesco_uis_sids,UNESCO,SIDS,SIDS,SUR,,Suriname
-UNESCO_UIS,unesco_uis_sids,UNESCO,SIDS,SIDS,SXM,,Sint Maarten (Dutch part)
-UNESCO_UIS,unesco_uis_sids,UNESCO,SIDS,SIDS,SYC,,Seychelles
-UNESCO_UIS,unesco_uis_sids,UNESCO,SIDS,SIDS,TKL,,Tokelau
-UNESCO_UIS,unesco_uis_sids,UNESCO,SIDS,SIDS,TLS,,Timor-Leste
-UNESCO_UIS,unesco_uis_sids,UNESCO,SIDS,SIDS,TON,,Tonga
-UNESCO_UIS,unesco_uis_sids,UNESCO,SIDS,SIDS,TTO,,Trinidad and Tobago
-UNESCO_UIS,unesco_uis_sids,UNESCO,SIDS,SIDS,TUV,,Tuvalu
-UNESCO_UIS,unesco_uis_sids,UNESCO,SIDS,SIDS,VCT,,Saint Vincent and the Grenadines
-UNESCO_UIS,unesco_uis_sids,UNESCO,SIDS,SIDS,VGB,,British Virgin Islands
-UNESCO_UIS,unesco_uis_sids,UNESCO,SIDS,SIDS,VUT,,Vanuatu
-UNESCO_UIS,unesco_uis_sids,UNESCO,SIDS,SIDS,WSM,,Samoa
+source_agency,aggregate_type_id,aggregate_type,native_aggregate_code,native_aggregate_name,country_iso3,country_iso2,country_m49,native_country_name
+UNESCO_UIS,unesco_uis_region,UIS,Arab States,Arab States,ARE,AE,784,United Arab Emirates
+UNESCO_UIS,unesco_uis_region,UIS,Arab States,Arab States,BHR,BH,048,Bahrain
+UNESCO_UIS,unesco_uis_region,UIS,Arab States,Arab States,DJI,DJ,262,Djibouti
+UNESCO_UIS,unesco_uis_region,UIS,Arab States,Arab States,DZA,DZ,012,Algeria
+UNESCO_UIS,unesco_uis_region,UIS,Arab States,Arab States,EGY,EG,818,Egypt
+UNESCO_UIS,unesco_uis_region,UIS,Arab States,Arab States,IRQ,IQ,368,Iraq
+UNESCO_UIS,unesco_uis_region,UIS,Arab States,Arab States,JOR,JO,400,Jordan
+UNESCO_UIS,unesco_uis_region,UIS,Arab States,Arab States,KWT,KW,414,Kuwait
+UNESCO_UIS,unesco_uis_region,UIS,Arab States,Arab States,LBN,LB,422,Lebanon
+UNESCO_UIS,unesco_uis_region,UIS,Arab States,Arab States,LBY,LY,434,Libya
+UNESCO_UIS,unesco_uis_region,UIS,Arab States,Arab States,MAR,MA,504,Morocco
+UNESCO_UIS,unesco_uis_region,UIS,Arab States,Arab States,MRT,MR,478,Mauritania
+UNESCO_UIS,unesco_uis_region,UIS,Arab States,Arab States,OMN,OM,512,Oman
+UNESCO_UIS,unesco_uis_region,UIS,Arab States,Arab States,PSE,PS,275,Palestine
+UNESCO_UIS,unesco_uis_region,UIS,Arab States,Arab States,QAT,QA,634,Qatar
+UNESCO_UIS,unesco_uis_region,UIS,Arab States,Arab States,SAU,SA,682,Saudi Arabia
+UNESCO_UIS,unesco_uis_region,UIS,Arab States,Arab States,SDN,SD,729,Sudan
+UNESCO_UIS,unesco_uis_region,UIS,Arab States,Arab States,SYR,SY,760,Syrian Arab Republic
+UNESCO_UIS,unesco_uis_region,UIS,Arab States,Arab States,TUN,TN,788,Tunisia
+UNESCO_UIS,unesco_uis_region,UIS,Arab States,Arab States,XDN,,,Sudan (pre-secession)
+UNESCO_UIS,unesco_uis_region,UIS,Arab States,Arab States,YEM,YE,887,Yemen
+UNESCO_UIS,unesco_uis_region,UIS,Central Asia,Central Asia,ARM,AM,051,Armenia
+UNESCO_UIS,unesco_uis_region,UIS,Central Asia,Central Asia,AZE,AZ,031,Azerbaijan
+UNESCO_UIS,unesco_uis_region,UIS,Central Asia,Central Asia,GEO,GE,268,Georgia
+UNESCO_UIS,unesco_uis_region,UIS,Central Asia,Central Asia,KAZ,KZ,398,Kazakhstan
+UNESCO_UIS,unesco_uis_region,UIS,Central Asia,Central Asia,KGZ,KG,417,Kyrgyzstan
+UNESCO_UIS,unesco_uis_region,UIS,Central Asia,Central Asia,MNG,MN,496,Mongolia
+UNESCO_UIS,unesco_uis_region,UIS,Central Asia,Central Asia,TJK,TJ,762,Tajikistan
+UNESCO_UIS,unesco_uis_region,UIS,Central Asia,Central Asia,TKM,TM,795,Turkmenistan
+UNESCO_UIS,unesco_uis_region,UIS,Central Asia,Central Asia,UZB,UZ,860,Uzbekistan
+UNESCO_UIS,unesco_uis_region,UIS,Central and Eastern Europe,Central and Eastern Europe,ALB,AL,008,Albania
+UNESCO_UIS,unesco_uis_region,UIS,Central and Eastern Europe,Central and Eastern Europe,BGR,BG,100,Bulgaria
+UNESCO_UIS,unesco_uis_region,UIS,Central and Eastern Europe,Central and Eastern Europe,BIH,BA,070,Bosnia and Herzegovina
+UNESCO_UIS,unesco_uis_region,UIS,Central and Eastern Europe,Central and Eastern Europe,BLR,BY,112,Belarus
+UNESCO_UIS,unesco_uis_region,UIS,Central and Eastern Europe,Central and Eastern Europe,CZE,CZ,203,Czechia
+UNESCO_UIS,unesco_uis_region,UIS,Central and Eastern Europe,Central and Eastern Europe,EST,EE,233,Estonia
+UNESCO_UIS,unesco_uis_region,UIS,Central and Eastern Europe,Central and Eastern Europe,HRV,HR,191,Croatia
+UNESCO_UIS,unesco_uis_region,UIS,Central and Eastern Europe,Central and Eastern Europe,HUN,HU,348,Hungary
+UNESCO_UIS,unesco_uis_region,UIS,Central and Eastern Europe,Central and Eastern Europe,LTU,LT,440,Lithuania
+UNESCO_UIS,unesco_uis_region,UIS,Central and Eastern Europe,Central and Eastern Europe,LVA,LV,428,Latvia
+UNESCO_UIS,unesco_uis_region,UIS,Central and Eastern Europe,Central and Eastern Europe,MDA,MD,498,Republic of Moldova
+UNESCO_UIS,unesco_uis_region,UIS,Central and Eastern Europe,Central and Eastern Europe,MKD,MK,807,North Macedonia
+UNESCO_UIS,unesco_uis_region,UIS,Central and Eastern Europe,Central and Eastern Europe,MNE,ME,499,Montenegro
+UNESCO_UIS,unesco_uis_region,UIS,Central and Eastern Europe,Central and Eastern Europe,POL,PL,616,Poland
+UNESCO_UIS,unesco_uis_region,UIS,Central and Eastern Europe,Central and Eastern Europe,ROU,RO,642,Romania
+UNESCO_UIS,unesco_uis_region,UIS,Central and Eastern Europe,Central and Eastern Europe,RUS,RU,643,Russian Federation
+UNESCO_UIS,unesco_uis_region,UIS,Central and Eastern Europe,Central and Eastern Europe,SRB,RS,688,Serbia
+UNESCO_UIS,unesco_uis_region,UIS,Central and Eastern Europe,Central and Eastern Europe,SVK,SK,703,Slovakia
+UNESCO_UIS,unesco_uis_region,UIS,Central and Eastern Europe,Central and Eastern Europe,SVN,SI,705,Slovenia
+UNESCO_UIS,unesco_uis_region,UIS,Central and Eastern Europe,Central and Eastern Europe,TUR,TR,792,Türkiye
+UNESCO_UIS,unesco_uis_region,UIS,Central and Eastern Europe,Central and Eastern Europe,UKR,UA,804,Ukraine
+UNESCO_UIS,unesco_uis_region,UIS,East Asia and the Pacific,East Asia and the Pacific,AUS,AU,036,Australia
+UNESCO_UIS,unesco_uis_region,UIS,East Asia and the Pacific,East Asia and the Pacific,BRN,BN,096,Brunei Darussalam
+UNESCO_UIS,unesco_uis_region,UIS,East Asia and the Pacific,East Asia and the Pacific,CHN,CN,156,China
+UNESCO_UIS,unesco_uis_region,UIS,East Asia and the Pacific,East Asia and the Pacific,COK,CK,184,Cook Islands
+UNESCO_UIS,unesco_uis_region,UIS,East Asia and the Pacific,East Asia and the Pacific,FJI,FJ,242,Fiji
+UNESCO_UIS,unesco_uis_region,UIS,East Asia and the Pacific,East Asia and the Pacific,FSM,FM,583,Micronesia (Federated States of)
+UNESCO_UIS,unesco_uis_region,UIS,East Asia and the Pacific,East Asia and the Pacific,HKG,HK,344,"China, Hong Kong Special Administrative Region"
+UNESCO_UIS,unesco_uis_region,UIS,East Asia and the Pacific,East Asia and the Pacific,IDN,ID,360,Indonesia
+UNESCO_UIS,unesco_uis_region,UIS,East Asia and the Pacific,East Asia and the Pacific,JPN,JP,392,Japan
+UNESCO_UIS,unesco_uis_region,UIS,East Asia and the Pacific,East Asia and the Pacific,KHM,KH,116,Cambodia
+UNESCO_UIS,unesco_uis_region,UIS,East Asia and the Pacific,East Asia and the Pacific,KIR,KI,296,Kiribati
+UNESCO_UIS,unesco_uis_region,UIS,East Asia and the Pacific,East Asia and the Pacific,KOR,KR,410,Republic of Korea
+UNESCO_UIS,unesco_uis_region,UIS,East Asia and the Pacific,East Asia and the Pacific,LAO,LA,418,Lao People's Democratic Republic
+UNESCO_UIS,unesco_uis_region,UIS,East Asia and the Pacific,East Asia and the Pacific,MAC,MO,446,"China, Macao Special Administrative Region"
+UNESCO_UIS,unesco_uis_region,UIS,East Asia and the Pacific,East Asia and the Pacific,MHL,MH,584,Marshall Islands
+UNESCO_UIS,unesco_uis_region,UIS,East Asia and the Pacific,East Asia and the Pacific,MMR,MM,104,Myanmar
+UNESCO_UIS,unesco_uis_region,UIS,East Asia and the Pacific,East Asia and the Pacific,MYS,MY,458,Malaysia
+UNESCO_UIS,unesco_uis_region,UIS,East Asia and the Pacific,East Asia and the Pacific,NIU,NU,570,Niue
+UNESCO_UIS,unesco_uis_region,UIS,East Asia and the Pacific,East Asia and the Pacific,NRU,NR,520,the Republic of Naoero
+UNESCO_UIS,unesco_uis_region,UIS,East Asia and the Pacific,East Asia and the Pacific,NZL,NZ,554,New Zealand
+UNESCO_UIS,unesco_uis_region,UIS,East Asia and the Pacific,East Asia and the Pacific,PHL,PH,608,Philippines
+UNESCO_UIS,unesco_uis_region,UIS,East Asia and the Pacific,East Asia and the Pacific,PLW,PW,585,Palau
+UNESCO_UIS,unesco_uis_region,UIS,East Asia and the Pacific,East Asia and the Pacific,PNG,PG,598,Papua New Guinea
+UNESCO_UIS,unesco_uis_region,UIS,East Asia and the Pacific,East Asia and the Pacific,PRK,KP,408,Democratic People's Republic of Korea
+UNESCO_UIS,unesco_uis_region,UIS,East Asia and the Pacific,East Asia and the Pacific,SGP,SG,702,Singapore
+UNESCO_UIS,unesco_uis_region,UIS,East Asia and the Pacific,East Asia and the Pacific,SLB,SB,090,Solomon Islands
+UNESCO_UIS,unesco_uis_region,UIS,East Asia and the Pacific,East Asia and the Pacific,THA,TH,764,Thailand
+UNESCO_UIS,unesco_uis_region,UIS,East Asia and the Pacific,East Asia and the Pacific,TKL,TK,772,Tokelau
+UNESCO_UIS,unesco_uis_region,UIS,East Asia and the Pacific,East Asia and the Pacific,TLS,TL,626,Timor-Leste
+UNESCO_UIS,unesco_uis_region,UIS,East Asia and the Pacific,East Asia and the Pacific,TON,TO,776,Tonga
+UNESCO_UIS,unesco_uis_region,UIS,East Asia and the Pacific,East Asia and the Pacific,TUV,TV,798,Tuvalu
+UNESCO_UIS,unesco_uis_region,UIS,East Asia and the Pacific,East Asia and the Pacific,VNM,VN,704,Viet Nam
+UNESCO_UIS,unesco_uis_region,UIS,East Asia and the Pacific,East Asia and the Pacific,VUT,VU,548,Vanuatu
+UNESCO_UIS,unesco_uis_region,UIS,East Asia and the Pacific,East Asia and the Pacific,WSM,WS,882,Samoa
+UNESCO_UIS,unesco_uis_region,UIS,Latin America and the Caribbean,Latin America and the Caribbean,ABW,AW,533,Aruba
+UNESCO_UIS,unesco_uis_region,UIS,Latin America and the Caribbean,Latin America and the Caribbean,AIA,AI,660,Anguilla
+UNESCO_UIS,unesco_uis_region,UIS,Latin America and the Caribbean,Latin America and the Caribbean,ARG,AR,032,Argentina
+UNESCO_UIS,unesco_uis_region,UIS,Latin America and the Caribbean,Latin America and the Caribbean,ATG,AG,028,Antigua and Barbuda
+UNESCO_UIS,unesco_uis_region,UIS,Latin America and the Caribbean,Latin America and the Caribbean,BHS,BS,044,Bahamas
+UNESCO_UIS,unesco_uis_region,UIS,Latin America and the Caribbean,Latin America and the Caribbean,BLZ,BZ,084,Belize
+UNESCO_UIS,unesco_uis_region,UIS,Latin America and the Caribbean,Latin America and the Caribbean,BMU,BM,060,Bermuda
+UNESCO_UIS,unesco_uis_region,UIS,Latin America and the Caribbean,Latin America and the Caribbean,BOL,BO,068,Bolivia (Plurinational State of)
+UNESCO_UIS,unesco_uis_region,UIS,Latin America and the Caribbean,Latin America and the Caribbean,BRA,BR,076,Brazil
+UNESCO_UIS,unesco_uis_region,UIS,Latin America and the Caribbean,Latin America and the Caribbean,BRB,BB,052,Barbados
+UNESCO_UIS,unesco_uis_region,UIS,Latin America and the Caribbean,Latin America and the Caribbean,CHL,CL,152,Chile
+UNESCO_UIS,unesco_uis_region,UIS,Latin America and the Caribbean,Latin America and the Caribbean,COL,CO,170,Colombia
+UNESCO_UIS,unesco_uis_region,UIS,Latin America and the Caribbean,Latin America and the Caribbean,CRI,CR,188,Costa Rica
+UNESCO_UIS,unesco_uis_region,UIS,Latin America and the Caribbean,Latin America and the Caribbean,CUB,CU,192,Cuba
+UNESCO_UIS,unesco_uis_region,UIS,Latin America and the Caribbean,Latin America and the Caribbean,CUW,CW,531,Curaçao
+UNESCO_UIS,unesco_uis_region,UIS,Latin America and the Caribbean,Latin America and the Caribbean,CYM,KY,136,Cayman Islands
+UNESCO_UIS,unesco_uis_region,UIS,Latin America and the Caribbean,Latin America and the Caribbean,DMA,DM,212,Dominica
+UNESCO_UIS,unesco_uis_region,UIS,Latin America and the Caribbean,Latin America and the Caribbean,DOM,DO,214,Dominican Republic
+UNESCO_UIS,unesco_uis_region,UIS,Latin America and the Caribbean,Latin America and the Caribbean,ECU,EC,218,Ecuador
+UNESCO_UIS,unesco_uis_region,UIS,Latin America and the Caribbean,Latin America and the Caribbean,GRD,GD,308,Grenada
+UNESCO_UIS,unesco_uis_region,UIS,Latin America and the Caribbean,Latin America and the Caribbean,GTM,GT,320,Guatemala
+UNESCO_UIS,unesco_uis_region,UIS,Latin America and the Caribbean,Latin America and the Caribbean,GUY,GY,328,Guyana
+UNESCO_UIS,unesco_uis_region,UIS,Latin America and the Caribbean,Latin America and the Caribbean,HND,HN,340,Honduras
+UNESCO_UIS,unesco_uis_region,UIS,Latin America and the Caribbean,Latin America and the Caribbean,HTI,HT,332,Haiti
+UNESCO_UIS,unesco_uis_region,UIS,Latin America and the Caribbean,Latin America and the Caribbean,JAM,JM,388,Jamaica
+UNESCO_UIS,unesco_uis_region,UIS,Latin America and the Caribbean,Latin America and the Caribbean,KNA,KN,659,Saint Kitts and Nevis
+UNESCO_UIS,unesco_uis_region,UIS,Latin America and the Caribbean,Latin America and the Caribbean,LCA,LC,662,Saint Lucia
+UNESCO_UIS,unesco_uis_region,UIS,Latin America and the Caribbean,Latin America and the Caribbean,MEX,MX,484,Mexico
+UNESCO_UIS,unesco_uis_region,UIS,Latin America and the Caribbean,Latin America and the Caribbean,MSR,MS,500,Montserrat
+UNESCO_UIS,unesco_uis_region,UIS,Latin America and the Caribbean,Latin America and the Caribbean,NIC,NI,558,Nicaragua
+UNESCO_UIS,unesco_uis_region,UIS,Latin America and the Caribbean,Latin America and the Caribbean,PAN,PA,591,Panama
+UNESCO_UIS,unesco_uis_region,UIS,Latin America and the Caribbean,Latin America and the Caribbean,PER,PE,604,Peru
+UNESCO_UIS,unesco_uis_region,UIS,Latin America and the Caribbean,Latin America and the Caribbean,PRI,PR,630,Puerto Rico
+UNESCO_UIS,unesco_uis_region,UIS,Latin America and the Caribbean,Latin America and the Caribbean,PRY,PY,600,Paraguay
+UNESCO_UIS,unesco_uis_region,UIS,Latin America and the Caribbean,Latin America and the Caribbean,SLV,SV,222,El Salvador
+UNESCO_UIS,unesco_uis_region,UIS,Latin America and the Caribbean,Latin America and the Caribbean,SUR,SR,740,Suriname
+UNESCO_UIS,unesco_uis_region,UIS,Latin America and the Caribbean,Latin America and the Caribbean,SXM,SX,534,Sint Maarten (Dutch part)
+UNESCO_UIS,unesco_uis_region,UIS,Latin America and the Caribbean,Latin America and the Caribbean,TCA,TC,796,Turks and Caicos Islands
+UNESCO_UIS,unesco_uis_region,UIS,Latin America and the Caribbean,Latin America and the Caribbean,TTO,TT,780,Trinidad and Tobago
+UNESCO_UIS,unesco_uis_region,UIS,Latin America and the Caribbean,Latin America and the Caribbean,URY,UY,858,Uruguay
+UNESCO_UIS,unesco_uis_region,UIS,Latin America and the Caribbean,Latin America and the Caribbean,VCT,VC,670,Saint Vincent and the Grenadines
+UNESCO_UIS,unesco_uis_region,UIS,Latin America and the Caribbean,Latin America and the Caribbean,VEN,VE,862,Venezuela (Bolivarian Republic of)
+UNESCO_UIS,unesco_uis_region,UIS,Latin America and the Caribbean,Latin America and the Caribbean,VGB,VG,092,British Virgin Islands
+UNESCO_UIS,unesco_uis_region,UIS,North America and Western Europe,North America and Western Europe,AND,AD,020,Andorra
+UNESCO_UIS,unesco_uis_region,UIS,North America and Western Europe,North America and Western Europe,AUT,AT,040,Austria
+UNESCO_UIS,unesco_uis_region,UIS,North America and Western Europe,North America and Western Europe,BEL,BE,056,Belgium
+UNESCO_UIS,unesco_uis_region,UIS,North America and Western Europe,North America and Western Europe,CAN,CA,124,Canada
+UNESCO_UIS,unesco_uis_region,UIS,North America and Western Europe,North America and Western Europe,CHE,CH,756,Switzerland
+UNESCO_UIS,unesco_uis_region,UIS,North America and Western Europe,North America and Western Europe,CYP,CY,196,Cyprus
+UNESCO_UIS,unesco_uis_region,UIS,North America and Western Europe,North America and Western Europe,DEU,DE,276,Germany
+UNESCO_UIS,unesco_uis_region,UIS,North America and Western Europe,North America and Western Europe,DNK,DK,208,Denmark
+UNESCO_UIS,unesco_uis_region,UIS,North America and Western Europe,North America and Western Europe,ESP,ES,724,Spain
+UNESCO_UIS,unesco_uis_region,UIS,North America and Western Europe,North America and Western Europe,FIN,FI,246,Finland
+UNESCO_UIS,unesco_uis_region,UIS,North America and Western Europe,North America and Western Europe,FRA,FR,250,France
+UNESCO_UIS,unesco_uis_region,UIS,North America and Western Europe,North America and Western Europe,FRO,FO,234,Faeroe Islands
+UNESCO_UIS,unesco_uis_region,UIS,North America and Western Europe,North America and Western Europe,GBR,GB,826,United Kingdom of Great Britain and Northern Ireland
+UNESCO_UIS,unesco_uis_region,UIS,North America and Western Europe,North America and Western Europe,GIB,GI,292,Gibraltar
+UNESCO_UIS,unesco_uis_region,UIS,North America and Western Europe,North America and Western Europe,GRC,GR,300,Greece
+UNESCO_UIS,unesco_uis_region,UIS,North America and Western Europe,North America and Western Europe,GRL,GL,304,Greenland
+UNESCO_UIS,unesco_uis_region,UIS,North America and Western Europe,North America and Western Europe,IRL,IE,372,Ireland
+UNESCO_UIS,unesco_uis_region,UIS,North America and Western Europe,North America and Western Europe,ISL,IS,352,Iceland
+UNESCO_UIS,unesco_uis_region,UIS,North America and Western Europe,North America and Western Europe,ISR,IL,376,Israel
+UNESCO_UIS,unesco_uis_region,UIS,North America and Western Europe,North America and Western Europe,ITA,IT,380,Italy
+UNESCO_UIS,unesco_uis_region,UIS,North America and Western Europe,North America and Western Europe,LIE,LI,438,Liechtenstein
+UNESCO_UIS,unesco_uis_region,UIS,North America and Western Europe,North America and Western Europe,LUX,LU,442,Luxembourg
+UNESCO_UIS,unesco_uis_region,UIS,North America and Western Europe,North America and Western Europe,MCO,MC,492,Monaco
+UNESCO_UIS,unesco_uis_region,UIS,North America and Western Europe,North America and Western Europe,MLT,MT,470,Malta
+UNESCO_UIS,unesco_uis_region,UIS,North America and Western Europe,North America and Western Europe,NLD,NL,528,Netherlands (Kingdom of the)
+UNESCO_UIS,unesco_uis_region,UIS,North America and Western Europe,North America and Western Europe,NOR,NO,578,Norway
+UNESCO_UIS,unesco_uis_region,UIS,North America and Western Europe,North America and Western Europe,PRT,PT,620,Portugal
+UNESCO_UIS,unesco_uis_region,UIS,North America and Western Europe,North America and Western Europe,SMR,SM,674,San Marino
+UNESCO_UIS,unesco_uis_region,UIS,North America and Western Europe,North America and Western Europe,SWE,SE,752,Sweden
+UNESCO_UIS,unesco_uis_region,UIS,North America and Western Europe,North America and Western Europe,USA,US,840,United States of America
+UNESCO_UIS,unesco_uis_region,UIS,North America and Western Europe,North America and Western Europe,VAT,VA,336,Holy See
+UNESCO_UIS,unesco_uis_region,UIS,South and West Asia,South and West Asia,AFG,AF,004,Afghanistan
+UNESCO_UIS,unesco_uis_region,UIS,South and West Asia,South and West Asia,BGD,BD,050,Bangladesh
+UNESCO_UIS,unesco_uis_region,UIS,South and West Asia,South and West Asia,BTN,BT,064,Bhutan
+UNESCO_UIS,unesco_uis_region,UIS,South and West Asia,South and West Asia,IND,IN,356,India
+UNESCO_UIS,unesco_uis_region,UIS,South and West Asia,South and West Asia,IRN,IR,364,Iran (Islamic Republic of)
+UNESCO_UIS,unesco_uis_region,UIS,South and West Asia,South and West Asia,LKA,LK,144,Sri Lanka
+UNESCO_UIS,unesco_uis_region,UIS,South and West Asia,South and West Asia,MDV,MV,462,Maldives
+UNESCO_UIS,unesco_uis_region,UIS,South and West Asia,South and West Asia,NPL,NP,524,Nepal
+UNESCO_UIS,unesco_uis_region,UIS,South and West Asia,South and West Asia,PAK,PK,586,Pakistan
+UNESCO_UIS,unesco_uis_region,UIS,Sub-Saharan Africa,Sub-Saharan Africa,AGO,AO,024,Angola
+UNESCO_UIS,unesco_uis_region,UIS,Sub-Saharan Africa,Sub-Saharan Africa,BDI,BI,108,Burundi
+UNESCO_UIS,unesco_uis_region,UIS,Sub-Saharan Africa,Sub-Saharan Africa,BEN,BJ,204,Benin
+UNESCO_UIS,unesco_uis_region,UIS,Sub-Saharan Africa,Sub-Saharan Africa,BFA,BF,854,Burkina Faso
+UNESCO_UIS,unesco_uis_region,UIS,Sub-Saharan Africa,Sub-Saharan Africa,BWA,BW,072,Botswana
+UNESCO_UIS,unesco_uis_region,UIS,Sub-Saharan Africa,Sub-Saharan Africa,CAF,CF,140,Central African Republic
+UNESCO_UIS,unesco_uis_region,UIS,Sub-Saharan Africa,Sub-Saharan Africa,CIV,CI,384,Côte d'Ivoire
+UNESCO_UIS,unesco_uis_region,UIS,Sub-Saharan Africa,Sub-Saharan Africa,CMR,CM,120,Cameroon
+UNESCO_UIS,unesco_uis_region,UIS,Sub-Saharan Africa,Sub-Saharan Africa,COD,CD,180,Democratic Republic of the Congo
+UNESCO_UIS,unesco_uis_region,UIS,Sub-Saharan Africa,Sub-Saharan Africa,COG,CG,178,Congo
+UNESCO_UIS,unesco_uis_region,UIS,Sub-Saharan Africa,Sub-Saharan Africa,COM,KM,174,Comoros
+UNESCO_UIS,unesco_uis_region,UIS,Sub-Saharan Africa,Sub-Saharan Africa,CPV,CV,132,Cabo Verde
+UNESCO_UIS,unesco_uis_region,UIS,Sub-Saharan Africa,Sub-Saharan Africa,ERI,ER,232,Eritrea
+UNESCO_UIS,unesco_uis_region,UIS,Sub-Saharan Africa,Sub-Saharan Africa,ETH,ET,231,Ethiopia
+UNESCO_UIS,unesco_uis_region,UIS,Sub-Saharan Africa,Sub-Saharan Africa,GAB,GA,266,Gabon
+UNESCO_UIS,unesco_uis_region,UIS,Sub-Saharan Africa,Sub-Saharan Africa,GHA,GH,288,Ghana
+UNESCO_UIS,unesco_uis_region,UIS,Sub-Saharan Africa,Sub-Saharan Africa,GIN,GN,324,Guinea
+UNESCO_UIS,unesco_uis_region,UIS,Sub-Saharan Africa,Sub-Saharan Africa,GMB,GM,270,Gambia
+UNESCO_UIS,unesco_uis_region,UIS,Sub-Saharan Africa,Sub-Saharan Africa,GNB,GW,624,Guinea-Bissau
+UNESCO_UIS,unesco_uis_region,UIS,Sub-Saharan Africa,Sub-Saharan Africa,GNQ,GQ,226,Equatorial Guinea
+UNESCO_UIS,unesco_uis_region,UIS,Sub-Saharan Africa,Sub-Saharan Africa,KEN,KE,404,Kenya
+UNESCO_UIS,unesco_uis_region,UIS,Sub-Saharan Africa,Sub-Saharan Africa,LBR,LR,430,Liberia
+UNESCO_UIS,unesco_uis_region,UIS,Sub-Saharan Africa,Sub-Saharan Africa,LSO,LS,426,Lesotho
+UNESCO_UIS,unesco_uis_region,UIS,Sub-Saharan Africa,Sub-Saharan Africa,MDG,MG,450,Madagascar
+UNESCO_UIS,unesco_uis_region,UIS,Sub-Saharan Africa,Sub-Saharan Africa,MLI,ML,466,Mali
+UNESCO_UIS,unesco_uis_region,UIS,Sub-Saharan Africa,Sub-Saharan Africa,MOZ,MZ,508,Mozambique
+UNESCO_UIS,unesco_uis_region,UIS,Sub-Saharan Africa,Sub-Saharan Africa,MUS,MU,480,Mauritius
+UNESCO_UIS,unesco_uis_region,UIS,Sub-Saharan Africa,Sub-Saharan Africa,MWI,MW,454,Malawi
+UNESCO_UIS,unesco_uis_region,UIS,Sub-Saharan Africa,Sub-Saharan Africa,NAM,NA,516,Namibia
+UNESCO_UIS,unesco_uis_region,UIS,Sub-Saharan Africa,Sub-Saharan Africa,NER,NE,562,Niger
+UNESCO_UIS,unesco_uis_region,UIS,Sub-Saharan Africa,Sub-Saharan Africa,NGA,NG,566,Nigeria
+UNESCO_UIS,unesco_uis_region,UIS,Sub-Saharan Africa,Sub-Saharan Africa,RWA,RW,646,Rwanda
+UNESCO_UIS,unesco_uis_region,UIS,Sub-Saharan Africa,Sub-Saharan Africa,SEN,SN,686,Senegal
+UNESCO_UIS,unesco_uis_region,UIS,Sub-Saharan Africa,Sub-Saharan Africa,SLE,SL,694,Sierra Leone
+UNESCO_UIS,unesco_uis_region,UIS,Sub-Saharan Africa,Sub-Saharan Africa,SOM,SO,706,Somalia
+UNESCO_UIS,unesco_uis_region,UIS,Sub-Saharan Africa,Sub-Saharan Africa,SSD,SS,728,South Sudan
+UNESCO_UIS,unesco_uis_region,UIS,Sub-Saharan Africa,Sub-Saharan Africa,STP,ST,678,Sao Tome and Principe
+UNESCO_UIS,unesco_uis_region,UIS,Sub-Saharan Africa,Sub-Saharan Africa,SWZ,SZ,748,Eswatini
+UNESCO_UIS,unesco_uis_region,UIS,Sub-Saharan Africa,Sub-Saharan Africa,SYC,SC,690,Seychelles
+UNESCO_UIS,unesco_uis_region,UIS,Sub-Saharan Africa,Sub-Saharan Africa,TCD,TD,148,Chad
+UNESCO_UIS,unesco_uis_region,UIS,Sub-Saharan Africa,Sub-Saharan Africa,TGO,TG,768,Togo
+UNESCO_UIS,unesco_uis_region,UIS,Sub-Saharan Africa,Sub-Saharan Africa,TZA,TZ,834,United Republic of Tanzania
+UNESCO_UIS,unesco_uis_region,UIS,Sub-Saharan Africa,Sub-Saharan Africa,UGA,UG,800,Uganda
+UNESCO_UIS,unesco_uis_region,UIS,Sub-Saharan Africa,Sub-Saharan Africa,ZAF,ZA,710,South Africa
+UNESCO_UIS,unesco_uis_region,UIS,Sub-Saharan Africa,Sub-Saharan Africa,ZMB,ZM,894,Zambia
+UNESCO_UIS,unesco_uis_region,UIS,Sub-Saharan Africa,Sub-Saharan Africa,ZWE,ZW,716,Zimbabwe
+UNESCO_UIS,unesco_uis_region,UIS,World,World,ABW,AW,533,Aruba
+UNESCO_UIS,unesco_uis_region,UIS,World,World,AFG,AF,004,Afghanistan
+UNESCO_UIS,unesco_uis_region,UIS,World,World,AGO,AO,024,Angola
+UNESCO_UIS,unesco_uis_region,UIS,World,World,AIA,AI,660,Anguilla
+UNESCO_UIS,unesco_uis_region,UIS,World,World,ALB,AL,008,Albania
+UNESCO_UIS,unesco_uis_region,UIS,World,World,AND,AD,020,Andorra
+UNESCO_UIS,unesco_uis_region,UIS,World,World,ARE,AE,784,United Arab Emirates
+UNESCO_UIS,unesco_uis_region,UIS,World,World,ARG,AR,032,Argentina
+UNESCO_UIS,unesco_uis_region,UIS,World,World,ARM,AM,051,Armenia
+UNESCO_UIS,unesco_uis_region,UIS,World,World,ATG,AG,028,Antigua and Barbuda
+UNESCO_UIS,unesco_uis_region,UIS,World,World,AUS,AU,036,Australia
+UNESCO_UIS,unesco_uis_region,UIS,World,World,AUT,AT,040,Austria
+UNESCO_UIS,unesco_uis_region,UIS,World,World,AZE,AZ,031,Azerbaijan
+UNESCO_UIS,unesco_uis_region,UIS,World,World,BDI,BI,108,Burundi
+UNESCO_UIS,unesco_uis_region,UIS,World,World,BEL,BE,056,Belgium
+UNESCO_UIS,unesco_uis_region,UIS,World,World,BEN,BJ,204,Benin
+UNESCO_UIS,unesco_uis_region,UIS,World,World,BFA,BF,854,Burkina Faso
+UNESCO_UIS,unesco_uis_region,UIS,World,World,BGD,BD,050,Bangladesh
+UNESCO_UIS,unesco_uis_region,UIS,World,World,BGR,BG,100,Bulgaria
+UNESCO_UIS,unesco_uis_region,UIS,World,World,BHR,BH,048,Bahrain
+UNESCO_UIS,unesco_uis_region,UIS,World,World,BHS,BS,044,Bahamas
+UNESCO_UIS,unesco_uis_region,UIS,World,World,BIH,BA,070,Bosnia and Herzegovina
+UNESCO_UIS,unesco_uis_region,UIS,World,World,BLR,BY,112,Belarus
+UNESCO_UIS,unesco_uis_region,UIS,World,World,BLZ,BZ,084,Belize
+UNESCO_UIS,unesco_uis_region,UIS,World,World,BMU,BM,060,Bermuda
+UNESCO_UIS,unesco_uis_region,UIS,World,World,BOL,BO,068,Bolivia (Plurinational State of)
+UNESCO_UIS,unesco_uis_region,UIS,World,World,BRA,BR,076,Brazil
+UNESCO_UIS,unesco_uis_region,UIS,World,World,BRB,BB,052,Barbados
+UNESCO_UIS,unesco_uis_region,UIS,World,World,BRN,BN,096,Brunei Darussalam
+UNESCO_UIS,unesco_uis_region,UIS,World,World,BTN,BT,064,Bhutan
+UNESCO_UIS,unesco_uis_region,UIS,World,World,BWA,BW,072,Botswana
+UNESCO_UIS,unesco_uis_region,UIS,World,World,CAF,CF,140,Central African Republic
+UNESCO_UIS,unesco_uis_region,UIS,World,World,CAN,CA,124,Canada
+UNESCO_UIS,unesco_uis_region,UIS,World,World,CHE,CH,756,Switzerland
+UNESCO_UIS,unesco_uis_region,UIS,World,World,CHL,CL,152,Chile
+UNESCO_UIS,unesco_uis_region,UIS,World,World,CHN,CN,156,China
+UNESCO_UIS,unesco_uis_region,UIS,World,World,CIV,CI,384,Côte d'Ivoire
+UNESCO_UIS,unesco_uis_region,UIS,World,World,CMR,CM,120,Cameroon
+UNESCO_UIS,unesco_uis_region,UIS,World,World,COD,CD,180,Democratic Republic of the Congo
+UNESCO_UIS,unesco_uis_region,UIS,World,World,COG,CG,178,Congo
+UNESCO_UIS,unesco_uis_region,UIS,World,World,COK,CK,184,Cook Islands
+UNESCO_UIS,unesco_uis_region,UIS,World,World,COL,CO,170,Colombia
+UNESCO_UIS,unesco_uis_region,UIS,World,World,COM,KM,174,Comoros
+UNESCO_UIS,unesco_uis_region,UIS,World,World,CPV,CV,132,Cabo Verde
+UNESCO_UIS,unesco_uis_region,UIS,World,World,CRI,CR,188,Costa Rica
+UNESCO_UIS,unesco_uis_region,UIS,World,World,CUB,CU,192,Cuba
+UNESCO_UIS,unesco_uis_region,UIS,World,World,CUW,CW,531,Curaçao
+UNESCO_UIS,unesco_uis_region,UIS,World,World,CYM,KY,136,Cayman Islands
+UNESCO_UIS,unesco_uis_region,UIS,World,World,CYP,CY,196,Cyprus
+UNESCO_UIS,unesco_uis_region,UIS,World,World,CZE,CZ,203,Czechia
+UNESCO_UIS,unesco_uis_region,UIS,World,World,DEU,DE,276,Germany
+UNESCO_UIS,unesco_uis_region,UIS,World,World,DJI,DJ,262,Djibouti
+UNESCO_UIS,unesco_uis_region,UIS,World,World,DMA,DM,212,Dominica
+UNESCO_UIS,unesco_uis_region,UIS,World,World,DNK,DK,208,Denmark
+UNESCO_UIS,unesco_uis_region,UIS,World,World,DOM,DO,214,Dominican Republic
+UNESCO_UIS,unesco_uis_region,UIS,World,World,DZA,DZ,012,Algeria
+UNESCO_UIS,unesco_uis_region,UIS,World,World,ECU,EC,218,Ecuador
+UNESCO_UIS,unesco_uis_region,UIS,World,World,EGY,EG,818,Egypt
+UNESCO_UIS,unesco_uis_region,UIS,World,World,ERI,ER,232,Eritrea
+UNESCO_UIS,unesco_uis_region,UIS,World,World,ESP,ES,724,Spain
+UNESCO_UIS,unesco_uis_region,UIS,World,World,EST,EE,233,Estonia
+UNESCO_UIS,unesco_uis_region,UIS,World,World,ETH,ET,231,Ethiopia
+UNESCO_UIS,unesco_uis_region,UIS,World,World,FIN,FI,246,Finland
+UNESCO_UIS,unesco_uis_region,UIS,World,World,FJI,FJ,242,Fiji
+UNESCO_UIS,unesco_uis_region,UIS,World,World,FRA,FR,250,France
+UNESCO_UIS,unesco_uis_region,UIS,World,World,FRO,FO,234,Faeroe Islands
+UNESCO_UIS,unesco_uis_region,UIS,World,World,FSM,FM,583,Micronesia (Federated States of)
+UNESCO_UIS,unesco_uis_region,UIS,World,World,GAB,GA,266,Gabon
+UNESCO_UIS,unesco_uis_region,UIS,World,World,GBR,GB,826,United Kingdom of Great Britain and Northern Ireland
+UNESCO_UIS,unesco_uis_region,UIS,World,World,GEO,GE,268,Georgia
+UNESCO_UIS,unesco_uis_region,UIS,World,World,GHA,GH,288,Ghana
+UNESCO_UIS,unesco_uis_region,UIS,World,World,GIB,GI,292,Gibraltar
+UNESCO_UIS,unesco_uis_region,UIS,World,World,GIN,GN,324,Guinea
+UNESCO_UIS,unesco_uis_region,UIS,World,World,GMB,GM,270,Gambia
+UNESCO_UIS,unesco_uis_region,UIS,World,World,GNB,GW,624,Guinea-Bissau
+UNESCO_UIS,unesco_uis_region,UIS,World,World,GNQ,GQ,226,Equatorial Guinea
+UNESCO_UIS,unesco_uis_region,UIS,World,World,GRC,GR,300,Greece
+UNESCO_UIS,unesco_uis_region,UIS,World,World,GRD,GD,308,Grenada
+UNESCO_UIS,unesco_uis_region,UIS,World,World,GRL,GL,304,Greenland
+UNESCO_UIS,unesco_uis_region,UIS,World,World,GTM,GT,320,Guatemala
+UNESCO_UIS,unesco_uis_region,UIS,World,World,GUY,GY,328,Guyana
+UNESCO_UIS,unesco_uis_region,UIS,World,World,HKG,HK,344,"China, Hong Kong Special Administrative Region"
+UNESCO_UIS,unesco_uis_region,UIS,World,World,HND,HN,340,Honduras
+UNESCO_UIS,unesco_uis_region,UIS,World,World,HRV,HR,191,Croatia
+UNESCO_UIS,unesco_uis_region,UIS,World,World,HTI,HT,332,Haiti
+UNESCO_UIS,unesco_uis_region,UIS,World,World,HUN,HU,348,Hungary
+UNESCO_UIS,unesco_uis_region,UIS,World,World,IDN,ID,360,Indonesia
+UNESCO_UIS,unesco_uis_region,UIS,World,World,IND,IN,356,India
+UNESCO_UIS,unesco_uis_region,UIS,World,World,IRL,IE,372,Ireland
+UNESCO_UIS,unesco_uis_region,UIS,World,World,IRN,IR,364,Iran (Islamic Republic of)
+UNESCO_UIS,unesco_uis_region,UIS,World,World,IRQ,IQ,368,Iraq
+UNESCO_UIS,unesco_uis_region,UIS,World,World,ISL,IS,352,Iceland
+UNESCO_UIS,unesco_uis_region,UIS,World,World,ISR,IL,376,Israel
+UNESCO_UIS,unesco_uis_region,UIS,World,World,ITA,IT,380,Italy
+UNESCO_UIS,unesco_uis_region,UIS,World,World,JAM,JM,388,Jamaica
+UNESCO_UIS,unesco_uis_region,UIS,World,World,JOR,JO,400,Jordan
+UNESCO_UIS,unesco_uis_region,UIS,World,World,JPN,JP,392,Japan
+UNESCO_UIS,unesco_uis_region,UIS,World,World,KAZ,KZ,398,Kazakhstan
+UNESCO_UIS,unesco_uis_region,UIS,World,World,KEN,KE,404,Kenya
+UNESCO_UIS,unesco_uis_region,UIS,World,World,KGZ,KG,417,Kyrgyzstan
+UNESCO_UIS,unesco_uis_region,UIS,World,World,KHM,KH,116,Cambodia
+UNESCO_UIS,unesco_uis_region,UIS,World,World,KIR,KI,296,Kiribati
+UNESCO_UIS,unesco_uis_region,UIS,World,World,KNA,KN,659,Saint Kitts and Nevis
+UNESCO_UIS,unesco_uis_region,UIS,World,World,KOR,KR,410,Republic of Korea
+UNESCO_UIS,unesco_uis_region,UIS,World,World,KWT,KW,414,Kuwait
+UNESCO_UIS,unesco_uis_region,UIS,World,World,LAO,LA,418,Lao People's Democratic Republic
+UNESCO_UIS,unesco_uis_region,UIS,World,World,LBN,LB,422,Lebanon
+UNESCO_UIS,unesco_uis_region,UIS,World,World,LBR,LR,430,Liberia
+UNESCO_UIS,unesco_uis_region,UIS,World,World,LBY,LY,434,Libya
+UNESCO_UIS,unesco_uis_region,UIS,World,World,LCA,LC,662,Saint Lucia
+UNESCO_UIS,unesco_uis_region,UIS,World,World,LIE,LI,438,Liechtenstein
+UNESCO_UIS,unesco_uis_region,UIS,World,World,LKA,LK,144,Sri Lanka
+UNESCO_UIS,unesco_uis_region,UIS,World,World,LSO,LS,426,Lesotho
+UNESCO_UIS,unesco_uis_region,UIS,World,World,LTU,LT,440,Lithuania
+UNESCO_UIS,unesco_uis_region,UIS,World,World,LUX,LU,442,Luxembourg
+UNESCO_UIS,unesco_uis_region,UIS,World,World,LVA,LV,428,Latvia
+UNESCO_UIS,unesco_uis_region,UIS,World,World,MAC,MO,446,"China, Macao Special Administrative Region"
+UNESCO_UIS,unesco_uis_region,UIS,World,World,MAR,MA,504,Morocco
+UNESCO_UIS,unesco_uis_region,UIS,World,World,MCO,MC,492,Monaco
+UNESCO_UIS,unesco_uis_region,UIS,World,World,MDA,MD,498,Republic of Moldova
+UNESCO_UIS,unesco_uis_region,UIS,World,World,MDG,MG,450,Madagascar
+UNESCO_UIS,unesco_uis_region,UIS,World,World,MDV,MV,462,Maldives
+UNESCO_UIS,unesco_uis_region,UIS,World,World,MEX,MX,484,Mexico
+UNESCO_UIS,unesco_uis_region,UIS,World,World,MHL,MH,584,Marshall Islands
+UNESCO_UIS,unesco_uis_region,UIS,World,World,MKD,MK,807,North Macedonia
+UNESCO_UIS,unesco_uis_region,UIS,World,World,MLI,ML,466,Mali
+UNESCO_UIS,unesco_uis_region,UIS,World,World,MLT,MT,470,Malta
+UNESCO_UIS,unesco_uis_region,UIS,World,World,MMR,MM,104,Myanmar
+UNESCO_UIS,unesco_uis_region,UIS,World,World,MNE,ME,499,Montenegro
+UNESCO_UIS,unesco_uis_region,UIS,World,World,MNG,MN,496,Mongolia
+UNESCO_UIS,unesco_uis_region,UIS,World,World,MOZ,MZ,508,Mozambique
+UNESCO_UIS,unesco_uis_region,UIS,World,World,MRT,MR,478,Mauritania
+UNESCO_UIS,unesco_uis_region,UIS,World,World,MSR,MS,500,Montserrat
+UNESCO_UIS,unesco_uis_region,UIS,World,World,MUS,MU,480,Mauritius
+UNESCO_UIS,unesco_uis_region,UIS,World,World,MWI,MW,454,Malawi
+UNESCO_UIS,unesco_uis_region,UIS,World,World,MYS,MY,458,Malaysia
+UNESCO_UIS,unesco_uis_region,UIS,World,World,NAM,NA,516,Namibia
+UNESCO_UIS,unesco_uis_region,UIS,World,World,NER,NE,562,Niger
+UNESCO_UIS,unesco_uis_region,UIS,World,World,NGA,NG,566,Nigeria
+UNESCO_UIS,unesco_uis_region,UIS,World,World,NIC,NI,558,Nicaragua
+UNESCO_UIS,unesco_uis_region,UIS,World,World,NIU,NU,570,Niue
+UNESCO_UIS,unesco_uis_region,UIS,World,World,NLD,NL,528,Netherlands (Kingdom of the)
+UNESCO_UIS,unesco_uis_region,UIS,World,World,NOR,NO,578,Norway
+UNESCO_UIS,unesco_uis_region,UIS,World,World,NPL,NP,524,Nepal
+UNESCO_UIS,unesco_uis_region,UIS,World,World,NRU,NR,520,the Republic of Naoero
+UNESCO_UIS,unesco_uis_region,UIS,World,World,NZL,NZ,554,New Zealand
+UNESCO_UIS,unesco_uis_region,UIS,World,World,OMN,OM,512,Oman
+UNESCO_UIS,unesco_uis_region,UIS,World,World,PAK,PK,586,Pakistan
+UNESCO_UIS,unesco_uis_region,UIS,World,World,PAN,PA,591,Panama
+UNESCO_UIS,unesco_uis_region,UIS,World,World,PER,PE,604,Peru
+UNESCO_UIS,unesco_uis_region,UIS,World,World,PHL,PH,608,Philippines
+UNESCO_UIS,unesco_uis_region,UIS,World,World,PLW,PW,585,Palau
+UNESCO_UIS,unesco_uis_region,UIS,World,World,PNG,PG,598,Papua New Guinea
+UNESCO_UIS,unesco_uis_region,UIS,World,World,POL,PL,616,Poland
+UNESCO_UIS,unesco_uis_region,UIS,World,World,PRI,PR,630,Puerto Rico
+UNESCO_UIS,unesco_uis_region,UIS,World,World,PRK,KP,408,Democratic People's Republic of Korea
+UNESCO_UIS,unesco_uis_region,UIS,World,World,PRT,PT,620,Portugal
+UNESCO_UIS,unesco_uis_region,UIS,World,World,PRY,PY,600,Paraguay
+UNESCO_UIS,unesco_uis_region,UIS,World,World,PSE,PS,275,Palestine
+UNESCO_UIS,unesco_uis_region,UIS,World,World,QAT,QA,634,Qatar
+UNESCO_UIS,unesco_uis_region,UIS,World,World,ROU,RO,642,Romania
+UNESCO_UIS,unesco_uis_region,UIS,World,World,RUS,RU,643,Russian Federation
+UNESCO_UIS,unesco_uis_region,UIS,World,World,RWA,RW,646,Rwanda
+UNESCO_UIS,unesco_uis_region,UIS,World,World,SAU,SA,682,Saudi Arabia
+UNESCO_UIS,unesco_uis_region,UIS,World,World,SDN,SD,729,Sudan
+UNESCO_UIS,unesco_uis_region,UIS,World,World,SEN,SN,686,Senegal
+UNESCO_UIS,unesco_uis_region,UIS,World,World,SGP,SG,702,Singapore
+UNESCO_UIS,unesco_uis_region,UIS,World,World,SLB,SB,090,Solomon Islands
+UNESCO_UIS,unesco_uis_region,UIS,World,World,SLE,SL,694,Sierra Leone
+UNESCO_UIS,unesco_uis_region,UIS,World,World,SLV,SV,222,El Salvador
+UNESCO_UIS,unesco_uis_region,UIS,World,World,SMR,SM,674,San Marino
+UNESCO_UIS,unesco_uis_region,UIS,World,World,SOM,SO,706,Somalia
+UNESCO_UIS,unesco_uis_region,UIS,World,World,SRB,RS,688,Serbia
+UNESCO_UIS,unesco_uis_region,UIS,World,World,SSD,SS,728,South Sudan
+UNESCO_UIS,unesco_uis_region,UIS,World,World,STP,ST,678,Sao Tome and Principe
+UNESCO_UIS,unesco_uis_region,UIS,World,World,SUR,SR,740,Suriname
+UNESCO_UIS,unesco_uis_region,UIS,World,World,SVK,SK,703,Slovakia
+UNESCO_UIS,unesco_uis_region,UIS,World,World,SVN,SI,705,Slovenia
+UNESCO_UIS,unesco_uis_region,UIS,World,World,SWE,SE,752,Sweden
+UNESCO_UIS,unesco_uis_region,UIS,World,World,SWZ,SZ,748,Eswatini
+UNESCO_UIS,unesco_uis_region,UIS,World,World,SXM,SX,534,Sint Maarten (Dutch part)
+UNESCO_UIS,unesco_uis_region,UIS,World,World,SYC,SC,690,Seychelles
+UNESCO_UIS,unesco_uis_region,UIS,World,World,SYR,SY,760,Syrian Arab Republic
+UNESCO_UIS,unesco_uis_region,UIS,World,World,TCA,TC,796,Turks and Caicos Islands
+UNESCO_UIS,unesco_uis_region,UIS,World,World,TCD,TD,148,Chad
+UNESCO_UIS,unesco_uis_region,UIS,World,World,TGO,TG,768,Togo
+UNESCO_UIS,unesco_uis_region,UIS,World,World,THA,TH,764,Thailand
+UNESCO_UIS,unesco_uis_region,UIS,World,World,TJK,TJ,762,Tajikistan
+UNESCO_UIS,unesco_uis_region,UIS,World,World,TKL,TK,772,Tokelau
+UNESCO_UIS,unesco_uis_region,UIS,World,World,TKM,TM,795,Turkmenistan
+UNESCO_UIS,unesco_uis_region,UIS,World,World,TLS,TL,626,Timor-Leste
+UNESCO_UIS,unesco_uis_region,UIS,World,World,TON,TO,776,Tonga
+UNESCO_UIS,unesco_uis_region,UIS,World,World,TTO,TT,780,Trinidad and Tobago
+UNESCO_UIS,unesco_uis_region,UIS,World,World,TUN,TN,788,Tunisia
+UNESCO_UIS,unesco_uis_region,UIS,World,World,TUR,TR,792,Türkiye
+UNESCO_UIS,unesco_uis_region,UIS,World,World,TUV,TV,798,Tuvalu
+UNESCO_UIS,unesco_uis_region,UIS,World,World,TZA,TZ,834,United Republic of Tanzania
+UNESCO_UIS,unesco_uis_region,UIS,World,World,UGA,UG,800,Uganda
+UNESCO_UIS,unesco_uis_region,UIS,World,World,UKR,UA,804,Ukraine
+UNESCO_UIS,unesco_uis_region,UIS,World,World,URY,UY,858,Uruguay
+UNESCO_UIS,unesco_uis_region,UIS,World,World,USA,US,840,United States of America
+UNESCO_UIS,unesco_uis_region,UIS,World,World,UZB,UZ,860,Uzbekistan
+UNESCO_UIS,unesco_uis_region,UIS,World,World,VAT,VA,336,Holy See
+UNESCO_UIS,unesco_uis_region,UIS,World,World,VCT,VC,670,Saint Vincent and the Grenadines
+UNESCO_UIS,unesco_uis_region,UIS,World,World,VEN,VE,862,Venezuela (Bolivarian Republic of)
+UNESCO_UIS,unesco_uis_region,UIS,World,World,VGB,VG,092,British Virgin Islands
+UNESCO_UIS,unesco_uis_region,UIS,World,World,VNM,VN,704,Viet Nam
+UNESCO_UIS,unesco_uis_region,UIS,World,World,VUT,VU,548,Vanuatu
+UNESCO_UIS,unesco_uis_region,UIS,World,World,WSM,WS,882,Samoa
+UNESCO_UIS,unesco_uis_region,UIS,World,World,XDN,,,Sudan (pre-secession)
+UNESCO_UIS,unesco_uis_region,UIS,World,World,YEM,YE,887,Yemen
+UNESCO_UIS,unesco_uis_region,UIS,World,World,ZAF,ZA,710,South Africa
+UNESCO_UIS,unesco_uis_region,UIS,World,World,ZMB,ZM,894,Zambia
+UNESCO_UIS,unesco_uis_region,UIS,World,World,ZWE,ZW,716,Zimbabwe
+UNESCO_UIS,unesco_uis_sids,UNESCO,SIDS,SIDS,ABW,AW,533,Aruba
+UNESCO_UIS,unesco_uis_sids,UNESCO,SIDS,SIDS,AIA,AI,660,Anguilla
+UNESCO_UIS,unesco_uis_sids,UNESCO,SIDS,SIDS,ATG,AG,028,Antigua and Barbuda
+UNESCO_UIS,unesco_uis_sids,UNESCO,SIDS,SIDS,BHS,BS,044,Bahamas
+UNESCO_UIS,unesco_uis_sids,UNESCO,SIDS,SIDS,BLZ,BZ,084,Belize
+UNESCO_UIS,unesco_uis_sids,UNESCO,SIDS,SIDS,BRB,BB,052,Barbados
+UNESCO_UIS,unesco_uis_sids,UNESCO,SIDS,SIDS,COK,CK,184,Cook Islands
+UNESCO_UIS,unesco_uis_sids,UNESCO,SIDS,SIDS,COM,KM,174,Comoros
+UNESCO_UIS,unesco_uis_sids,UNESCO,SIDS,SIDS,CPV,CV,132,Cabo Verde
+UNESCO_UIS,unesco_uis_sids,UNESCO,SIDS,SIDS,CUB,CU,192,Cuba
+UNESCO_UIS,unesco_uis_sids,UNESCO,SIDS,SIDS,CUW,CW,531,Curaçao
+UNESCO_UIS,unesco_uis_sids,UNESCO,SIDS,SIDS,CYM,KY,136,Cayman Islands
+UNESCO_UIS,unesco_uis_sids,UNESCO,SIDS,SIDS,DMA,DM,212,Dominica
+UNESCO_UIS,unesco_uis_sids,UNESCO,SIDS,SIDS,DOM,DO,214,Dominican Republic
+UNESCO_UIS,unesco_uis_sids,UNESCO,SIDS,SIDS,FJI,FJ,242,Fiji
+UNESCO_UIS,unesco_uis_sids,UNESCO,SIDS,SIDS,FSM,FM,583,Micronesia (Federated States of)
+UNESCO_UIS,unesco_uis_sids,UNESCO,SIDS,SIDS,GNB,GW,624,Guinea-Bissau
+UNESCO_UIS,unesco_uis_sids,UNESCO,SIDS,SIDS,GRD,GD,308,Grenada
+UNESCO_UIS,unesco_uis_sids,UNESCO,SIDS,SIDS,GUY,GY,328,Guyana
+UNESCO_UIS,unesco_uis_sids,UNESCO,SIDS,SIDS,HTI,HT,332,Haiti
+UNESCO_UIS,unesco_uis_sids,UNESCO,SIDS,SIDS,JAM,JM,388,Jamaica
+UNESCO_UIS,unesco_uis_sids,UNESCO,SIDS,SIDS,KIR,KI,296,Kiribati
+UNESCO_UIS,unesco_uis_sids,UNESCO,SIDS,SIDS,KNA,KN,659,Saint Kitts and Nevis
+UNESCO_UIS,unesco_uis_sids,UNESCO,SIDS,SIDS,LCA,LC,662,Saint Lucia
+UNESCO_UIS,unesco_uis_sids,UNESCO,SIDS,SIDS,MDV,MV,462,Maldives
+UNESCO_UIS,unesco_uis_sids,UNESCO,SIDS,SIDS,MHL,MH,584,Marshall Islands
+UNESCO_UIS,unesco_uis_sids,UNESCO,SIDS,SIDS,MSR,MS,500,Montserrat
+UNESCO_UIS,unesco_uis_sids,UNESCO,SIDS,SIDS,MUS,MU,480,Mauritius
+UNESCO_UIS,unesco_uis_sids,UNESCO,SIDS,SIDS,NIU,NU,570,Niue
+UNESCO_UIS,unesco_uis_sids,UNESCO,SIDS,SIDS,NRU,NR,520,the Republic of Naoero
+UNESCO_UIS,unesco_uis_sids,UNESCO,SIDS,SIDS,PLW,PW,585,Palau
+UNESCO_UIS,unesco_uis_sids,UNESCO,SIDS,SIDS,PNG,PG,598,Papua New Guinea
+UNESCO_UIS,unesco_uis_sids,UNESCO,SIDS,SIDS,SGP,SG,702,Singapore
+UNESCO_UIS,unesco_uis_sids,UNESCO,SIDS,SIDS,SLB,SB,090,Solomon Islands
+UNESCO_UIS,unesco_uis_sids,UNESCO,SIDS,SIDS,STP,ST,678,Sao Tome and Principe
+UNESCO_UIS,unesco_uis_sids,UNESCO,SIDS,SIDS,SUR,SR,740,Suriname
+UNESCO_UIS,unesco_uis_sids,UNESCO,SIDS,SIDS,SXM,SX,534,Sint Maarten (Dutch part)
+UNESCO_UIS,unesco_uis_sids,UNESCO,SIDS,SIDS,SYC,SC,690,Seychelles
+UNESCO_UIS,unesco_uis_sids,UNESCO,SIDS,SIDS,TKL,TK,772,Tokelau
+UNESCO_UIS,unesco_uis_sids,UNESCO,SIDS,SIDS,TLS,TL,626,Timor-Leste
+UNESCO_UIS,unesco_uis_sids,UNESCO,SIDS,SIDS,TON,TO,776,Tonga
+UNESCO_UIS,unesco_uis_sids,UNESCO,SIDS,SIDS,TTO,TT,780,Trinidad and Tobago
+UNESCO_UIS,unesco_uis_sids,UNESCO,SIDS,SIDS,TUV,TV,798,Tuvalu
+UNESCO_UIS,unesco_uis_sids,UNESCO,SIDS,SIDS,VCT,VC,670,Saint Vincent and the Grenadines
+UNESCO_UIS,unesco_uis_sids,UNESCO,SIDS,SIDS,VGB,VG,092,British Virgin Islands
+UNESCO_UIS,unesco_uis_sids,UNESCO,SIDS,SIDS,VUT,VU,548,Vanuatu
+UNESCO_UIS,unesco_uis_sids,UNESCO,SIDS,SIDS,WSM,WS,882,Samoa

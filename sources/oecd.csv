@@ -1,62 +1,62 @@
-source_agency,aggregate_type_id,aggregate_type,native_aggregate_code,native_aggregate_name,country_iso3,country_iso2,native_country_name
-OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,AFG,,Afghanistan
-OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,AGO,,Angola
-OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,BDI,,Burundi
-OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,BFA,,Burkina Faso
-OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,BGD,,Bangladesh
-OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,CAF,,Central African Republic
-OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,CIV,,Côte d’Ivoire
-OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,CMR,,Cameroon
-OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,COD,,Democratic Republic of the Congo
-OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,COG,,Congo
-OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,COM,,Comoros
-OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,DJI,,Djibouti
-OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,ERI,,Eritrea
-OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,ETH,,Ethiopia
-OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,GAB,,Gabon
-OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,GIN,,Guinea
-OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,GMB,,Gambia
-OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,GNB,,Guinea-Bissau
-OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,GNQ,,Equatorial Guinea
-OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,GTM,,Guatemala
-OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,HTI,,Haiti
-OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,IRN,,Iran
-OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,IRQ,,Iraq
-OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,KEN,,Kenya
-OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,KHM,,Cambodia
-OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,LAO,,Lao People’s Democratic Republic
-OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,LBN,,Lebanon
-OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,LBR,,Liberia
-OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,LBY,,Libya
-OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,MDG,,Madagascar
-OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,MLI,,Mali
-OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,MMR,,Myanmar
-OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,MOZ,,Mozambique
-OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,MRT,,Mauritania
-OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,MWI,,Malawi
-OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,NER,,Niger
-OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,NGA,,Nigeria
-OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,NIC,,Nicaragua
-OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,PAK,,Pakistan
-OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,PNG,,Papua New Guinea
-OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,PRK,,Democratic People’s Republic of Korea
-OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,PSE,,Palestinian Authority or West Bank and Gaza Strip
-OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,RWA,,Rwanda
-OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,SDN,,Sudan
-OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,SLB,,Solomon Islands
-OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,SLE,,Sierra Leone
-OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,SOM,,Somalia
-OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,SSD,,South Sudan
-OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,SWZ,,Eswatini
-OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,SYR,,Syrian Arab Republic
-OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,TCD,,Chad
-OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,TGO,,Togo
-OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,TJK,,Tajikistan
-OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,TKM,,Turkmenistan
-OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,TLS,,Timor-Leste
-OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,TZA,,Tanzania
-OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,UGA,,Uganda
-OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,VEN,,Venezuela
-OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,YEM,,Yemen
-OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,ZMB,,Zambia
-OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,ZWE,,Zimbabwe
+source_agency,aggregate_type_id,aggregate_type,native_aggregate_code,native_aggregate_name,country_iso3,country_iso2,country_m49,native_country_name
+OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,AFG,AF,004,Afghanistan
+OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,AGO,AO,024,Angola
+OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,BDI,BI,108,Burundi
+OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,BFA,BF,854,Burkina Faso
+OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,BGD,BD,050,Bangladesh
+OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,CAF,CF,140,Central African Republic
+OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,CIV,CI,384,Côte d’Ivoire
+OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,CMR,CM,120,Cameroon
+OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,COD,CD,180,Democratic Republic of the Congo
+OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,COG,CG,178,Congo
+OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,COM,KM,174,Comoros
+OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,DJI,DJ,262,Djibouti
+OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,ERI,ER,232,Eritrea
+OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,ETH,ET,231,Ethiopia
+OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,GAB,GA,266,Gabon
+OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,GIN,GN,324,Guinea
+OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,GMB,GM,270,Gambia
+OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,GNB,GW,624,Guinea-Bissau
+OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,GNQ,GQ,226,Equatorial Guinea
+OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,GTM,GT,320,Guatemala
+OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,HTI,HT,332,Haiti
+OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,IRN,IR,364,Iran
+OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,IRQ,IQ,368,Iraq
+OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,KEN,KE,404,Kenya
+OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,KHM,KH,116,Cambodia
+OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,LAO,LA,418,Lao People’s Democratic Republic
+OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,LBN,LB,422,Lebanon
+OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,LBR,LR,430,Liberia
+OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,LBY,LY,434,Libya
+OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,MDG,MG,450,Madagascar
+OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,MLI,ML,466,Mali
+OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,MMR,MM,104,Myanmar
+OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,MOZ,MZ,508,Mozambique
+OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,MRT,MR,478,Mauritania
+OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,MWI,MW,454,Malawi
+OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,NER,NE,562,Niger
+OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,NGA,NG,566,Nigeria
+OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,NIC,NI,558,Nicaragua
+OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,PAK,PK,586,Pakistan
+OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,PNG,PG,598,Papua New Guinea
+OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,PRK,KP,408,Democratic People’s Republic of Korea
+OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,PSE,PS,275,Palestinian Authority or West Bank and Gaza Strip
+OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,RWA,RW,646,Rwanda
+OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,SDN,SD,729,Sudan
+OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,SLB,SB,090,Solomon Islands
+OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,SLE,SL,694,Sierra Leone
+OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,SOM,SO,706,Somalia
+OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,SSD,SS,728,South Sudan
+OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,SWZ,SZ,748,Eswatini
+OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,SYR,SY,760,Syrian Arab Republic
+OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,TCD,TD,148,Chad
+OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,TGO,TG,768,Togo
+OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,TJK,TJ,762,Tajikistan
+OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,TKM,TM,795,Turkmenistan
+OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,TLS,TL,626,Timor-Leste
+OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,TZA,TZ,834,Tanzania
+OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,UGA,UG,800,Uganda
+OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,VEN,VE,862,Venezuela
+OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,YEM,YE,887,Yemen
+OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,ZMB,ZM,894,Zambia
+OECD,OECD_FRAGILEANY,OECD Fragile Contexts,FSCAC,Contexts in high and extreme fragility,ZWE,ZW,716,Zimbabwe

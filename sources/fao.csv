@@ -1,0 +1,40 @@
+source_agency,aggregate_type_id,aggregate_type,native_aggregate_code,native_aggregate_name,country_iso3,country_iso2,country_m49,native_country_name
+FAO,FAO_LIFDC,Low Income Food Deficit Countries (LIFDCs),LIFDC,Low Income Food Deficit Countries (LIFDCs),AFG,AF,004,Afghanistan
+FAO,FAO_LIFDC,Low Income Food Deficit Countries (LIFDCs),LIFDC,Low Income Food Deficit Countries (LIFDCs),BDI,BI,108,Burundi
+FAO,FAO_LIFDC,Low Income Food Deficit Countries (LIFDCs),LIFDC,Low Income Food Deficit Countries (LIFDCs),BEN,BJ,204,Benin
+FAO,FAO_LIFDC,Low Income Food Deficit Countries (LIFDCs),LIFDC,Low Income Food Deficit Countries (LIFDCs),BFA,BF,854,Burkina Faso
+FAO,FAO_LIFDC,Low Income Food Deficit Countries (LIFDCs),LIFDC,Low Income Food Deficit Countries (LIFDCs),CAF,CF,140,Central African Republic
+FAO,FAO_LIFDC,Low Income Food Deficit Countries (LIFDCs),LIFDC,Low Income Food Deficit Countries (LIFDCs),CMR,CM,120,Cameroon
+FAO,FAO_LIFDC,Low Income Food Deficit Countries (LIFDCs),LIFDC,Low Income Food Deficit Countries (LIFDCs),COD,CD,180,Democratic Republic of the Congo
+FAO,FAO_LIFDC,Low Income Food Deficit Countries (LIFDCs),LIFDC,Low Income Food Deficit Countries (LIFDCs),COG,CG,178,Congo
+FAO,FAO_LIFDC,Low Income Food Deficit Countries (LIFDCs),LIFDC,Low Income Food Deficit Countries (LIFDCs),COM,KM,174,Comoros
+FAO,FAO_LIFDC,Low Income Food Deficit Countries (LIFDCs),LIFDC,Low Income Food Deficit Countries (LIFDCs),ERI,ER,232,Eritrea
+FAO,FAO_LIFDC,Low Income Food Deficit Countries (LIFDCs),LIFDC,Low Income Food Deficit Countries (LIFDCs),ETH,ET,231,Ethiopia
+FAO,FAO_LIFDC,Low Income Food Deficit Countries (LIFDCs),LIFDC,Low Income Food Deficit Countries (LIFDCs),GIN,GN,324,Guinea
+FAO,FAO_LIFDC,Low Income Food Deficit Countries (LIFDCs),LIFDC,Low Income Food Deficit Countries (LIFDCs),GMB,GM,270,Gambia
+FAO,FAO_LIFDC,Low Income Food Deficit Countries (LIFDCs),LIFDC,Low Income Food Deficit Countries (LIFDCs),GNB,GW,624,Guinea-Bissau
+FAO,FAO_LIFDC,Low Income Food Deficit Countries (LIFDCs),LIFDC,Low Income Food Deficit Countries (LIFDCs),HTI,HT,332,Haiti
+FAO,FAO_LIFDC,Low Income Food Deficit Countries (LIFDCs),LIFDC,Low Income Food Deficit Countries (LIFDCs),KEN,KE,404,Kenya
+FAO,FAO_LIFDC,Low Income Food Deficit Countries (LIFDCs),LIFDC,Low Income Food Deficit Countries (LIFDCs),KGZ,KG,417,Kyrgyzstan
+FAO,FAO_LIFDC,Low Income Food Deficit Countries (LIFDCs),LIFDC,Low Income Food Deficit Countries (LIFDCs),LBR,LR,430,Liberia
+FAO,FAO_LIFDC,Low Income Food Deficit Countries (LIFDCs),LIFDC,Low Income Food Deficit Countries (LIFDCs),LSO,LS,426,Lesotho
+FAO,FAO_LIFDC,Low Income Food Deficit Countries (LIFDCs),LIFDC,Low Income Food Deficit Countries (LIFDCs),MDG,MG,450,Madagascar
+FAO,FAO_LIFDC,Low Income Food Deficit Countries (LIFDCs),LIFDC,Low Income Food Deficit Countries (LIFDCs),MLI,ML,466,Mali
+FAO,FAO_LIFDC,Low Income Food Deficit Countries (LIFDCs),LIFDC,Low Income Food Deficit Countries (LIFDCs),MOZ,MZ,508,Mozambique
+FAO,FAO_LIFDC,Low Income Food Deficit Countries (LIFDCs),LIFDC,Low Income Food Deficit Countries (LIFDCs),MRT,MR,478,Mauritania
+FAO,FAO_LIFDC,Low Income Food Deficit Countries (LIFDCs),LIFDC,Low Income Food Deficit Countries (LIFDCs),MWI,MW,454,Malawi
+FAO,FAO_LIFDC,Low Income Food Deficit Countries (LIFDCs),LIFDC,Low Income Food Deficit Countries (LIFDCs),NER,NE,562,Niger
+FAO,FAO_LIFDC,Low Income Food Deficit Countries (LIFDCs),LIFDC,Low Income Food Deficit Countries (LIFDCs),NPL,NP,524,Nepal
+FAO,FAO_LIFDC,Low Income Food Deficit Countries (LIFDCs),LIFDC,Low Income Food Deficit Countries (LIFDCs),PRK,KP,408,Democratic People's Republic of Korea
+FAO,FAO_LIFDC,Low Income Food Deficit Countries (LIFDCs),LIFDC,Low Income Food Deficit Countries (LIFDCs),RWA,RW,646,Rwanda
+FAO,FAO_LIFDC,Low Income Food Deficit Countries (LIFDCs),LIFDC,Low Income Food Deficit Countries (LIFDCs),SDN,SD,729,Sudan
+FAO,FAO_LIFDC,Low Income Food Deficit Countries (LIFDCs),LIFDC,Low Income Food Deficit Countries (LIFDCs),SEN,SN,686,Senegal
+FAO,FAO_LIFDC,Low Income Food Deficit Countries (LIFDCs),LIFDC,Low Income Food Deficit Countries (LIFDCs),SLE,SL,694,Sierra Leone
+FAO,FAO_LIFDC,Low Income Food Deficit Countries (LIFDCs),LIFDC,Low Income Food Deficit Countries (LIFDCs),SOM,SO,706,Somalia
+FAO,FAO_LIFDC,Low Income Food Deficit Countries (LIFDCs),LIFDC,Low Income Food Deficit Countries (LIFDCs),SSD,SS,728,South Sudan
+FAO,FAO_LIFDC,Low Income Food Deficit Countries (LIFDCs),LIFDC,Low Income Food Deficit Countries (LIFDCs),SYR,SY,760,Syrian Arab Republic
+FAO,FAO_LIFDC,Low Income Food Deficit Countries (LIFDCs),LIFDC,Low Income Food Deficit Countries (LIFDCs),TCD,TD,148,Chad
+FAO,FAO_LIFDC,Low Income Food Deficit Countries (LIFDCs),LIFDC,Low Income Food Deficit Countries (LIFDCs),TGO,TG,768,Togo
+FAO,FAO_LIFDC,Low Income Food Deficit Countries (LIFDCs),LIFDC,Low Income Food Deficit Countries (LIFDCs),TJK,TJ,762,Tajikistan
+FAO,FAO_LIFDC,Low Income Food Deficit Countries (LIFDCs),LIFDC,Low Income Food Deficit Countries (LIFDCs),UGA,UG,800,Uganda
+FAO,FAO_LIFDC,Low Income Food Deficit Countries (LIFDCs),LIFDC,Low Income Food Deficit Countries (LIFDCs),YEM,YE,887,Yemen

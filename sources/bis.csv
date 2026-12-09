@@ -1,0 +1,448 @@
+source_agency,aggregate_type_id,aggregate_type,native_aggregate_code,native_aggregate_name,country_iso3,country_iso2,country_m49,native_country_name
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),1N,Offshore centres,ABW,AW,533,Aruba
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),1N,Offshore centres,BHR,BH,048,Bahrain
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),1N,Offshore centres,BHS,BS,044,The Bahamas
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),1N,Offshore centres,BMU,BM,060,Bermuda
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),1N,Offshore centres,BRB,BB,052,Barbados
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),1N,Offshore centres,CUW,CW,531,Curaçao
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),1N,Offshore centres,CYM,KY,136,Cayman Islands
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),1N,Offshore centres,GGY,GG,831,Guernsey
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),1N,Offshore centres,GIB,GI,292,Gibraltar
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),1N,Offshore centres,HKG,HK,344,Hong Kong SAR
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),1N,Offshore centres,IMN,IM,833,Isle of Man
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),1N,Offshore centres,JEY,JE,832,Jersey
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),1N,Offshore centres,LBN,LB,422,Lebanon
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),1N,Offshore centres,MAC,MO,446,Macao SAR
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),1N,Offshore centres,MUS,MU,480,Mauritius
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),1N,Offshore centres,PAN,PA,591,Panama
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),1N,Offshore centres,SGP,SG,702,Singapore
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),1N,Offshore centres,SXM,SX,534,Sint Maarten
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),1N,Offshore centres,VGB,VG,092,British Virgin Islands
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),1N,Offshore centres,VUT,VU,548,Vanuatu
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),1N,Offshore centres,WSM,WS,882,Samoa
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),1O,Caribbean offshore,ABW,AW,533,Aruba
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),1O,Caribbean offshore,BHS,BS,044,The Bahamas
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),1O,Caribbean offshore,BMU,BM,060,Bermuda
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),1O,Caribbean offshore,BRB,BB,052,Barbados
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),1O,Caribbean offshore,CUW,CW,531,Curaçao
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),1O,Caribbean offshore,CYM,KY,136,Cayman Islands
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),1O,Caribbean offshore,PAN,PA,591,Panama
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),1O,Caribbean offshore,SXM,SX,534,Sint Maarten
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),1O,Caribbean offshore,VGB,VG,092,British Virgin Islands
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),1P,Asian offshore,HKG,HK,344,Hong Kong SAR
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),1P,Asian offshore,MAC,MO,446,Macao SAR
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),1P,Asian offshore,SGP,SG,702,Singapore
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),1R,European offshore,GGY,GG,831,Guernsey
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),1R,European offshore,GIB,GI,292,Gibraltar
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),1R,European offshore,IMN,IM,833,Isle of Man
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),1R,European offshore,JEY,JE,832,Jersey
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),1T,Other offshore,BHR,BH,048,Bahrain
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),1T,Other offshore,LBN,LB,422,Lebanon
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),1T,Other offshore,MUS,MU,480,Mauritius
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),1T,Other offshore,VUT,VU,548,Vanuatu
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),1T,Other offshore,WSM,WS,882,Samoa
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),3C,Emerging Europe,ALB,AL,008,Albania
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),3C,Emerging Europe,BGR,BG,100,Bulgaria
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),3C,Emerging Europe,BIH,BA,070,Bosnia and Herzegovina
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),3C,Emerging Europe,BLR,BY,112,Belarus
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),3C,Emerging Europe,CZE,CZ,203,Czechia
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),3C,Emerging Europe,HRV,HR,191,Croatia
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),3C,Emerging Europe,HUN,HU,348,Hungary
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),3C,Emerging Europe,LTU,LT,440,Lithuania
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),3C,Emerging Europe,LVA,LV,428,Latvia
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),3C,Emerging Europe,MDA,MD,498,Moldova
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),3C,Emerging Europe,MKD,MK,807,North Macedonia
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),3C,Emerging Europe,MNE,ME,499,Montenegro
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),3C,Emerging Europe,POL,PL,616,Poland
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),3C,Emerging Europe,ROU,RO,642,Romania
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),3C,Emerging Europe,RUS,RU,643,Russia
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),3C,Emerging Europe,SRB,RS,688,Serbia
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),3C,Emerging Europe,TUR,TR,792,Türkiye
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),3C,Emerging Europe,UKR,UA,804,Ukraine
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4L,Other advanced,AUS,AU,036,Australia
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4L,Other advanced,CAN,CA,124,Canada
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4L,Other advanced,JPN,JP,392,Japan
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4L,Other advanced,NZL,NZ,554,New Zealand
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4L,Other advanced,USA,US,840,United States
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,AFG,AF,004,Afghanistan
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,AGO,AO,024,Angola
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,ALB,AL,008,Albania
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,ARE,AE,784,United Arab Emirates
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,ARG,AR,032,Argentina
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,ARM,AM,051,Armenia
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,ATF,TF,260,French Southern Territories
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,AZE,AZ,031,Azerbaijan
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,BDI,BI,108,Burundi
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,BEN,BJ,204,Benin
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,BES,BQ,535,"Bonaire, Sint Eustatius and Saba"
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,BFA,BF,854,Burkina Faso
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,BGD,BD,050,Bangladesh
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,BGR,BG,100,Bulgaria
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,BIH,BA,070,Bosnia and Herzegovina
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,BLR,BY,112,Belarus
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,BLZ,BZ,084,Belize
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,BOL,BO,068,Bolivia
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,BRA,BR,076,Brazil
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,BRN,BN,096,Brunei
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,BTN,BT,064,Bhutan
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,BWA,BW,072,Botswana
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,CAF,CF,140,Central African Republic
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,CHL,CL,152,Chile
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,CHN,CN,156,China
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,CIV,CI,384,Côte d'Ivoire
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,CMR,CM,120,Cameroon
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,COD,CD,180,Democratic Republic of the Congo
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,COG,CG,178,Republic of Congo
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,COL,CO,170,Colombia
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,COM,KM,174,Comoros
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,CPV,CV,132,Cabo Verde
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,CRI,CR,188,Costa Rica
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,CUB,CU,192,Cuba
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,CZE,CZ,203,Czechia
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,DJI,DJ,262,Djibouti
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,DMA,DM,212,Dominica
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,DOM,DO,214,Dominican Republic
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,DZA,DZ,012,Algeria
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,ECU,EC,218,Ecuador
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,EGY,EG,818,Egypt
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,ERI,ER,232,Eritrea
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,ETH,ET,231,Ethiopia
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,FJI,FJ,242,Fiji
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,FLK,FK,238,Falkland Islands
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,FSM,FM,583,Micronesia
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,GAB,GA,266,Gabon
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,GEO,GE,268,Georgia
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,GHA,GH,288,Ghana
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,GIN,GN,324,Guinea
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,GMB,GM,270,The Gambia
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,GNB,GW,624,Guinea-Bissau
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,GNQ,GQ,226,Equatorial Guinea
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,GRD,GD,308,Grenada
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,GTM,GT,320,Guatemala
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,GUY,GY,328,Guyana
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,HND,HN,340,Honduras
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,HRV,HR,191,Croatia
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,HTI,HT,332,Haiti
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,HUN,HU,348,Hungary
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,IDN,ID,360,Indonesia
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,IND,IN,356,India
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,IRN,IR,364,Iran
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,IRQ,IQ,368,Iraq
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,ISR,IL,376,Israel
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,JAM,JM,388,Jamaica
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,JOR,JO,400,Jordan
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,KAZ,KZ,398,Kazakhstan
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,KEN,KE,404,Kenya
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,KGZ,KG,417,Kyrgyz Republic
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,KHM,KH,116,Cambodia
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,KIR,KI,296,Kiribati
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,KOR,KR,410,Korea
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,KWT,KW,414,Kuwait
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,LAO,LA,418,Laos
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,LBR,LR,430,Liberia
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,LBY,LY,434,Libya
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,LCA,LC,662,St Lucia
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,LKA,LK,144,Sri Lanka
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,LSO,LS,426,Lesotho
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,LTU,LT,440,Lithuania
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,LVA,LV,428,Latvia
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,MAR,MA,504,Morocco
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,MDA,MD,498,Moldova
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,MDG,MG,450,Madagascar
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,MDV,MV,462,Maldives
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,MEX,MX,484,Mexico
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,MHL,MH,584,Marshall Islands
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,MKD,MK,807,North Macedonia
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,MLI,ML,466,Mali
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,MMR,MM,104,Myanmar
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,MNE,ME,499,Montenegro
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,MNG,MN,496,Mongolia
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,MOZ,MZ,508,Mozambique
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,MRT,MR,478,Mauritania
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,MWI,MW,454,Malawi
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,MYS,MY,458,Malaysia
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,NAM,NA,516,Namibia
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,NCL,NC,540,New Caledonia
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,NER,NE,562,Niger
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,NGA,NG,566,Nigeria
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,NIC,NI,558,Nicaragua
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,NPL,NP,524,Nepal
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,NRU,NR,520,Nauru
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,OMN,OM,512,Oman
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,PAK,PK,586,Pakistan
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,PER,PE,604,Peru
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,PHL,PH,608,Philippines
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,PLW,PW,585,Palau
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,PNG,PG,598,Papua New Guinea
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,POL,PL,616,Poland
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,PRK,KP,408,North Korea
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,PRY,PY,600,Paraguay
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,PSE,PS,275,Palestinian Territory
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,PYF,PF,258,French Polynesia
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,QAT,QA,634,Qatar
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,ROU,RO,642,Romania
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,RUS,RU,643,Russia
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,RWA,RW,646,Rwanda
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,SAU,SA,682,Saudi Arabia
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,SDN,SD,729,Sudan
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,SEN,SN,686,Senegal
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,SHN,SH,654,"St Helena, Ascension and Tristan da Cunha"
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,SLB,SB,090,Solomon Islands
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,SLE,SL,694,Sierra Leone
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,SLV,SV,222,El Salvador
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,SOM,SO,706,Somalia
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,SRB,RS,688,Serbia
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,SSD,SS,728,South Sudan
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,STP,ST,678,São Tomé and Príncipe
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,SUR,SR,740,Suriname
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,SWZ,SZ,748,Eswatini
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,SYC,SC,690,Seychelles
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,SYR,SY,760,Syria
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,TCA,TC,796,Turks and Caicos Islands
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,TCD,TD,148,Chad
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,TGO,TG,768,Togo
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,THA,TH,764,Thailand
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,TJK,TJ,762,Tajikistan
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,TKM,TM,795,Turkmenistan
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,TLS,TL,626,East Timor
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,TON,TO,776,Tonga
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,TTO,TT,780,Trinidad and Tobago
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,TUN,TN,788,Tunisia
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,TUR,TR,792,Türkiye
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,TUV,TV,798,Tuvalu
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,TZA,TZ,834,Tanzania
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,UGA,UG,800,Uganda
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,UKR,UA,804,Ukraine
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,URY,UY,858,Uruguay
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,UZB,UZ,860,Uzbekistan
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,VCT,VC,670,St Vincent and the Grenadines
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,VEN,VE,862,Venezuela
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,VNM,VN,704,Viet Nam
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,WLF,WF,876,Wallis and Futuna Islands
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,YEM,YE,887,Yemen
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,ZAF,ZA,710,South Africa
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,ZMB,ZM,894,Zambia
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4T,Emerging market and developing economies,ZWE,ZW,716,Zimbabwe
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4U,Emerging Latin America and Caribbean,ARG,AR,032,Argentina
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4U,Emerging Latin America and Caribbean,BES,BQ,535,"Bonaire, Sint Eustatius and Saba"
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4U,Emerging Latin America and Caribbean,BLZ,BZ,084,Belize
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4U,Emerging Latin America and Caribbean,BOL,BO,068,Bolivia
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4U,Emerging Latin America and Caribbean,BRA,BR,076,Brazil
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4U,Emerging Latin America and Caribbean,CHL,CL,152,Chile
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4U,Emerging Latin America and Caribbean,COL,CO,170,Colombia
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4U,Emerging Latin America and Caribbean,CRI,CR,188,Costa Rica
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4U,Emerging Latin America and Caribbean,CUB,CU,192,Cuba
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4U,Emerging Latin America and Caribbean,DMA,DM,212,Dominica
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4U,Emerging Latin America and Caribbean,DOM,DO,214,Dominican Republic
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4U,Emerging Latin America and Caribbean,ECU,EC,218,Ecuador
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4U,Emerging Latin America and Caribbean,FLK,FK,238,Falkland Islands
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4U,Emerging Latin America and Caribbean,GRD,GD,308,Grenada
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4U,Emerging Latin America and Caribbean,GTM,GT,320,Guatemala
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4U,Emerging Latin America and Caribbean,GUY,GY,328,Guyana
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4U,Emerging Latin America and Caribbean,HND,HN,340,Honduras
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4U,Emerging Latin America and Caribbean,HTI,HT,332,Haiti
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4U,Emerging Latin America and Caribbean,JAM,JM,388,Jamaica
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4U,Emerging Latin America and Caribbean,LCA,LC,662,St Lucia
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4U,Emerging Latin America and Caribbean,MEX,MX,484,Mexico
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4U,Emerging Latin America and Caribbean,NIC,NI,558,Nicaragua
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4U,Emerging Latin America and Caribbean,PER,PE,604,Peru
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4U,Emerging Latin America and Caribbean,PRY,PY,600,Paraguay
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4U,Emerging Latin America and Caribbean,SLV,SV,222,El Salvador
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4U,Emerging Latin America and Caribbean,SUR,SR,740,Suriname
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4U,Emerging Latin America and Caribbean,TCA,TC,796,Turks and Caicos Islands
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4U,Emerging Latin America and Caribbean,TTO,TT,780,Trinidad and Tobago
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4U,Emerging Latin America and Caribbean,URY,UY,858,Uruguay
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4U,Emerging Latin America and Caribbean,VCT,VC,670,St Vincent and the Grenadines
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4U,Emerging Latin America and Caribbean,VEN,VE,862,Venezuela
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4W,Emerging Africa and Middle East,AGO,AO,024,Angola
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4W,Emerging Africa and Middle East,ARE,AE,784,United Arab Emirates
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4W,Emerging Africa and Middle East,ATF,TF,260,French Southern Territories
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4W,Emerging Africa and Middle East,BDI,BI,108,Burundi
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4W,Emerging Africa and Middle East,BEN,BJ,204,Benin
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4W,Emerging Africa and Middle East,BFA,BF,854,Burkina Faso
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4W,Emerging Africa and Middle East,BWA,BW,072,Botswana
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4W,Emerging Africa and Middle East,CAF,CF,140,Central African Republic
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4W,Emerging Africa and Middle East,CIV,CI,384,Côte d'Ivoire
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4W,Emerging Africa and Middle East,CMR,CM,120,Cameroon
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4W,Emerging Africa and Middle East,COD,CD,180,Democratic Republic of the Congo
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4W,Emerging Africa and Middle East,COG,CG,178,Republic of Congo
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4W,Emerging Africa and Middle East,COM,KM,174,Comoros
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4W,Emerging Africa and Middle East,CPV,CV,132,Cabo Verde
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4W,Emerging Africa and Middle East,DJI,DJ,262,Djibouti
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4W,Emerging Africa and Middle East,DZA,DZ,012,Algeria
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4W,Emerging Africa and Middle East,EGY,EG,818,Egypt
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4W,Emerging Africa and Middle East,ERI,ER,232,Eritrea
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4W,Emerging Africa and Middle East,ETH,ET,231,Ethiopia
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4W,Emerging Africa and Middle East,GAB,GA,266,Gabon
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4W,Emerging Africa and Middle East,GHA,GH,288,Ghana
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4W,Emerging Africa and Middle East,GIN,GN,324,Guinea
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4W,Emerging Africa and Middle East,GMB,GM,270,The Gambia
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4W,Emerging Africa and Middle East,GNB,GW,624,Guinea-Bissau
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4W,Emerging Africa and Middle East,GNQ,GQ,226,Equatorial Guinea
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4W,Emerging Africa and Middle East,IRN,IR,364,Iran
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4W,Emerging Africa and Middle East,IRQ,IQ,368,Iraq
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4W,Emerging Africa and Middle East,ISR,IL,376,Israel
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4W,Emerging Africa and Middle East,JOR,JO,400,Jordan
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4W,Emerging Africa and Middle East,KEN,KE,404,Kenya
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4W,Emerging Africa and Middle East,KWT,KW,414,Kuwait
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4W,Emerging Africa and Middle East,LBR,LR,430,Liberia
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4W,Emerging Africa and Middle East,LBY,LY,434,Libya
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4W,Emerging Africa and Middle East,LSO,LS,426,Lesotho
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4W,Emerging Africa and Middle East,MAR,MA,504,Morocco
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4W,Emerging Africa and Middle East,MDG,MG,450,Madagascar
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4W,Emerging Africa and Middle East,MLI,ML,466,Mali
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4W,Emerging Africa and Middle East,MOZ,MZ,508,Mozambique
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4W,Emerging Africa and Middle East,MRT,MR,478,Mauritania
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4W,Emerging Africa and Middle East,MWI,MW,454,Malawi
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4W,Emerging Africa and Middle East,NAM,NA,516,Namibia
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4W,Emerging Africa and Middle East,NER,NE,562,Niger
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4W,Emerging Africa and Middle East,NGA,NG,566,Nigeria
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4W,Emerging Africa and Middle East,OMN,OM,512,Oman
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4W,Emerging Africa and Middle East,PSE,PS,275,Palestinian Territory
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4W,Emerging Africa and Middle East,QAT,QA,634,Qatar
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4W,Emerging Africa and Middle East,RWA,RW,646,Rwanda
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4W,Emerging Africa and Middle East,SAU,SA,682,Saudi Arabia
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4W,Emerging Africa and Middle East,SDN,SD,729,Sudan
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4W,Emerging Africa and Middle East,SEN,SN,686,Senegal
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4W,Emerging Africa and Middle East,SHN,SH,654,"St Helena, Ascension and Tristan da Cunha"
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4W,Emerging Africa and Middle East,SLE,SL,694,Sierra Leone
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4W,Emerging Africa and Middle East,SOM,SO,706,Somalia
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4W,Emerging Africa and Middle East,SSD,SS,728,South Sudan
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4W,Emerging Africa and Middle East,STP,ST,678,São Tomé and Príncipe
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4W,Emerging Africa and Middle East,SWZ,SZ,748,Eswatini
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4W,Emerging Africa and Middle East,SYC,SC,690,Seychelles
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4W,Emerging Africa and Middle East,SYR,SY,760,Syria
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4W,Emerging Africa and Middle East,TCD,TD,148,Chad
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4W,Emerging Africa and Middle East,TGO,TG,768,Togo
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4W,Emerging Africa and Middle East,TUN,TN,788,Tunisia
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4W,Emerging Africa and Middle East,TZA,TZ,834,Tanzania
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4W,Emerging Africa and Middle East,UGA,UG,800,Uganda
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4W,Emerging Africa and Middle East,YEM,YE,887,Yemen
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4W,Emerging Africa and Middle East,ZAF,ZA,710,South Africa
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4W,Emerging Africa and Middle East,ZMB,ZM,894,Zambia
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4W,Emerging Africa and Middle East,ZWE,ZW,716,Zimbabwe
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4Y,Emerging Asia and Pacific,AFG,AF,004,Afghanistan
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4Y,Emerging Asia and Pacific,ARM,AM,051,Armenia
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4Y,Emerging Asia and Pacific,AZE,AZ,031,Azerbaijan
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4Y,Emerging Asia and Pacific,BGD,BD,050,Bangladesh
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4Y,Emerging Asia and Pacific,BRN,BN,096,Brunei
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4Y,Emerging Asia and Pacific,BTN,BT,064,Bhutan
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4Y,Emerging Asia and Pacific,CHN,CN,156,China
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4Y,Emerging Asia and Pacific,FJI,FJ,242,Fiji
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4Y,Emerging Asia and Pacific,FSM,FM,583,Micronesia
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4Y,Emerging Asia and Pacific,GEO,GE,268,Georgia
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4Y,Emerging Asia and Pacific,IDN,ID,360,Indonesia
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4Y,Emerging Asia and Pacific,IND,IN,356,India
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4Y,Emerging Asia and Pacific,KAZ,KZ,398,Kazakhstan
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4Y,Emerging Asia and Pacific,KGZ,KG,417,Kyrgyz Republic
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4Y,Emerging Asia and Pacific,KHM,KH,116,Cambodia
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4Y,Emerging Asia and Pacific,KIR,KI,296,Kiribati
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4Y,Emerging Asia and Pacific,KOR,KR,410,Korea
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4Y,Emerging Asia and Pacific,LAO,LA,418,Laos
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4Y,Emerging Asia and Pacific,LKA,LK,144,Sri Lanka
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4Y,Emerging Asia and Pacific,MDV,MV,462,Maldives
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4Y,Emerging Asia and Pacific,MHL,MH,584,Marshall Islands
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4Y,Emerging Asia and Pacific,MMR,MM,104,Myanmar
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4Y,Emerging Asia and Pacific,MNG,MN,496,Mongolia
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4Y,Emerging Asia and Pacific,MYS,MY,458,Malaysia
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4Y,Emerging Asia and Pacific,NCL,NC,540,New Caledonia
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4Y,Emerging Asia and Pacific,NPL,NP,524,Nepal
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4Y,Emerging Asia and Pacific,NRU,NR,520,Nauru
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4Y,Emerging Asia and Pacific,PAK,PK,586,Pakistan
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4Y,Emerging Asia and Pacific,PHL,PH,608,Philippines
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4Y,Emerging Asia and Pacific,PLW,PW,585,Palau
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4Y,Emerging Asia and Pacific,PNG,PG,598,Papua New Guinea
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4Y,Emerging Asia and Pacific,PRK,KP,408,North Korea
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4Y,Emerging Asia and Pacific,PYF,PF,258,French Polynesia
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4Y,Emerging Asia and Pacific,SLB,SB,090,Solomon Islands
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4Y,Emerging Asia and Pacific,THA,TH,764,Thailand
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4Y,Emerging Asia and Pacific,TJK,TJ,762,Tajikistan
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4Y,Emerging Asia and Pacific,TKM,TM,795,Turkmenistan
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4Y,Emerging Asia and Pacific,TLS,TL,626,East Timor
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4Y,Emerging Asia and Pacific,TON,TO,776,Tonga
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4Y,Emerging Asia and Pacific,TUV,TV,798,Tuvalu
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4Y,Emerging Asia and Pacific,UZB,UZ,860,Uzbekistan
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4Y,Emerging Asia and Pacific,VNM,VN,704,Viet Nam
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),4Y,Emerging Asia and Pacific,WLF,WF,876,Wallis and Futuna Islands
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),5C,Euro area,AUT,AT,040,Austria
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),5C,Euro area,BEL,BE,056,Belgium
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),5C,Euro area,CYP,CY,196,Cyprus
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),5C,Euro area,DEU,DE,276,Germany
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),5C,Euro area,ESP,ES,724,Spain
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),5C,Euro area,EST,EE,233,Estonia
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),5C,Euro area,FIN,FI,246,Finland
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),5C,Euro area,FRA,FR,250,France
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),5C,Euro area,GRC,GR,300,Greece
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),5C,Euro area,IRL,IE,372,Ireland
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),5C,Euro area,ITA,IT,380,Italy
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),5C,Euro area,LUX,LU,442,Luxembourg
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),5C,Euro area,MLT,MT,470,Malta
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),5C,Euro area,NLD,NL,528,Netherlands
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),5C,Euro area,PRT,PT,620,Portugal
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),5C,Euro area,SVK,SK,703,Slovakia
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),5C,Euro area,SVN,SI,705,Slovenia
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),5K,Advanced Europe,AND,AD,020,Andorra
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),5K,Advanced Europe,AUT,AT,040,Austria
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),5K,Advanced Europe,BEL,BE,056,Belgium
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),5K,Advanced Europe,CHE,CH,756,Switzerland
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),5K,Advanced Europe,CYP,CY,196,Cyprus
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),5K,Advanced Europe,DEU,DE,276,Germany
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),5K,Advanced Europe,DNK,DK,208,Denmark
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),5K,Advanced Europe,ESP,ES,724,Spain
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),5K,Advanced Europe,EST,EE,233,Estonia
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),5K,Advanced Europe,FIN,FI,246,Finland
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),5K,Advanced Europe,FRA,FR,250,France
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),5K,Advanced Europe,FRO,FO,234,Faeroe Islands
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),5K,Advanced Europe,GBR,GB,826,United Kingdom
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),5K,Advanced Europe,GRC,GR,300,Greece
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),5K,Advanced Europe,GRL,GL,304,Greenland
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),5K,Advanced Europe,IRL,IE,372,Ireland
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),5K,Advanced Europe,ISL,IS,352,Iceland
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),5K,Advanced Europe,ITA,IT,380,Italy
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),5K,Advanced Europe,LIE,LI,438,Liechtenstein
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),5K,Advanced Europe,LUX,LU,442,Luxembourg
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),5K,Advanced Europe,MCO,MC,492,Monaco
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),5K,Advanced Europe,MLT,MT,470,Malta
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),5K,Advanced Europe,NLD,NL,528,Netherlands
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),5K,Advanced Europe,NOR,NO,578,Norway
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),5K,Advanced Europe,PRT,PT,620,Portugal
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),5K,Advanced Europe,SMR,SM,674,San Marino
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),5K,Advanced Europe,SVK,SK,703,Slovakia
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),5K,Advanced Europe,SVN,SI,705,Slovenia
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),5K,Advanced Europe,SWE,SE,752,Sweden
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),5K,Advanced Europe,VAT,VA,336,Vatican City State
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),5R,Advanced economies,AND,AD,020,Andorra
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),5R,Advanced economies,AUS,AU,036,Australia
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),5R,Advanced economies,AUT,AT,040,Austria
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),5R,Advanced economies,BEL,BE,056,Belgium
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),5R,Advanced economies,CAN,CA,124,Canada
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),5R,Advanced economies,CHE,CH,756,Switzerland
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),5R,Advanced economies,CYP,CY,196,Cyprus
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),5R,Advanced economies,DEU,DE,276,Germany
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),5R,Advanced economies,DNK,DK,208,Denmark
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),5R,Advanced economies,ESP,ES,724,Spain
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),5R,Advanced economies,EST,EE,233,Estonia
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),5R,Advanced economies,FIN,FI,246,Finland
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),5R,Advanced economies,FRA,FR,250,France
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),5R,Advanced economies,FRO,FO,234,Faeroe Islands
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),5R,Advanced economies,GBR,GB,826,United Kingdom
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),5R,Advanced economies,GRC,GR,300,Greece
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),5R,Advanced economies,GRL,GL,304,Greenland
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),5R,Advanced economies,IRL,IE,372,Ireland
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),5R,Advanced economies,ISL,IS,352,Iceland
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),5R,Advanced economies,ITA,IT,380,Italy
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),5R,Advanced economies,JPN,JP,392,Japan
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),5R,Advanced economies,LIE,LI,438,Liechtenstein
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),5R,Advanced economies,LUX,LU,442,Luxembourg
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),5R,Advanced economies,MCO,MC,492,Monaco
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),5R,Advanced economies,MLT,MT,470,Malta
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),5R,Advanced economies,NLD,NL,528,Netherlands
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),5R,Advanced economies,NOR,NO,578,Norway
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),5R,Advanced economies,NZL,NZ,554,New Zealand
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),5R,Advanced economies,PRT,PT,620,Portugal
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),5R,Advanced economies,SMR,SM,674,San Marino
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),5R,Advanced economies,SVK,SK,703,Slovakia
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),5R,Advanced economies,SVN,SI,705,Slovenia
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),5R,Advanced economies,SWE,SE,752,Sweden
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),5R,Advanced economies,USA,US,840,United States
+BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),5R,Advanced economies,VAT,VA,336,Vatican City State

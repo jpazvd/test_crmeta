@@ -1,0 +1,56 @@
+source_agency,aggregate_type_id,aggregate_type,native_aggregate_code,native_aggregate_name,country_iso3,country_iso2,country_m49,native_country_name
+AU,AU_AFRICA,African Union Regions,Central Africa,Central Africa,BDI,BI,108,Republic of Burundi
+AU,AU_AFRICA,African Union Regions,Central Africa,Central Africa,CAF,CF,140,Central African Republic
+AU,AU_AFRICA,African Union Regions,Central Africa,Central Africa,CMR,CM,120,Republic of Cameroon
+AU,AU_AFRICA,African Union Regions,Central Africa,Central Africa,COD,CD,180,Democratic Republic of Congo
+AU,AU_AFRICA,African Union Regions,Central Africa,Central Africa,COG,CG,178,Republic of the Congo
+AU,AU_AFRICA,African Union Regions,Central Africa,Central Africa,GAB,GA,266,Gabonese Republic
+AU,AU_AFRICA,African Union Regions,Central Africa,Central Africa,GNQ,GQ,226,Republic of Equatorial Guinea
+AU,AU_AFRICA,African Union Regions,Central Africa,Central Africa,STP,ST,678,Democratic Republic of São Tomé and Príncipe
+AU,AU_AFRICA,African Union Regions,Central Africa,Central Africa,TCD,TD,148,Republic of Chad
+AU,AU_AFRICA,African Union Regions,Eastern Africa,Eastern Africa,COM,KM,174,Union of the Comoros
+AU,AU_AFRICA,African Union Regions,Eastern Africa,Eastern Africa,DJI,DJ,262,Republic of Djibouti
+AU,AU_AFRICA,African Union Regions,Eastern Africa,Eastern Africa,ERI,ER,232,State of Eritrea
+AU,AU_AFRICA,African Union Regions,Eastern Africa,Eastern Africa,ETH,ET,231,Federal Democratic Republic of Ethiopia
+AU,AU_AFRICA,African Union Regions,Eastern Africa,Eastern Africa,KEN,KE,404,Republic of Kenya
+AU,AU_AFRICA,African Union Regions,Eastern Africa,Eastern Africa,MDG,MG,450,Republic of Madagascar
+AU,AU_AFRICA,African Union Regions,Eastern Africa,Eastern Africa,MUS,MU,480,Republic of Mauritius
+AU,AU_AFRICA,African Union Regions,Eastern Africa,Eastern Africa,RWA,RW,646,Republic of Rwanda
+AU,AU_AFRICA,African Union Regions,Eastern Africa,Eastern Africa,SDN,SD,729,Republic of the Sudan
+AU,AU_AFRICA,African Union Regions,Eastern Africa,Eastern Africa,SOM,SO,706,Federal Republic of Somalia
+AU,AU_AFRICA,African Union Regions,Eastern Africa,Eastern Africa,SSD,SS,728,Republic of South Sudan
+AU,AU_AFRICA,African Union Regions,Eastern Africa,Eastern Africa,SYC,SC,690,Republic of Seychelles
+AU,AU_AFRICA,African Union Regions,Eastern Africa,Eastern Africa,TZA,TZ,834,United Republic of Tanzania
+AU,AU_AFRICA,African Union Regions,Eastern Africa,Eastern Africa,UGA,UG,800,Republic of Uganda
+AU,AU_AFRICA,African Union Regions,Northern Africa,Northern Africa,DZA,DZ,012,People’s Democratic Republic of Algeria
+AU,AU_AFRICA,African Union Regions,Northern Africa,Northern Africa,EGY,EG,818,Arab Republic of Egypt
+AU,AU_AFRICA,African Union Regions,Northern Africa,Northern Africa,ESH,EH,732,Sahrawi Arab Democratic Republic
+AU,AU_AFRICA,African Union Regions,Northern Africa,Northern Africa,LBY,LY,434,Libya
+AU,AU_AFRICA,African Union Regions,Northern Africa,Northern Africa,MAR,MA,504,Kingdom of Morocco
+AU,AU_AFRICA,African Union Regions,Northern Africa,Northern Africa,MRT,MR,478,Islamic Republic of Mauritania
+AU,AU_AFRICA,African Union Regions,Northern Africa,Northern Africa,TUN,TN,788,Republic of Tunisia
+AU,AU_AFRICA,African Union Regions,Southern Africa,Southern Africa,AGO,AO,024,Republic of Angola
+AU,AU_AFRICA,African Union Regions,Southern Africa,Southern Africa,BWA,BW,072,Republic of Botswana
+AU,AU_AFRICA,African Union Regions,Southern Africa,Southern Africa,LSO,LS,426,Kingdom of Lesotho
+AU,AU_AFRICA,African Union Regions,Southern Africa,Southern Africa,MOZ,MZ,508,Republic of Mozambique
+AU,AU_AFRICA,African Union Regions,Southern Africa,Southern Africa,MWI,MW,454,Republic of Malawi
+AU,AU_AFRICA,African Union Regions,Southern Africa,Southern Africa,NAM,NA,516,Republic of Namibia
+AU,AU_AFRICA,African Union Regions,Southern Africa,Southern Africa,SWZ,SZ,748,Kingdom of Eswatini
+AU,AU_AFRICA,African Union Regions,Southern Africa,Southern Africa,ZAF,ZA,710,Republic of South Africa
+AU,AU_AFRICA,African Union Regions,Southern Africa,Southern Africa,ZMB,ZM,894,Republic of Zambia
+AU,AU_AFRICA,African Union Regions,Southern Africa,Southern Africa,ZWE,ZW,716,Republic of Zimbabwe
+AU,AU_AFRICA,African Union Regions,Western Africa,Western Africa,BEN,BJ,204,Republic of Benin
+AU,AU_AFRICA,African Union Regions,Western Africa,Western Africa,BFA,BF,854,Burkina Faso
+AU,AU_AFRICA,African Union Regions,Western Africa,Western Africa,CIV,CI,384,Republic of Côte d’Ivoire
+AU,AU_AFRICA,African Union Regions,Western Africa,Western Africa,CPV,CV,132,Republic of Cabo Verde
+AU,AU_AFRICA,African Union Regions,Western Africa,Western Africa,GHA,GH,288,Republic of Ghana
+AU,AU_AFRICA,African Union Regions,Western Africa,Western Africa,GIN,GN,324,Republic of Guinea
+AU,AU_AFRICA,African Union Regions,Western Africa,Western Africa,GMB,GM,270,Republic of the Gambia
+AU,AU_AFRICA,African Union Regions,Western Africa,Western Africa,GNB,GW,624,Republic of Guinea-Bissau
+AU,AU_AFRICA,African Union Regions,Western Africa,Western Africa,LBR,LR,430,Republic of Liberia
+AU,AU_AFRICA,African Union Regions,Western Africa,Western Africa,MLI,ML,466,Republic of Mali
+AU,AU_AFRICA,African Union Regions,Western Africa,Western Africa,NER,NE,562,Republic of Niger
+AU,AU_AFRICA,African Union Regions,Western Africa,Western Africa,NGA,NG,566,Federal Republic of Nigeria
+AU,AU_AFRICA,African Union Regions,Western Africa,Western Africa,SEN,SN,686,Republic of Senegal
+AU,AU_AFRICA,African Union Regions,Western Africa,Western Africa,SLE,SL,694,Republic of Sierra Leone
+AU,AU_AFRICA,African Union Regions,Western Africa,Western Africa,TGO,TG,768,Togolese Republic
