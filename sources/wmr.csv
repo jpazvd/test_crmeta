@@ -1,0 +1,81 @@
+source_agency,aggregate_type_id,aggregate_type,native_aggregate_code,native_aggregate_name,country_iso3,country_iso2,country_m49,native_country_name
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,AFG,AF,004,Afghanistan
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,AGO,AO,024,Angola
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,BDI,BI,108,Burundi
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,BEN,BJ,204,Benin
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,BFA,BF,854,Burkina Faso
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,BGD,BD,050,Bangladesh
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,BOL,BO,068,Bolivia (Plurinational State of)
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,BRA,BR,076,Brazil
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,BWA,BW,072,Botswana
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,CAF,CF,140,Central African Republic
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,CIV,CI,384,Côte d’Ivoire
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,CMR,CM,120,Cameroon
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,COD,CD,180,Democratic Republic of the Congo
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,COG,CG,178,Congo
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,COL,CO,170,Colombia
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,COM,KM,174,Comoros
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,CRI,CR,188,Costa Rica
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,DJI,DJ,262,Djibouti
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,DOM,DO,214,Dominican Republic
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,ECU,EC,218,Ecuador
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,ERI,ER,232,Eritrea
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,ETH,ET,231,Ethiopia
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,GAB,GA,266,Gabon
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,GHA,GH,288,Ghana
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,GIN,GN,324,Guinea
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,GMB,GM,270,Gambia
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,GNB,GW,624,Guinea-Bissau
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,GNQ,GQ,226,Equatorial Guinea
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,GTM,GT,320,Guatemala
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,GUF,GF,254,French Guiana
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,GUY,GY,328,Guyana
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,HND,HN,340,Honduras
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,HTI,HT,332,Haiti
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,IDN,ID,360,Indonesia
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,IND,IN,356,India
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,IRN,IR,364,Iran (Islamic Republic of)
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,KEN,KE,404,Kenya
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,KHM,KH,116,Cambodia
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,KOR,KR,410,Republic of Korea
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,LAO,LA,418,Lao People’s Democratic Republic
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,LBR,LR,430,Liberia
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,MDG,MG,450,Madagascar
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,MEX,MX,484,Mexico
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,MLI,ML,466,Mali
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,MMR,MM,104,Myanmar
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,MOZ,MZ,508,Mozambique
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,MRT,MR,478,Mauritania
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,MWI,MW,454,Malawi
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,NAM,NA,516,Namibia
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,NER,NE,562,Niger
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,NGA,NG,566,Nigeria
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,NIC,NI,558,Nicaragua
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,NPL,NP,524,Nepal
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,PAK,PK,586,Pakistan
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,PAN,PA,591,Panama
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,PER,PE,604,Peru
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,PHL,PH,608,Philippines
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,PNG,PG,598,Papua New Guinea
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,PRK,KP,408,Democratic People’s Republic of Korea
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,RWA,RW,646,Rwanda
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,SDN,SD,729,Sudan
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,SEN,SN,686,Senegal
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,SLB,SB,090,Solomon Islands
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,SLE,SL,694,Sierra Leone
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,SOM,SO,706,Somalia
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,SSD,SS,728,South Sudan
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,STP,ST,678,Sao Tome and Principe
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,SWZ,SZ,748,Eswatini
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,TCD,TD,148,Chad
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,TGO,TG,768,Togo
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,THA,TH,764,Thailand
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,TZA,TZ,834,United Republic of Tanzania
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,UGA,UG,800,Uganda
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,VEN,VE,862,Venezuela (Bolivarian Republic of)
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,VNM,VN,704,Viet Nam
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,VUT,VU,548,Vanuatu
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,YEM,YE,887,Yemen
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,ZAF,ZA,710,South Africa
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,ZMB,ZM,894,Zambia
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,ZWE,ZW,716,Zimbabwe

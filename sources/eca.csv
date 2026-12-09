@@ -1,0 +1,40 @@
+source_agency,aggregate_type_id,aggregate_type,native_aggregate_code,native_aggregate_name,country_iso3,country_iso2,country_m49,native_country_name
+ECA,ECA_SUBREGIONS,ECA subregions (subregional offices),Central Africa,Central Africa,CAF,CF,140,Central African Republic
+ECA,ECA_SUBREGIONS,ECA subregions (subregional offices),Central Africa,Central Africa,CMR,CM,120,Cameroon
+ECA,ECA_SUBREGIONS,ECA subregions (subregional offices),Central Africa,Central Africa,COG,CG,178,Congo
+ECA,ECA_SUBREGIONS,ECA subregions (subregional offices),Central Africa,Central Africa,GAB,GA,266,Gabon
+ECA,ECA_SUBREGIONS,ECA subregions (subregional offices),Central Africa,Central Africa,GNQ,GQ,226,Equatorial Guinea
+ECA,ECA_SUBREGIONS,ECA subregions (subregional offices),Central Africa,Central Africa,STP,ST,678,Sao Tome and Principe
+ECA,ECA_SUBREGIONS,ECA subregions (subregional offices),Central Africa,Central Africa,TCD,TD,148,Chad
+ECA,ECA_SUBREGIONS,ECA subregions (subregional offices),Eastern Africa,Eastern Africa,BDI,BI,108,Burundi
+ECA,ECA_SUBREGIONS,ECA subregions (subregional offices),Eastern Africa,Eastern Africa,COD,CD,180,Democratic Republic of Congo
+ECA,ECA_SUBREGIONS,ECA subregions (subregional offices),Eastern Africa,Eastern Africa,COM,KM,174,Comoros
+ECA,ECA_SUBREGIONS,ECA subregions (subregional offices),Eastern Africa,Eastern Africa,DJI,DJ,262,Djibouti
+ECA,ECA_SUBREGIONS,ECA subregions (subregional offices),Eastern Africa,Eastern Africa,ERI,ER,232,Eritrea
+ECA,ECA_SUBREGIONS,ECA subregions (subregional offices),Eastern Africa,Eastern Africa,ETH,ET,231,Ethiopia
+ECA,ECA_SUBREGIONS,ECA subregions (subregional offices),Eastern Africa,Eastern Africa,KEN,KE,404,Kenya
+ECA,ECA_SUBREGIONS,ECA subregions (subregional offices),Eastern Africa,Eastern Africa,MDG,MG,450,Madagascar
+ECA,ECA_SUBREGIONS,ECA subregions (subregional offices),Eastern Africa,Eastern Africa,RWA,RW,646,Rwanda
+ECA,ECA_SUBREGIONS,ECA subregions (subregional offices),Eastern Africa,Eastern Africa,SOM,SO,706,Somalia
+ECA,ECA_SUBREGIONS,ECA subregions (subregional offices),Eastern Africa,Eastern Africa,SSD,SS,728,South Sudan
+ECA,ECA_SUBREGIONS,ECA subregions (subregional offices),Eastern Africa,Eastern Africa,SYC,SC,690,Seychelles
+ECA,ECA_SUBREGIONS,ECA subregions (subregional offices),Eastern Africa,Eastern Africa,TZA,TZ,834,Tanzania
+ECA,ECA_SUBREGIONS,ECA subregions (subregional offices),Eastern Africa,Eastern Africa,UGA,UG,800,Uganda
+ECA,ECA_SUBREGIONS,ECA subregions (subregional offices),North Africa,North Africa,DZA,DZ,012,Algeria
+ECA,ECA_SUBREGIONS,ECA subregions (subregional offices),North Africa,North Africa,EGY,EG,818,Egypt
+ECA,ECA_SUBREGIONS,ECA subregions (subregional offices),North Africa,North Africa,LBY,LY,434,Libya
+ECA,ECA_SUBREGIONS,ECA subregions (subregional offices),North Africa,North Africa,MAR,MA,504,Morocco
+ECA,ECA_SUBREGIONS,ECA subregions (subregional offices),North Africa,North Africa,MRT,MR,478,Mauritania
+ECA,ECA_SUBREGIONS,ECA subregions (subregional offices),North Africa,North Africa,SDN,SD,729,Sudan
+ECA,ECA_SUBREGIONS,ECA subregions (subregional offices),North Africa,North Africa,TUN,TN,788,Tunisia
+ECA,ECA_SUBREGIONS,ECA subregions (subregional offices),Southern Africa,Southern Africa,AGO,AO,024,Angola
+ECA,ECA_SUBREGIONS,ECA subregions (subregional offices),Southern Africa,Southern Africa,BWA,BW,072,Botswana
+ECA,ECA_SUBREGIONS,ECA subregions (subregional offices),Southern Africa,Southern Africa,LSO,LS,426,Lesotho
+ECA,ECA_SUBREGIONS,ECA subregions (subregional offices),Southern Africa,Southern Africa,MOZ,MZ,508,Mozambique
+ECA,ECA_SUBREGIONS,ECA subregions (subregional offices),Southern Africa,Southern Africa,MUS,MU,480,Mauritius
+ECA,ECA_SUBREGIONS,ECA subregions (subregional offices),Southern Africa,Southern Africa,MWI,MW,454,Malawi
+ECA,ECA_SUBREGIONS,ECA subregions (subregional offices),Southern Africa,Southern Africa,NAM,NA,516,Namibia
+ECA,ECA_SUBREGIONS,ECA subregions (subregional offices),Southern Africa,Southern Africa,SWZ,SZ,748,Swaziland
+ECA,ECA_SUBREGIONS,ECA subregions (subregional offices),Southern Africa,Southern Africa,ZAF,ZA,710,South Africa
+ECA,ECA_SUBREGIONS,ECA subregions (subregional offices),Southern Africa,Southern Africa,ZMB,ZM,894,Zambia
+ECA,ECA_SUBREGIONS,ECA subregions (subregional offices),Southern Africa,Southern Africa,ZWE,ZW,716,Zimbabwe

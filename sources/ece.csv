@@ -1,0 +1,57 @@
+source_agency,aggregate_type_id,aggregate_type,native_aggregate_code,native_aggregate_name,country_iso3,country_iso2,country_m49,native_country_name
+ECE,ECE_MEMBERS,UNECE member States,Member States,Member States,ALB,AL,008,Albania
+ECE,ECE_MEMBERS,UNECE member States,Member States,Member States,AND,AD,020,Andorra
+ECE,ECE_MEMBERS,UNECE member States,Member States,Member States,ARM,AM,051,Armenia
+ECE,ECE_MEMBERS,UNECE member States,Member States,Member States,AUT,AT,040,Austria
+ECE,ECE_MEMBERS,UNECE member States,Member States,Member States,AZE,AZ,031,Azerbaijan
+ECE,ECE_MEMBERS,UNECE member States,Member States,Member States,BEL,BE,056,Belgium
+ECE,ECE_MEMBERS,UNECE member States,Member States,Member States,BGR,BG,100,Bulgaria
+ECE,ECE_MEMBERS,UNECE member States,Member States,Member States,BIH,BA,070,Bosnia and Herzegovina
+ECE,ECE_MEMBERS,UNECE member States,Member States,Member States,BLR,BY,112,Belarus
+ECE,ECE_MEMBERS,UNECE member States,Member States,Member States,CAN,CA,124,Canada
+ECE,ECE_MEMBERS,UNECE member States,Member States,Member States,CHE,CH,756,Switzerland
+ECE,ECE_MEMBERS,UNECE member States,Member States,Member States,CYP,CY,196,Cyprus
+ECE,ECE_MEMBERS,UNECE member States,Member States,Member States,CZE,CZ,203,Czech Republic
+ECE,ECE_MEMBERS,UNECE member States,Member States,Member States,DEU,DE,276,Germany
+ECE,ECE_MEMBERS,UNECE member States,Member States,Member States,DNK,DK,208,Denmark
+ECE,ECE_MEMBERS,UNECE member States,Member States,Member States,ESP,ES,724,Spain
+ECE,ECE_MEMBERS,UNECE member States,Member States,Member States,EST,EE,233,Estonia
+ECE,ECE_MEMBERS,UNECE member States,Member States,Member States,FIN,FI,246,Finland
+ECE,ECE_MEMBERS,UNECE member States,Member States,Member States,FRA,FR,250,France
+ECE,ECE_MEMBERS,UNECE member States,Member States,Member States,GBR,GB,826,United Kingdom of Great Britain and Northern Ireland
+ECE,ECE_MEMBERS,UNECE member States,Member States,Member States,GEO,GE,268,Georgia
+ECE,ECE_MEMBERS,UNECE member States,Member States,Member States,GRC,GR,300,Greece
+ECE,ECE_MEMBERS,UNECE member States,Member States,Member States,HRV,HR,191,Croatia
+ECE,ECE_MEMBERS,UNECE member States,Member States,Member States,HUN,HU,348,Hungary
+ECE,ECE_MEMBERS,UNECE member States,Member States,Member States,IRL,IE,372,Ireland
+ECE,ECE_MEMBERS,UNECE member States,Member States,Member States,ISL,IS,352,Iceland
+ECE,ECE_MEMBERS,UNECE member States,Member States,Member States,ISR,IL,376,Israel
+ECE,ECE_MEMBERS,UNECE member States,Member States,Member States,ITA,IT,380,Italy
+ECE,ECE_MEMBERS,UNECE member States,Member States,Member States,KAZ,KZ,398,Kazakhstan
+ECE,ECE_MEMBERS,UNECE member States,Member States,Member States,KGZ,KG,417,Kyrgyzstan
+ECE,ECE_MEMBERS,UNECE member States,Member States,Member States,LIE,LI,438,Liechtenstein
+ECE,ECE_MEMBERS,UNECE member States,Member States,Member States,LTU,LT,440,Lithuania
+ECE,ECE_MEMBERS,UNECE member States,Member States,Member States,LUX,LU,442,Luxembourg
+ECE,ECE_MEMBERS,UNECE member States,Member States,Member States,LVA,LV,428,Latvia
+ECE,ECE_MEMBERS,UNECE member States,Member States,Member States,MCO,MC,492,Monaco
+ECE,ECE_MEMBERS,UNECE member States,Member States,Member States,MDA,MD,498,Republic of Moldova
+ECE,ECE_MEMBERS,UNECE member States,Member States,Member States,MKD,MK,807,North Macedonia
+ECE,ECE_MEMBERS,UNECE member States,Member States,Member States,MLT,MT,470,Malta
+ECE,ECE_MEMBERS,UNECE member States,Member States,Member States,MNE,ME,499,Montenegro
+ECE,ECE_MEMBERS,UNECE member States,Member States,Member States,NLD,NL,528,Netherlands
+ECE,ECE_MEMBERS,UNECE member States,Member States,Member States,NOR,NO,578,Norway
+ECE,ECE_MEMBERS,UNECE member States,Member States,Member States,POL,PL,616,Poland
+ECE,ECE_MEMBERS,UNECE member States,Member States,Member States,PRT,PT,620,Portugal
+ECE,ECE_MEMBERS,UNECE member States,Member States,Member States,ROU,RO,642,Romania
+ECE,ECE_MEMBERS,UNECE member States,Member States,Member States,RUS,RU,643,Russian Federation
+ECE,ECE_MEMBERS,UNECE member States,Member States,Member States,SMR,SM,674,San Marino
+ECE,ECE_MEMBERS,UNECE member States,Member States,Member States,SRB,RS,688,Serbia
+ECE,ECE_MEMBERS,UNECE member States,Member States,Member States,SVK,SK,703,Slovakia
+ECE,ECE_MEMBERS,UNECE member States,Member States,Member States,SVN,SI,705,Slovenia
+ECE,ECE_MEMBERS,UNECE member States,Member States,Member States,SWE,SE,752,Sweden
+ECE,ECE_MEMBERS,UNECE member States,Member States,Member States,TJK,TJ,762,Tajikistan
+ECE,ECE_MEMBERS,UNECE member States,Member States,Member States,TKM,TM,795,Turkmenistan
+ECE,ECE_MEMBERS,UNECE member States,Member States,Member States,TUR,TR,792,Türkiye
+ECE,ECE_MEMBERS,UNECE member States,Member States,Member States,UKR,UA,804,Ukraine
+ECE,ECE_MEMBERS,UNECE member States,Member States,Member States,USA,US,840,United States of America
+ECE,ECE_MEMBERS,UNECE member States,Member States,Member States,UZB,UZ,860,Uzbekistan

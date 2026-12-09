@@ -863,6 +863,348 @@ EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,UKR,UA,804,Ukraine
 EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,USA,US,840,United States of America
 EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,UZB,UZ,860,Uzbekistan
 EBRD,EBRD_MEMBERS,EBRD shareholders,Shareholders,Shareholders,XKX,,,Kosovo
+ECA,ECA_SUBREGIONS,ECA subregions (subregional offices),Central Africa,Central Africa,CAF,CF,140,Central African Republic
+ECA,ECA_SUBREGIONS,ECA subregions (subregional offices),Central Africa,Central Africa,CMR,CM,120,Cameroon
+ECA,ECA_SUBREGIONS,ECA subregions (subregional offices),Central Africa,Central Africa,COG,CG,178,Congo
+ECA,ECA_SUBREGIONS,ECA subregions (subregional offices),Central Africa,Central Africa,GAB,GA,266,Gabon
+ECA,ECA_SUBREGIONS,ECA subregions (subregional offices),Central Africa,Central Africa,GNQ,GQ,226,Equatorial Guinea
+ECA,ECA_SUBREGIONS,ECA subregions (subregional offices),Central Africa,Central Africa,STP,ST,678,Sao Tome and Principe
+ECA,ECA_SUBREGIONS,ECA subregions (subregional offices),Central Africa,Central Africa,TCD,TD,148,Chad
+ECA,ECA_SUBREGIONS,ECA subregions (subregional offices),Eastern Africa,Eastern Africa,BDI,BI,108,Burundi
+ECA,ECA_SUBREGIONS,ECA subregions (subregional offices),Eastern Africa,Eastern Africa,COD,CD,180,Democratic Republic of Congo
+ECA,ECA_SUBREGIONS,ECA subregions (subregional offices),Eastern Africa,Eastern Africa,COM,KM,174,Comoros
+ECA,ECA_SUBREGIONS,ECA subregions (subregional offices),Eastern Africa,Eastern Africa,DJI,DJ,262,Djibouti
+ECA,ECA_SUBREGIONS,ECA subregions (subregional offices),Eastern Africa,Eastern Africa,ERI,ER,232,Eritrea
+ECA,ECA_SUBREGIONS,ECA subregions (subregional offices),Eastern Africa,Eastern Africa,ETH,ET,231,Ethiopia
+ECA,ECA_SUBREGIONS,ECA subregions (subregional offices),Eastern Africa,Eastern Africa,KEN,KE,404,Kenya
+ECA,ECA_SUBREGIONS,ECA subregions (subregional offices),Eastern Africa,Eastern Africa,MDG,MG,450,Madagascar
+ECA,ECA_SUBREGIONS,ECA subregions (subregional offices),Eastern Africa,Eastern Africa,RWA,RW,646,Rwanda
+ECA,ECA_SUBREGIONS,ECA subregions (subregional offices),Eastern Africa,Eastern Africa,SOM,SO,706,Somalia
+ECA,ECA_SUBREGIONS,ECA subregions (subregional offices),Eastern Africa,Eastern Africa,SSD,SS,728,South Sudan
+ECA,ECA_SUBREGIONS,ECA subregions (subregional offices),Eastern Africa,Eastern Africa,SYC,SC,690,Seychelles
+ECA,ECA_SUBREGIONS,ECA subregions (subregional offices),Eastern Africa,Eastern Africa,TZA,TZ,834,Tanzania
+ECA,ECA_SUBREGIONS,ECA subregions (subregional offices),Eastern Africa,Eastern Africa,UGA,UG,800,Uganda
+ECA,ECA_SUBREGIONS,ECA subregions (subregional offices),North Africa,North Africa,DZA,DZ,012,Algeria
+ECA,ECA_SUBREGIONS,ECA subregions (subregional offices),North Africa,North Africa,EGY,EG,818,Egypt
+ECA,ECA_SUBREGIONS,ECA subregions (subregional offices),North Africa,North Africa,LBY,LY,434,Libya
+ECA,ECA_SUBREGIONS,ECA subregions (subregional offices),North Africa,North Africa,MAR,MA,504,Morocco
+ECA,ECA_SUBREGIONS,ECA subregions (subregional offices),North Africa,North Africa,MRT,MR,478,Mauritania
+ECA,ECA_SUBREGIONS,ECA subregions (subregional offices),North Africa,North Africa,SDN,SD,729,Sudan
+ECA,ECA_SUBREGIONS,ECA subregions (subregional offices),North Africa,North Africa,TUN,TN,788,Tunisia
+ECA,ECA_SUBREGIONS,ECA subregions (subregional offices),Southern Africa,Southern Africa,AGO,AO,024,Angola
+ECA,ECA_SUBREGIONS,ECA subregions (subregional offices),Southern Africa,Southern Africa,BWA,BW,072,Botswana
+ECA,ECA_SUBREGIONS,ECA subregions (subregional offices),Southern Africa,Southern Africa,LSO,LS,426,Lesotho
+ECA,ECA_SUBREGIONS,ECA subregions (subregional offices),Southern Africa,Southern Africa,MOZ,MZ,508,Mozambique
+ECA,ECA_SUBREGIONS,ECA subregions (subregional offices),Southern Africa,Southern Africa,MUS,MU,480,Mauritius
+ECA,ECA_SUBREGIONS,ECA subregions (subregional offices),Southern Africa,Southern Africa,MWI,MW,454,Malawi
+ECA,ECA_SUBREGIONS,ECA subregions (subregional offices),Southern Africa,Southern Africa,NAM,NA,516,Namibia
+ECA,ECA_SUBREGIONS,ECA subregions (subregional offices),Southern Africa,Southern Africa,SWZ,SZ,748,Swaziland
+ECA,ECA_SUBREGIONS,ECA subregions (subregional offices),Southern Africa,Southern Africa,ZAF,ZA,710,South Africa
+ECA,ECA_SUBREGIONS,ECA subregions (subregional offices),Southern Africa,Southern Africa,ZMB,ZM,894,Zambia
+ECA,ECA_SUBREGIONS,ECA subregions (subregional offices),Southern Africa,Southern Africa,ZWE,ZW,716,Zimbabwe
+ECE,ECE_MEMBERS,UNECE member States,Member States,Member States,ALB,AL,008,Albania
+ECE,ECE_MEMBERS,UNECE member States,Member States,Member States,AND,AD,020,Andorra
+ECE,ECE_MEMBERS,UNECE member States,Member States,Member States,ARM,AM,051,Armenia
+ECE,ECE_MEMBERS,UNECE member States,Member States,Member States,AUT,AT,040,Austria
+ECE,ECE_MEMBERS,UNECE member States,Member States,Member States,AZE,AZ,031,Azerbaijan
+ECE,ECE_MEMBERS,UNECE member States,Member States,Member States,BEL,BE,056,Belgium
+ECE,ECE_MEMBERS,UNECE member States,Member States,Member States,BGR,BG,100,Bulgaria
+ECE,ECE_MEMBERS,UNECE member States,Member States,Member States,BIH,BA,070,Bosnia and Herzegovina
+ECE,ECE_MEMBERS,UNECE member States,Member States,Member States,BLR,BY,112,Belarus
+ECE,ECE_MEMBERS,UNECE member States,Member States,Member States,CAN,CA,124,Canada
+ECE,ECE_MEMBERS,UNECE member States,Member States,Member States,CHE,CH,756,Switzerland
+ECE,ECE_MEMBERS,UNECE member States,Member States,Member States,CYP,CY,196,Cyprus
+ECE,ECE_MEMBERS,UNECE member States,Member States,Member States,CZE,CZ,203,Czech Republic
+ECE,ECE_MEMBERS,UNECE member States,Member States,Member States,DEU,DE,276,Germany
+ECE,ECE_MEMBERS,UNECE member States,Member States,Member States,DNK,DK,208,Denmark
+ECE,ECE_MEMBERS,UNECE member States,Member States,Member States,ESP,ES,724,Spain
+ECE,ECE_MEMBERS,UNECE member States,Member States,Member States,EST,EE,233,Estonia
+ECE,ECE_MEMBERS,UNECE member States,Member States,Member States,FIN,FI,246,Finland
+ECE,ECE_MEMBERS,UNECE member States,Member States,Member States,FRA,FR,250,France
+ECE,ECE_MEMBERS,UNECE member States,Member States,Member States,GBR,GB,826,United Kingdom of Great Britain and Northern Ireland
+ECE,ECE_MEMBERS,UNECE member States,Member States,Member States,GEO,GE,268,Georgia
+ECE,ECE_MEMBERS,UNECE member States,Member States,Member States,GRC,GR,300,Greece
+ECE,ECE_MEMBERS,UNECE member States,Member States,Member States,HRV,HR,191,Croatia
+ECE,ECE_MEMBERS,UNECE member States,Member States,Member States,HUN,HU,348,Hungary
+ECE,ECE_MEMBERS,UNECE member States,Member States,Member States,IRL,IE,372,Ireland
+ECE,ECE_MEMBERS,UNECE member States,Member States,Member States,ISL,IS,352,Iceland
+ECE,ECE_MEMBERS,UNECE member States,Member States,Member States,ISR,IL,376,Israel
+ECE,ECE_MEMBERS,UNECE member States,Member States,Member States,ITA,IT,380,Italy
+ECE,ECE_MEMBERS,UNECE member States,Member States,Member States,KAZ,KZ,398,Kazakhstan
+ECE,ECE_MEMBERS,UNECE member States,Member States,Member States,KGZ,KG,417,Kyrgyzstan
+ECE,ECE_MEMBERS,UNECE member States,Member States,Member States,LIE,LI,438,Liechtenstein
+ECE,ECE_MEMBERS,UNECE member States,Member States,Member States,LTU,LT,440,Lithuania
+ECE,ECE_MEMBERS,UNECE member States,Member States,Member States,LUX,LU,442,Luxembourg
+ECE,ECE_MEMBERS,UNECE member States,Member States,Member States,LVA,LV,428,Latvia
+ECE,ECE_MEMBERS,UNECE member States,Member States,Member States,MCO,MC,492,Monaco
+ECE,ECE_MEMBERS,UNECE member States,Member States,Member States,MDA,MD,498,Republic of Moldova
+ECE,ECE_MEMBERS,UNECE member States,Member States,Member States,MKD,MK,807,North Macedonia
+ECE,ECE_MEMBERS,UNECE member States,Member States,Member States,MLT,MT,470,Malta
+ECE,ECE_MEMBERS,UNECE member States,Member States,Member States,MNE,ME,499,Montenegro
+ECE,ECE_MEMBERS,UNECE member States,Member States,Member States,NLD,NL,528,Netherlands
+ECE,ECE_MEMBERS,UNECE member States,Member States,Member States,NOR,NO,578,Norway
+ECE,ECE_MEMBERS,UNECE member States,Member States,Member States,POL,PL,616,Poland
+ECE,ECE_MEMBERS,UNECE member States,Member States,Member States,PRT,PT,620,Portugal
+ECE,ECE_MEMBERS,UNECE member States,Member States,Member States,ROU,RO,642,Romania
+ECE,ECE_MEMBERS,UNECE member States,Member States,Member States,RUS,RU,643,Russian Federation
+ECE,ECE_MEMBERS,UNECE member States,Member States,Member States,SMR,SM,674,San Marino
+ECE,ECE_MEMBERS,UNECE member States,Member States,Member States,SRB,RS,688,Serbia
+ECE,ECE_MEMBERS,UNECE member States,Member States,Member States,SVK,SK,703,Slovakia
+ECE,ECE_MEMBERS,UNECE member States,Member States,Member States,SVN,SI,705,Slovenia
+ECE,ECE_MEMBERS,UNECE member States,Member States,Member States,SWE,SE,752,Sweden
+ECE,ECE_MEMBERS,UNECE member States,Member States,Member States,TJK,TJ,762,Tajikistan
+ECE,ECE_MEMBERS,UNECE member States,Member States,Member States,TKM,TM,795,Turkmenistan
+ECE,ECE_MEMBERS,UNECE member States,Member States,Member States,TUR,TR,792,Türkiye
+ECE,ECE_MEMBERS,UNECE member States,Member States,Member States,UKR,UA,804,Ukraine
+ECE,ECE_MEMBERS,UNECE member States,Member States,Member States,USA,US,840,United States of America
+ECE,ECE_MEMBERS,UNECE member States,Member States,Member States,UZB,UZ,860,Uzbekistan
+ECLAC,ECLAC_MEMBERS,ECLAC member States and associate members,Associate members,Associate members,ABW,AW,533,Aruba
+ECLAC,ECLAC_MEMBERS,ECLAC member States and associate members,Associate members,Associate members,AIA,AI,660,Anguilla
+ECLAC,ECLAC_MEMBERS,ECLAC member States and associate members,Associate members,Associate members,BMU,BM,060,Bermuda
+ECLAC,ECLAC_MEMBERS,ECLAC member States and associate members,Associate members,Associate members,CUW,CW,531,Curaçao
+ECLAC,ECLAC_MEMBERS,ECLAC member States and associate members,Associate members,Associate members,CYM,KY,136,Cayman Islands
+ECLAC,ECLAC_MEMBERS,ECLAC member States and associate members,Associate members,Associate members,GLP,GP,312,Guadeloupe
+ECLAC,ECLAC_MEMBERS,ECLAC member States and associate members,Associate members,Associate members,GUF,GF,254,French Guiana
+ECLAC,ECLAC_MEMBERS,ECLAC member States and associate members,Associate members,Associate members,MSR,MS,500,Montserrat
+ECLAC,ECLAC_MEMBERS,ECLAC member States and associate members,Associate members,Associate members,MTQ,MQ,474,Martinique
+ECLAC,ECLAC_MEMBERS,ECLAC member States and associate members,Associate members,Associate members,PRI,PR,630,Puerto Rico
+ECLAC,ECLAC_MEMBERS,ECLAC member States and associate members,Associate members,Associate members,SXM,SX,534,Sint Maarten
+ECLAC,ECLAC_MEMBERS,ECLAC member States and associate members,Associate members,Associate members,TCA,TC,796,Turks and Caicos Islands
+ECLAC,ECLAC_MEMBERS,ECLAC member States and associate members,Associate members,Associate members,VGB,VG,092,British Virgin Islands
+ECLAC,ECLAC_MEMBERS,ECLAC member States and associate members,Associate members,Associate members,VIR,VI,850,United States Virgin Islands
+ECLAC,ECLAC_MEMBERS,ECLAC member States and associate members,Member States,Member States,ARG,AR,032,Argentina
+ECLAC,ECLAC_MEMBERS,ECLAC member States and associate members,Member States,Member States,ATG,AG,028,Antigua and Barbuda
+ECLAC,ECLAC_MEMBERS,ECLAC member States and associate members,Member States,Member States,BHS,BS,044,Bahamas
+ECLAC,ECLAC_MEMBERS,ECLAC member States and associate members,Member States,Member States,BLZ,BZ,084,Belize
+ECLAC,ECLAC_MEMBERS,ECLAC member States and associate members,Member States,Member States,BOL,BO,068,Bolivia (Plurinational State of)
+ECLAC,ECLAC_MEMBERS,ECLAC member States and associate members,Member States,Member States,BRA,BR,076,Brazil
+ECLAC,ECLAC_MEMBERS,ECLAC member States and associate members,Member States,Member States,BRB,BB,052,Barbados
+ECLAC,ECLAC_MEMBERS,ECLAC member States and associate members,Member States,Member States,CAN,CA,124,Canada
+ECLAC,ECLAC_MEMBERS,ECLAC member States and associate members,Member States,Member States,CHL,CL,152,Chile
+ECLAC,ECLAC_MEMBERS,ECLAC member States and associate members,Member States,Member States,COL,CO,170,Colombia
+ECLAC,ECLAC_MEMBERS,ECLAC member States and associate members,Member States,Member States,CRI,CR,188,Costa Rica
+ECLAC,ECLAC_MEMBERS,ECLAC member States and associate members,Member States,Member States,CUB,CU,192,Cuba
+ECLAC,ECLAC_MEMBERS,ECLAC member States and associate members,Member States,Member States,DEU,DE,276,Germany
+ECLAC,ECLAC_MEMBERS,ECLAC member States and associate members,Member States,Member States,DMA,DM,212,Dominica
+ECLAC,ECLAC_MEMBERS,ECLAC member States and associate members,Member States,Member States,DOM,DO,214,Dominican Republic
+ECLAC,ECLAC_MEMBERS,ECLAC member States and associate members,Member States,Member States,ECU,EC,218,Ecuador
+ECLAC,ECLAC_MEMBERS,ECLAC member States and associate members,Member States,Member States,ESP,ES,724,Spain
+ECLAC,ECLAC_MEMBERS,ECLAC member States and associate members,Member States,Member States,FRA,FR,250,France
+ECLAC,ECLAC_MEMBERS,ECLAC member States and associate members,Member States,Member States,GBR,GB,826,United Kingdom of Great Britain and Northern Ireland
+ECLAC,ECLAC_MEMBERS,ECLAC member States and associate members,Member States,Member States,GRD,GD,308,Grenada
+ECLAC,ECLAC_MEMBERS,ECLAC member States and associate members,Member States,Member States,GTM,GT,320,Guatemala
+ECLAC,ECLAC_MEMBERS,ECLAC member States and associate members,Member States,Member States,GUY,GY,328,Guyana
+ECLAC,ECLAC_MEMBERS,ECLAC member States and associate members,Member States,Member States,HND,HN,340,Honduras
+ECLAC,ECLAC_MEMBERS,ECLAC member States and associate members,Member States,Member States,HTI,HT,332,Haiti
+ECLAC,ECLAC_MEMBERS,ECLAC member States and associate members,Member States,Member States,ITA,IT,380,Italy
+ECLAC,ECLAC_MEMBERS,ECLAC member States and associate members,Member States,Member States,JAM,JM,388,Jamaica
+ECLAC,ECLAC_MEMBERS,ECLAC member States and associate members,Member States,Member States,JPN,JP,392,Japan
+ECLAC,ECLAC_MEMBERS,ECLAC member States and associate members,Member States,Member States,KNA,KN,659,Saint Kitts and Nevis
+ECLAC,ECLAC_MEMBERS,ECLAC member States and associate members,Member States,Member States,KOR,KR,410,Republic of Korea
+ECLAC,ECLAC_MEMBERS,ECLAC member States and associate members,Member States,Member States,LCA,LC,662,Saint Lucia
+ECLAC,ECLAC_MEMBERS,ECLAC member States and associate members,Member States,Member States,MEX,MX,484,Mexico
+ECLAC,ECLAC_MEMBERS,ECLAC member States and associate members,Member States,Member States,NIC,NI,558,Nicaragua
+ECLAC,ECLAC_MEMBERS,ECLAC member States and associate members,Member States,Member States,NLD,NL,528,Netherlands
+ECLAC,ECLAC_MEMBERS,ECLAC member States and associate members,Member States,Member States,NOR,NO,578,Norway
+ECLAC,ECLAC_MEMBERS,ECLAC member States and associate members,Member States,Member States,PAN,PA,591,Panama
+ECLAC,ECLAC_MEMBERS,ECLAC member States and associate members,Member States,Member States,PER,PE,604,Peru
+ECLAC,ECLAC_MEMBERS,ECLAC member States and associate members,Member States,Member States,PRT,PT,620,Portugal
+ECLAC,ECLAC_MEMBERS,ECLAC member States and associate members,Member States,Member States,PRY,PY,600,Paraguay
+ECLAC,ECLAC_MEMBERS,ECLAC member States and associate members,Member States,Member States,SLV,SV,222,El Salvador
+ECLAC,ECLAC_MEMBERS,ECLAC member States and associate members,Member States,Member States,SUR,SR,740,Suriname
+ECLAC,ECLAC_MEMBERS,ECLAC member States and associate members,Member States,Member States,TTO,TT,780,Trinidad and Tobago
+ECLAC,ECLAC_MEMBERS,ECLAC member States and associate members,Member States,Member States,TUR,TR,792,Türkiye
+ECLAC,ECLAC_MEMBERS,ECLAC member States and associate members,Member States,Member States,URY,UY,858,Uruguay
+ECLAC,ECLAC_MEMBERS,ECLAC member States and associate members,Member States,Member States,USA,US,840,United States of America
+ECLAC,ECLAC_MEMBERS,ECLAC member States and associate members,Member States,Member States,VCT,VC,670,Saint Vincent and the Grenadines
+ECLAC,ECLAC_MEMBERS,ECLAC member States and associate members,Member States,Member States,VEN,VE,862,Venezuela (Bolivarian Republic of)
+ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,Associate Members,Associate Members,ASM,AS,016,American Samoa
+ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,Associate Members,Associate Members,COK,CK,184,Cook Islands (the)
+ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,Associate Members,Associate Members,GUM,GU,316,Guam
+ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,Associate Members,Associate Members,HKG,HK,344,"Hong Kong, China"
+ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,Associate Members,Associate Members,MAC,MO,446,"Macao, China"
+ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,Associate Members,Associate Members,MNP,MP,580,Northern Mariana Islands (the)
+ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,Associate Members,Associate Members,NCL,NC,540,New Caledonia
+ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,Associate Members,Associate Members,NIU,NU,570,Niue
+ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,Associate Members,Associate Members,PYF,PF,258,French Polynesia
+ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,Members,Members,AFG,AF,004,Afghanistan
+ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,Members,Members,ARM,AM,051,Armenia
+ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,Members,Members,AUS,AU,036,Australia
+ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,Members,Members,AZE,AZ,031,Azerbaijan
+ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,Members,Members,BGD,BD,050,Bangladesh
+ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,Members,Members,BRN,BN,096,Brunei Darussalam
+ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,Members,Members,BTN,BT,064,Bhutan
+ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,Members,Members,CHN,CN,156,China
+ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,Members,Members,FJI,FJ,242,Fiji
+ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,Members,Members,FRA,FR,250,France
+ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,Members,Members,FSM,FM,583,Micronesia (Federated States of)
+ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,Members,Members,GBR,GB,826,United Kingdom of Great Britain and Northern Ireland (the)
+ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,Members,Members,GEO,GE,268,Georgia
+ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,Members,Members,IDN,ID,360,Indonesia
+ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,Members,Members,IND,IN,356,India
+ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,Members,Members,IRN,IR,364,Iran (Islamic Republic of)
+ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,Members,Members,JPN,JP,392,Japan
+ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,Members,Members,KAZ,KZ,398,Kazakhstan
+ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,Members,Members,KGZ,KG,417,Kyrgyzstan
+ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,Members,Members,KHM,KH,116,Cambodia
+ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,Members,Members,KIR,KI,296,Kiribati
+ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,Members,Members,KOR,KR,410,Republic of Korea (the)
+ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,Members,Members,LAO,LA,418,Lao People's Democratic Republic
+ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,Members,Members,LKA,LK,144,Sri Lanka
+ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,Members,Members,MDV,MV,462,Maldives
+ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,Members,Members,MHL,MH,584,Marshall Islands (the)
+ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,Members,Members,MMR,MM,104,Myanmar
+ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,Members,Members,MNG,MN,496,Mongolia
+ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,Members,Members,MYS,MY,458,Malaysia
+ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,Members,Members,NLD,NL,528,Netherlands (Kingdom of the)
+ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,Members,Members,NPL,NP,524,Nepal
+ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,Members,Members,NRU,NR,520,Naoero
+ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,Members,Members,NZL,NZ,554,New Zealand
+ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,Members,Members,PAK,PK,586,Pakistan
+ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,Members,Members,PHL,PH,608,Philippines (the)
+ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,Members,Members,PLW,PW,585,Palau
+ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,Members,Members,PNG,PG,598,Papua New Guinea
+ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,Members,Members,PRK,KP,408,Democratic People’s Republic of Korea
+ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,Members,Members,RUS,RU,643,Russian Federation (the)
+ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,Members,Members,SGP,SG,702,Singapore
+ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,Members,Members,SLB,SB,090,Solomon Islands
+ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,Members,Members,THA,TH,764,Thailand
+ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,Members,Members,TJK,TJ,762,Tajikistan
+ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,Members,Members,TKM,TM,795,Turkmenistan
+ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,Members,Members,TLS,TL,626,Timor-Leste
+ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,Members,Members,TON,TO,776,Tonga
+ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,Members,Members,TUR,TR,792,Türkiye
+ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,Members,Members,TUV,TV,798,Tuvalu
+ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,Members,Members,UZB,UZ,860,Uzbekistan
+ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,Members,Members,VNM,VN,704,Viet Nam
+ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,Members,Members,VUT,VU,548,Vanuatu
+ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,Members,Members,WSM,WS,882,Samoa
+ESCAP,ESCAP_SUBREGIONS,ESCAP subregions (subregional offices),East and North-East Asia,East and North-East Asia,CHN,CN,156,China
+ESCAP,ESCAP_SUBREGIONS,ESCAP subregions (subregional offices),East and North-East Asia,East and North-East Asia,HKG,HK,344,"Hong Kong, China"
+ESCAP,ESCAP_SUBREGIONS,ESCAP subregions (subregional offices),East and North-East Asia,East and North-East Asia,JPN,JP,392,Japan
+ESCAP,ESCAP_SUBREGIONS,ESCAP subregions (subregional offices),East and North-East Asia,East and North-East Asia,KOR,KR,410,Republic of Korea
+ESCAP,ESCAP_SUBREGIONS,ESCAP subregions (subregional offices),East and North-East Asia,East and North-East Asia,MAC,MO,446,"Macao, China"
+ESCAP,ESCAP_SUBREGIONS,ESCAP subregions (subregional offices),East and North-East Asia,East and North-East Asia,MNG,MN,496,Mongolia
+ESCAP,ESCAP_SUBREGIONS,ESCAP subregions (subregional offices),East and North-East Asia,East and North-East Asia,PRK,KP,408,Democratic People's Republic of Korea
+ESCAP,ESCAP_SUBREGIONS,ESCAP subregions (subregional offices),North and Central Asia,North and Central Asia,ARM,AM,051,Armenia
+ESCAP,ESCAP_SUBREGIONS,ESCAP subregions (subregional offices),North and Central Asia,North and Central Asia,AZE,AZ,031,Azerbaijan
+ESCAP,ESCAP_SUBREGIONS,ESCAP subregions (subregional offices),North and Central Asia,North and Central Asia,GEO,GE,268,Georgia
+ESCAP,ESCAP_SUBREGIONS,ESCAP subregions (subregional offices),North and Central Asia,North and Central Asia,KAZ,KZ,398,Kazakhstan
+ESCAP,ESCAP_SUBREGIONS,ESCAP subregions (subregional offices),North and Central Asia,North and Central Asia,KGZ,KG,417,Kyrgyzstan
+ESCAP,ESCAP_SUBREGIONS,ESCAP subregions (subregional offices),North and Central Asia,North and Central Asia,RUS,RU,643,Russian Federation
+ESCAP,ESCAP_SUBREGIONS,ESCAP subregions (subregional offices),North and Central Asia,North and Central Asia,TJK,TJ,762,Tajikistan
+ESCAP,ESCAP_SUBREGIONS,ESCAP subregions (subregional offices),North and Central Asia,North and Central Asia,TKM,TM,795,Turkmenistan
+ESCAP,ESCAP_SUBREGIONS,ESCAP subregions (subregional offices),North and Central Asia,North and Central Asia,UZB,UZ,860,Uzbekistan
+ESCAP,ESCAP_SUBREGIONS,ESCAP subregions (subregional offices),Pacific,Pacific,ASM,AS,016,American Samoa
+ESCAP,ESCAP_SUBREGIONS,ESCAP subregions (subregional offices),Pacific,Pacific,AUS,AU,036,Australia
+ESCAP,ESCAP_SUBREGIONS,ESCAP subregions (subregional offices),Pacific,Pacific,COK,CK,184,Cook Islands
+ESCAP,ESCAP_SUBREGIONS,ESCAP subregions (subregional offices),Pacific,Pacific,FJI,FJ,242,Fiji
+ESCAP,ESCAP_SUBREGIONS,ESCAP subregions (subregional offices),Pacific,Pacific,FSM,FM,583,Micronesia (Federated States of)
+ESCAP,ESCAP_SUBREGIONS,ESCAP subregions (subregional offices),Pacific,Pacific,GUM,GU,316,Guam
+ESCAP,ESCAP_SUBREGIONS,ESCAP subregions (subregional offices),Pacific,Pacific,KIR,KI,296,Kiribati
+ESCAP,ESCAP_SUBREGIONS,ESCAP subregions (subregional offices),Pacific,Pacific,MHL,MH,584,Marshall Islands
+ESCAP,ESCAP_SUBREGIONS,ESCAP subregions (subregional offices),Pacific,Pacific,MNP,MP,580,Northern Mariana Islands
+ESCAP,ESCAP_SUBREGIONS,ESCAP subregions (subregional offices),Pacific,Pacific,NCL,NC,540,New Caledonia
+ESCAP,ESCAP_SUBREGIONS,ESCAP subregions (subregional offices),Pacific,Pacific,NIU,NU,570,Niue
+ESCAP,ESCAP_SUBREGIONS,ESCAP subregions (subregional offices),Pacific,Pacific,NRU,NR,520,Naoero
+ESCAP,ESCAP_SUBREGIONS,ESCAP subregions (subregional offices),Pacific,Pacific,NZL,NZ,554,New Zealand
+ESCAP,ESCAP_SUBREGIONS,ESCAP subregions (subregional offices),Pacific,Pacific,PLW,PW,585,Palau
+ESCAP,ESCAP_SUBREGIONS,ESCAP subregions (subregional offices),Pacific,Pacific,PNG,PG,598,Papua New Guinea
+ESCAP,ESCAP_SUBREGIONS,ESCAP subregions (subregional offices),Pacific,Pacific,PYF,PF,258,French Polynesia
+ESCAP,ESCAP_SUBREGIONS,ESCAP subregions (subregional offices),Pacific,Pacific,SLB,SB,090,Solomon Islands
+ESCAP,ESCAP_SUBREGIONS,ESCAP subregions (subregional offices),Pacific,Pacific,TON,TO,776,Tonga
+ESCAP,ESCAP_SUBREGIONS,ESCAP subregions (subregional offices),Pacific,Pacific,TUV,TV,798,Tuvalu
+ESCAP,ESCAP_SUBREGIONS,ESCAP subregions (subregional offices),Pacific,Pacific,VUT,VU,548,Vanuatu
+ESCAP,ESCAP_SUBREGIONS,ESCAP subregions (subregional offices),Pacific,Pacific,WSM,WS,882,Samoa
+ESCAP,ESCAP_SUBREGIONS,ESCAP subregions (subregional offices),South and South-West Asia,South and South-West Asia,AFG,AF,004,Afghanistan
+ESCAP,ESCAP_SUBREGIONS,ESCAP subregions (subregional offices),South and South-West Asia,South and South-West Asia,BGD,BD,050,Bangladesh
+ESCAP,ESCAP_SUBREGIONS,ESCAP subregions (subregional offices),South and South-West Asia,South and South-West Asia,BTN,BT,064,Bhutan
+ESCAP,ESCAP_SUBREGIONS,ESCAP subregions (subregional offices),South and South-West Asia,South and South-West Asia,IND,IN,356,India
+ESCAP,ESCAP_SUBREGIONS,ESCAP subregions (subregional offices),South and South-West Asia,South and South-West Asia,IRN,IR,364,Islamic Republic of Iran
+ESCAP,ESCAP_SUBREGIONS,ESCAP subregions (subregional offices),South and South-West Asia,South and South-West Asia,LKA,LK,144,Sri Lanka
+ESCAP,ESCAP_SUBREGIONS,ESCAP subregions (subregional offices),South and South-West Asia,South and South-West Asia,MDV,MV,462,Maldives
+ESCAP,ESCAP_SUBREGIONS,ESCAP subregions (subregional offices),South and South-West Asia,South and South-West Asia,NPL,NP,524,Nepal
+ESCAP,ESCAP_SUBREGIONS,ESCAP subregions (subregional offices),South and South-West Asia,South and South-West Asia,PAK,PK,586,Pakistan
+ESCAP,ESCAP_SUBREGIONS,ESCAP subregions (subregional offices),South and South-West Asia,South and South-West Asia,TUR,TR,792,Türkiye
+ESCAP,ESCAP_SUBREGIONS,ESCAP subregions (subregional offices),South-East Asia,South-East Asia,BRN,BN,096,Brunei Darussalam
+ESCAP,ESCAP_SUBREGIONS,ESCAP subregions (subregional offices),South-East Asia,South-East Asia,IDN,ID,360,Indonesia
+ESCAP,ESCAP_SUBREGIONS,ESCAP subregions (subregional offices),South-East Asia,South-East Asia,KHM,KH,116,Cambodia
+ESCAP,ESCAP_SUBREGIONS,ESCAP subregions (subregional offices),South-East Asia,South-East Asia,LAO,LA,418,Lao PDR
+ESCAP,ESCAP_SUBREGIONS,ESCAP subregions (subregional offices),South-East Asia,South-East Asia,MMR,MM,104,Myanmar
+ESCAP,ESCAP_SUBREGIONS,ESCAP subregions (subregional offices),South-East Asia,South-East Asia,MYS,MY,458,Malaysia
+ESCAP,ESCAP_SUBREGIONS,ESCAP subregions (subregional offices),South-East Asia,South-East Asia,PHL,PH,608,Philippines
+ESCAP,ESCAP_SUBREGIONS,ESCAP subregions (subregional offices),South-East Asia,South-East Asia,SGP,SG,702,Singapore
+ESCAP,ESCAP_SUBREGIONS,ESCAP subregions (subregional offices),South-East Asia,South-East Asia,THA,TH,764,Thailand
+ESCAP,ESCAP_SUBREGIONS,ESCAP subregions (subregional offices),South-East Asia,South-East Asia,TLS,TL,626,Timor-Leste
+ESCAP,ESCAP_SUBREGIONS,ESCAP subregions (subregional offices),South-East Asia,South-East Asia,VNM,VN,704,Viet Nam
+ESCWA,ESCWA_ASDR_SUBREGIONS,Arab region and subregions of the Arab Sustainable Development Report 2024,Arab region,Arab region,ARE,AE,784,United Arab Emirates
+ESCWA,ESCWA_ASDR_SUBREGIONS,Arab region and subregions of the Arab Sustainable Development Report 2024,Arab region,Arab region,BHR,BH,048,Bahrain
+ESCWA,ESCWA_ASDR_SUBREGIONS,Arab region and subregions of the Arab Sustainable Development Report 2024,Arab region,Arab region,COM,KM,174,Comoros
+ESCWA,ESCWA_ASDR_SUBREGIONS,Arab region and subregions of the Arab Sustainable Development Report 2024,Arab region,Arab region,DJI,DJ,262,Djibouti
+ESCWA,ESCWA_ASDR_SUBREGIONS,Arab region and subregions of the Arab Sustainable Development Report 2024,Arab region,Arab region,DZA,DZ,012,Algeria
+ESCWA,ESCWA_ASDR_SUBREGIONS,Arab region and subregions of the Arab Sustainable Development Report 2024,Arab region,Arab region,EGY,EG,818,Egypt
+ESCWA,ESCWA_ASDR_SUBREGIONS,Arab region and subregions of the Arab Sustainable Development Report 2024,Arab region,Arab region,IRQ,IQ,368,Iraq
+ESCWA,ESCWA_ASDR_SUBREGIONS,Arab region and subregions of the Arab Sustainable Development Report 2024,Arab region,Arab region,JOR,JO,400,Jordan
+ESCWA,ESCWA_ASDR_SUBREGIONS,Arab region and subregions of the Arab Sustainable Development Report 2024,Arab region,Arab region,KWT,KW,414,Kuwait
+ESCWA,ESCWA_ASDR_SUBREGIONS,Arab region and subregions of the Arab Sustainable Development Report 2024,Arab region,Arab region,LBN,LB,422,Lebanon
+ESCWA,ESCWA_ASDR_SUBREGIONS,Arab region and subregions of the Arab Sustainable Development Report 2024,Arab region,Arab region,LBY,LY,434,Libya
+ESCWA,ESCWA_ASDR_SUBREGIONS,Arab region and subregions of the Arab Sustainable Development Report 2024,Arab region,Arab region,MAR,MA,504,Morocco
+ESCWA,ESCWA_ASDR_SUBREGIONS,Arab region and subregions of the Arab Sustainable Development Report 2024,Arab region,Arab region,MRT,MR,478,Mauritania
+ESCWA,ESCWA_ASDR_SUBREGIONS,Arab region and subregions of the Arab Sustainable Development Report 2024,Arab region,Arab region,OMN,OM,512,Oman
+ESCWA,ESCWA_ASDR_SUBREGIONS,Arab region and subregions of the Arab Sustainable Development Report 2024,Arab region,Arab region,PSE,PS,275,State of Palestine
+ESCWA,ESCWA_ASDR_SUBREGIONS,Arab region and subregions of the Arab Sustainable Development Report 2024,Arab region,Arab region,QAT,QA,634,Qatar
+ESCWA,ESCWA_ASDR_SUBREGIONS,Arab region and subregions of the Arab Sustainable Development Report 2024,Arab region,Arab region,SAU,SA,682,Saudi Arabia
+ESCWA,ESCWA_ASDR_SUBREGIONS,Arab region and subregions of the Arab Sustainable Development Report 2024,Arab region,Arab region,SDN,SD,729,Sudan
+ESCWA,ESCWA_ASDR_SUBREGIONS,Arab region and subregions of the Arab Sustainable Development Report 2024,Arab region,Arab region,SOM,SO,706,Somalia
+ESCWA,ESCWA_ASDR_SUBREGIONS,Arab region and subregions of the Arab Sustainable Development Report 2024,Arab region,Arab region,SYR,SY,760,Syrian Arab Republic
+ESCWA,ESCWA_ASDR_SUBREGIONS,Arab region and subregions of the Arab Sustainable Development Report 2024,Arab region,Arab region,TUN,TN,788,Tunisia
+ESCWA,ESCWA_ASDR_SUBREGIONS,Arab region and subregions of the Arab Sustainable Development Report 2024,Arab region,Arab region,YEM,YE,887,Yemen
+ESCWA,ESCWA_ASDR_SUBREGIONS,Arab region and subregions of the Arab Sustainable Development Report 2024,Countries in conflict subregion,Countries in conflict subregion,IRQ,IQ,368,Iraq
+ESCWA,ESCWA_ASDR_SUBREGIONS,Arab region and subregions of the Arab Sustainable Development Report 2024,Countries in conflict subregion,Countries in conflict subregion,LBY,LY,434,Libya
+ESCWA,ESCWA_ASDR_SUBREGIONS,Arab region and subregions of the Arab Sustainable Development Report 2024,Countries in conflict subregion,Countries in conflict subregion,PSE,PS,275,State of Palestine
+ESCWA,ESCWA_ASDR_SUBREGIONS,Arab region and subregions of the Arab Sustainable Development Report 2024,Countries in conflict subregion,Countries in conflict subregion,SDN,SD,729,Sudan
+ESCWA,ESCWA_ASDR_SUBREGIONS,Arab region and subregions of the Arab Sustainable Development Report 2024,Countries in conflict subregion,Countries in conflict subregion,SOM,SO,706,Somalia
+ESCWA,ESCWA_ASDR_SUBREGIONS,Arab region and subregions of the Arab Sustainable Development Report 2024,Countries in conflict subregion,Countries in conflict subregion,SYR,SY,760,Syrian Arab Republic
+ESCWA,ESCWA_ASDR_SUBREGIONS,Arab region and subregions of the Arab Sustainable Development Report 2024,Countries in conflict subregion,Countries in conflict subregion,YEM,YE,887,Yemen
+ESCWA,ESCWA_ASDR_SUBREGIONS,Arab region and subregions of the Arab Sustainable Development Report 2024,Gulf Cooperation Council (GCC) subregion,Gulf Cooperation Council (GCC) subregion,ARE,AE,784,United Arab Emirates
+ESCWA,ESCWA_ASDR_SUBREGIONS,Arab region and subregions of the Arab Sustainable Development Report 2024,Gulf Cooperation Council (GCC) subregion,Gulf Cooperation Council (GCC) subregion,BHR,BH,048,Bahrain
+ESCWA,ESCWA_ASDR_SUBREGIONS,Arab region and subregions of the Arab Sustainable Development Report 2024,Gulf Cooperation Council (GCC) subregion,Gulf Cooperation Council (GCC) subregion,KWT,KW,414,Kuwait
+ESCWA,ESCWA_ASDR_SUBREGIONS,Arab region and subregions of the Arab Sustainable Development Report 2024,Gulf Cooperation Council (GCC) subregion,Gulf Cooperation Council (GCC) subregion,OMN,OM,512,Oman
+ESCWA,ESCWA_ASDR_SUBREGIONS,Arab region and subregions of the Arab Sustainable Development Report 2024,Gulf Cooperation Council (GCC) subregion,Gulf Cooperation Council (GCC) subregion,QAT,QA,634,Qatar
+ESCWA,ESCWA_ASDR_SUBREGIONS,Arab region and subregions of the Arab Sustainable Development Report 2024,Gulf Cooperation Council (GCC) subregion,Gulf Cooperation Council (GCC) subregion,SAU,SA,682,Saudi Arabia
+ESCWA,ESCWA_ASDR_SUBREGIONS,Arab region and subregions of the Arab Sustainable Development Report 2024,Least developed countries (LDCs) subregion,Least developed countries (LDCs) subregion,COM,KM,174,Comoros
+ESCWA,ESCWA_ASDR_SUBREGIONS,Arab region and subregions of the Arab Sustainable Development Report 2024,Least developed countries (LDCs) subregion,Least developed countries (LDCs) subregion,DJI,DJ,262,Djibouti
+ESCWA,ESCWA_ASDR_SUBREGIONS,Arab region and subregions of the Arab Sustainable Development Report 2024,Least developed countries (LDCs) subregion,Least developed countries (LDCs) subregion,MRT,MR,478,Mauritania
+ESCWA,ESCWA_ASDR_SUBREGIONS,Arab region and subregions of the Arab Sustainable Development Report 2024,Least developed countries (LDCs) subregion,Least developed countries (LDCs) subregion,SDN,SD,729,Sudan
+ESCWA,ESCWA_ASDR_SUBREGIONS,Arab region and subregions of the Arab Sustainable Development Report 2024,Least developed countries (LDCs) subregion,Least developed countries (LDCs) subregion,SOM,SO,706,Somalia
+ESCWA,ESCWA_ASDR_SUBREGIONS,Arab region and subregions of the Arab Sustainable Development Report 2024,Least developed countries (LDCs) subregion,Least developed countries (LDCs) subregion,YEM,YE,887,Yemen
+ESCWA,ESCWA_ASDR_SUBREGIONS,Arab region and subregions of the Arab Sustainable Development Report 2024,Middle-income countries (MICs) subregion,Middle-income countries (MICs) subregion,DZA,DZ,012,Algeria
+ESCWA,ESCWA_ASDR_SUBREGIONS,Arab region and subregions of the Arab Sustainable Development Report 2024,Middle-income countries (MICs) subregion,Middle-income countries (MICs) subregion,EGY,EG,818,Egypt
+ESCWA,ESCWA_ASDR_SUBREGIONS,Arab region and subregions of the Arab Sustainable Development Report 2024,Middle-income countries (MICs) subregion,Middle-income countries (MICs) subregion,JOR,JO,400,Jordan
+ESCWA,ESCWA_ASDR_SUBREGIONS,Arab region and subregions of the Arab Sustainable Development Report 2024,Middle-income countries (MICs) subregion,Middle-income countries (MICs) subregion,LBN,LB,422,Lebanon
+ESCWA,ESCWA_ASDR_SUBREGIONS,Arab region and subregions of the Arab Sustainable Development Report 2024,Middle-income countries (MICs) subregion,Middle-income countries (MICs) subregion,MAR,MA,504,Morocco
+ESCWA,ESCWA_ASDR_SUBREGIONS,Arab region and subregions of the Arab Sustainable Development Report 2024,Middle-income countries (MICs) subregion,Middle-income countries (MICs) subregion,TUN,TN,788,Tunisia
+ESCWA,ESCWA_MEMBERS,ESCWA member States,Member States,Member States,ARE,AE,784,United Arab Emirates
+ESCWA,ESCWA_MEMBERS,ESCWA member States,Member States,Member States,BHR,BH,048,Kingdom of Bahrain
+ESCWA,ESCWA_MEMBERS,ESCWA member States,Member States,Member States,DJI,DJ,262,Republic of Djibouti
+ESCWA,ESCWA_MEMBERS,ESCWA member States,Member States,Member States,DZA,DZ,012,People’s Democratic Republic of Algeria
+ESCWA,ESCWA_MEMBERS,ESCWA member States,Member States,Member States,EGY,EG,818,Arab Republic of Egypt
+ESCWA,ESCWA_MEMBERS,ESCWA member States,Member States,Member States,IRQ,IQ,368,Republic of Iraq
+ESCWA,ESCWA_MEMBERS,ESCWA member States,Member States,Member States,JOR,JO,400,Hashemite Kingdom of Jordan
+ESCWA,ESCWA_MEMBERS,ESCWA member States,Member States,Member States,KWT,KW,414,State of Kuwait
+ESCWA,ESCWA_MEMBERS,ESCWA member States,Member States,Member States,LBN,LB,422,Lebanese Republic
+ESCWA,ESCWA_MEMBERS,ESCWA member States,Member States,Member States,LBY,LY,434,State of Libya
+ESCWA,ESCWA_MEMBERS,ESCWA member States,Member States,Member States,MAR,MA,504,Kingdom of Morocco
+ESCWA,ESCWA_MEMBERS,ESCWA member States,Member States,Member States,MRT,MR,478,Islamic Republic of Mauritania
+ESCWA,ESCWA_MEMBERS,ESCWA member States,Member States,Member States,OMN,OM,512,Sultanate of Oman
+ESCWA,ESCWA_MEMBERS,ESCWA member States,Member States,Member States,PSE,PS,275,State of Palestine
+ESCWA,ESCWA_MEMBERS,ESCWA member States,Member States,Member States,QAT,QA,634,State of Qatar
+ESCWA,ESCWA_MEMBERS,ESCWA member States,Member States,Member States,SAU,SA,682,Kingdom of Saudi Arabia
+ESCWA,ESCWA_MEMBERS,ESCWA member States,Member States,Member States,SDN,SD,729,Republic of Sudan
+ESCWA,ESCWA_MEMBERS,ESCWA member States,Member States,Member States,SOM,SO,706,Federal Republic of Somalia
+ESCWA,ESCWA_MEMBERS,ESCWA member States,Member States,Member States,SYR,SY,760,Syrian Arab Republic
+ESCWA,ESCWA_MEMBERS,ESCWA member States,Member States,Member States,TUN,TN,788,Republic of Tunisia
+ESCWA,ESCWA_MEMBERS,ESCWA member States,Member States,Member States,YEM,YE,887,Republic of Yemen
 FAO,FAO_LIFDC,Low Income Food Deficit Countries (LIFDCs),LIFDC,Low Income Food Deficit Countries (LIFDCs),AFG,AF,004,Afghanistan
 FAO,FAO_LIFDC,Low Income Food Deficit Countries (LIFDCs),LIFDC,Low Income Food Deficit Countries (LIFDCs),BDI,BI,108,Burundi
 FAO,FAO_LIFDC,Low Income Food Deficit Countries (LIFDCs),LIFDC,Low Income Food Deficit Countries (LIFDCs),BEN,BJ,204,Benin
@@ -4578,6 +4920,159 @@ UNESCO_UIS,unesco_uis_sids,UNESCO,SIDS,SIDS,VCT,VC,670,Saint Vincent and the Gre
 UNESCO_UIS,unesco_uis_sids,UNESCO,SIDS,SIDS,VGB,VG,092,British Virgin Islands
 UNESCO_UIS,unesco_uis_sids,UNESCO,SIDS,SIDS,VUT,VU,548,Vanuatu
 UNESCO_UIS,unesco_uis_sids,UNESCO,SIDS,SIDS,WSM,WS,882,Samoa
+UNFPA,UNFPA_REGIONS,UNFPA regions,Arab States,Arab States,DJI,DJ,262,Djibouti
+UNFPA,UNFPA_REGIONS,UNFPA regions,Arab States,Arab States,DZA,DZ,012,Algeria
+UNFPA,UNFPA_REGIONS,UNFPA regions,Arab States,Arab States,EGY,EG,818,Egypt
+UNFPA,UNFPA_REGIONS,UNFPA regions,Arab States,Arab States,IRQ,IQ,368,Iraq
+UNFPA,UNFPA_REGIONS,UNFPA regions,Arab States,Arab States,JOR,JO,400,Jordan
+UNFPA,UNFPA_REGIONS,UNFPA regions,Arab States,Arab States,LBN,LB,422,Lebanon
+UNFPA,UNFPA_REGIONS,UNFPA regions,Arab States,Arab States,LBY,LY,434,Libya
+UNFPA,UNFPA_REGIONS,UNFPA regions,Arab States,Arab States,MAR,MA,504,Morocco
+UNFPA,UNFPA_REGIONS,UNFPA regions,Arab States,Arab States,PSE,PS,275,State of Palestine
+UNFPA,UNFPA_REGIONS,UNFPA regions,Arab States,Arab States,SDN,SD,729,Sudan
+UNFPA,UNFPA_REGIONS,UNFPA regions,Arab States,Arab States,SOM,SO,706,Somalia
+UNFPA,UNFPA_REGIONS,UNFPA regions,Arab States,Arab States,SYR,SY,760,Syrian Arab Republic
+UNFPA,UNFPA_REGIONS,UNFPA regions,Arab States,Arab States,TUN,TN,788,Tunisia
+UNFPA,UNFPA_REGIONS,UNFPA regions,Arab States,Arab States,YEM,YE,887,Yemen
+UNFPA,UNFPA_REGIONS,UNFPA regions,Asia and the Pacific,Asia and the Pacific,AFG,AF,004,Afghanistan
+UNFPA,UNFPA_REGIONS,UNFPA regions,Asia and the Pacific,Asia and the Pacific,BGD,BD,050,Bangladesh
+UNFPA,UNFPA_REGIONS,UNFPA regions,Asia and the Pacific,Asia and the Pacific,BTN,BT,064,Bhutan
+UNFPA,UNFPA_REGIONS,UNFPA regions,Asia and the Pacific,Asia and the Pacific,CHN,CN,156,China
+UNFPA,UNFPA_REGIONS,UNFPA regions,Asia and the Pacific,Asia and the Pacific,COK,CK,184,Cook Islands
+UNFPA,UNFPA_REGIONS,UNFPA regions,Asia and the Pacific,Asia and the Pacific,FJI,FJ,242,Fiji
+UNFPA,UNFPA_REGIONS,UNFPA regions,Asia and the Pacific,Asia and the Pacific,FSM,FM,583,Federated States of Micronesia
+UNFPA,UNFPA_REGIONS,UNFPA regions,Asia and the Pacific,Asia and the Pacific,IDN,ID,360,Indonesia
+UNFPA,UNFPA_REGIONS,UNFPA regions,Asia and the Pacific,Asia and the Pacific,IND,IN,356,India
+UNFPA,UNFPA_REGIONS,UNFPA regions,Asia and the Pacific,Asia and the Pacific,IRN,IR,364,Iran (Islamic Republic of)
+UNFPA,UNFPA_REGIONS,UNFPA regions,Asia and the Pacific,Asia and the Pacific,JPN,JP,392,Japan
+UNFPA,UNFPA_REGIONS,UNFPA regions,Asia and the Pacific,Asia and the Pacific,KHM,KH,116,Cambodia
+UNFPA,UNFPA_REGIONS,UNFPA regions,Asia and the Pacific,Asia and the Pacific,KIR,KI,296,Kiribati
+UNFPA,UNFPA_REGIONS,UNFPA regions,Asia and the Pacific,Asia and the Pacific,LAO,LA,418,Lao People's Democratic Republic
+UNFPA,UNFPA_REGIONS,UNFPA regions,Asia and the Pacific,Asia and the Pacific,LKA,LK,144,Sri Lanka
+UNFPA,UNFPA_REGIONS,UNFPA regions,Asia and the Pacific,Asia and the Pacific,MDV,MV,462,Maldives
+UNFPA,UNFPA_REGIONS,UNFPA regions,Asia and the Pacific,Asia and the Pacific,MHL,MH,584,Marshall Islands
+UNFPA,UNFPA_REGIONS,UNFPA regions,Asia and the Pacific,Asia and the Pacific,MMR,MM,104,Myanmar
+UNFPA,UNFPA_REGIONS,UNFPA regions,Asia and the Pacific,Asia and the Pacific,MNG,MN,496,Mongolia
+UNFPA,UNFPA_REGIONS,UNFPA regions,Asia and the Pacific,Asia and the Pacific,MYS,MY,458,Malaysia
+UNFPA,UNFPA_REGIONS,UNFPA regions,Asia and the Pacific,Asia and the Pacific,NIU,NU,570,Niue
+UNFPA,UNFPA_REGIONS,UNFPA regions,Asia and the Pacific,Asia and the Pacific,NPL,NP,524,Nepal
+UNFPA,UNFPA_REGIONS,UNFPA regions,Asia and the Pacific,Asia and the Pacific,NRU,NR,520,Nauru
+UNFPA,UNFPA_REGIONS,UNFPA regions,Asia and the Pacific,Asia and the Pacific,PAK,PK,586,Pakistan
+UNFPA,UNFPA_REGIONS,UNFPA regions,Asia and the Pacific,Asia and the Pacific,PHL,PH,608,Philippines
+UNFPA,UNFPA_REGIONS,UNFPA regions,Asia and the Pacific,Asia and the Pacific,PLW,PW,585,Palau
+UNFPA,UNFPA_REGIONS,UNFPA regions,Asia and the Pacific,Asia and the Pacific,PNG,PG,598,Papua New Guinea
+UNFPA,UNFPA_REGIONS,UNFPA regions,Asia and the Pacific,Asia and the Pacific,PRK,KP,408,Democratic People's Republic of Korea
+UNFPA,UNFPA_REGIONS,UNFPA regions,Asia and the Pacific,Asia and the Pacific,SLB,SB,090,Solomon Islands
+UNFPA,UNFPA_REGIONS,UNFPA regions,Asia and the Pacific,Asia and the Pacific,THA,TH,764,Thailand
+UNFPA,UNFPA_REGIONS,UNFPA regions,Asia and the Pacific,Asia and the Pacific,TKL,TK,772,Tokelau Islands
+UNFPA,UNFPA_REGIONS,UNFPA regions,Asia and the Pacific,Asia and the Pacific,TLS,TL,626,Timor-Leste
+UNFPA,UNFPA_REGIONS,UNFPA regions,Asia and the Pacific,Asia and the Pacific,TON,TO,776,Tonga
+UNFPA,UNFPA_REGIONS,UNFPA regions,Asia and the Pacific,Asia and the Pacific,TUV,TV,798,Tuvalu
+UNFPA,UNFPA_REGIONS,UNFPA regions,Asia and the Pacific,Asia and the Pacific,VNM,VN,704,Viet Nam
+UNFPA,UNFPA_REGIONS,UNFPA regions,Asia and the Pacific,Asia and the Pacific,VUT,VU,548,Vanuatu
+UNFPA,UNFPA_REGIONS,UNFPA regions,Asia and the Pacific,Asia and the Pacific,WSM,WS,882,Samoa
+UNFPA,UNFPA_REGIONS,UNFPA regions,East and Southern Africa,East and Southern Africa,AGO,AO,024,Angola
+UNFPA,UNFPA_REGIONS,UNFPA regions,East and Southern Africa,East and Southern Africa,BDI,BI,108,Burundi
+UNFPA,UNFPA_REGIONS,UNFPA regions,East and Southern Africa,East and Southern Africa,BWA,BW,072,Botswana
+UNFPA,UNFPA_REGIONS,UNFPA regions,East and Southern Africa,East and Southern Africa,COD,CD,180,Democratic Republic of the Congo
+UNFPA,UNFPA_REGIONS,UNFPA regions,East and Southern Africa,East and Southern Africa,COM,KM,174,Comoros
+UNFPA,UNFPA_REGIONS,UNFPA regions,East and Southern Africa,East and Southern Africa,ERI,ER,232,Eritrea
+UNFPA,UNFPA_REGIONS,UNFPA regions,East and Southern Africa,East and Southern Africa,ETH,ET,231,Ethiopia
+UNFPA,UNFPA_REGIONS,UNFPA regions,East and Southern Africa,East and Southern Africa,KEN,KE,404,Kenya
+UNFPA,UNFPA_REGIONS,UNFPA regions,East and Southern Africa,East and Southern Africa,LSO,LS,426,Lesotho
+UNFPA,UNFPA_REGIONS,UNFPA regions,East and Southern Africa,East and Southern Africa,MDG,MG,450,Madagascar
+UNFPA,UNFPA_REGIONS,UNFPA regions,East and Southern Africa,East and Southern Africa,MOZ,MZ,508,Mozambique
+UNFPA,UNFPA_REGIONS,UNFPA regions,East and Southern Africa,East and Southern Africa,MWI,MW,454,Malawi
+UNFPA,UNFPA_REGIONS,UNFPA regions,East and Southern Africa,East and Southern Africa,NAM,NA,516,Namibia
+UNFPA,UNFPA_REGIONS,UNFPA regions,East and Southern Africa,East and Southern Africa,RWA,RW,646,Rwanda
+UNFPA,UNFPA_REGIONS,UNFPA regions,East and Southern Africa,East and Southern Africa,SSD,SS,728,South Sudan
+UNFPA,UNFPA_REGIONS,UNFPA regions,East and Southern Africa,East and Southern Africa,SWZ,SZ,748,Eswatini
+UNFPA,UNFPA_REGIONS,UNFPA regions,East and Southern Africa,East and Southern Africa,SYC,SC,690,Seychelles
+UNFPA,UNFPA_REGIONS,UNFPA regions,East and Southern Africa,East and Southern Africa,TZA,TZ,834,United Republic of Tanzania
+UNFPA,UNFPA_REGIONS,UNFPA regions,East and Southern Africa,East and Southern Africa,UGA,UG,800,Uganda
+UNFPA,UNFPA_REGIONS,UNFPA regions,East and Southern Africa,East and Southern Africa,ZAF,ZA,710,South Africa
+UNFPA,UNFPA_REGIONS,UNFPA regions,East and Southern Africa,East and Southern Africa,ZMB,ZM,894,Zambia
+UNFPA,UNFPA_REGIONS,UNFPA regions,East and Southern Africa,East and Southern Africa,ZWE,ZW,716,Zimbabwe
+UNFPA,UNFPA_REGIONS,UNFPA regions,Eastern Europe and Central Asia,Eastern Europe and Central Asia,ALB,AL,008,Albania
+UNFPA,UNFPA_REGIONS,UNFPA regions,Eastern Europe and Central Asia,Eastern Europe and Central Asia,ARM,AM,051,Armenia
+UNFPA,UNFPA_REGIONS,UNFPA regions,Eastern Europe and Central Asia,Eastern Europe and Central Asia,BIH,BA,070,Bosnia and Herzegovina
+UNFPA,UNFPA_REGIONS,UNFPA regions,Eastern Europe and Central Asia,Eastern Europe and Central Asia,BLR,BY,112,Belarus
+UNFPA,UNFPA_REGIONS,UNFPA regions,Eastern Europe and Central Asia,Eastern Europe and Central Asia,GEO,GE,268,Georgia
+UNFPA,UNFPA_REGIONS,UNFPA regions,Eastern Europe and Central Asia,Eastern Europe and Central Asia,KAZ,KZ,398,Kazakhstan
+UNFPA,UNFPA_REGIONS,UNFPA regions,Eastern Europe and Central Asia,Eastern Europe and Central Asia,KGZ,KG,417,Kyrgyzstan
+UNFPA,UNFPA_REGIONS,UNFPA regions,Eastern Europe and Central Asia,Eastern Europe and Central Asia,MDA,MD,498,Republic of Moldova
+UNFPA,UNFPA_REGIONS,UNFPA regions,Eastern Europe and Central Asia,Eastern Europe and Central Asia,MKD,MK,807,North Macedonia
+UNFPA,UNFPA_REGIONS,UNFPA regions,Eastern Europe and Central Asia,Eastern Europe and Central Asia,SRB,RS,688,Serbia
+UNFPA,UNFPA_REGIONS,UNFPA regions,Eastern Europe and Central Asia,Eastern Europe and Central Asia,TJK,TJ,762,Tajikistan
+UNFPA,UNFPA_REGIONS,UNFPA regions,Eastern Europe and Central Asia,Eastern Europe and Central Asia,TKM,TM,795,Turkmenistan
+UNFPA,UNFPA_REGIONS,UNFPA regions,Eastern Europe and Central Asia,Eastern Europe and Central Asia,TUR,TR,792,Türkiye
+UNFPA,UNFPA_REGIONS,UNFPA regions,Eastern Europe and Central Asia,Eastern Europe and Central Asia,UKR,UA,804,Ukraine
+UNFPA,UNFPA_REGIONS,UNFPA regions,Eastern Europe and Central Asia,Eastern Europe and Central Asia,UZB,UZ,860,Uzbekistan
+UNFPA,UNFPA_REGIONS,UNFPA regions,Eastern Europe and Central Asia,Eastern Europe and Central Asia,XKX,,,Kosovo (UNSCR 1244)
+UNFPA,UNFPA_REGIONS,UNFPA regions,Latin America and the Caribbean,Latin America and the Caribbean,ABW,AW,533,Aruba
+UNFPA,UNFPA_REGIONS,UNFPA regions,Latin America and the Caribbean,Latin America and the Caribbean,AIA,AI,660,Anguilla
+UNFPA,UNFPA_REGIONS,UNFPA regions,Latin America and the Caribbean,Latin America and the Caribbean,ARG,AR,032,Argentina
+UNFPA,UNFPA_REGIONS,UNFPA regions,Latin America and the Caribbean,Latin America and the Caribbean,ATG,AG,028,Antigua and Barbuda
+UNFPA,UNFPA_REGIONS,UNFPA regions,Latin America and the Caribbean,Latin America and the Caribbean,BHS,BS,044,Bahamas
+UNFPA,UNFPA_REGIONS,UNFPA regions,Latin America and the Caribbean,Latin America and the Caribbean,BLZ,BZ,084,Belize
+UNFPA,UNFPA_REGIONS,UNFPA regions,Latin America and the Caribbean,Latin America and the Caribbean,BMU,BM,060,Bermuda
+UNFPA,UNFPA_REGIONS,UNFPA regions,Latin America and the Caribbean,Latin America and the Caribbean,BOL,BO,068,Bolivia (Plurinational State of)
+UNFPA,UNFPA_REGIONS,UNFPA regions,Latin America and the Caribbean,Latin America and the Caribbean,BRA,BR,076,Brazil
+UNFPA,UNFPA_REGIONS,UNFPA regions,Latin America and the Caribbean,Latin America and the Caribbean,BRB,BB,052,Barbados
+UNFPA,UNFPA_REGIONS,UNFPA regions,Latin America and the Caribbean,Latin America and the Caribbean,COL,CO,170,Colombia
+UNFPA,UNFPA_REGIONS,UNFPA regions,Latin America and the Caribbean,Latin America and the Caribbean,CRI,CR,188,Costa Rica
+UNFPA,UNFPA_REGIONS,UNFPA regions,Latin America and the Caribbean,Latin America and the Caribbean,CUB,CU,192,Cuba
+UNFPA,UNFPA_REGIONS,UNFPA regions,Latin America and the Caribbean,Latin America and the Caribbean,CUW,CW,531,Curacao
+UNFPA,UNFPA_REGIONS,UNFPA regions,Latin America and the Caribbean,Latin America and the Caribbean,CYM,KY,136,Cayman Islands
+UNFPA,UNFPA_REGIONS,UNFPA regions,Latin America and the Caribbean,Latin America and the Caribbean,DMA,DM,212,Dominica
+UNFPA,UNFPA_REGIONS,UNFPA regions,Latin America and the Caribbean,Latin America and the Caribbean,DOM,DO,214,Dominican Republic
+UNFPA,UNFPA_REGIONS,UNFPA regions,Latin America and the Caribbean,Latin America and the Caribbean,ECU,EC,218,Ecuador
+UNFPA,UNFPA_REGIONS,UNFPA regions,Latin America and the Caribbean,Latin America and the Caribbean,GRD,GD,308,Grenada
+UNFPA,UNFPA_REGIONS,UNFPA regions,Latin America and the Caribbean,Latin America and the Caribbean,GTM,GT,320,Guatemala
+UNFPA,UNFPA_REGIONS,UNFPA regions,Latin America and the Caribbean,Latin America and the Caribbean,GUY,GY,328,Guyana
+UNFPA,UNFPA_REGIONS,UNFPA regions,Latin America and the Caribbean,Latin America and the Caribbean,HND,HN,340,Honduras
+UNFPA,UNFPA_REGIONS,UNFPA regions,Latin America and the Caribbean,Latin America and the Caribbean,HTI,HT,332,Haiti
+UNFPA,UNFPA_REGIONS,UNFPA regions,Latin America and the Caribbean,Latin America and the Caribbean,JAM,JM,388,Jamaica
+UNFPA,UNFPA_REGIONS,UNFPA regions,Latin America and the Caribbean,Latin America and the Caribbean,KNA,KN,659,St. Kitts and Nevis
+UNFPA,UNFPA_REGIONS,UNFPA regions,Latin America and the Caribbean,Latin America and the Caribbean,LCA,LC,662,St. Lucia
+UNFPA,UNFPA_REGIONS,UNFPA regions,Latin America and the Caribbean,Latin America and the Caribbean,MEX,MX,484,Mexico
+UNFPA,UNFPA_REGIONS,UNFPA regions,Latin America and the Caribbean,Latin America and the Caribbean,MSR,MS,500,Montserrat
+UNFPA,UNFPA_REGIONS,UNFPA regions,Latin America and the Caribbean,Latin America and the Caribbean,NIC,NI,558,Nicaragua
+UNFPA,UNFPA_REGIONS,UNFPA regions,Latin America and the Caribbean,Latin America and the Caribbean,PAN,PA,591,Panama
+UNFPA,UNFPA_REGIONS,UNFPA regions,Latin America and the Caribbean,Latin America and the Caribbean,PER,PE,604,Peru
+UNFPA,UNFPA_REGIONS,UNFPA regions,Latin America and the Caribbean,Latin America and the Caribbean,PRY,PY,600,Paraguay
+UNFPA,UNFPA_REGIONS,UNFPA regions,Latin America and the Caribbean,Latin America and the Caribbean,SLV,SV,222,El Salvador
+UNFPA,UNFPA_REGIONS,UNFPA regions,Latin America and the Caribbean,Latin America and the Caribbean,SUR,SR,740,Suriname
+UNFPA,UNFPA_REGIONS,UNFPA regions,Latin America and the Caribbean,Latin America and the Caribbean,SXM,SX,534,Sint Maarten
+UNFPA,UNFPA_REGIONS,UNFPA regions,Latin America and the Caribbean,Latin America and the Caribbean,TCA,TC,796,Turks and Caicos Islands
+UNFPA,UNFPA_REGIONS,UNFPA regions,Latin America and the Caribbean,Latin America and the Caribbean,TTO,TT,780,Trinidad and Tobago
+UNFPA,UNFPA_REGIONS,UNFPA regions,Latin America and the Caribbean,Latin America and the Caribbean,URY,UY,858,Uruguay
+UNFPA,UNFPA_REGIONS,UNFPA regions,Latin America and the Caribbean,Latin America and the Caribbean,VCT,VC,670,St. Vincent and the Grenadines
+UNFPA,UNFPA_REGIONS,UNFPA regions,Latin America and the Caribbean,Latin America and the Caribbean,VEN,VE,862,Venezuela (Bolivarian Republic of)
+UNFPA,UNFPA_REGIONS,UNFPA regions,Latin America and the Caribbean,Latin America and the Caribbean,VGB,VG,092,British Virgin Islands
+UNFPA,UNFPA_REGIONS,UNFPA regions,West and Central Africa,West and Central Africa,BEN,BJ,204,Benin
+UNFPA,UNFPA_REGIONS,UNFPA regions,West and Central Africa,West and Central Africa,BFA,BF,854,Burkina Faso
+UNFPA,UNFPA_REGIONS,UNFPA regions,West and Central Africa,West and Central Africa,CAF,CF,140,Central African Republic
+UNFPA,UNFPA_REGIONS,UNFPA regions,West and Central Africa,West and Central Africa,CIV,CI,384,Cote d'Ivoire
+UNFPA,UNFPA_REGIONS,UNFPA regions,West and Central Africa,West and Central Africa,CMR,CM,120,Cameroon
+UNFPA,UNFPA_REGIONS,UNFPA regions,West and Central Africa,West and Central Africa,COG,CG,178,Republic of the Congo
+UNFPA,UNFPA_REGIONS,UNFPA regions,West and Central Africa,West and Central Africa,CPV,CV,132,Cabo Verde
+UNFPA,UNFPA_REGIONS,UNFPA regions,West and Central Africa,West and Central Africa,GAB,GA,266,Gabon
+UNFPA,UNFPA_REGIONS,UNFPA regions,West and Central Africa,West and Central Africa,GHA,GH,288,Ghana
+UNFPA,UNFPA_REGIONS,UNFPA regions,West and Central Africa,West and Central Africa,GIN,GN,324,Guinea
+UNFPA,UNFPA_REGIONS,UNFPA regions,West and Central Africa,West and Central Africa,GMB,GM,270,Gambia
+UNFPA,UNFPA_REGIONS,UNFPA regions,West and Central Africa,West and Central Africa,GNB,GW,624,Guinea-Bissau
+UNFPA,UNFPA_REGIONS,UNFPA regions,West and Central Africa,West and Central Africa,GNQ,GQ,226,Equatorial Guinea
+UNFPA,UNFPA_REGIONS,UNFPA regions,West and Central Africa,West and Central Africa,LBR,LR,430,Liberia
+UNFPA,UNFPA_REGIONS,UNFPA regions,West and Central Africa,West and Central Africa,MLI,ML,466,Mali
+UNFPA,UNFPA_REGIONS,UNFPA regions,West and Central Africa,West and Central Africa,MRT,MR,478,Mauritania
+UNFPA,UNFPA_REGIONS,UNFPA regions,West and Central Africa,West and Central Africa,NER,NE,562,Niger
+UNFPA,UNFPA_REGIONS,UNFPA regions,West and Central Africa,West and Central Africa,NGA,NG,566,Nigeria
+UNFPA,UNFPA_REGIONS,UNFPA regions,West and Central Africa,West and Central Africa,SEN,SN,686,Senegal
+UNFPA,UNFPA_REGIONS,UNFPA regions,West and Central Africa,West and Central Africa,SLE,SL,694,Sierra Leone
+UNFPA,UNFPA_REGIONS,UNFPA regions,West and Central Africa,West and Central Africa,STP,ST,678,Sao Tome and Principe
+UNFPA,UNFPA_REGIONS,UNFPA regions,West and Central Africa,West and Central Africa,TCD,TD,148,Chad
+UNFPA,UNFPA_REGIONS,UNFPA regions,West and Central Africa,West and Central Africa,TGO,TG,768,Togo
 UNICEF,UNICEF_PROG_REG_GLOBAL,Programme Region,UNICEF_EAPRO,East Asia and Pacific (UNICEF Prog.regions),CHN,CN,156,China
 UNICEF,UNICEF_PROG_REG_GLOBAL,Programme Region,UNICEF_EAPRO,East Asia and Pacific (UNICEF Prog.regions),COK,CK,184,Cook Islands
 UNICEF,UNICEF_PROG_REG_GLOBAL,Programme Region,UNICEF_EAPRO,East Asia and Pacific (UNICEF Prog.regions),FJI,FJ,242,Fiji
@@ -5096,6 +5591,70 @@ UNICEF,UNICEF_SP_HUMANITARIAN,UNICEF SP Humanitarian,UNICEF_SP_HUMANITARIAN,UNIC
 UNICEF,UNICEF_SP_HUMANITARIAN,UNICEF SP Humanitarian,UNICEF_SP_HUMANITARIAN,UNICEF SP Humanitarian,VEN,VE,862,Venezuela (Bolivarian Republic of)
 UNICEF,UNICEF_SP_HUMANITARIAN,UNICEF SP Humanitarian,UNICEF_SP_HUMANITARIAN,UNICEF SP Humanitarian,YEM,YE,887,Yemen
 UNICEF,UNICEF_SP_HUMANITARIAN,UNICEF SP Humanitarian,UNICEF_SP_HUMANITARIAN,UNICEF SP Humanitarian,ZWE,ZW,716,Zimbabwe
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,AFG,AF,004,Afghanistan
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,AGO,AO,024,Angola
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,BDI,BI,108,Burundi
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,BEN,BJ,204,Benin
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,BFA,BF,854,Burkina Faso
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,BGD,BD,050,Bangladesh
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,BOL,BO,068,Bolivia
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,BWA,BW,072,Botswana
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,CAF,CF,140,Central African Republic
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,CIV,CI,384,Cote d'Ivoire
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,CMR,CM,120,Cameroon
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,COD,CD,180,Congo DR
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,COG,CG,178,Congo
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,COM,KM,174,Comoros
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,DJI,DJ,262,Djibouti
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,ERI,ER,232,Eritrea
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,ETH,ET,231,Ethiopia
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,GAB,GA,266,Gabon
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,GHA,GH,288,Ghana
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,GIN,GN,324,Guinea
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,GMB,GM,270,Gambia
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,GNB,GW,624,Guinea-Bissau
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,GNQ,GQ,226,Equatorial Guinea
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,HTI,HT,332,Haiti
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,IND,IN,356,India
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,KEN,KE,404,Kenya
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,KHM,KH,116,Cambodia
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,KIR,KI,296,Kiribati
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,LAO,LA,418,Lao PDR
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,LBR,LR,430,Liberia
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,LSO,LS,426,Lesotho
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,MDG,MG,450,Madagascar
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,MLI,ML,466,Mali
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,MMR,MM,104,Myanmar
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,MOZ,MZ,508,Mozambique
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,MRT,MR,478,Mauritania
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,MWI,MW,454,Malawi
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,NAM,NA,516,Namibia
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,NER,NE,562,Niger
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,NGA,NG,566,Nigeria
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,NPL,NP,524,Nepal
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,PAK,PK,586,Pakistan
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,PHL,PH,608,Philippines
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,PNG,PG,598,Papua New Guinea
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,PRK,KP,408,Democratic People's Republic of Korea
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,RWA,RW,646,Rwanda
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,SDN,SD,729,Sudan
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,SEN,SN,686,Senegal
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,SLE,SL,694,Sierra Leone
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,SOM,SO,706,Somalia
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,SSD,SS,728,South Sudan
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,STP,ST,678,Sao Tome and Principe
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,SWZ,SZ,748,Eswatini
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,TCD,TD,148,Chad
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,TGO,TG,768,Togo
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,TJK,TJ,762,Tajikistan
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,TKM,TM,795,Turkmenistan
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,TLS,TL,626,Timor-Leste
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,TZA,TZ,834,Tanzania
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,UGA,UG,800,Uganda
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,YEM,YE,887,Yemen
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,ZAF,ZA,710,South Africa
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,ZMB,ZM,894,Zambia
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,ZWE,ZW,716,Zimbabwe
 UNSD,UNSD_LDC,Least Developed Countries (LDC),199,Least Developed Countries (LDC),AFG,AF,004,Afghanistan
 UNSD,UNSD_LDC,Least Developed Countries (LDC),199,Least Developed Countries (LDC),AGO,AO,024,Angola
 UNSD,UNSD_LDC,Least Developed Countries (LDC),199,Least Developed Countries (LDC),BDI,BI,108,Burundi
@@ -7209,6 +7768,86 @@ WHO,WHO_REG_GLOBAL,WHO regions,WPR,Western Pacific,VNM,VN,704,Viet Nam
 WHO,WHO_REG_GLOBAL,WHO regions,WPR,Western Pacific,VUT,VU,548,Vanuatu
 WHO,WHO_REG_GLOBAL,WHO regions,WPR,Western Pacific,WLF,WF,876,Wallis and Futuna Islands
 WHO,WHO_REG_GLOBAL,WHO regions,WPR,Western Pacific,WSM,WS,882,Samoa
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,AFG,AF,004,Afghanistan
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,AGO,AO,024,Angola
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,BDI,BI,108,Burundi
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,BEN,BJ,204,Benin
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,BFA,BF,854,Burkina Faso
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,BGD,BD,050,Bangladesh
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,BOL,BO,068,Bolivia (Plurinational State of)
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,BRA,BR,076,Brazil
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,BWA,BW,072,Botswana
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,CAF,CF,140,Central African Republic
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,CIV,CI,384,Côte d’Ivoire
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,CMR,CM,120,Cameroon
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,COD,CD,180,Democratic Republic of the Congo
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,COG,CG,178,Congo
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,COL,CO,170,Colombia
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,COM,KM,174,Comoros
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,CRI,CR,188,Costa Rica
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,DJI,DJ,262,Djibouti
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,DOM,DO,214,Dominican Republic
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,ECU,EC,218,Ecuador
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,ERI,ER,232,Eritrea
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,ETH,ET,231,Ethiopia
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,GAB,GA,266,Gabon
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,GHA,GH,288,Ghana
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,GIN,GN,324,Guinea
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,GMB,GM,270,Gambia
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,GNB,GW,624,Guinea-Bissau
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,GNQ,GQ,226,Equatorial Guinea
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,GTM,GT,320,Guatemala
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,GUF,GF,254,French Guiana
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,GUY,GY,328,Guyana
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,HND,HN,340,Honduras
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,HTI,HT,332,Haiti
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,IDN,ID,360,Indonesia
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,IND,IN,356,India
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,IRN,IR,364,Iran (Islamic Republic of)
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,KEN,KE,404,Kenya
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,KHM,KH,116,Cambodia
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,KOR,KR,410,Republic of Korea
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,LAO,LA,418,Lao People’s Democratic Republic
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,LBR,LR,430,Liberia
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,MDG,MG,450,Madagascar
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,MEX,MX,484,Mexico
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,MLI,ML,466,Mali
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,MMR,MM,104,Myanmar
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,MOZ,MZ,508,Mozambique
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,MRT,MR,478,Mauritania
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,MWI,MW,454,Malawi
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,NAM,NA,516,Namibia
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,NER,NE,562,Niger
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,NGA,NG,566,Nigeria
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,NIC,NI,558,Nicaragua
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,NPL,NP,524,Nepal
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,PAK,PK,586,Pakistan
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,PAN,PA,591,Panama
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,PER,PE,604,Peru
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,PHL,PH,608,Philippines
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,PNG,PG,598,Papua New Guinea
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,PRK,KP,408,Democratic People’s Republic of Korea
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,RWA,RW,646,Rwanda
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,SDN,SD,729,Sudan
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,SEN,SN,686,Senegal
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,SLB,SB,090,Solomon Islands
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,SLE,SL,694,Sierra Leone
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,SOM,SO,706,Somalia
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,SSD,SS,728,South Sudan
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,STP,ST,678,Sao Tome and Principe
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,SWZ,SZ,748,Eswatini
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,TCD,TD,148,Chad
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,TGO,TG,768,Togo
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,THA,TH,764,Thailand
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,TZA,TZ,834,United Republic of Tanzania
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,UGA,UG,800,Uganda
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,VEN,VE,862,Venezuela (Bolivarian Republic of)
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,VNM,VN,704,Viet Nam
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,VUT,VU,548,Vanuatu
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,YEM,YE,887,Yemen
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,ZAF,ZA,710,South Africa
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,ZMB,ZM,894,Zambia
+WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,ZWE,ZW,716,Zimbabwe
 WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,AFG,AF,004,Afghanistan
 WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,AGO,AO,024,Angola
 WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,IBRD,International Bank for Reconstruction and Development,ALB,AL,008,Albania

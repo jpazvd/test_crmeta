@@ -48,6 +48,41 @@
     "sha256": "f75a29d1d38e6c3a9d251cf2ee3d77d127a41bc778abeb9c6aab29cab0f9b457",
     "url": "https://www.ebrd.com/home/who-we-are/our-organisation/shareholders.html"
   },
+  "eca": {
+    "agency": "ECA",
+    "last_changed": "2026-12-09",
+    "rows": 39,
+    "sha256": "eebc95077ec0c064615cf0ab267a2288661b1f2b7a4941684687f875f438a7f3",
+    "url": "https://www.uneca.org/our-work/subregional-offices"
+  },
+  "ece": {
+    "agency": "ECE",
+    "last_changed": "2026-12-09",
+    "rows": 56,
+    "sha256": "cc5bcfe81ee961b121ee4fd29bc6005f092fbc2922f58edea02c4f39e0b1870b",
+    "url": "https://unece.org/member-states"
+  },
+  "eclac": {
+    "agency": "ECLAC",
+    "last_changed": "2026-12-09",
+    "rows": 60,
+    "sha256": "dfa7c8f559bb3600180d16e66e6004b6d068a1769fee113736fd53108f14ec5b",
+    "url": "https://www.cepal.org/en/about/member-states-and-associate-members"
+  },
+  "escap": {
+    "agency": "ESCAP",
+    "last_changed": "2026-12-09",
+    "rows": 119,
+    "sha256": "ce5ce80d1aec935b20ae78e5a0f92f6e2ee6af1bb7cf31dd16a794812cdd30d6",
+    "url": "https://www.unescap.org/about/member-states"
+  },
+  "escwa": {
+    "agency": "ESCWA",
+    "last_changed": "2026-12-09",
+    "rows": 68,
+    "sha256": "5b65def982f0d3aec3a99712c093a82a954624c6c6576b4194b7f30dfc895542",
+    "url": "https://www.unescwa.org/about/member-states"
+  },
   "fao": {
     "agency": "FAO",
     "last_changed": "2026-12-09",
@@ -97,6 +132,13 @@
     "sha256": "08b97167c7774f09e37734e82b68f4e607909bfa538819f053b863c520021888",
     "url": "https://unctadstat.unctad.org/EN/Classifications/Dim_Countries_Hierarchy_UnctadStat_All_Flat.csv"
   },
+  "unfpa": {
+    "agency": "UNFPA",
+    "last_changed": "2026-12-09",
+    "rows": 153,
+    "sha256": "d23fd8dbc201d0c10d5230e641e232c2b267014cf71323e4f1c44a9c4cd84fc4",
+    "url": "https://www.unfpa.org/worldwide"
+  },
   "unicef": {
     "agency": "UNICEF",
     "last_changed": "2026-12-09",
@@ -111,6 +153,13 @@
     "sha256": "3db7852c3ce9c749097b8309948c473594044984c14bfa1447082f885dd51183",
     "url": "https://unstats.un.org/sdgs/UNSDGAPIV5/v1/sdg/GeoArea/Tree"
   },
+  "vas_priority": {
+    "agency": "UNICEF",
+    "last_changed": "2026-12-09",
+    "rows": 64,
+    "sha256": "aa7f22f43db98ed81bb7db68c8fcd120bff0d6984f1708143e6686f400ed666c",
+    "url": "https://data.unicef.org/topic/nutrition/vitamin-a-deficiency/"
+  },
   "wbg": {
     "agency": "WORLD_BANK",
     "last_changed": "2026-12-09",
@@ -124,6 +173,13 @@
     "rows": 227,
     "sha256": "d5e7a538ac1bb7b4bb359829818d19a6af9b6cf3658d2c6d3dd517b2c88474e5",
     "url": "https://ghoapi.azureedge.net/api/DIMENSION/COUNTRY/DimensionValues"
+  },
+  "wmr": {
+    "agency": "WHO",
+    "last_changed": "2026-12-09",
+    "rows": 80,
+    "sha256": "d7fcc139abad68aee09ad2321a9ec20b45497582dacd06ca0bab612ead9b2b5d",
+    "url": "https://worldhealthorg.shinyapps.io/world-malaria-report-data-explorer/database/annexes/wmr{edition}_annex_3a.xlsx"
   },
   "world_bank": {
     "agency": "WORLD_BANK",
