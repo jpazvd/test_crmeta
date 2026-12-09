@@ -61,6 +61,7 @@ ALIASES = {
     "Turkey": "TUR",
     "Turkiye": "TUR",
     "UAE": "ARE",
+    "UR Tanzania": "TZA",
     "United Kingdom": "GBR",
     "United States": "USA",
     "Venezuela": "VEN",

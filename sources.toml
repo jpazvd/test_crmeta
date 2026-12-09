@@ -37,6 +37,16 @@ m49_url = "https://unstats.un.org/UNSDWebsiteAPI/Home/get-m49"
 min_rows = 25
 max_shrink = 0.25
 
+# Gavi, the Vaccine Alliance: the countries eligible for its support, by
+# phase. A web page, not an API. See pipeline/sources/gavi.py.
+[gavi]
+agency = "GAVI"
+enabled = true
+url = "https://www.gavi.org/partner-countries/programmatic-policies/eligibility-policy"
+m49_url = "https://unstats.un.org/UNSDWebsiteAPI/Home/get-m49"
+min_rows = 40
+max_shrink = 0.2
+
 # The UN M49 country list. A reference, not a grouping: it is queried once per
 # run and stamps every row of every source with the country's M49 code. It is
 # held like a source if the query fails.
