@@ -1,0 +1,57 @@
+source_agency,aggregate_type_id,aggregate_type,native_aggregate_code,native_aggregate_name,country_iso3,country_iso2,country_m49,native_country_name
+GAVI,GAVI_ELIGIBILITY,Gavi eligibility and transition phase,Accelerated transition phase,Accelerated transition phase,BGD,BD,050,Bangladesh
+GAVI,GAVI_ELIGIBILITY,Gavi eligibility and transition phase,Accelerated transition phase,Accelerated transition phase,CIV,CI,384,Côte d'Ivoire
+GAVI,GAVI_ELIGIBILITY,Gavi eligibility and transition phase,Accelerated transition phase,Accelerated transition phase,COG,CG,178,Congo
+GAVI,GAVI_ELIGIBILITY,Gavi eligibility and transition phase,Accelerated transition phase,Accelerated transition phase,DJI,DJ,262,Djibouti
+GAVI,GAVI_ELIGIBILITY,Gavi eligibility and transition phase,Accelerated transition phase,Accelerated transition phase,GHA,GH,288,Ghana
+GAVI,GAVI_ELIGIBILITY,Gavi eligibility and transition phase,Accelerated transition phase,Accelerated transition phase,PNG,PG,598,Papua New Guinea
+GAVI,GAVI_ELIGIBILITY,Gavi eligibility and transition phase,Accelerated transition phase,Accelerated transition phase,STP,ST,678,Sao Tome and Principe
+GAVI,GAVI_ELIGIBILITY,Gavi eligibility and transition phase,Initial self-financing,Initial self-financing,AFG,AF,004,Afghanistan
+GAVI,GAVI_ELIGIBILITY,Gavi eligibility and transition phase,Initial self-financing,Initial self-financing,BDI,BI,108,Burundi
+GAVI,GAVI_ELIGIBILITY,Gavi eligibility and transition phase,Initial self-financing,Initial self-financing,BFA,BF,854,Burkina Faso
+GAVI,GAVI_ELIGIBILITY,Gavi eligibility and transition phase,Initial self-financing,Initial self-financing,CAF,CF,140,Central African Republic
+GAVI,GAVI_ELIGIBILITY,Gavi eligibility and transition phase,Initial self-financing,Initial self-financing,COD,CD,180,Democratic Republic of the Congo
+GAVI,GAVI_ELIGIBILITY,Gavi eligibility and transition phase,Initial self-financing,Initial self-financing,ERI,ER,232,Eritrea
+GAVI,GAVI_ELIGIBILITY,Gavi eligibility and transition phase,Initial self-financing,Initial self-financing,ETH,ET,231,Ethiopia
+GAVI,GAVI_ELIGIBILITY,Gavi eligibility and transition phase,Initial self-financing,Initial self-financing,GMB,GM,270,Gambia
+GAVI,GAVI_ELIGIBILITY,Gavi eligibility and transition phase,Initial self-financing,Initial self-financing,GNB,GW,624,Guinea-Bissau
+GAVI,GAVI_ELIGIBILITY,Gavi eligibility and transition phase,Initial self-financing,Initial self-financing,LBR,LR,430,Liberia
+GAVI,GAVI_ELIGIBILITY,Gavi eligibility and transition phase,Initial self-financing,Initial self-financing,MDG,MG,450,Madagascar
+GAVI,GAVI_ELIGIBILITY,Gavi eligibility and transition phase,Initial self-financing,Initial self-financing,MLI,ML,466,Mali
+GAVI,GAVI_ELIGIBILITY,Gavi eligibility and transition phase,Initial self-financing,Initial self-financing,MOZ,MZ,508,Mozambique
+GAVI,GAVI_ELIGIBILITY,Gavi eligibility and transition phase,Initial self-financing,Initial self-financing,MWI,MW,454,Malawi
+GAVI,GAVI_ELIGIBILITY,Gavi eligibility and transition phase,Initial self-financing,Initial self-financing,NER,NE,562,Niger
+GAVI,GAVI_ELIGIBILITY,Gavi eligibility and transition phase,Initial self-financing,Initial self-financing,PRK,KP,408,Democratic People's Republic of Korea
+GAVI,GAVI_ELIGIBILITY,Gavi eligibility and transition phase,Initial self-financing,Initial self-financing,RWA,RW,646,Rwanda
+GAVI,GAVI_ELIGIBILITY,Gavi eligibility and transition phase,Initial self-financing,Initial self-financing,SDN,SD,729,Sudan
+GAVI,GAVI_ELIGIBILITY,Gavi eligibility and transition phase,Initial self-financing,Initial self-financing,SLE,SL,694,Sierra Leone
+GAVI,GAVI_ELIGIBILITY,Gavi eligibility and transition phase,Initial self-financing,Initial self-financing,SOM,SO,706,Somalia
+GAVI,GAVI_ELIGIBILITY,Gavi eligibility and transition phase,Initial self-financing,Initial self-financing,SSD,SS,728,South Sudan
+GAVI,GAVI_ELIGIBILITY,Gavi eligibility and transition phase,Initial self-financing,Initial self-financing,SYR,SY,760,Syrian Arab Republic
+GAVI,GAVI_ELIGIBILITY,Gavi eligibility and transition phase,Initial self-financing,Initial self-financing,TCD,TD,148,Chad
+GAVI,GAVI_ELIGIBILITY,Gavi eligibility and transition phase,Initial self-financing,Initial self-financing,TGO,TG,768,Togo
+GAVI,GAVI_ELIGIBILITY,Gavi eligibility and transition phase,Initial self-financing,Initial self-financing,UGA,UG,800,Uganda
+GAVI,GAVI_ELIGIBILITY,Gavi eligibility and transition phase,Initial self-financing,Initial self-financing,YEM,YE,887,Yemen
+GAVI,GAVI_ELIGIBILITY,Gavi eligibility and transition phase,Preparatory transition phase,Preparatory transition phase,AGO,AO,024,Angola
+GAVI,GAVI_ELIGIBILITY,Gavi eligibility and transition phase,Preparatory transition phase,Preparatory transition phase,BEN,BJ,204,Benin
+GAVI,GAVI_ELIGIBILITY,Gavi eligibility and transition phase,Preparatory transition phase,Preparatory transition phase,CMR,CM,120,Cameroon
+GAVI,GAVI_ELIGIBILITY,Gavi eligibility and transition phase,Preparatory transition phase,Preparatory transition phase,COM,KM,174,Comoros
+GAVI,GAVI_ELIGIBILITY,Gavi eligibility and transition phase,Preparatory transition phase,Preparatory transition phase,GIN,GN,324,Guinea
+GAVI,GAVI_ELIGIBILITY,Gavi eligibility and transition phase,Preparatory transition phase,Preparatory transition phase,HTI,HT,332,Haiti
+GAVI,GAVI_ELIGIBILITY,Gavi eligibility and transition phase,Preparatory transition phase,Preparatory transition phase,KEN,KE,404,Kenya
+GAVI,GAVI_ELIGIBILITY,Gavi eligibility and transition phase,Preparatory transition phase,Preparatory transition phase,KGZ,KG,417,Kyrgyzstan
+GAVI,GAVI_ELIGIBILITY,Gavi eligibility and transition phase,Preparatory transition phase,Preparatory transition phase,KHM,KH,116,Cambodia
+GAVI,GAVI_ELIGIBILITY,Gavi eligibility and transition phase,Preparatory transition phase,Preparatory transition phase,LAO,LA,418,Lao People's Democratic Republic
+GAVI,GAVI_ELIGIBILITY,Gavi eligibility and transition phase,Preparatory transition phase,Preparatory transition phase,LSO,LS,426,Lesotho
+GAVI,GAVI_ELIGIBILITY,Gavi eligibility and transition phase,Preparatory transition phase,Preparatory transition phase,MMR,MM,104,Myanmar
+GAVI,GAVI_ELIGIBILITY,Gavi eligibility and transition phase,Preparatory transition phase,Preparatory transition phase,MRT,MR,478,Mauritania
+GAVI,GAVI_ELIGIBILITY,Gavi eligibility and transition phase,Preparatory transition phase,Preparatory transition phase,NGA,NG,566,Nigeria
+GAVI,GAVI_ELIGIBILITY,Gavi eligibility and transition phase,Preparatory transition phase,Preparatory transition phase,NPL,NP,524,Nepal
+GAVI,GAVI_ELIGIBILITY,Gavi eligibility and transition phase,Preparatory transition phase,Preparatory transition phase,PAK,PK,586,Pakistan
+GAVI,GAVI_ELIGIBILITY,Gavi eligibility and transition phase,Preparatory transition phase,Preparatory transition phase,SEN,SN,686,Senegal
+GAVI,GAVI_ELIGIBILITY,Gavi eligibility and transition phase,Preparatory transition phase,Preparatory transition phase,SLB,SB,090,Solomon Islands
+GAVI,GAVI_ELIGIBILITY,Gavi eligibility and transition phase,Preparatory transition phase,Preparatory transition phase,TJK,TJ,762,Tajikistan
+GAVI,GAVI_ELIGIBILITY,Gavi eligibility and transition phase,Preparatory transition phase,Preparatory transition phase,TLS,TL,626,Timor-Leste
+GAVI,GAVI_ELIGIBILITY,Gavi eligibility and transition phase,Preparatory transition phase,Preparatory transition phase,TZA,TZ,834,UR Tanzania
+GAVI,GAVI_ELIGIBILITY,Gavi eligibility and transition phase,Preparatory transition phase,Preparatory transition phase,ZMB,ZM,894,Zambia
+GAVI,GAVI_ELIGIBILITY,Gavi eligibility and transition phase,Preparatory transition phase,Preparatory transition phase,ZWE,ZW,716,Zimbabwe

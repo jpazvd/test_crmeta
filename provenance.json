@@ -90,6 +90,13 @@
     "sha256": "12c40bbb41ebfa844d6b26798ac13f914d293353844cd508d063989f0817c63a",
     "url": "https://www.fao.org/countryprofiles/lifdc/en/"
   },
+  "gavi": {
+    "agency": "GAVI",
+    "last_changed": "2026-12-09",
+    "rows": 56,
+    "sha256": "94b443013b3e725cb78f7eda0d70a9a021b0d41384ecc6968e75ac3dbdd37993",
+    "url": "https://www.gavi.org/partner-countries/programmatic-policies/eligibility-policy"
+  },
   "idb": {
     "agency": "IDB",
     "last_changed": "2026-12-09",
