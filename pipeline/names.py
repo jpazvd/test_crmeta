@@ -30,7 +30,9 @@ import unicodedata
 #: Spellings in use that are neither an M49 name nor reachable by the rules.
 ALIASES = {
     "Bolivia": "BOL",
+    "Bosnia & Herzegovina": "BIH",
     "Cape Verde": "CPV",
+    "Congo, DR": "COD",
     "Congo, Democratic Republic of": "COD",
     "Congo, Democratic Republic of the": "COD",
     "Congo, Republic of": "COG",
@@ -41,6 +43,7 @@ ALIASES = {
     "Gabonese Republic": "GAB",
     "Hong Kong, China": "HKG",
     "Korea": "KOR",
+    "Korea, DPR": "PRK",
     "Korea, Democratic People's Republic of": "PRK",
     "Korea, Republic of": "KOR",
     "Kosovo": "XKX",
@@ -57,6 +60,7 @@ ALIASES = {
     "South Korea": "KOR",
     "Syria": "SYR",
     "Tanzania": "TZA",
+    "Tanzania, UR": "TZA",
     "Togolese Republic": "TGO",
     "Turkey": "TUR",
     "Turkiye": "TUR",

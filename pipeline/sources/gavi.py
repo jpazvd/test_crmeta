@@ -67,3 +67,45 @@ def parse(payload: bytes, known: dict[str, str]) -> list[dict]:
 
 def fetch(config: dict, get=http.get) -> list[dict]:
     return parse(get(config["url"]), names.index(get(config["m49_url"])))
+
+
+# ------------------------------------------------------ partner countries
+#: A block of cards on the partner-countries page, one block per region.
+REGION_BLOCK = re.compile(r'<div class="content-feed" data-categories="\d+" '
+                          r'data-categories-name="([^"]+)">(.*?)</section>', re.S)
+#: One card: a link to the country's page, with the country's name.
+CARD = re.compile(r'<a href="/partner-countries/[^"]+">\s*<div class="feed__text[^"]*">\s*'
+                  r'<p>(.*?)</p>', re.S)
+
+
+def parse_partners(payload: bytes, known: dict[str, str]) -> list[dict]:
+    """The partner-countries page: a block of country cards per region.
+
+    Partner countries are those Gavi supports now or has supported: they
+    include countries that have moved off Gavi support. Regions are Gavi's,
+    named as the page names them. The page also embeds a table of every
+    country in the world, which is not read: only the cards are.
+    """
+    page = payload.decode("utf-8", errors="replace")
+    rows = []
+    for region, block in REGION_BLOCK.findall(page):
+        region = text(region)
+        for card in CARD.findall(block):
+            name = text(card)
+            rows.append({
+                "source_agency": "GAVI",
+                "aggregate_type_id": "GAVI_PARTNER_COUNTRIES",
+                "aggregate_type": "Gavi partner countries, by region",
+                "native_aggregate_code": region,
+                "native_aggregate_name": region,
+                "country_iso3": names.resolve(name, known),
+                "country_iso2": "",
+                "native_country_name": name,
+            })
+    if not rows:
+        raise ValueError("Gavi: no partner-country cards found on the page")
+    return rows
+
+
+def fetch_partners(config: dict, get=http.get) -> list[dict]:
+    return parse_partners(get(config["url"]), names.index(get(config["m49_url"])))
