@@ -1,0 +1,783 @@
+source_agency,aggregate_type_id,aggregate_type,native_aggregate_code,native_aggregate_name,country_iso3,country_iso2,native_country_name
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,EAP,East Asia & Pacific (excluding high income),CHN,CN,China
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,EAP,East Asia & Pacific (excluding high income),FJI,FJ,Fiji
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,EAP,East Asia & Pacific (excluding high income),FSM,FM,"Micronesia, Fed. Sts."
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,EAP,East Asia & Pacific (excluding high income),IDN,ID,Indonesia
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,EAP,East Asia & Pacific (excluding high income),KHM,KH,Cambodia
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,EAP,East Asia & Pacific (excluding high income),KIR,KI,Kiribati
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,EAP,East Asia & Pacific (excluding high income),LAO,LA,Lao PDR
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,EAP,East Asia & Pacific (excluding high income),MHL,MH,Marshall Islands
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,EAP,East Asia & Pacific (excluding high income),MMR,MM,Myanmar
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,EAP,East Asia & Pacific (excluding high income),MNG,MN,Mongolia
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,EAP,East Asia & Pacific (excluding high income),MYS,MY,Malaysia
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,EAP,East Asia & Pacific (excluding high income),PHL,PH,Philippines
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,EAP,East Asia & Pacific (excluding high income),PNG,PG,Papua New Guinea
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,EAP,East Asia & Pacific (excluding high income),PRK,KP,"Korea, Dem. People's Rep."
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,EAP,East Asia & Pacific (excluding high income),SLB,SB,Solomon Islands
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,EAP,East Asia & Pacific (excluding high income),THA,TH,Thailand
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,EAP,East Asia & Pacific (excluding high income),TLS,TL,Timor-Leste
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,EAP,East Asia & Pacific (excluding high income),TON,TO,Tonga
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,EAP,East Asia & Pacific (excluding high income),TUV,TV,Tuvalu
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,EAP,East Asia & Pacific (excluding high income),VNM,VN,Viet Nam
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,EAP,East Asia & Pacific (excluding high income),VUT,VU,Vanuatu
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,EAP,East Asia & Pacific (excluding high income),WSM,WS,Samoa
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,ECA,Europe & Central Asia (excluding high income),ALB,AL,Albania
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,ECA,Europe & Central Asia (excluding high income),ARM,AM,Armenia
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,ECA,Europe & Central Asia (excluding high income),AZE,AZ,Azerbaijan
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,ECA,Europe & Central Asia (excluding high income),BIH,BA,Bosnia and Herzegovina
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,ECA,Europe & Central Asia (excluding high income),BLR,BY,Belarus
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,ECA,Europe & Central Asia (excluding high income),GEO,GE,Georgia
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,ECA,Europe & Central Asia (excluding high income),KAZ,KZ,Kazakhstan
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,ECA,Europe & Central Asia (excluding high income),KGZ,KG,Kyrgyz Republic
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,ECA,Europe & Central Asia (excluding high income),MDA,MD,Moldova
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,ECA,Europe & Central Asia (excluding high income),MKD,MK,North Macedonia
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,ECA,Europe & Central Asia (excluding high income),MNE,ME,Montenegro
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,ECA,Europe & Central Asia (excluding high income),SRB,RS,Serbia
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,ECA,Europe & Central Asia (excluding high income),TJK,TJ,Tajikistan
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,ECA,Europe & Central Asia (excluding high income),TKM,TM,Turkmenistan
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,ECA,Europe & Central Asia (excluding high income),TUR,TR,Turkiye
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,ECA,Europe & Central Asia (excluding high income),UKR,UA,Ukraine
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,ECA,Europe & Central Asia (excluding high income),UZB,UZ,Uzbekistan
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,ECA,Europe & Central Asia (excluding high income),XKX,XK,Kosovo
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,LAC,Latin America & Caribbean (excluding high income),ARG,AR,Argentina
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,LAC,Latin America & Caribbean (excluding high income),BLZ,BZ,Belize
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,LAC,Latin America & Caribbean (excluding high income),BOL,BO,Bolivia
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,LAC,Latin America & Caribbean (excluding high income),BRA,BR,Brazil
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,LAC,Latin America & Caribbean (excluding high income),COL,CO,Colombia
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,LAC,Latin America & Caribbean (excluding high income),CUB,CU,Cuba
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,LAC,Latin America & Caribbean (excluding high income),DMA,DM,Dominica
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,LAC,Latin America & Caribbean (excluding high income),DOM,DO,Dominican Republic
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,LAC,Latin America & Caribbean (excluding high income),ECU,EC,Ecuador
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,LAC,Latin America & Caribbean (excluding high income),GRD,GD,Grenada
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,LAC,Latin America & Caribbean (excluding high income),GTM,GT,Guatemala
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,LAC,Latin America & Caribbean (excluding high income),HND,HN,Honduras
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,LAC,Latin America & Caribbean (excluding high income),HTI,HT,Haiti
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,LAC,Latin America & Caribbean (excluding high income),JAM,JM,Jamaica
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,LAC,Latin America & Caribbean (excluding high income),LCA,LC,St. Lucia
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,LAC,Latin America & Caribbean (excluding high income),MEX,MX,Mexico
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,LAC,Latin America & Caribbean (excluding high income),NIC,NI,Nicaragua
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,LAC,Latin America & Caribbean (excluding high income),PER,PE,Peru
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,LAC,Latin America & Caribbean (excluding high income),PRY,PY,Paraguay
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,LAC,Latin America & Caribbean (excluding high income),SLV,SV,El Salvador
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,LAC,Latin America & Caribbean (excluding high income),SUR,SR,Suriname
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,LAC,Latin America & Caribbean (excluding high income),VCT,VC,St. Vincent and the Grenadines
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,LAC,Latin America & Caribbean (excluding high income),VEN,VE,"Venezuela, RB"
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",AFG,AF,Afghanistan
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",DJI,DJ,Djibouti
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",DZA,DZ,Algeria
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",EGY,EG,"Egypt, Arab Rep."
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",IRN,IR,"Iran, Islamic Rep."
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",IRQ,IQ,Iraq
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",JOR,JO,Jordan
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",LBN,LB,Lebanon
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",LBY,LY,Libya
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",MAR,MA,Morocco
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",PAK,PK,Pakistan
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",PSE,PS,West Bank and Gaza
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",SYR,SY,Syrian Arab Republic
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",TUN,TN,Tunisia
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",YEM,YE,"Yemen, Rep."
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,SAS,South Asia,BGD,BD,Bangladesh
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,SAS,South Asia,BTN,BT,Bhutan
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,SAS,South Asia,IND,IN,India
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,SAS,South Asia,LKA,LK,Sri Lanka
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,SAS,South Asia,MDV,MV,Maldives
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,SAS,South Asia,NPL,NP,Nepal
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,SSA,Sub-Saharan Africa (excluding high income),AGO,AO,Angola
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,SSA,Sub-Saharan Africa (excluding high income),BDI,BI,Burundi
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,SSA,Sub-Saharan Africa (excluding high income),BEN,BJ,Benin
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,SSA,Sub-Saharan Africa (excluding high income),BFA,BF,Burkina Faso
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,SSA,Sub-Saharan Africa (excluding high income),BWA,BW,Botswana
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,SSA,Sub-Saharan Africa (excluding high income),CAF,CF,Central African Republic
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,SSA,Sub-Saharan Africa (excluding high income),CIV,CI,Cote d'Ivoire
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,SSA,Sub-Saharan Africa (excluding high income),CMR,CM,Cameroon
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,SSA,Sub-Saharan Africa (excluding high income),COD,CD,"Congo, Dem. Rep."
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,SSA,Sub-Saharan Africa (excluding high income),COG,CG,"Congo, Rep."
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,SSA,Sub-Saharan Africa (excluding high income),COM,KM,Comoros
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,SSA,Sub-Saharan Africa (excluding high income),CPV,CV,Cabo Verde
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,SSA,Sub-Saharan Africa (excluding high income),ERI,ER,Eritrea
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,SSA,Sub-Saharan Africa (excluding high income),ETH,ET,Ethiopia
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,SSA,Sub-Saharan Africa (excluding high income),GAB,GA,Gabon
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,SSA,Sub-Saharan Africa (excluding high income),GHA,GH,Ghana
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,SSA,Sub-Saharan Africa (excluding high income),GIN,GN,Guinea
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,SSA,Sub-Saharan Africa (excluding high income),GMB,GM,"Gambia, The"
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,SSA,Sub-Saharan Africa (excluding high income),GNB,GW,Guinea-Bissau
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,SSA,Sub-Saharan Africa (excluding high income),GNQ,GQ,Equatorial Guinea
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,SSA,Sub-Saharan Africa (excluding high income),KEN,KE,Kenya
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,SSA,Sub-Saharan Africa (excluding high income),LBR,LR,Liberia
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,SSA,Sub-Saharan Africa (excluding high income),LSO,LS,Lesotho
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,SSA,Sub-Saharan Africa (excluding high income),MDG,MG,Madagascar
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,SSA,Sub-Saharan Africa (excluding high income),MLI,ML,Mali
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,SSA,Sub-Saharan Africa (excluding high income),MOZ,MZ,Mozambique
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,SSA,Sub-Saharan Africa (excluding high income),MRT,MR,Mauritania
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,SSA,Sub-Saharan Africa (excluding high income),MUS,MU,Mauritius
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,SSA,Sub-Saharan Africa (excluding high income),MWI,MW,Malawi
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,SSA,Sub-Saharan Africa (excluding high income),NAM,NA,Namibia
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,SSA,Sub-Saharan Africa (excluding high income),NER,NE,Niger
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,SSA,Sub-Saharan Africa (excluding high income),NGA,NG,Nigeria
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,SSA,Sub-Saharan Africa (excluding high income),RWA,RW,Rwanda
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,SSA,Sub-Saharan Africa (excluding high income),SDN,SD,Sudan
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,SSA,Sub-Saharan Africa (excluding high income),SEN,SN,Senegal
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,SSA,Sub-Saharan Africa (excluding high income),SLE,SL,Sierra Leone
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,SSA,Sub-Saharan Africa (excluding high income),SOM,SO,"Somalia, Fed. Rep."
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,SSA,Sub-Saharan Africa (excluding high income),SSD,SS,South Sudan
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,SSA,Sub-Saharan Africa (excluding high income),STP,ST,Sao Tome and Principe
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,SSA,Sub-Saharan Africa (excluding high income),SWZ,SZ,Eswatini
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,SSA,Sub-Saharan Africa (excluding high income),TCD,TD,Chad
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,SSA,Sub-Saharan Africa (excluding high income),TGO,TG,Togo
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,SSA,Sub-Saharan Africa (excluding high income),TZA,TZ,Tanzania
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,SSA,Sub-Saharan Africa (excluding high income),UGA,UG,Uganda
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,SSA,Sub-Saharan Africa (excluding high income),ZAF,ZA,South Africa
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,SSA,Sub-Saharan Africa (excluding high income),ZMB,ZM,Zambia
+WORLD_BANK,WB_ADMIN_REGION,Administrative Region,SSA,Sub-Saharan Africa (excluding high income),ZWE,ZW,Zimbabwe
+WORLD_BANK,WB_INCOME,Income Level,HIC,High income,ABW,AW,Aruba
+WORLD_BANK,WB_INCOME,Income Level,HIC,High income,AND,AD,Andorra
+WORLD_BANK,WB_INCOME,Income Level,HIC,High income,ARE,AE,United Arab Emirates
+WORLD_BANK,WB_INCOME,Income Level,HIC,High income,ASM,AS,American Samoa
+WORLD_BANK,WB_INCOME,Income Level,HIC,High income,ATG,AG,Antigua and Barbuda
+WORLD_BANK,WB_INCOME,Income Level,HIC,High income,AUS,AU,Australia
+WORLD_BANK,WB_INCOME,Income Level,HIC,High income,AUT,AT,Austria
+WORLD_BANK,WB_INCOME,Income Level,HIC,High income,BEL,BE,Belgium
+WORLD_BANK,WB_INCOME,Income Level,HIC,High income,BGR,BG,Bulgaria
+WORLD_BANK,WB_INCOME,Income Level,HIC,High income,BHR,BH,Bahrain
+WORLD_BANK,WB_INCOME,Income Level,HIC,High income,BHS,BS,"Bahamas, The"
+WORLD_BANK,WB_INCOME,Income Level,HIC,High income,BMU,BM,Bermuda
+WORLD_BANK,WB_INCOME,Income Level,HIC,High income,BRB,BB,Barbados
+WORLD_BANK,WB_INCOME,Income Level,HIC,High income,BRN,BN,Brunei Darussalam
+WORLD_BANK,WB_INCOME,Income Level,HIC,High income,CAN,CA,Canada
+WORLD_BANK,WB_INCOME,Income Level,HIC,High income,CHE,CH,Switzerland
+WORLD_BANK,WB_INCOME,Income Level,HIC,High income,CHI,JG,Channel Islands
+WORLD_BANK,WB_INCOME,Income Level,HIC,High income,CHL,CL,Chile
+WORLD_BANK,WB_INCOME,Income Level,HIC,High income,CRI,CR,Costa Rica
+WORLD_BANK,WB_INCOME,Income Level,HIC,High income,CUW,CW,Curacao
+WORLD_BANK,WB_INCOME,Income Level,HIC,High income,CYM,KY,Cayman Islands
+WORLD_BANK,WB_INCOME,Income Level,HIC,High income,CYP,CY,Cyprus
+WORLD_BANK,WB_INCOME,Income Level,HIC,High income,CZE,CZ,Czechia
+WORLD_BANK,WB_INCOME,Income Level,HIC,High income,DEU,DE,Germany
+WORLD_BANK,WB_INCOME,Income Level,HIC,High income,DNK,DK,Denmark
+WORLD_BANK,WB_INCOME,Income Level,HIC,High income,ESP,ES,Spain
+WORLD_BANK,WB_INCOME,Income Level,HIC,High income,EST,EE,Estonia
+WORLD_BANK,WB_INCOME,Income Level,HIC,High income,FIN,FI,Finland
+WORLD_BANK,WB_INCOME,Income Level,HIC,High income,FRA,FR,France
+WORLD_BANK,WB_INCOME,Income Level,HIC,High income,FRO,FO,Faroe Islands
+WORLD_BANK,WB_INCOME,Income Level,HIC,High income,GBR,GB,United Kingdom
+WORLD_BANK,WB_INCOME,Income Level,HIC,High income,GIB,GI,Gibraltar
+WORLD_BANK,WB_INCOME,Income Level,HIC,High income,GRC,GR,Greece
+WORLD_BANK,WB_INCOME,Income Level,HIC,High income,GRL,GL,Greenland
+WORLD_BANK,WB_INCOME,Income Level,HIC,High income,GUM,GU,Guam
+WORLD_BANK,WB_INCOME,Income Level,HIC,High income,GUY,GY,Guyana
+WORLD_BANK,WB_INCOME,Income Level,HIC,High income,HKG,HK,"Hong Kong SAR, China"
+WORLD_BANK,WB_INCOME,Income Level,HIC,High income,HRV,HR,Croatia
+WORLD_BANK,WB_INCOME,Income Level,HIC,High income,HUN,HU,Hungary
+WORLD_BANK,WB_INCOME,Income Level,HIC,High income,IMN,IM,Isle of Man
+WORLD_BANK,WB_INCOME,Income Level,HIC,High income,IRL,IE,Ireland
+WORLD_BANK,WB_INCOME,Income Level,HIC,High income,ISL,IS,Iceland
+WORLD_BANK,WB_INCOME,Income Level,HIC,High income,ISR,IL,Israel
+WORLD_BANK,WB_INCOME,Income Level,HIC,High income,ITA,IT,Italy
+WORLD_BANK,WB_INCOME,Income Level,HIC,High income,JPN,JP,Japan
+WORLD_BANK,WB_INCOME,Income Level,HIC,High income,KNA,KN,St. Kitts and Nevis
+WORLD_BANK,WB_INCOME,Income Level,HIC,High income,KOR,KR,"Korea, Rep."
+WORLD_BANK,WB_INCOME,Income Level,HIC,High income,KWT,KW,Kuwait
+WORLD_BANK,WB_INCOME,Income Level,HIC,High income,LIE,LI,Liechtenstein
+WORLD_BANK,WB_INCOME,Income Level,HIC,High income,LTU,LT,Lithuania
+WORLD_BANK,WB_INCOME,Income Level,HIC,High income,LUX,LU,Luxembourg
+WORLD_BANK,WB_INCOME,Income Level,HIC,High income,LVA,LV,Latvia
+WORLD_BANK,WB_INCOME,Income Level,HIC,High income,MAC,MO,"Macao SAR, China"
+WORLD_BANK,WB_INCOME,Income Level,HIC,High income,MAF,MF,St. Martin (French part)
+WORLD_BANK,WB_INCOME,Income Level,HIC,High income,MCO,MC,Monaco
+WORLD_BANK,WB_INCOME,Income Level,HIC,High income,MLT,MT,Malta
+WORLD_BANK,WB_INCOME,Income Level,HIC,High income,MNP,MP,Northern Mariana Islands
+WORLD_BANK,WB_INCOME,Income Level,HIC,High income,NCL,NC,New Caledonia
+WORLD_BANK,WB_INCOME,Income Level,HIC,High income,NLD,NL,Netherlands
+WORLD_BANK,WB_INCOME,Income Level,HIC,High income,NOR,NO,Norway
+WORLD_BANK,WB_INCOME,Income Level,HIC,High income,NRU,NR,Naoero
+WORLD_BANK,WB_INCOME,Income Level,HIC,High income,NZL,NZ,New Zealand
+WORLD_BANK,WB_INCOME,Income Level,HIC,High income,OMN,OM,Oman
+WORLD_BANK,WB_INCOME,Income Level,HIC,High income,PAN,PA,Panama
+WORLD_BANK,WB_INCOME,Income Level,HIC,High income,PLW,PW,Palau
+WORLD_BANK,WB_INCOME,Income Level,HIC,High income,POL,PL,Poland
+WORLD_BANK,WB_INCOME,Income Level,HIC,High income,PRI,PR,Puerto Rico (US)
+WORLD_BANK,WB_INCOME,Income Level,HIC,High income,PRT,PT,Portugal
+WORLD_BANK,WB_INCOME,Income Level,HIC,High income,PYF,PF,French Polynesia
+WORLD_BANK,WB_INCOME,Income Level,HIC,High income,QAT,QA,Qatar
+WORLD_BANK,WB_INCOME,Income Level,HIC,High income,ROU,RO,Romania
+WORLD_BANK,WB_INCOME,Income Level,HIC,High income,RUS,RU,Russian Federation
+WORLD_BANK,WB_INCOME,Income Level,HIC,High income,SAU,SA,Saudi Arabia
+WORLD_BANK,WB_INCOME,Income Level,HIC,High income,SGP,SG,Singapore
+WORLD_BANK,WB_INCOME,Income Level,HIC,High income,SMR,SM,San Marino
+WORLD_BANK,WB_INCOME,Income Level,HIC,High income,SVK,SK,Slovak Republic
+WORLD_BANK,WB_INCOME,Income Level,HIC,High income,SVN,SI,Slovenia
+WORLD_BANK,WB_INCOME,Income Level,HIC,High income,SWE,SE,Sweden
+WORLD_BANK,WB_INCOME,Income Level,HIC,High income,SXM,SX,Sint Maarten (Dutch part)
+WORLD_BANK,WB_INCOME,Income Level,HIC,High income,SYC,SC,Seychelles
+WORLD_BANK,WB_INCOME,Income Level,HIC,High income,TCA,TC,Turks and Caicos Islands
+WORLD_BANK,WB_INCOME,Income Level,HIC,High income,TTO,TT,Trinidad and Tobago
+WORLD_BANK,WB_INCOME,Income Level,HIC,High income,URY,UY,Uruguay
+WORLD_BANK,WB_INCOME,Income Level,HIC,High income,USA,US,United States
+WORLD_BANK,WB_INCOME,Income Level,HIC,High income,VGB,VG,British Virgin Islands
+WORLD_BANK,WB_INCOME,Income Level,HIC,High income,VIR,VI,Virgin Islands (U.S.)
+WORLD_BANK,WB_INCOME,Income Level,LIC,Low income,AFG,AF,Afghanistan
+WORLD_BANK,WB_INCOME,Income Level,LIC,Low income,BDI,BI,Burundi
+WORLD_BANK,WB_INCOME,Income Level,LIC,Low income,BFA,BF,Burkina Faso
+WORLD_BANK,WB_INCOME,Income Level,LIC,Low income,CAF,CF,Central African Republic
+WORLD_BANK,WB_INCOME,Income Level,LIC,Low income,COD,CD,"Congo, Dem. Rep."
+WORLD_BANK,WB_INCOME,Income Level,LIC,Low income,ERI,ER,Eritrea
+WORLD_BANK,WB_INCOME,Income Level,LIC,Low income,ETH,ET,Ethiopia
+WORLD_BANK,WB_INCOME,Income Level,LIC,Low income,GMB,GM,"Gambia, The"
+WORLD_BANK,WB_INCOME,Income Level,LIC,Low income,GNB,GW,Guinea-Bissau
+WORLD_BANK,WB_INCOME,Income Level,LIC,Low income,LBR,LR,Liberia
+WORLD_BANK,WB_INCOME,Income Level,LIC,Low income,MDG,MG,Madagascar
+WORLD_BANK,WB_INCOME,Income Level,LIC,Low income,MLI,ML,Mali
+WORLD_BANK,WB_INCOME,Income Level,LIC,Low income,MOZ,MZ,Mozambique
+WORLD_BANK,WB_INCOME,Income Level,LIC,Low income,MWI,MW,Malawi
+WORLD_BANK,WB_INCOME,Income Level,LIC,Low income,NER,NE,Niger
+WORLD_BANK,WB_INCOME,Income Level,LIC,Low income,PRK,KP,"Korea, Dem. People's Rep."
+WORLD_BANK,WB_INCOME,Income Level,LIC,Low income,RWA,RW,Rwanda
+WORLD_BANK,WB_INCOME,Income Level,LIC,Low income,SDN,SD,Sudan
+WORLD_BANK,WB_INCOME,Income Level,LIC,Low income,SLE,SL,Sierra Leone
+WORLD_BANK,WB_INCOME,Income Level,LIC,Low income,SOM,SO,"Somalia, Fed. Rep."
+WORLD_BANK,WB_INCOME,Income Level,LIC,Low income,SSD,SS,South Sudan
+WORLD_BANK,WB_INCOME,Income Level,LIC,Low income,SYR,SY,Syrian Arab Republic
+WORLD_BANK,WB_INCOME,Income Level,LIC,Low income,TCD,TD,Chad
+WORLD_BANK,WB_INCOME,Income Level,LIC,Low income,UGA,UG,Uganda
+WORLD_BANK,WB_INCOME,Income Level,LIC,Low income,YEM,YE,"Yemen, Rep."
+WORLD_BANK,WB_INCOME,Income Level,LMC,Lower middle income,AGO,AO,Angola
+WORLD_BANK,WB_INCOME,Income Level,LMC,Lower middle income,BEN,BJ,Benin
+WORLD_BANK,WB_INCOME,Income Level,LMC,Lower middle income,BGD,BD,Bangladesh
+WORLD_BANK,WB_INCOME,Income Level,LMC,Lower middle income,BOL,BO,Bolivia
+WORLD_BANK,WB_INCOME,Income Level,LMC,Lower middle income,BTN,BT,Bhutan
+WORLD_BANK,WB_INCOME,Income Level,LMC,Lower middle income,CIV,CI,Cote d'Ivoire
+WORLD_BANK,WB_INCOME,Income Level,LMC,Lower middle income,CMR,CM,Cameroon
+WORLD_BANK,WB_INCOME,Income Level,LMC,Lower middle income,COG,CG,"Congo, Rep."
+WORLD_BANK,WB_INCOME,Income Level,LMC,Lower middle income,COM,KM,Comoros
+WORLD_BANK,WB_INCOME,Income Level,LMC,Lower middle income,DJI,DJ,Djibouti
+WORLD_BANK,WB_INCOME,Income Level,LMC,Lower middle income,EGY,EG,"Egypt, Arab Rep."
+WORLD_BANK,WB_INCOME,Income Level,LMC,Lower middle income,GHA,GH,Ghana
+WORLD_BANK,WB_INCOME,Income Level,LMC,Lower middle income,GIN,GN,Guinea
+WORLD_BANK,WB_INCOME,Income Level,LMC,Lower middle income,HND,HN,Honduras
+WORLD_BANK,WB_INCOME,Income Level,LMC,Lower middle income,HTI,HT,Haiti
+WORLD_BANK,WB_INCOME,Income Level,LMC,Lower middle income,IND,IN,India
+WORLD_BANK,WB_INCOME,Income Level,LMC,Lower middle income,KEN,KE,Kenya
+WORLD_BANK,WB_INCOME,Income Level,LMC,Lower middle income,KGZ,KG,Kyrgyz Republic
+WORLD_BANK,WB_INCOME,Income Level,LMC,Lower middle income,KHM,KH,Cambodia
+WORLD_BANK,WB_INCOME,Income Level,LMC,Lower middle income,KIR,KI,Kiribati
+WORLD_BANK,WB_INCOME,Income Level,LMC,Lower middle income,LAO,LA,Lao PDR
+WORLD_BANK,WB_INCOME,Income Level,LMC,Lower middle income,LBN,LB,Lebanon
+WORLD_BANK,WB_INCOME,Income Level,LMC,Lower middle income,LSO,LS,Lesotho
+WORLD_BANK,WB_INCOME,Income Level,LMC,Lower middle income,MAR,MA,Morocco
+WORLD_BANK,WB_INCOME,Income Level,LMC,Lower middle income,MMR,MM,Myanmar
+WORLD_BANK,WB_INCOME,Income Level,LMC,Lower middle income,MRT,MR,Mauritania
+WORLD_BANK,WB_INCOME,Income Level,LMC,Lower middle income,NAM,NA,Namibia
+WORLD_BANK,WB_INCOME,Income Level,LMC,Lower middle income,NGA,NG,Nigeria
+WORLD_BANK,WB_INCOME,Income Level,LMC,Lower middle income,NIC,NI,Nicaragua
+WORLD_BANK,WB_INCOME,Income Level,LMC,Lower middle income,NPL,NP,Nepal
+WORLD_BANK,WB_INCOME,Income Level,LMC,Lower middle income,PAK,PK,Pakistan
+WORLD_BANK,WB_INCOME,Income Level,LMC,Lower middle income,PNG,PG,Papua New Guinea
+WORLD_BANK,WB_INCOME,Income Level,LMC,Lower middle income,PSE,PS,West Bank and Gaza
+WORLD_BANK,WB_INCOME,Income Level,LMC,Lower middle income,SEN,SN,Senegal
+WORLD_BANK,WB_INCOME,Income Level,LMC,Lower middle income,SLB,SB,Solomon Islands
+WORLD_BANK,WB_INCOME,Income Level,LMC,Lower middle income,STP,ST,Sao Tome and Principe
+WORLD_BANK,WB_INCOME,Income Level,LMC,Lower middle income,SWZ,SZ,Eswatini
+WORLD_BANK,WB_INCOME,Income Level,LMC,Lower middle income,TGO,TG,Togo
+WORLD_BANK,WB_INCOME,Income Level,LMC,Lower middle income,TJK,TJ,Tajikistan
+WORLD_BANK,WB_INCOME,Income Level,LMC,Lower middle income,TLS,TL,Timor-Leste
+WORLD_BANK,WB_INCOME,Income Level,LMC,Lower middle income,TUN,TN,Tunisia
+WORLD_BANK,WB_INCOME,Income Level,LMC,Lower middle income,TZA,TZ,Tanzania
+WORLD_BANK,WB_INCOME,Income Level,LMC,Lower middle income,UZB,UZ,Uzbekistan
+WORLD_BANK,WB_INCOME,Income Level,LMC,Lower middle income,VEN,VE,"Venezuela, RB"
+WORLD_BANK,WB_INCOME,Income Level,LMC,Lower middle income,VUT,VU,Vanuatu
+WORLD_BANK,WB_INCOME,Income Level,LMC,Lower middle income,ZMB,ZM,Zambia
+WORLD_BANK,WB_INCOME,Income Level,LMC,Lower middle income,ZWE,ZW,Zimbabwe
+WORLD_BANK,WB_INCOME,Income Level,UMC,Upper middle income,ALB,AL,Albania
+WORLD_BANK,WB_INCOME,Income Level,UMC,Upper middle income,ARG,AR,Argentina
+WORLD_BANK,WB_INCOME,Income Level,UMC,Upper middle income,ARM,AM,Armenia
+WORLD_BANK,WB_INCOME,Income Level,UMC,Upper middle income,AZE,AZ,Azerbaijan
+WORLD_BANK,WB_INCOME,Income Level,UMC,Upper middle income,BIH,BA,Bosnia and Herzegovina
+WORLD_BANK,WB_INCOME,Income Level,UMC,Upper middle income,BLR,BY,Belarus
+WORLD_BANK,WB_INCOME,Income Level,UMC,Upper middle income,BLZ,BZ,Belize
+WORLD_BANK,WB_INCOME,Income Level,UMC,Upper middle income,BRA,BR,Brazil
+WORLD_BANK,WB_INCOME,Income Level,UMC,Upper middle income,BWA,BW,Botswana
+WORLD_BANK,WB_INCOME,Income Level,UMC,Upper middle income,CHN,CN,China
+WORLD_BANK,WB_INCOME,Income Level,UMC,Upper middle income,COL,CO,Colombia
+WORLD_BANK,WB_INCOME,Income Level,UMC,Upper middle income,CPV,CV,Cabo Verde
+WORLD_BANK,WB_INCOME,Income Level,UMC,Upper middle income,CUB,CU,Cuba
+WORLD_BANK,WB_INCOME,Income Level,UMC,Upper middle income,DMA,DM,Dominica
+WORLD_BANK,WB_INCOME,Income Level,UMC,Upper middle income,DOM,DO,Dominican Republic
+WORLD_BANK,WB_INCOME,Income Level,UMC,Upper middle income,DZA,DZ,Algeria
+WORLD_BANK,WB_INCOME,Income Level,UMC,Upper middle income,ECU,EC,Ecuador
+WORLD_BANK,WB_INCOME,Income Level,UMC,Upper middle income,FJI,FJ,Fiji
+WORLD_BANK,WB_INCOME,Income Level,UMC,Upper middle income,FSM,FM,"Micronesia, Fed. Sts."
+WORLD_BANK,WB_INCOME,Income Level,UMC,Upper middle income,GAB,GA,Gabon
+WORLD_BANK,WB_INCOME,Income Level,UMC,Upper middle income,GEO,GE,Georgia
+WORLD_BANK,WB_INCOME,Income Level,UMC,Upper middle income,GNQ,GQ,Equatorial Guinea
+WORLD_BANK,WB_INCOME,Income Level,UMC,Upper middle income,GRD,GD,Grenada
+WORLD_BANK,WB_INCOME,Income Level,UMC,Upper middle income,GTM,GT,Guatemala
+WORLD_BANK,WB_INCOME,Income Level,UMC,Upper middle income,IDN,ID,Indonesia
+WORLD_BANK,WB_INCOME,Income Level,UMC,Upper middle income,IRN,IR,"Iran, Islamic Rep."
+WORLD_BANK,WB_INCOME,Income Level,UMC,Upper middle income,IRQ,IQ,Iraq
+WORLD_BANK,WB_INCOME,Income Level,UMC,Upper middle income,JAM,JM,Jamaica
+WORLD_BANK,WB_INCOME,Income Level,UMC,Upper middle income,JOR,JO,Jordan
+WORLD_BANK,WB_INCOME,Income Level,UMC,Upper middle income,KAZ,KZ,Kazakhstan
+WORLD_BANK,WB_INCOME,Income Level,UMC,Upper middle income,LBY,LY,Libya
+WORLD_BANK,WB_INCOME,Income Level,UMC,Upper middle income,LCA,LC,St. Lucia
+WORLD_BANK,WB_INCOME,Income Level,UMC,Upper middle income,LKA,LK,Sri Lanka
+WORLD_BANK,WB_INCOME,Income Level,UMC,Upper middle income,MDA,MD,Moldova
+WORLD_BANK,WB_INCOME,Income Level,UMC,Upper middle income,MDV,MV,Maldives
+WORLD_BANK,WB_INCOME,Income Level,UMC,Upper middle income,MEX,MX,Mexico
+WORLD_BANK,WB_INCOME,Income Level,UMC,Upper middle income,MHL,MH,Marshall Islands
+WORLD_BANK,WB_INCOME,Income Level,UMC,Upper middle income,MKD,MK,North Macedonia
+WORLD_BANK,WB_INCOME,Income Level,UMC,Upper middle income,MNE,ME,Montenegro
+WORLD_BANK,WB_INCOME,Income Level,UMC,Upper middle income,MNG,MN,Mongolia
+WORLD_BANK,WB_INCOME,Income Level,UMC,Upper middle income,MUS,MU,Mauritius
+WORLD_BANK,WB_INCOME,Income Level,UMC,Upper middle income,MYS,MY,Malaysia
+WORLD_BANK,WB_INCOME,Income Level,UMC,Upper middle income,PER,PE,Peru
+WORLD_BANK,WB_INCOME,Income Level,UMC,Upper middle income,PHL,PH,Philippines
+WORLD_BANK,WB_INCOME,Income Level,UMC,Upper middle income,PRY,PY,Paraguay
+WORLD_BANK,WB_INCOME,Income Level,UMC,Upper middle income,SLV,SV,El Salvador
+WORLD_BANK,WB_INCOME,Income Level,UMC,Upper middle income,SRB,RS,Serbia
+WORLD_BANK,WB_INCOME,Income Level,UMC,Upper middle income,SUR,SR,Suriname
+WORLD_BANK,WB_INCOME,Income Level,UMC,Upper middle income,THA,TH,Thailand
+WORLD_BANK,WB_INCOME,Income Level,UMC,Upper middle income,TKM,TM,Turkmenistan
+WORLD_BANK,WB_INCOME,Income Level,UMC,Upper middle income,TON,TO,Tonga
+WORLD_BANK,WB_INCOME,Income Level,UMC,Upper middle income,TUR,TR,Turkiye
+WORLD_BANK,WB_INCOME,Income Level,UMC,Upper middle income,TUV,TV,Tuvalu
+WORLD_BANK,WB_INCOME,Income Level,UMC,Upper middle income,UKR,UA,Ukraine
+WORLD_BANK,WB_INCOME,Income Level,UMC,Upper middle income,VCT,VC,St. Vincent and the Grenadines
+WORLD_BANK,WB_INCOME,Income Level,UMC,Upper middle income,VNM,VN,Viet Nam
+WORLD_BANK,WB_INCOME,Income Level,UMC,Upper middle income,WSM,WS,Samoa
+WORLD_BANK,WB_INCOME,Income Level,UMC,Upper middle income,XKX,XK,Kosovo
+WORLD_BANK,WB_INCOME,Income Level,UMC,Upper middle income,ZAF,ZA,South Africa
+WORLD_BANK,WB_LENDING,Lending Type,IBD,IBRD,AGO,AO,Angola
+WORLD_BANK,WB_LENDING,Lending Type,IBD,IBRD,ALB,AL,Albania
+WORLD_BANK,WB_LENDING,Lending Type,IBD,IBRD,ARG,AR,Argentina
+WORLD_BANK,WB_LENDING,Lending Type,IBD,IBRD,ARM,AM,Armenia
+WORLD_BANK,WB_LENDING,Lending Type,IBD,IBRD,ATG,AG,Antigua and Barbuda
+WORLD_BANK,WB_LENDING,Lending Type,IBD,IBRD,AZE,AZ,Azerbaijan
+WORLD_BANK,WB_LENDING,Lending Type,IBD,IBRD,BGR,BG,Bulgaria
+WORLD_BANK,WB_LENDING,Lending Type,IBD,IBRD,BIH,BA,Bosnia and Herzegovina
+WORLD_BANK,WB_LENDING,Lending Type,IBD,IBRD,BLR,BY,Belarus
+WORLD_BANK,WB_LENDING,Lending Type,IBD,IBRD,BOL,BO,Bolivia
+WORLD_BANK,WB_LENDING,Lending Type,IBD,IBRD,BRA,BR,Brazil
+WORLD_BANK,WB_LENDING,Lending Type,IBD,IBRD,BRB,BB,Barbados
+WORLD_BANK,WB_LENDING,Lending Type,IBD,IBRD,BWA,BW,Botswana
+WORLD_BANK,WB_LENDING,Lending Type,IBD,IBRD,CHL,CL,Chile
+WORLD_BANK,WB_LENDING,Lending Type,IBD,IBRD,CHN,CN,China
+WORLD_BANK,WB_LENDING,Lending Type,IBD,IBRD,COL,CO,Colombia
+WORLD_BANK,WB_LENDING,Lending Type,IBD,IBRD,CRI,CR,Costa Rica
+WORLD_BANK,WB_LENDING,Lending Type,IBD,IBRD,DOM,DO,Dominican Republic
+WORLD_BANK,WB_LENDING,Lending Type,IBD,IBRD,DZA,DZ,Algeria
+WORLD_BANK,WB_LENDING,Lending Type,IBD,IBRD,ECU,EC,Ecuador
+WORLD_BANK,WB_LENDING,Lending Type,IBD,IBRD,EGY,EG,"Egypt, Arab Rep."
+WORLD_BANK,WB_LENDING,Lending Type,IBD,IBRD,GAB,GA,Gabon
+WORLD_BANK,WB_LENDING,Lending Type,IBD,IBRD,GEO,GE,Georgia
+WORLD_BANK,WB_LENDING,Lending Type,IBD,IBRD,GNQ,GQ,Equatorial Guinea
+WORLD_BANK,WB_LENDING,Lending Type,IBD,IBRD,GTM,GT,Guatemala
+WORLD_BANK,WB_LENDING,Lending Type,IBD,IBRD,HRV,HR,Croatia
+WORLD_BANK,WB_LENDING,Lending Type,IBD,IBRD,IDN,ID,Indonesia
+WORLD_BANK,WB_LENDING,Lending Type,IBD,IBRD,IND,IN,India
+WORLD_BANK,WB_LENDING,Lending Type,IBD,IBRD,IRN,IR,"Iran, Islamic Rep."
+WORLD_BANK,WB_LENDING,Lending Type,IBD,IBRD,IRQ,IQ,Iraq
+WORLD_BANK,WB_LENDING,Lending Type,IBD,IBRD,JAM,JM,Jamaica
+WORLD_BANK,WB_LENDING,Lending Type,IBD,IBRD,JOR,JO,Jordan
+WORLD_BANK,WB_LENDING,Lending Type,IBD,IBRD,KAZ,KZ,Kazakhstan
+WORLD_BANK,WB_LENDING,Lending Type,IBD,IBRD,KNA,KN,St. Kitts and Nevis
+WORLD_BANK,WB_LENDING,Lending Type,IBD,IBRD,LBN,LB,Lebanon
+WORLD_BANK,WB_LENDING,Lending Type,IBD,IBRD,LBY,LY,Libya
+WORLD_BANK,WB_LENDING,Lending Type,IBD,IBRD,MAR,MA,Morocco
+WORLD_BANK,WB_LENDING,Lending Type,IBD,IBRD,MDA,MD,Moldova
+WORLD_BANK,WB_LENDING,Lending Type,IBD,IBRD,MEX,MX,Mexico
+WORLD_BANK,WB_LENDING,Lending Type,IBD,IBRD,MKD,MK,North Macedonia
+WORLD_BANK,WB_LENDING,Lending Type,IBD,IBRD,MNE,ME,Montenegro
+WORLD_BANK,WB_LENDING,Lending Type,IBD,IBRD,MNG,MN,Mongolia
+WORLD_BANK,WB_LENDING,Lending Type,IBD,IBRD,MUS,MU,Mauritius
+WORLD_BANK,WB_LENDING,Lending Type,IBD,IBRD,MYS,MY,Malaysia
+WORLD_BANK,WB_LENDING,Lending Type,IBD,IBRD,NAM,NA,Namibia
+WORLD_BANK,WB_LENDING,Lending Type,IBD,IBRD,NRU,NR,Naoero
+WORLD_BANK,WB_LENDING,Lending Type,IBD,IBRD,PAN,PA,Panama
+WORLD_BANK,WB_LENDING,Lending Type,IBD,IBRD,PER,PE,Peru
+WORLD_BANK,WB_LENDING,Lending Type,IBD,IBRD,PHL,PH,Philippines
+WORLD_BANK,WB_LENDING,Lending Type,IBD,IBRD,PLW,PW,Palau
+WORLD_BANK,WB_LENDING,Lending Type,IBD,IBRD,POL,PL,Poland
+WORLD_BANK,WB_LENDING,Lending Type,IBD,IBRD,PRY,PY,Paraguay
+WORLD_BANK,WB_LENDING,Lending Type,IBD,IBRD,ROU,RO,Romania
+WORLD_BANK,WB_LENDING,Lending Type,IBD,IBRD,RUS,RU,Russian Federation
+WORLD_BANK,WB_LENDING,Lending Type,IBD,IBRD,SLV,SV,El Salvador
+WORLD_BANK,WB_LENDING,Lending Type,IBD,IBRD,SRB,RS,Serbia
+WORLD_BANK,WB_LENDING,Lending Type,IBD,IBRD,SYC,SC,Seychelles
+WORLD_BANK,WB_LENDING,Lending Type,IBD,IBRD,THA,TH,Thailand
+WORLD_BANK,WB_LENDING,Lending Type,IBD,IBRD,TKM,TM,Turkmenistan
+WORLD_BANK,WB_LENDING,Lending Type,IBD,IBRD,TTO,TT,Trinidad and Tobago
+WORLD_BANK,WB_LENDING,Lending Type,IBD,IBRD,TUN,TN,Tunisia
+WORLD_BANK,WB_LENDING,Lending Type,IBD,IBRD,TUR,TR,Turkiye
+WORLD_BANK,WB_LENDING,Lending Type,IBD,IBRD,UKR,UA,Ukraine
+WORLD_BANK,WB_LENDING,Lending Type,IBD,IBRD,URY,UY,Uruguay
+WORLD_BANK,WB_LENDING,Lending Type,IBD,IBRD,VEN,VE,"Venezuela, RB"
+WORLD_BANK,WB_LENDING,Lending Type,IBD,IBRD,VNM,VN,Viet Nam
+WORLD_BANK,WB_LENDING,Lending Type,IBD,IBRD,ZAF,ZA,South Africa
+WORLD_BANK,WB_LENDING,Lending Type,IDB,Blend,BLZ,BZ,Belize
+WORLD_BANK,WB_LENDING,Lending Type,IDB,Blend,CIV,CI,Cote d'Ivoire
+WORLD_BANK,WB_LENDING,Lending Type,IDB,Blend,CMR,CM,Cameroon
+WORLD_BANK,WB_LENDING,Lending Type,IDB,Blend,COG,CG,"Congo, Rep."
+WORLD_BANK,WB_LENDING,Lending Type,IDB,Blend,CPV,CV,Cabo Verde
+WORLD_BANK,WB_LENDING,Lending Type,IDB,Blend,DMA,DM,Dominica
+WORLD_BANK,WB_LENDING,Lending Type,IDB,Blend,FJI,FJ,Fiji
+WORLD_BANK,WB_LENDING,Lending Type,IDB,Blend,GRD,GD,Grenada
+WORLD_BANK,WB_LENDING,Lending Type,IDB,Blend,KEN,KE,Kenya
+WORLD_BANK,WB_LENDING,Lending Type,IDB,Blend,LCA,LC,St. Lucia
+WORLD_BANK,WB_LENDING,Lending Type,IDB,Blend,NGA,NG,Nigeria
+WORLD_BANK,WB_LENDING,Lending Type,IDB,Blend,PAK,PK,Pakistan
+WORLD_BANK,WB_LENDING,Lending Type,IDB,Blend,PNG,PG,Papua New Guinea
+WORLD_BANK,WB_LENDING,Lending Type,IDB,Blend,SUR,SR,Suriname
+WORLD_BANK,WB_LENDING,Lending Type,IDB,Blend,SWZ,SZ,Eswatini
+WORLD_BANK,WB_LENDING,Lending Type,IDB,Blend,TLS,TL,Timor-Leste
+WORLD_BANK,WB_LENDING,Lending Type,IDB,Blend,UZB,UZ,Uzbekistan
+WORLD_BANK,WB_LENDING,Lending Type,IDB,Blend,VCT,VC,St. Vincent and the Grenadines
+WORLD_BANK,WB_LENDING,Lending Type,IDB,Blend,ZWE,ZW,Zimbabwe
+WORLD_BANK,WB_LENDING,Lending Type,IDX,IDA,AFG,AF,Afghanistan
+WORLD_BANK,WB_LENDING,Lending Type,IDX,IDA,BDI,BI,Burundi
+WORLD_BANK,WB_LENDING,Lending Type,IDX,IDA,BEN,BJ,Benin
+WORLD_BANK,WB_LENDING,Lending Type,IDX,IDA,BFA,BF,Burkina Faso
+WORLD_BANK,WB_LENDING,Lending Type,IDX,IDA,BGD,BD,Bangladesh
+WORLD_BANK,WB_LENDING,Lending Type,IDX,IDA,BTN,BT,Bhutan
+WORLD_BANK,WB_LENDING,Lending Type,IDX,IDA,CAF,CF,Central African Republic
+WORLD_BANK,WB_LENDING,Lending Type,IDX,IDA,COD,CD,"Congo, Dem. Rep."
+WORLD_BANK,WB_LENDING,Lending Type,IDX,IDA,COM,KM,Comoros
+WORLD_BANK,WB_LENDING,Lending Type,IDX,IDA,DJI,DJ,Djibouti
+WORLD_BANK,WB_LENDING,Lending Type,IDX,IDA,ERI,ER,Eritrea
+WORLD_BANK,WB_LENDING,Lending Type,IDX,IDA,ETH,ET,Ethiopia
+WORLD_BANK,WB_LENDING,Lending Type,IDX,IDA,FSM,FM,"Micronesia, Fed. Sts."
+WORLD_BANK,WB_LENDING,Lending Type,IDX,IDA,GHA,GH,Ghana
+WORLD_BANK,WB_LENDING,Lending Type,IDX,IDA,GIN,GN,Guinea
+WORLD_BANK,WB_LENDING,Lending Type,IDX,IDA,GMB,GM,"Gambia, The"
+WORLD_BANK,WB_LENDING,Lending Type,IDX,IDA,GNB,GW,Guinea-Bissau
+WORLD_BANK,WB_LENDING,Lending Type,IDX,IDA,GUY,GY,Guyana
+WORLD_BANK,WB_LENDING,Lending Type,IDX,IDA,HND,HN,Honduras
+WORLD_BANK,WB_LENDING,Lending Type,IDX,IDA,HTI,HT,Haiti
+WORLD_BANK,WB_LENDING,Lending Type,IDX,IDA,KGZ,KG,Kyrgyz Republic
+WORLD_BANK,WB_LENDING,Lending Type,IDX,IDA,KHM,KH,Cambodia
+WORLD_BANK,WB_LENDING,Lending Type,IDX,IDA,KIR,KI,Kiribati
+WORLD_BANK,WB_LENDING,Lending Type,IDX,IDA,LAO,LA,Lao PDR
+WORLD_BANK,WB_LENDING,Lending Type,IDX,IDA,LBR,LR,Liberia
+WORLD_BANK,WB_LENDING,Lending Type,IDX,IDA,LKA,LK,Sri Lanka
+WORLD_BANK,WB_LENDING,Lending Type,IDX,IDA,LSO,LS,Lesotho
+WORLD_BANK,WB_LENDING,Lending Type,IDX,IDA,MDG,MG,Madagascar
+WORLD_BANK,WB_LENDING,Lending Type,IDX,IDA,MDV,MV,Maldives
+WORLD_BANK,WB_LENDING,Lending Type,IDX,IDA,MHL,MH,Marshall Islands
+WORLD_BANK,WB_LENDING,Lending Type,IDX,IDA,MLI,ML,Mali
+WORLD_BANK,WB_LENDING,Lending Type,IDX,IDA,MMR,MM,Myanmar
+WORLD_BANK,WB_LENDING,Lending Type,IDX,IDA,MOZ,MZ,Mozambique
+WORLD_BANK,WB_LENDING,Lending Type,IDX,IDA,MRT,MR,Mauritania
+WORLD_BANK,WB_LENDING,Lending Type,IDX,IDA,MWI,MW,Malawi
+WORLD_BANK,WB_LENDING,Lending Type,IDX,IDA,NER,NE,Niger
+WORLD_BANK,WB_LENDING,Lending Type,IDX,IDA,NIC,NI,Nicaragua
+WORLD_BANK,WB_LENDING,Lending Type,IDX,IDA,NPL,NP,Nepal
+WORLD_BANK,WB_LENDING,Lending Type,IDX,IDA,RWA,RW,Rwanda
+WORLD_BANK,WB_LENDING,Lending Type,IDX,IDA,SDN,SD,Sudan
+WORLD_BANK,WB_LENDING,Lending Type,IDX,IDA,SEN,SN,Senegal
+WORLD_BANK,WB_LENDING,Lending Type,IDX,IDA,SLB,SB,Solomon Islands
+WORLD_BANK,WB_LENDING,Lending Type,IDX,IDA,SLE,SL,Sierra Leone
+WORLD_BANK,WB_LENDING,Lending Type,IDX,IDA,SOM,SO,"Somalia, Fed. Rep."
+WORLD_BANK,WB_LENDING,Lending Type,IDX,IDA,SSD,SS,South Sudan
+WORLD_BANK,WB_LENDING,Lending Type,IDX,IDA,STP,ST,Sao Tome and Principe
+WORLD_BANK,WB_LENDING,Lending Type,IDX,IDA,SYR,SY,Syrian Arab Republic
+WORLD_BANK,WB_LENDING,Lending Type,IDX,IDA,TCD,TD,Chad
+WORLD_BANK,WB_LENDING,Lending Type,IDX,IDA,TGO,TG,Togo
+WORLD_BANK,WB_LENDING,Lending Type,IDX,IDA,TJK,TJ,Tajikistan
+WORLD_BANK,WB_LENDING,Lending Type,IDX,IDA,TON,TO,Tonga
+WORLD_BANK,WB_LENDING,Lending Type,IDX,IDA,TUV,TV,Tuvalu
+WORLD_BANK,WB_LENDING,Lending Type,IDX,IDA,TZA,TZ,Tanzania
+WORLD_BANK,WB_LENDING,Lending Type,IDX,IDA,UGA,UG,Uganda
+WORLD_BANK,WB_LENDING,Lending Type,IDX,IDA,VUT,VU,Vanuatu
+WORLD_BANK,WB_LENDING,Lending Type,IDX,IDA,WSM,WS,Samoa
+WORLD_BANK,WB_LENDING,Lending Type,IDX,IDA,XKX,XK,Kosovo
+WORLD_BANK,WB_LENDING,Lending Type,IDX,IDA,YEM,YE,"Yemen, Rep."
+WORLD_BANK,WB_LENDING,Lending Type,IDX,IDA,ZMB,ZM,Zambia
+WORLD_BANK,WB_LENDING,Lending Type,LNX,Not classified,ABW,AW,Aruba
+WORLD_BANK,WB_LENDING,Lending Type,LNX,Not classified,AND,AD,Andorra
+WORLD_BANK,WB_LENDING,Lending Type,LNX,Not classified,ARE,AE,United Arab Emirates
+WORLD_BANK,WB_LENDING,Lending Type,LNX,Not classified,ASM,AS,American Samoa
+WORLD_BANK,WB_LENDING,Lending Type,LNX,Not classified,AUS,AU,Australia
+WORLD_BANK,WB_LENDING,Lending Type,LNX,Not classified,AUT,AT,Austria
+WORLD_BANK,WB_LENDING,Lending Type,LNX,Not classified,BEL,BE,Belgium
+WORLD_BANK,WB_LENDING,Lending Type,LNX,Not classified,BHR,BH,Bahrain
+WORLD_BANK,WB_LENDING,Lending Type,LNX,Not classified,BHS,BS,"Bahamas, The"
+WORLD_BANK,WB_LENDING,Lending Type,LNX,Not classified,BMU,BM,Bermuda
+WORLD_BANK,WB_LENDING,Lending Type,LNX,Not classified,BRN,BN,Brunei Darussalam
+WORLD_BANK,WB_LENDING,Lending Type,LNX,Not classified,CAN,CA,Canada
+WORLD_BANK,WB_LENDING,Lending Type,LNX,Not classified,CHE,CH,Switzerland
+WORLD_BANK,WB_LENDING,Lending Type,LNX,Not classified,CHI,JG,Channel Islands
+WORLD_BANK,WB_LENDING,Lending Type,LNX,Not classified,CUB,CU,Cuba
+WORLD_BANK,WB_LENDING,Lending Type,LNX,Not classified,CUW,CW,Curacao
+WORLD_BANK,WB_LENDING,Lending Type,LNX,Not classified,CYM,KY,Cayman Islands
+WORLD_BANK,WB_LENDING,Lending Type,LNX,Not classified,CYP,CY,Cyprus
+WORLD_BANK,WB_LENDING,Lending Type,LNX,Not classified,CZE,CZ,Czechia
+WORLD_BANK,WB_LENDING,Lending Type,LNX,Not classified,DEU,DE,Germany
+WORLD_BANK,WB_LENDING,Lending Type,LNX,Not classified,DNK,DK,Denmark
+WORLD_BANK,WB_LENDING,Lending Type,LNX,Not classified,ESP,ES,Spain
+WORLD_BANK,WB_LENDING,Lending Type,LNX,Not classified,EST,EE,Estonia
+WORLD_BANK,WB_LENDING,Lending Type,LNX,Not classified,FIN,FI,Finland
+WORLD_BANK,WB_LENDING,Lending Type,LNX,Not classified,FRA,FR,France
+WORLD_BANK,WB_LENDING,Lending Type,LNX,Not classified,FRO,FO,Faroe Islands
+WORLD_BANK,WB_LENDING,Lending Type,LNX,Not classified,GBR,GB,United Kingdom
+WORLD_BANK,WB_LENDING,Lending Type,LNX,Not classified,GIB,GI,Gibraltar
+WORLD_BANK,WB_LENDING,Lending Type,LNX,Not classified,GRC,GR,Greece
+WORLD_BANK,WB_LENDING,Lending Type,LNX,Not classified,GRL,GL,Greenland
+WORLD_BANK,WB_LENDING,Lending Type,LNX,Not classified,GUM,GU,Guam
+WORLD_BANK,WB_LENDING,Lending Type,LNX,Not classified,HKG,HK,"Hong Kong SAR, China"
+WORLD_BANK,WB_LENDING,Lending Type,LNX,Not classified,HUN,HU,Hungary
+WORLD_BANK,WB_LENDING,Lending Type,LNX,Not classified,IMN,IM,Isle of Man
+WORLD_BANK,WB_LENDING,Lending Type,LNX,Not classified,IRL,IE,Ireland
+WORLD_BANK,WB_LENDING,Lending Type,LNX,Not classified,ISL,IS,Iceland
+WORLD_BANK,WB_LENDING,Lending Type,LNX,Not classified,ISR,IL,Israel
+WORLD_BANK,WB_LENDING,Lending Type,LNX,Not classified,ITA,IT,Italy
+WORLD_BANK,WB_LENDING,Lending Type,LNX,Not classified,JPN,JP,Japan
+WORLD_BANK,WB_LENDING,Lending Type,LNX,Not classified,KOR,KR,"Korea, Rep."
+WORLD_BANK,WB_LENDING,Lending Type,LNX,Not classified,KWT,KW,Kuwait
+WORLD_BANK,WB_LENDING,Lending Type,LNX,Not classified,LIE,LI,Liechtenstein
+WORLD_BANK,WB_LENDING,Lending Type,LNX,Not classified,LTU,LT,Lithuania
+WORLD_BANK,WB_LENDING,Lending Type,LNX,Not classified,LUX,LU,Luxembourg
+WORLD_BANK,WB_LENDING,Lending Type,LNX,Not classified,LVA,LV,Latvia
+WORLD_BANK,WB_LENDING,Lending Type,LNX,Not classified,MAC,MO,"Macao SAR, China"
+WORLD_BANK,WB_LENDING,Lending Type,LNX,Not classified,MAF,MF,St. Martin (French part)
+WORLD_BANK,WB_LENDING,Lending Type,LNX,Not classified,MCO,MC,Monaco
+WORLD_BANK,WB_LENDING,Lending Type,LNX,Not classified,MLT,MT,Malta
+WORLD_BANK,WB_LENDING,Lending Type,LNX,Not classified,MNP,MP,Northern Mariana Islands
+WORLD_BANK,WB_LENDING,Lending Type,LNX,Not classified,NCL,NC,New Caledonia
+WORLD_BANK,WB_LENDING,Lending Type,LNX,Not classified,NLD,NL,Netherlands
+WORLD_BANK,WB_LENDING,Lending Type,LNX,Not classified,NOR,NO,Norway
+WORLD_BANK,WB_LENDING,Lending Type,LNX,Not classified,NZL,NZ,New Zealand
+WORLD_BANK,WB_LENDING,Lending Type,LNX,Not classified,OMN,OM,Oman
+WORLD_BANK,WB_LENDING,Lending Type,LNX,Not classified,PRI,PR,Puerto Rico (US)
+WORLD_BANK,WB_LENDING,Lending Type,LNX,Not classified,PRK,KP,"Korea, Dem. People's Rep."
+WORLD_BANK,WB_LENDING,Lending Type,LNX,Not classified,PRT,PT,Portugal
+WORLD_BANK,WB_LENDING,Lending Type,LNX,Not classified,PSE,PS,West Bank and Gaza
+WORLD_BANK,WB_LENDING,Lending Type,LNX,Not classified,PYF,PF,French Polynesia
+WORLD_BANK,WB_LENDING,Lending Type,LNX,Not classified,QAT,QA,Qatar
+WORLD_BANK,WB_LENDING,Lending Type,LNX,Not classified,SAU,SA,Saudi Arabia
+WORLD_BANK,WB_LENDING,Lending Type,LNX,Not classified,SGP,SG,Singapore
+WORLD_BANK,WB_LENDING,Lending Type,LNX,Not classified,SMR,SM,San Marino
+WORLD_BANK,WB_LENDING,Lending Type,LNX,Not classified,SVK,SK,Slovak Republic
+WORLD_BANK,WB_LENDING,Lending Type,LNX,Not classified,SVN,SI,Slovenia
+WORLD_BANK,WB_LENDING,Lending Type,LNX,Not classified,SWE,SE,Sweden
+WORLD_BANK,WB_LENDING,Lending Type,LNX,Not classified,SXM,SX,Sint Maarten (Dutch part)
+WORLD_BANK,WB_LENDING,Lending Type,LNX,Not classified,TCA,TC,Turks and Caicos Islands
+WORLD_BANK,WB_LENDING,Lending Type,LNX,Not classified,USA,US,United States
+WORLD_BANK,WB_LENDING,Lending Type,LNX,Not classified,VGB,VG,British Virgin Islands
+WORLD_BANK,WB_LENDING,Lending Type,LNX,Not classified,VIR,VI,Virgin Islands (U.S.)
+WORLD_BANK,WB_REG_GLOBAL,Region,EAS,East Asia & Pacific,ASM,AS,American Samoa
+WORLD_BANK,WB_REG_GLOBAL,Region,EAS,East Asia & Pacific,AUS,AU,Australia
+WORLD_BANK,WB_REG_GLOBAL,Region,EAS,East Asia & Pacific,BRN,BN,Brunei Darussalam
+WORLD_BANK,WB_REG_GLOBAL,Region,EAS,East Asia & Pacific,CHN,CN,China
+WORLD_BANK,WB_REG_GLOBAL,Region,EAS,East Asia & Pacific,FJI,FJ,Fiji
+WORLD_BANK,WB_REG_GLOBAL,Region,EAS,East Asia & Pacific,FSM,FM,"Micronesia, Fed. Sts."
+WORLD_BANK,WB_REG_GLOBAL,Region,EAS,East Asia & Pacific,GUM,GU,Guam
+WORLD_BANK,WB_REG_GLOBAL,Region,EAS,East Asia & Pacific,HKG,HK,"Hong Kong SAR, China"
+WORLD_BANK,WB_REG_GLOBAL,Region,EAS,East Asia & Pacific,IDN,ID,Indonesia
+WORLD_BANK,WB_REG_GLOBAL,Region,EAS,East Asia & Pacific,JPN,JP,Japan
+WORLD_BANK,WB_REG_GLOBAL,Region,EAS,East Asia & Pacific,KHM,KH,Cambodia
+WORLD_BANK,WB_REG_GLOBAL,Region,EAS,East Asia & Pacific,KIR,KI,Kiribati
+WORLD_BANK,WB_REG_GLOBAL,Region,EAS,East Asia & Pacific,KOR,KR,"Korea, Rep."
+WORLD_BANK,WB_REG_GLOBAL,Region,EAS,East Asia & Pacific,LAO,LA,Lao PDR
+WORLD_BANK,WB_REG_GLOBAL,Region,EAS,East Asia & Pacific,MAC,MO,"Macao SAR, China"
+WORLD_BANK,WB_REG_GLOBAL,Region,EAS,East Asia & Pacific,MHL,MH,Marshall Islands
+WORLD_BANK,WB_REG_GLOBAL,Region,EAS,East Asia & Pacific,MMR,MM,Myanmar
+WORLD_BANK,WB_REG_GLOBAL,Region,EAS,East Asia & Pacific,MNG,MN,Mongolia
+WORLD_BANK,WB_REG_GLOBAL,Region,EAS,East Asia & Pacific,MNP,MP,Northern Mariana Islands
+WORLD_BANK,WB_REG_GLOBAL,Region,EAS,East Asia & Pacific,MYS,MY,Malaysia
+WORLD_BANK,WB_REG_GLOBAL,Region,EAS,East Asia & Pacific,NCL,NC,New Caledonia
+WORLD_BANK,WB_REG_GLOBAL,Region,EAS,East Asia & Pacific,NRU,NR,Naoero
+WORLD_BANK,WB_REG_GLOBAL,Region,EAS,East Asia & Pacific,NZL,NZ,New Zealand
+WORLD_BANK,WB_REG_GLOBAL,Region,EAS,East Asia & Pacific,PHL,PH,Philippines
+WORLD_BANK,WB_REG_GLOBAL,Region,EAS,East Asia & Pacific,PLW,PW,Palau
+WORLD_BANK,WB_REG_GLOBAL,Region,EAS,East Asia & Pacific,PNG,PG,Papua New Guinea
+WORLD_BANK,WB_REG_GLOBAL,Region,EAS,East Asia & Pacific,PRK,KP,"Korea, Dem. People's Rep."
+WORLD_BANK,WB_REG_GLOBAL,Region,EAS,East Asia & Pacific,PYF,PF,French Polynesia
+WORLD_BANK,WB_REG_GLOBAL,Region,EAS,East Asia & Pacific,SGP,SG,Singapore
+WORLD_BANK,WB_REG_GLOBAL,Region,EAS,East Asia & Pacific,SLB,SB,Solomon Islands
+WORLD_BANK,WB_REG_GLOBAL,Region,EAS,East Asia & Pacific,THA,TH,Thailand
+WORLD_BANK,WB_REG_GLOBAL,Region,EAS,East Asia & Pacific,TLS,TL,Timor-Leste
+WORLD_BANK,WB_REG_GLOBAL,Region,EAS,East Asia & Pacific,TON,TO,Tonga
+WORLD_BANK,WB_REG_GLOBAL,Region,EAS,East Asia & Pacific,TUV,TV,Tuvalu
+WORLD_BANK,WB_REG_GLOBAL,Region,EAS,East Asia & Pacific,VNM,VN,Viet Nam
+WORLD_BANK,WB_REG_GLOBAL,Region,EAS,East Asia & Pacific,VUT,VU,Vanuatu
+WORLD_BANK,WB_REG_GLOBAL,Region,EAS,East Asia & Pacific,WSM,WS,Samoa
+WORLD_BANK,WB_REG_GLOBAL,Region,ECS,Europe & Central Asia,ALB,AL,Albania
+WORLD_BANK,WB_REG_GLOBAL,Region,ECS,Europe & Central Asia,AND,AD,Andorra
+WORLD_BANK,WB_REG_GLOBAL,Region,ECS,Europe & Central Asia,ARM,AM,Armenia
+WORLD_BANK,WB_REG_GLOBAL,Region,ECS,Europe & Central Asia,AUT,AT,Austria
+WORLD_BANK,WB_REG_GLOBAL,Region,ECS,Europe & Central Asia,AZE,AZ,Azerbaijan
+WORLD_BANK,WB_REG_GLOBAL,Region,ECS,Europe & Central Asia,BEL,BE,Belgium
+WORLD_BANK,WB_REG_GLOBAL,Region,ECS,Europe & Central Asia,BGR,BG,Bulgaria
+WORLD_BANK,WB_REG_GLOBAL,Region,ECS,Europe & Central Asia,BIH,BA,Bosnia and Herzegovina
+WORLD_BANK,WB_REG_GLOBAL,Region,ECS,Europe & Central Asia,BLR,BY,Belarus
+WORLD_BANK,WB_REG_GLOBAL,Region,ECS,Europe & Central Asia,CHE,CH,Switzerland
+WORLD_BANK,WB_REG_GLOBAL,Region,ECS,Europe & Central Asia,CHI,JG,Channel Islands
+WORLD_BANK,WB_REG_GLOBAL,Region,ECS,Europe & Central Asia,CYP,CY,Cyprus
+WORLD_BANK,WB_REG_GLOBAL,Region,ECS,Europe & Central Asia,CZE,CZ,Czechia
+WORLD_BANK,WB_REG_GLOBAL,Region,ECS,Europe & Central Asia,DEU,DE,Germany
+WORLD_BANK,WB_REG_GLOBAL,Region,ECS,Europe & Central Asia,DNK,DK,Denmark
+WORLD_BANK,WB_REG_GLOBAL,Region,ECS,Europe & Central Asia,ESP,ES,Spain
+WORLD_BANK,WB_REG_GLOBAL,Region,ECS,Europe & Central Asia,EST,EE,Estonia
+WORLD_BANK,WB_REG_GLOBAL,Region,ECS,Europe & Central Asia,FIN,FI,Finland
+WORLD_BANK,WB_REG_GLOBAL,Region,ECS,Europe & Central Asia,FRA,FR,France
+WORLD_BANK,WB_REG_GLOBAL,Region,ECS,Europe & Central Asia,FRO,FO,Faroe Islands
+WORLD_BANK,WB_REG_GLOBAL,Region,ECS,Europe & Central Asia,GBR,GB,United Kingdom
+WORLD_BANK,WB_REG_GLOBAL,Region,ECS,Europe & Central Asia,GEO,GE,Georgia
+WORLD_BANK,WB_REG_GLOBAL,Region,ECS,Europe & Central Asia,GIB,GI,Gibraltar
+WORLD_BANK,WB_REG_GLOBAL,Region,ECS,Europe & Central Asia,GRC,GR,Greece
+WORLD_BANK,WB_REG_GLOBAL,Region,ECS,Europe & Central Asia,GRL,GL,Greenland
+WORLD_BANK,WB_REG_GLOBAL,Region,ECS,Europe & Central Asia,HRV,HR,Croatia
+WORLD_BANK,WB_REG_GLOBAL,Region,ECS,Europe & Central Asia,HUN,HU,Hungary
+WORLD_BANK,WB_REG_GLOBAL,Region,ECS,Europe & Central Asia,IMN,IM,Isle of Man
+WORLD_BANK,WB_REG_GLOBAL,Region,ECS,Europe & Central Asia,IRL,IE,Ireland
+WORLD_BANK,WB_REG_GLOBAL,Region,ECS,Europe & Central Asia,ISL,IS,Iceland
+WORLD_BANK,WB_REG_GLOBAL,Region,ECS,Europe & Central Asia,ITA,IT,Italy
+WORLD_BANK,WB_REG_GLOBAL,Region,ECS,Europe & Central Asia,KAZ,KZ,Kazakhstan
+WORLD_BANK,WB_REG_GLOBAL,Region,ECS,Europe & Central Asia,KGZ,KG,Kyrgyz Republic
+WORLD_BANK,WB_REG_GLOBAL,Region,ECS,Europe & Central Asia,LIE,LI,Liechtenstein
+WORLD_BANK,WB_REG_GLOBAL,Region,ECS,Europe & Central Asia,LTU,LT,Lithuania
+WORLD_BANK,WB_REG_GLOBAL,Region,ECS,Europe & Central Asia,LUX,LU,Luxembourg
+WORLD_BANK,WB_REG_GLOBAL,Region,ECS,Europe & Central Asia,LVA,LV,Latvia
+WORLD_BANK,WB_REG_GLOBAL,Region,ECS,Europe & Central Asia,MCO,MC,Monaco
+WORLD_BANK,WB_REG_GLOBAL,Region,ECS,Europe & Central Asia,MDA,MD,Moldova
+WORLD_BANK,WB_REG_GLOBAL,Region,ECS,Europe & Central Asia,MKD,MK,North Macedonia
+WORLD_BANK,WB_REG_GLOBAL,Region,ECS,Europe & Central Asia,MNE,ME,Montenegro
+WORLD_BANK,WB_REG_GLOBAL,Region,ECS,Europe & Central Asia,NLD,NL,Netherlands
+WORLD_BANK,WB_REG_GLOBAL,Region,ECS,Europe & Central Asia,NOR,NO,Norway
+WORLD_BANK,WB_REG_GLOBAL,Region,ECS,Europe & Central Asia,POL,PL,Poland
+WORLD_BANK,WB_REG_GLOBAL,Region,ECS,Europe & Central Asia,PRT,PT,Portugal
+WORLD_BANK,WB_REG_GLOBAL,Region,ECS,Europe & Central Asia,ROU,RO,Romania
+WORLD_BANK,WB_REG_GLOBAL,Region,ECS,Europe & Central Asia,RUS,RU,Russian Federation
+WORLD_BANK,WB_REG_GLOBAL,Region,ECS,Europe & Central Asia,SMR,SM,San Marino
+WORLD_BANK,WB_REG_GLOBAL,Region,ECS,Europe & Central Asia,SRB,RS,Serbia
+WORLD_BANK,WB_REG_GLOBAL,Region,ECS,Europe & Central Asia,SVK,SK,Slovak Republic
+WORLD_BANK,WB_REG_GLOBAL,Region,ECS,Europe & Central Asia,SVN,SI,Slovenia
+WORLD_BANK,WB_REG_GLOBAL,Region,ECS,Europe & Central Asia,SWE,SE,Sweden
+WORLD_BANK,WB_REG_GLOBAL,Region,ECS,Europe & Central Asia,TJK,TJ,Tajikistan
+WORLD_BANK,WB_REG_GLOBAL,Region,ECS,Europe & Central Asia,TKM,TM,Turkmenistan
+WORLD_BANK,WB_REG_GLOBAL,Region,ECS,Europe & Central Asia,TUR,TR,Turkiye
+WORLD_BANK,WB_REG_GLOBAL,Region,ECS,Europe & Central Asia,UKR,UA,Ukraine
+WORLD_BANK,WB_REG_GLOBAL,Region,ECS,Europe & Central Asia,UZB,UZ,Uzbekistan
+WORLD_BANK,WB_REG_GLOBAL,Region,ECS,Europe & Central Asia,XKX,XK,Kosovo
+WORLD_BANK,WB_REG_GLOBAL,Region,LCN,Latin America & Caribbean,ABW,AW,Aruba
+WORLD_BANK,WB_REG_GLOBAL,Region,LCN,Latin America & Caribbean,ARG,AR,Argentina
+WORLD_BANK,WB_REG_GLOBAL,Region,LCN,Latin America & Caribbean,ATG,AG,Antigua and Barbuda
+WORLD_BANK,WB_REG_GLOBAL,Region,LCN,Latin America & Caribbean,BHS,BS,"Bahamas, The"
+WORLD_BANK,WB_REG_GLOBAL,Region,LCN,Latin America & Caribbean,BLZ,BZ,Belize
+WORLD_BANK,WB_REG_GLOBAL,Region,LCN,Latin America & Caribbean,BOL,BO,Bolivia
+WORLD_BANK,WB_REG_GLOBAL,Region,LCN,Latin America & Caribbean,BRA,BR,Brazil
+WORLD_BANK,WB_REG_GLOBAL,Region,LCN,Latin America & Caribbean,BRB,BB,Barbados
+WORLD_BANK,WB_REG_GLOBAL,Region,LCN,Latin America & Caribbean,CHL,CL,Chile
+WORLD_BANK,WB_REG_GLOBAL,Region,LCN,Latin America & Caribbean,COL,CO,Colombia
+WORLD_BANK,WB_REG_GLOBAL,Region,LCN,Latin America & Caribbean,CRI,CR,Costa Rica
+WORLD_BANK,WB_REG_GLOBAL,Region,LCN,Latin America & Caribbean,CUB,CU,Cuba
+WORLD_BANK,WB_REG_GLOBAL,Region,LCN,Latin America & Caribbean,CUW,CW,Curacao
+WORLD_BANK,WB_REG_GLOBAL,Region,LCN,Latin America & Caribbean,CYM,KY,Cayman Islands
+WORLD_BANK,WB_REG_GLOBAL,Region,LCN,Latin America & Caribbean,DMA,DM,Dominica
+WORLD_BANK,WB_REG_GLOBAL,Region,LCN,Latin America & Caribbean,DOM,DO,Dominican Republic
+WORLD_BANK,WB_REG_GLOBAL,Region,LCN,Latin America & Caribbean,ECU,EC,Ecuador
+WORLD_BANK,WB_REG_GLOBAL,Region,LCN,Latin America & Caribbean,GRD,GD,Grenada
+WORLD_BANK,WB_REG_GLOBAL,Region,LCN,Latin America & Caribbean,GTM,GT,Guatemala
+WORLD_BANK,WB_REG_GLOBAL,Region,LCN,Latin America & Caribbean,GUY,GY,Guyana
+WORLD_BANK,WB_REG_GLOBAL,Region,LCN,Latin America & Caribbean,HND,HN,Honduras
+WORLD_BANK,WB_REG_GLOBAL,Region,LCN,Latin America & Caribbean,HTI,HT,Haiti
+WORLD_BANK,WB_REG_GLOBAL,Region,LCN,Latin America & Caribbean,JAM,JM,Jamaica
+WORLD_BANK,WB_REG_GLOBAL,Region,LCN,Latin America & Caribbean,KNA,KN,St. Kitts and Nevis
+WORLD_BANK,WB_REG_GLOBAL,Region,LCN,Latin America & Caribbean,LCA,LC,St. Lucia
+WORLD_BANK,WB_REG_GLOBAL,Region,LCN,Latin America & Caribbean,MAF,MF,St. Martin (French part)
+WORLD_BANK,WB_REG_GLOBAL,Region,LCN,Latin America & Caribbean,MEX,MX,Mexico
+WORLD_BANK,WB_REG_GLOBAL,Region,LCN,Latin America & Caribbean,NIC,NI,Nicaragua
+WORLD_BANK,WB_REG_GLOBAL,Region,LCN,Latin America & Caribbean,PAN,PA,Panama
+WORLD_BANK,WB_REG_GLOBAL,Region,LCN,Latin America & Caribbean,PER,PE,Peru
+WORLD_BANK,WB_REG_GLOBAL,Region,LCN,Latin America & Caribbean,PRI,PR,Puerto Rico (US)
+WORLD_BANK,WB_REG_GLOBAL,Region,LCN,Latin America & Caribbean,PRY,PY,Paraguay
+WORLD_BANK,WB_REG_GLOBAL,Region,LCN,Latin America & Caribbean,SLV,SV,El Salvador
+WORLD_BANK,WB_REG_GLOBAL,Region,LCN,Latin America & Caribbean,SUR,SR,Suriname
+WORLD_BANK,WB_REG_GLOBAL,Region,LCN,Latin America & Caribbean,SXM,SX,Sint Maarten (Dutch part)
+WORLD_BANK,WB_REG_GLOBAL,Region,LCN,Latin America & Caribbean,TCA,TC,Turks and Caicos Islands
+WORLD_BANK,WB_REG_GLOBAL,Region,LCN,Latin America & Caribbean,TTO,TT,Trinidad and Tobago
+WORLD_BANK,WB_REG_GLOBAL,Region,LCN,Latin America & Caribbean,URY,UY,Uruguay
+WORLD_BANK,WB_REG_GLOBAL,Region,LCN,Latin America & Caribbean,VCT,VC,St. Vincent and the Grenadines
+WORLD_BANK,WB_REG_GLOBAL,Region,LCN,Latin America & Caribbean,VEN,VE,"Venezuela, RB"
+WORLD_BANK,WB_REG_GLOBAL,Region,LCN,Latin America & Caribbean,VGB,VG,British Virgin Islands
+WORLD_BANK,WB_REG_GLOBAL,Region,LCN,Latin America & Caribbean,VIR,VI,Virgin Islands (U.S.)
+WORLD_BANK,WB_REG_GLOBAL,Region,MEA,"Middle East, North Africa, Afghanistan & Pakistan",AFG,AF,Afghanistan
+WORLD_BANK,WB_REG_GLOBAL,Region,MEA,"Middle East, North Africa, Afghanistan & Pakistan",ARE,AE,United Arab Emirates
+WORLD_BANK,WB_REG_GLOBAL,Region,MEA,"Middle East, North Africa, Afghanistan & Pakistan",BHR,BH,Bahrain
+WORLD_BANK,WB_REG_GLOBAL,Region,MEA,"Middle East, North Africa, Afghanistan & Pakistan",DJI,DJ,Djibouti
+WORLD_BANK,WB_REG_GLOBAL,Region,MEA,"Middle East, North Africa, Afghanistan & Pakistan",DZA,DZ,Algeria
+WORLD_BANK,WB_REG_GLOBAL,Region,MEA,"Middle East, North Africa, Afghanistan & Pakistan",EGY,EG,"Egypt, Arab Rep."
+WORLD_BANK,WB_REG_GLOBAL,Region,MEA,"Middle East, North Africa, Afghanistan & Pakistan",IRN,IR,"Iran, Islamic Rep."
+WORLD_BANK,WB_REG_GLOBAL,Region,MEA,"Middle East, North Africa, Afghanistan & Pakistan",IRQ,IQ,Iraq
+WORLD_BANK,WB_REG_GLOBAL,Region,MEA,"Middle East, North Africa, Afghanistan & Pakistan",ISR,IL,Israel
+WORLD_BANK,WB_REG_GLOBAL,Region,MEA,"Middle East, North Africa, Afghanistan & Pakistan",JOR,JO,Jordan
+WORLD_BANK,WB_REG_GLOBAL,Region,MEA,"Middle East, North Africa, Afghanistan & Pakistan",KWT,KW,Kuwait
+WORLD_BANK,WB_REG_GLOBAL,Region,MEA,"Middle East, North Africa, Afghanistan & Pakistan",LBN,LB,Lebanon
+WORLD_BANK,WB_REG_GLOBAL,Region,MEA,"Middle East, North Africa, Afghanistan & Pakistan",LBY,LY,Libya
+WORLD_BANK,WB_REG_GLOBAL,Region,MEA,"Middle East, North Africa, Afghanistan & Pakistan",MAR,MA,Morocco
+WORLD_BANK,WB_REG_GLOBAL,Region,MEA,"Middle East, North Africa, Afghanistan & Pakistan",MLT,MT,Malta
+WORLD_BANK,WB_REG_GLOBAL,Region,MEA,"Middle East, North Africa, Afghanistan & Pakistan",OMN,OM,Oman
+WORLD_BANK,WB_REG_GLOBAL,Region,MEA,"Middle East, North Africa, Afghanistan & Pakistan",PAK,PK,Pakistan
+WORLD_BANK,WB_REG_GLOBAL,Region,MEA,"Middle East, North Africa, Afghanistan & Pakistan",PSE,PS,West Bank and Gaza
+WORLD_BANK,WB_REG_GLOBAL,Region,MEA,"Middle East, North Africa, Afghanistan & Pakistan",QAT,QA,Qatar
+WORLD_BANK,WB_REG_GLOBAL,Region,MEA,"Middle East, North Africa, Afghanistan & Pakistan",SAU,SA,Saudi Arabia
+WORLD_BANK,WB_REG_GLOBAL,Region,MEA,"Middle East, North Africa, Afghanistan & Pakistan",SYR,SY,Syrian Arab Republic
+WORLD_BANK,WB_REG_GLOBAL,Region,MEA,"Middle East, North Africa, Afghanistan & Pakistan",TUN,TN,Tunisia
+WORLD_BANK,WB_REG_GLOBAL,Region,MEA,"Middle East, North Africa, Afghanistan & Pakistan",YEM,YE,"Yemen, Rep."
+WORLD_BANK,WB_REG_GLOBAL,Region,NAC,North America,BMU,BM,Bermuda
+WORLD_BANK,WB_REG_GLOBAL,Region,NAC,North America,CAN,CA,Canada
+WORLD_BANK,WB_REG_GLOBAL,Region,NAC,North America,USA,US,United States
+WORLD_BANK,WB_REG_GLOBAL,Region,SAS,South Asia,BGD,BD,Bangladesh
+WORLD_BANK,WB_REG_GLOBAL,Region,SAS,South Asia,BTN,BT,Bhutan
+WORLD_BANK,WB_REG_GLOBAL,Region,SAS,South Asia,IND,IN,India
+WORLD_BANK,WB_REG_GLOBAL,Region,SAS,South Asia,LKA,LK,Sri Lanka
+WORLD_BANK,WB_REG_GLOBAL,Region,SAS,South Asia,MDV,MV,Maldives
+WORLD_BANK,WB_REG_GLOBAL,Region,SAS,South Asia,NPL,NP,Nepal
+WORLD_BANK,WB_REG_GLOBAL,Region,SSF,Sub-Saharan Africa,AGO,AO,Angola
+WORLD_BANK,WB_REG_GLOBAL,Region,SSF,Sub-Saharan Africa,BDI,BI,Burundi
+WORLD_BANK,WB_REG_GLOBAL,Region,SSF,Sub-Saharan Africa,BEN,BJ,Benin
+WORLD_BANK,WB_REG_GLOBAL,Region,SSF,Sub-Saharan Africa,BFA,BF,Burkina Faso
+WORLD_BANK,WB_REG_GLOBAL,Region,SSF,Sub-Saharan Africa,BWA,BW,Botswana
+WORLD_BANK,WB_REG_GLOBAL,Region,SSF,Sub-Saharan Africa,CAF,CF,Central African Republic
+WORLD_BANK,WB_REG_GLOBAL,Region,SSF,Sub-Saharan Africa,CIV,CI,Cote d'Ivoire
+WORLD_BANK,WB_REG_GLOBAL,Region,SSF,Sub-Saharan Africa,CMR,CM,Cameroon
+WORLD_BANK,WB_REG_GLOBAL,Region,SSF,Sub-Saharan Africa,COD,CD,"Congo, Dem. Rep."
+WORLD_BANK,WB_REG_GLOBAL,Region,SSF,Sub-Saharan Africa,COG,CG,"Congo, Rep."
+WORLD_BANK,WB_REG_GLOBAL,Region,SSF,Sub-Saharan Africa,COM,KM,Comoros
+WORLD_BANK,WB_REG_GLOBAL,Region,SSF,Sub-Saharan Africa,CPV,CV,Cabo Verde
+WORLD_BANK,WB_REG_GLOBAL,Region,SSF,Sub-Saharan Africa,ERI,ER,Eritrea
+WORLD_BANK,WB_REG_GLOBAL,Region,SSF,Sub-Saharan Africa,ETH,ET,Ethiopia
+WORLD_BANK,WB_REG_GLOBAL,Region,SSF,Sub-Saharan Africa,GAB,GA,Gabon
+WORLD_BANK,WB_REG_GLOBAL,Region,SSF,Sub-Saharan Africa,GHA,GH,Ghana
+WORLD_BANK,WB_REG_GLOBAL,Region,SSF,Sub-Saharan Africa,GIN,GN,Guinea
+WORLD_BANK,WB_REG_GLOBAL,Region,SSF,Sub-Saharan Africa,GMB,GM,"Gambia, The"
+WORLD_BANK,WB_REG_GLOBAL,Region,SSF,Sub-Saharan Africa,GNB,GW,Guinea-Bissau
+WORLD_BANK,WB_REG_GLOBAL,Region,SSF,Sub-Saharan Africa,GNQ,GQ,Equatorial Guinea
+WORLD_BANK,WB_REG_GLOBAL,Region,SSF,Sub-Saharan Africa,KEN,KE,Kenya
+WORLD_BANK,WB_REG_GLOBAL,Region,SSF,Sub-Saharan Africa,LBR,LR,Liberia
+WORLD_BANK,WB_REG_GLOBAL,Region,SSF,Sub-Saharan Africa,LSO,LS,Lesotho
+WORLD_BANK,WB_REG_GLOBAL,Region,SSF,Sub-Saharan Africa,MDG,MG,Madagascar
+WORLD_BANK,WB_REG_GLOBAL,Region,SSF,Sub-Saharan Africa,MLI,ML,Mali
+WORLD_BANK,WB_REG_GLOBAL,Region,SSF,Sub-Saharan Africa,MOZ,MZ,Mozambique
+WORLD_BANK,WB_REG_GLOBAL,Region,SSF,Sub-Saharan Africa,MRT,MR,Mauritania
+WORLD_BANK,WB_REG_GLOBAL,Region,SSF,Sub-Saharan Africa,MUS,MU,Mauritius
+WORLD_BANK,WB_REG_GLOBAL,Region,SSF,Sub-Saharan Africa,MWI,MW,Malawi
+WORLD_BANK,WB_REG_GLOBAL,Region,SSF,Sub-Saharan Africa,NAM,NA,Namibia
+WORLD_BANK,WB_REG_GLOBAL,Region,SSF,Sub-Saharan Africa,NER,NE,Niger
+WORLD_BANK,WB_REG_GLOBAL,Region,SSF,Sub-Saharan Africa,NGA,NG,Nigeria
+WORLD_BANK,WB_REG_GLOBAL,Region,SSF,Sub-Saharan Africa,RWA,RW,Rwanda
+WORLD_BANK,WB_REG_GLOBAL,Region,SSF,Sub-Saharan Africa,SDN,SD,Sudan
+WORLD_BANK,WB_REG_GLOBAL,Region,SSF,Sub-Saharan Africa,SEN,SN,Senegal
+WORLD_BANK,WB_REG_GLOBAL,Region,SSF,Sub-Saharan Africa,SLE,SL,Sierra Leone
+WORLD_BANK,WB_REG_GLOBAL,Region,SSF,Sub-Saharan Africa,SOM,SO,"Somalia, Fed. Rep."
+WORLD_BANK,WB_REG_GLOBAL,Region,SSF,Sub-Saharan Africa,SSD,SS,South Sudan
+WORLD_BANK,WB_REG_GLOBAL,Region,SSF,Sub-Saharan Africa,STP,ST,Sao Tome and Principe
+WORLD_BANK,WB_REG_GLOBAL,Region,SSF,Sub-Saharan Africa,SWZ,SZ,Eswatini
+WORLD_BANK,WB_REG_GLOBAL,Region,SSF,Sub-Saharan Africa,SYC,SC,Seychelles
+WORLD_BANK,WB_REG_GLOBAL,Region,SSF,Sub-Saharan Africa,TCD,TD,Chad
+WORLD_BANK,WB_REG_GLOBAL,Region,SSF,Sub-Saharan Africa,TGO,TG,Togo
+WORLD_BANK,WB_REG_GLOBAL,Region,SSF,Sub-Saharan Africa,TZA,TZ,Tanzania
+WORLD_BANK,WB_REG_GLOBAL,Region,SSF,Sub-Saharan Africa,UGA,UG,Uganda
+WORLD_BANK,WB_REG_GLOBAL,Region,SSF,Sub-Saharan Africa,ZAF,ZA,South Africa
+WORLD_BANK,WB_REG_GLOBAL,Region,SSF,Sub-Saharan Africa,ZMB,ZM,Zambia
+WORLD_BANK,WB_REG_GLOBAL,Region,SSF,Sub-Saharan Africa,ZWE,ZW,Zimbabwe

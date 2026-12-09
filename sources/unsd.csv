@@ -1,0 +1,1274 @@
+source_agency,aggregate_type_id,aggregate_type,native_aggregate_code,native_aggregate_name,country_iso3,country_iso2,native_country_name
+UNSD,UNSD_LDC,Least Developed Countries (LDC),199,Least Developed Countries (LDC),AFG,AF,Afghanistan
+UNSD,UNSD_LDC,Least Developed Countries (LDC),199,Least Developed Countries (LDC),AGO,AO,Angola
+UNSD,UNSD_LDC,Least Developed Countries (LDC),199,Least Developed Countries (LDC),BDI,BI,Burundi
+UNSD,UNSD_LDC,Least Developed Countries (LDC),199,Least Developed Countries (LDC),BEN,BJ,Benin
+UNSD,UNSD_LDC,Least Developed Countries (LDC),199,Least Developed Countries (LDC),BFA,BF,Burkina Faso
+UNSD,UNSD_LDC,Least Developed Countries (LDC),199,Least Developed Countries (LDC),BGD,BD,Bangladesh
+UNSD,UNSD_LDC,Least Developed Countries (LDC),199,Least Developed Countries (LDC),CAF,CF,Central African Republic
+UNSD,UNSD_LDC,Least Developed Countries (LDC),199,Least Developed Countries (LDC),COD,CD,Democratic Republic of the Congo
+UNSD,UNSD_LDC,Least Developed Countries (LDC),199,Least Developed Countries (LDC),COM,KM,Comoros
+UNSD,UNSD_LDC,Least Developed Countries (LDC),199,Least Developed Countries (LDC),DJI,DJ,Djibouti
+UNSD,UNSD_LDC,Least Developed Countries (LDC),199,Least Developed Countries (LDC),ERI,ER,Eritrea
+UNSD,UNSD_LDC,Least Developed Countries (LDC),199,Least Developed Countries (LDC),ETH,ET,Ethiopia
+UNSD,UNSD_LDC,Least Developed Countries (LDC),199,Least Developed Countries (LDC),GIN,GN,Guinea
+UNSD,UNSD_LDC,Least Developed Countries (LDC),199,Least Developed Countries (LDC),GMB,GM,Gambia
+UNSD,UNSD_LDC,Least Developed Countries (LDC),199,Least Developed Countries (LDC),GNB,GW,Guinea-Bissau
+UNSD,UNSD_LDC,Least Developed Countries (LDC),199,Least Developed Countries (LDC),HTI,HT,Haiti
+UNSD,UNSD_LDC,Least Developed Countries (LDC),199,Least Developed Countries (LDC),KHM,KH,Cambodia
+UNSD,UNSD_LDC,Least Developed Countries (LDC),199,Least Developed Countries (LDC),KIR,KI,Kiribati
+UNSD,UNSD_LDC,Least Developed Countries (LDC),199,Least Developed Countries (LDC),LAO,LA,Lao People's Democratic Republic
+UNSD,UNSD_LDC,Least Developed Countries (LDC),199,Least Developed Countries (LDC),LBR,LR,Liberia
+UNSD,UNSD_LDC,Least Developed Countries (LDC),199,Least Developed Countries (LDC),LSO,LS,Lesotho
+UNSD,UNSD_LDC,Least Developed Countries (LDC),199,Least Developed Countries (LDC),MDG,MG,Madagascar
+UNSD,UNSD_LDC,Least Developed Countries (LDC),199,Least Developed Countries (LDC),MLI,ML,Mali
+UNSD,UNSD_LDC,Least Developed Countries (LDC),199,Least Developed Countries (LDC),MMR,MM,Myanmar
+UNSD,UNSD_LDC,Least Developed Countries (LDC),199,Least Developed Countries (LDC),MOZ,MZ,Mozambique
+UNSD,UNSD_LDC,Least Developed Countries (LDC),199,Least Developed Countries (LDC),MRT,MR,Mauritania
+UNSD,UNSD_LDC,Least Developed Countries (LDC),199,Least Developed Countries (LDC),MWI,MW,Malawi
+UNSD,UNSD_LDC,Least Developed Countries (LDC),199,Least Developed Countries (LDC),NER,NE,Niger
+UNSD,UNSD_LDC,Least Developed Countries (LDC),199,Least Developed Countries (LDC),NPL,NP,Nepal
+UNSD,UNSD_LDC,Least Developed Countries (LDC),199,Least Developed Countries (LDC),RWA,RW,Rwanda
+UNSD,UNSD_LDC,Least Developed Countries (LDC),199,Least Developed Countries (LDC),SDN,SD,Sudan
+UNSD,UNSD_LDC,Least Developed Countries (LDC),199,Least Developed Countries (LDC),SEN,SN,Senegal
+UNSD,UNSD_LDC,Least Developed Countries (LDC),199,Least Developed Countries (LDC),SLB,SB,Solomon Islands
+UNSD,UNSD_LDC,Least Developed Countries (LDC),199,Least Developed Countries (LDC),SLE,SL,Sierra Leone
+UNSD,UNSD_LDC,Least Developed Countries (LDC),199,Least Developed Countries (LDC),SOM,SO,Somalia
+UNSD,UNSD_LDC,Least Developed Countries (LDC),199,Least Developed Countries (LDC),SSD,SS,South Sudan
+UNSD,UNSD_LDC,Least Developed Countries (LDC),199,Least Developed Countries (LDC),TCD,TD,Chad
+UNSD,UNSD_LDC,Least Developed Countries (LDC),199,Least Developed Countries (LDC),TGO,TG,Togo
+UNSD,UNSD_LDC,Least Developed Countries (LDC),199,Least Developed Countries (LDC),TLS,TL,Timor-Leste
+UNSD,UNSD_LDC,Least Developed Countries (LDC),199,Least Developed Countries (LDC),TUV,TV,Tuvalu
+UNSD,UNSD_LDC,Least Developed Countries (LDC),199,Least Developed Countries (LDC),TZA,TZ,United Republic of Tanzania
+UNSD,UNSD_LDC,Least Developed Countries (LDC),199,Least Developed Countries (LDC),UGA,UG,Uganda
+UNSD,UNSD_LDC,Least Developed Countries (LDC),199,Least Developed Countries (LDC),YEM,YE,Yemen
+UNSD,UNSD_LDC,Least Developed Countries (LDC),199,Least Developed Countries (LDC),ZMB,ZM,Zambia
+UNSD,UNSD_LLDC,Land Locked Developing Countries (LLDC),432,Land Locked Developing Countries (LLDC),AFG,AF,Afghanistan
+UNSD,UNSD_LLDC,Land Locked Developing Countries (LLDC),432,Land Locked Developing Countries (LLDC),ARM,AM,Armenia
+UNSD,UNSD_LLDC,Land Locked Developing Countries (LLDC),432,Land Locked Developing Countries (LLDC),AZE,AZ,Azerbaijan
+UNSD,UNSD_LLDC,Land Locked Developing Countries (LLDC),432,Land Locked Developing Countries (LLDC),BDI,BI,Burundi
+UNSD,UNSD_LLDC,Land Locked Developing Countries (LLDC),432,Land Locked Developing Countries (LLDC),BFA,BF,Burkina Faso
+UNSD,UNSD_LLDC,Land Locked Developing Countries (LLDC),432,Land Locked Developing Countries (LLDC),BOL,BO,Bolivia (Plurinational State of)
+UNSD,UNSD_LLDC,Land Locked Developing Countries (LLDC),432,Land Locked Developing Countries (LLDC),BTN,BT,Bhutan
+UNSD,UNSD_LLDC,Land Locked Developing Countries (LLDC),432,Land Locked Developing Countries (LLDC),BWA,BW,Botswana
+UNSD,UNSD_LLDC,Land Locked Developing Countries (LLDC),432,Land Locked Developing Countries (LLDC),CAF,CF,Central African Republic
+UNSD,UNSD_LLDC,Land Locked Developing Countries (LLDC),432,Land Locked Developing Countries (LLDC),ETH,ET,Ethiopia
+UNSD,UNSD_LLDC,Land Locked Developing Countries (LLDC),432,Land Locked Developing Countries (LLDC),KAZ,KZ,Kazakhstan
+UNSD,UNSD_LLDC,Land Locked Developing Countries (LLDC),432,Land Locked Developing Countries (LLDC),KGZ,KG,Kyrgyzstan
+UNSD,UNSD_LLDC,Land Locked Developing Countries (LLDC),432,Land Locked Developing Countries (LLDC),LAO,LA,Lao People's Democratic Republic
+UNSD,UNSD_LLDC,Land Locked Developing Countries (LLDC),432,Land Locked Developing Countries (LLDC),LSO,LS,Lesotho
+UNSD,UNSD_LLDC,Land Locked Developing Countries (LLDC),432,Land Locked Developing Countries (LLDC),MDA,MD,Republic of Moldova
+UNSD,UNSD_LLDC,Land Locked Developing Countries (LLDC),432,Land Locked Developing Countries (LLDC),MKD,MK,North Macedonia
+UNSD,UNSD_LLDC,Land Locked Developing Countries (LLDC),432,Land Locked Developing Countries (LLDC),MLI,ML,Mali
+UNSD,UNSD_LLDC,Land Locked Developing Countries (LLDC),432,Land Locked Developing Countries (LLDC),MNG,MN,Mongolia
+UNSD,UNSD_LLDC,Land Locked Developing Countries (LLDC),432,Land Locked Developing Countries (LLDC),MWI,MW,Malawi
+UNSD,UNSD_LLDC,Land Locked Developing Countries (LLDC),432,Land Locked Developing Countries (LLDC),NER,NE,Niger
+UNSD,UNSD_LLDC,Land Locked Developing Countries (LLDC),432,Land Locked Developing Countries (LLDC),NPL,NP,Nepal
+UNSD,UNSD_LLDC,Land Locked Developing Countries (LLDC),432,Land Locked Developing Countries (LLDC),PRY,PY,Paraguay
+UNSD,UNSD_LLDC,Land Locked Developing Countries (LLDC),432,Land Locked Developing Countries (LLDC),RWA,RW,Rwanda
+UNSD,UNSD_LLDC,Land Locked Developing Countries (LLDC),432,Land Locked Developing Countries (LLDC),SSD,SS,South Sudan
+UNSD,UNSD_LLDC,Land Locked Developing Countries (LLDC),432,Land Locked Developing Countries (LLDC),SWZ,SZ,Eswatini
+UNSD,UNSD_LLDC,Land Locked Developing Countries (LLDC),432,Land Locked Developing Countries (LLDC),TCD,TD,Chad
+UNSD,UNSD_LLDC,Land Locked Developing Countries (LLDC),432,Land Locked Developing Countries (LLDC),TJK,TJ,Tajikistan
+UNSD,UNSD_LLDC,Land Locked Developing Countries (LLDC),432,Land Locked Developing Countries (LLDC),TKM,TM,Turkmenistan
+UNSD,UNSD_LLDC,Land Locked Developing Countries (LLDC),432,Land Locked Developing Countries (LLDC),UGA,UG,Uganda
+UNSD,UNSD_LLDC,Land Locked Developing Countries (LLDC),432,Land Locked Developing Countries (LLDC),UZB,UZ,Uzbekistan
+UNSD,UNSD_LLDC,Land Locked Developing Countries (LLDC),432,Land Locked Developing Countries (LLDC),ZMB,ZM,Zambia
+UNSD,UNSD_LLDC,Land Locked Developing Countries (LLDC),432,Land Locked Developing Countries (LLDC),ZWE,ZW,Zimbabwe
+UNSD,UNSD_M49_REGION,M49 geographic regions,002,Africa,AGO,AO,Angola
+UNSD,UNSD_M49_REGION,M49 geographic regions,002,Africa,ATF,TF,French Southern Territories
+UNSD,UNSD_M49_REGION,M49 geographic regions,002,Africa,BDI,BI,Burundi
+UNSD,UNSD_M49_REGION,M49 geographic regions,002,Africa,BEN,BJ,Benin
+UNSD,UNSD_M49_REGION,M49 geographic regions,002,Africa,BFA,BF,Burkina Faso
+UNSD,UNSD_M49_REGION,M49 geographic regions,002,Africa,BWA,BW,Botswana
+UNSD,UNSD_M49_REGION,M49 geographic regions,002,Africa,CAF,CF,Central African Republic
+UNSD,UNSD_M49_REGION,M49 geographic regions,002,Africa,CIV,CI,Côte d’Ivoire
+UNSD,UNSD_M49_REGION,M49 geographic regions,002,Africa,CMR,CM,Cameroon
+UNSD,UNSD_M49_REGION,M49 geographic regions,002,Africa,COD,CD,Democratic Republic of the Congo
+UNSD,UNSD_M49_REGION,M49 geographic regions,002,Africa,COG,CG,Congo
+UNSD,UNSD_M49_REGION,M49 geographic regions,002,Africa,COM,KM,Comoros
+UNSD,UNSD_M49_REGION,M49 geographic regions,002,Africa,CPV,CV,Cabo Verde
+UNSD,UNSD_M49_REGION,M49 geographic regions,002,Africa,DJI,DJ,Djibouti
+UNSD,UNSD_M49_REGION,M49 geographic regions,002,Africa,DZA,DZ,Algeria
+UNSD,UNSD_M49_REGION,M49 geographic regions,002,Africa,EGY,EG,Egypt
+UNSD,UNSD_M49_REGION,M49 geographic regions,002,Africa,ERI,ER,Eritrea
+UNSD,UNSD_M49_REGION,M49 geographic regions,002,Africa,ESH,EH,Western Sahara
+UNSD,UNSD_M49_REGION,M49 geographic regions,002,Africa,ETH,ET,Ethiopia
+UNSD,UNSD_M49_REGION,M49 geographic regions,002,Africa,GAB,GA,Gabon
+UNSD,UNSD_M49_REGION,M49 geographic regions,002,Africa,GHA,GH,Ghana
+UNSD,UNSD_M49_REGION,M49 geographic regions,002,Africa,GIN,GN,Guinea
+UNSD,UNSD_M49_REGION,M49 geographic regions,002,Africa,GMB,GM,Gambia
+UNSD,UNSD_M49_REGION,M49 geographic regions,002,Africa,GNB,GW,Guinea-Bissau
+UNSD,UNSD_M49_REGION,M49 geographic regions,002,Africa,GNQ,GQ,Equatorial Guinea
+UNSD,UNSD_M49_REGION,M49 geographic regions,002,Africa,IOT,IO,British Indian Ocean Territory
+UNSD,UNSD_M49_REGION,M49 geographic regions,002,Africa,KEN,KE,Kenya
+UNSD,UNSD_M49_REGION,M49 geographic regions,002,Africa,LBR,LR,Liberia
+UNSD,UNSD_M49_REGION,M49 geographic regions,002,Africa,LBY,LY,Libya
+UNSD,UNSD_M49_REGION,M49 geographic regions,002,Africa,LSO,LS,Lesotho
+UNSD,UNSD_M49_REGION,M49 geographic regions,002,Africa,MAR,MA,Morocco
+UNSD,UNSD_M49_REGION,M49 geographic regions,002,Africa,MDG,MG,Madagascar
+UNSD,UNSD_M49_REGION,M49 geographic regions,002,Africa,MLI,ML,Mali
+UNSD,UNSD_M49_REGION,M49 geographic regions,002,Africa,MOZ,MZ,Mozambique
+UNSD,UNSD_M49_REGION,M49 geographic regions,002,Africa,MRT,MR,Mauritania
+UNSD,UNSD_M49_REGION,M49 geographic regions,002,Africa,MUS,MU,Mauritius
+UNSD,UNSD_M49_REGION,M49 geographic regions,002,Africa,MWI,MW,Malawi
+UNSD,UNSD_M49_REGION,M49 geographic regions,002,Africa,MYT,YT,Mayotte
+UNSD,UNSD_M49_REGION,M49 geographic regions,002,Africa,NAM,NA,Namibia
+UNSD,UNSD_M49_REGION,M49 geographic regions,002,Africa,NER,NE,Niger
+UNSD,UNSD_M49_REGION,M49 geographic regions,002,Africa,NGA,NG,Nigeria
+UNSD,UNSD_M49_REGION,M49 geographic regions,002,Africa,REU,RE,Réunion
+UNSD,UNSD_M49_REGION,M49 geographic regions,002,Africa,RWA,RW,Rwanda
+UNSD,UNSD_M49_REGION,M49 geographic regions,002,Africa,SDN,SD,Sudan
+UNSD,UNSD_M49_REGION,M49 geographic regions,002,Africa,SEN,SN,Senegal
+UNSD,UNSD_M49_REGION,M49 geographic regions,002,Africa,SHN,SH,Saint Helena
+UNSD,UNSD_M49_REGION,M49 geographic regions,002,Africa,SLE,SL,Sierra Leone
+UNSD,UNSD_M49_REGION,M49 geographic regions,002,Africa,SOM,SO,Somalia
+UNSD,UNSD_M49_REGION,M49 geographic regions,002,Africa,SSD,SS,South Sudan
+UNSD,UNSD_M49_REGION,M49 geographic regions,002,Africa,STP,ST,Sao Tome and Principe
+UNSD,UNSD_M49_REGION,M49 geographic regions,002,Africa,SWZ,SZ,Eswatini
+UNSD,UNSD_M49_REGION,M49 geographic regions,002,Africa,SYC,SC,Seychelles
+UNSD,UNSD_M49_REGION,M49 geographic regions,002,Africa,TCD,TD,Chad
+UNSD,UNSD_M49_REGION,M49 geographic regions,002,Africa,TGO,TG,Togo
+UNSD,UNSD_M49_REGION,M49 geographic regions,002,Africa,TUN,TN,Tunisia
+UNSD,UNSD_M49_REGION,M49 geographic regions,002,Africa,TZA,TZ,United Republic of Tanzania
+UNSD,UNSD_M49_REGION,M49 geographic regions,002,Africa,UGA,UG,Uganda
+UNSD,UNSD_M49_REGION,M49 geographic regions,002,Africa,ZAF,ZA,South Africa
+UNSD,UNSD_M49_REGION,M49 geographic regions,002,Africa,ZMB,ZM,Zambia
+UNSD,UNSD_M49_REGION,M49 geographic regions,002,Africa,ZWE,ZW,Zimbabwe
+UNSD,UNSD_M49_REGION,M49 geographic regions,005,South America,ARG,AR,Argentina
+UNSD,UNSD_M49_REGION,M49 geographic regions,005,South America,BOL,BO,Bolivia (Plurinational State of)
+UNSD,UNSD_M49_REGION,M49 geographic regions,005,South America,BRA,BR,Brazil
+UNSD,UNSD_M49_REGION,M49 geographic regions,005,South America,BVT,BV,Bouvet Island
+UNSD,UNSD_M49_REGION,M49 geographic regions,005,South America,CHL,CL,Chile
+UNSD,UNSD_M49_REGION,M49 geographic regions,005,South America,COL,CO,Colombia
+UNSD,UNSD_M49_REGION,M49 geographic regions,005,South America,ECU,EC,Ecuador
+UNSD,UNSD_M49_REGION,M49 geographic regions,005,South America,FLK,FK,Falkland Islands (Malvinas)
+UNSD,UNSD_M49_REGION,M49 geographic regions,005,South America,GUF,GF,French Guiana
+UNSD,UNSD_M49_REGION,M49 geographic regions,005,South America,GUY,GY,Guyana
+UNSD,UNSD_M49_REGION,M49 geographic regions,005,South America,PER,PE,Peru
+UNSD,UNSD_M49_REGION,M49 geographic regions,005,South America,PRY,PY,Paraguay
+UNSD,UNSD_M49_REGION,M49 geographic regions,005,South America,SGS,GS,South Georgia and the South Sandwich Islands
+UNSD,UNSD_M49_REGION,M49 geographic regions,005,South America,SUR,SR,Suriname
+UNSD,UNSD_M49_REGION,M49 geographic regions,005,South America,URY,UY,Uruguay
+UNSD,UNSD_M49_REGION,M49 geographic regions,005,South America,VEN,VE,Venezuela (Bolivarian Republic of)
+UNSD,UNSD_M49_REGION,M49 geographic regions,009,Oceania,ASM,AS,American Samoa
+UNSD,UNSD_M49_REGION,M49 geographic regions,009,Oceania,AUS,AU,Australia
+UNSD,UNSD_M49_REGION,M49 geographic regions,009,Oceania,CCK,CC,Cocos (Keeling) Islands
+UNSD,UNSD_M49_REGION,M49 geographic regions,009,Oceania,COK,CK,Cook Islands
+UNSD,UNSD_M49_REGION,M49 geographic regions,009,Oceania,CXR,CX,Christmas Island
+UNSD,UNSD_M49_REGION,M49 geographic regions,009,Oceania,FJI,FJ,Fiji
+UNSD,UNSD_M49_REGION,M49 geographic regions,009,Oceania,FSM,FM,Micronesia (Federated States of)
+UNSD,UNSD_M49_REGION,M49 geographic regions,009,Oceania,GUM,GU,Guam
+UNSD,UNSD_M49_REGION,M49 geographic regions,009,Oceania,HMD,HM,Heard Island and McDonald Islands
+UNSD,UNSD_M49_REGION,M49 geographic regions,009,Oceania,KIR,KI,Kiribati
+UNSD,UNSD_M49_REGION,M49 geographic regions,009,Oceania,MHL,MH,Marshall Islands
+UNSD,UNSD_M49_REGION,M49 geographic regions,009,Oceania,MNP,MP,Northern Mariana Islands
+UNSD,UNSD_M49_REGION,M49 geographic regions,009,Oceania,NCL,NC,New Caledonia
+UNSD,UNSD_M49_REGION,M49 geographic regions,009,Oceania,NFK,NF,Norfolk Island
+UNSD,UNSD_M49_REGION,M49 geographic regions,009,Oceania,NIU,NU,Niue
+UNSD,UNSD_M49_REGION,M49 geographic regions,009,Oceania,NRU,NR,Nauru
+UNSD,UNSD_M49_REGION,M49 geographic regions,009,Oceania,NZL,NZ,New Zealand
+UNSD,UNSD_M49_REGION,M49 geographic regions,009,Oceania,PCN,PN,Pitcairn
+UNSD,UNSD_M49_REGION,M49 geographic regions,009,Oceania,PLW,PW,Palau
+UNSD,UNSD_M49_REGION,M49 geographic regions,009,Oceania,PNG,PG,Papua New Guinea
+UNSD,UNSD_M49_REGION,M49 geographic regions,009,Oceania,PYF,PF,French Polynesia
+UNSD,UNSD_M49_REGION,M49 geographic regions,009,Oceania,SLB,SB,Solomon Islands
+UNSD,UNSD_M49_REGION,M49 geographic regions,009,Oceania,TKL,TK,Tokelau
+UNSD,UNSD_M49_REGION,M49 geographic regions,009,Oceania,TON,TO,Tonga
+UNSD,UNSD_M49_REGION,M49 geographic regions,009,Oceania,TUV,TV,Tuvalu
+UNSD,UNSD_M49_REGION,M49 geographic regions,009,Oceania,UMI,UM,United States Minor Outlying Islands
+UNSD,UNSD_M49_REGION,M49 geographic regions,009,Oceania,VUT,VU,Vanuatu
+UNSD,UNSD_M49_REGION,M49 geographic regions,009,Oceania,WLF,WF,Wallis and Futuna Islands
+UNSD,UNSD_M49_REGION,M49 geographic regions,009,Oceania,WSM,WS,Samoa
+UNSD,UNSD_M49_REGION,M49 geographic regions,011,Western Africa,BEN,BJ,Benin
+UNSD,UNSD_M49_REGION,M49 geographic regions,011,Western Africa,BFA,BF,Burkina Faso
+UNSD,UNSD_M49_REGION,M49 geographic regions,011,Western Africa,CIV,CI,Côte d’Ivoire
+UNSD,UNSD_M49_REGION,M49 geographic regions,011,Western Africa,CPV,CV,Cabo Verde
+UNSD,UNSD_M49_REGION,M49 geographic regions,011,Western Africa,GHA,GH,Ghana
+UNSD,UNSD_M49_REGION,M49 geographic regions,011,Western Africa,GIN,GN,Guinea
+UNSD,UNSD_M49_REGION,M49 geographic regions,011,Western Africa,GMB,GM,Gambia
+UNSD,UNSD_M49_REGION,M49 geographic regions,011,Western Africa,GNB,GW,Guinea-Bissau
+UNSD,UNSD_M49_REGION,M49 geographic regions,011,Western Africa,LBR,LR,Liberia
+UNSD,UNSD_M49_REGION,M49 geographic regions,011,Western Africa,MLI,ML,Mali
+UNSD,UNSD_M49_REGION,M49 geographic regions,011,Western Africa,MRT,MR,Mauritania
+UNSD,UNSD_M49_REGION,M49 geographic regions,011,Western Africa,NER,NE,Niger
+UNSD,UNSD_M49_REGION,M49 geographic regions,011,Western Africa,NGA,NG,Nigeria
+UNSD,UNSD_M49_REGION,M49 geographic regions,011,Western Africa,SEN,SN,Senegal
+UNSD,UNSD_M49_REGION,M49 geographic regions,011,Western Africa,SHN,SH,Saint Helena
+UNSD,UNSD_M49_REGION,M49 geographic regions,011,Western Africa,SLE,SL,Sierra Leone
+UNSD,UNSD_M49_REGION,M49 geographic regions,011,Western Africa,TGO,TG,Togo
+UNSD,UNSD_M49_REGION,M49 geographic regions,013,Central America,BLZ,BZ,Belize
+UNSD,UNSD_M49_REGION,M49 geographic regions,013,Central America,CRI,CR,Costa Rica
+UNSD,UNSD_M49_REGION,M49 geographic regions,013,Central America,GTM,GT,Guatemala
+UNSD,UNSD_M49_REGION,M49 geographic regions,013,Central America,HND,HN,Honduras
+UNSD,UNSD_M49_REGION,M49 geographic regions,013,Central America,MEX,MX,Mexico
+UNSD,UNSD_M49_REGION,M49 geographic regions,013,Central America,NIC,NI,Nicaragua
+UNSD,UNSD_M49_REGION,M49 geographic regions,013,Central America,PAN,PA,Panama
+UNSD,UNSD_M49_REGION,M49 geographic regions,013,Central America,SLV,SV,El Salvador
+UNSD,UNSD_M49_REGION,M49 geographic regions,014,Eastern Africa,ATF,TF,French Southern Territories
+UNSD,UNSD_M49_REGION,M49 geographic regions,014,Eastern Africa,BDI,BI,Burundi
+UNSD,UNSD_M49_REGION,M49 geographic regions,014,Eastern Africa,COM,KM,Comoros
+UNSD,UNSD_M49_REGION,M49 geographic regions,014,Eastern Africa,DJI,DJ,Djibouti
+UNSD,UNSD_M49_REGION,M49 geographic regions,014,Eastern Africa,ERI,ER,Eritrea
+UNSD,UNSD_M49_REGION,M49 geographic regions,014,Eastern Africa,ETH,ET,Ethiopia
+UNSD,UNSD_M49_REGION,M49 geographic regions,014,Eastern Africa,IOT,IO,British Indian Ocean Territory
+UNSD,UNSD_M49_REGION,M49 geographic regions,014,Eastern Africa,KEN,KE,Kenya
+UNSD,UNSD_M49_REGION,M49 geographic regions,014,Eastern Africa,MDG,MG,Madagascar
+UNSD,UNSD_M49_REGION,M49 geographic regions,014,Eastern Africa,MOZ,MZ,Mozambique
+UNSD,UNSD_M49_REGION,M49 geographic regions,014,Eastern Africa,MUS,MU,Mauritius
+UNSD,UNSD_M49_REGION,M49 geographic regions,014,Eastern Africa,MWI,MW,Malawi
+UNSD,UNSD_M49_REGION,M49 geographic regions,014,Eastern Africa,MYT,YT,Mayotte
+UNSD,UNSD_M49_REGION,M49 geographic regions,014,Eastern Africa,REU,RE,Réunion
+UNSD,UNSD_M49_REGION,M49 geographic regions,014,Eastern Africa,RWA,RW,Rwanda
+UNSD,UNSD_M49_REGION,M49 geographic regions,014,Eastern Africa,SOM,SO,Somalia
+UNSD,UNSD_M49_REGION,M49 geographic regions,014,Eastern Africa,SSD,SS,South Sudan
+UNSD,UNSD_M49_REGION,M49 geographic regions,014,Eastern Africa,SYC,SC,Seychelles
+UNSD,UNSD_M49_REGION,M49 geographic regions,014,Eastern Africa,TZA,TZ,United Republic of Tanzania
+UNSD,UNSD_M49_REGION,M49 geographic regions,014,Eastern Africa,UGA,UG,Uganda
+UNSD,UNSD_M49_REGION,M49 geographic regions,014,Eastern Africa,ZMB,ZM,Zambia
+UNSD,UNSD_M49_REGION,M49 geographic regions,014,Eastern Africa,ZWE,ZW,Zimbabwe
+UNSD,UNSD_M49_REGION,M49 geographic regions,015,Northern Africa,DZA,DZ,Algeria
+UNSD,UNSD_M49_REGION,M49 geographic regions,015,Northern Africa,EGY,EG,Egypt
+UNSD,UNSD_M49_REGION,M49 geographic regions,015,Northern Africa,ESH,EH,Western Sahara
+UNSD,UNSD_M49_REGION,M49 geographic regions,015,Northern Africa,LBY,LY,Libya
+UNSD,UNSD_M49_REGION,M49 geographic regions,015,Northern Africa,MAR,MA,Morocco
+UNSD,UNSD_M49_REGION,M49 geographic regions,015,Northern Africa,SDN,SD,Sudan
+UNSD,UNSD_M49_REGION,M49 geographic regions,015,Northern Africa,TUN,TN,Tunisia
+UNSD,UNSD_M49_REGION,M49 geographic regions,017,Middle Africa,AGO,AO,Angola
+UNSD,UNSD_M49_REGION,M49 geographic regions,017,Middle Africa,CAF,CF,Central African Republic
+UNSD,UNSD_M49_REGION,M49 geographic regions,017,Middle Africa,CMR,CM,Cameroon
+UNSD,UNSD_M49_REGION,M49 geographic regions,017,Middle Africa,COD,CD,Democratic Republic of the Congo
+UNSD,UNSD_M49_REGION,M49 geographic regions,017,Middle Africa,COG,CG,Congo
+UNSD,UNSD_M49_REGION,M49 geographic regions,017,Middle Africa,GAB,GA,Gabon
+UNSD,UNSD_M49_REGION,M49 geographic regions,017,Middle Africa,GNQ,GQ,Equatorial Guinea
+UNSD,UNSD_M49_REGION,M49 geographic regions,017,Middle Africa,STP,ST,Sao Tome and Principe
+UNSD,UNSD_M49_REGION,M49 geographic regions,017,Middle Africa,TCD,TD,Chad
+UNSD,UNSD_M49_REGION,M49 geographic regions,018,Southern Africa,BWA,BW,Botswana
+UNSD,UNSD_M49_REGION,M49 geographic regions,018,Southern Africa,LSO,LS,Lesotho
+UNSD,UNSD_M49_REGION,M49 geographic regions,018,Southern Africa,NAM,NA,Namibia
+UNSD,UNSD_M49_REGION,M49 geographic regions,018,Southern Africa,SWZ,SZ,Eswatini
+UNSD,UNSD_M49_REGION,M49 geographic regions,018,Southern Africa,ZAF,ZA,South Africa
+UNSD,UNSD_M49_REGION,M49 geographic regions,019,Americas,ABW,AW,Aruba
+UNSD,UNSD_M49_REGION,M49 geographic regions,019,Americas,AIA,AI,Anguilla
+UNSD,UNSD_M49_REGION,M49 geographic regions,019,Americas,ARG,AR,Argentina
+UNSD,UNSD_M49_REGION,M49 geographic regions,019,Americas,ATG,AG,Antigua and Barbuda
+UNSD,UNSD_M49_REGION,M49 geographic regions,019,Americas,BES,BQ,"Bonaire, Sint Eustatius and Saba"
+UNSD,UNSD_M49_REGION,M49 geographic regions,019,Americas,BHS,BS,Bahamas
+UNSD,UNSD_M49_REGION,M49 geographic regions,019,Americas,BLM,BL,Saint Barthélemy
+UNSD,UNSD_M49_REGION,M49 geographic regions,019,Americas,BLZ,BZ,Belize
+UNSD,UNSD_M49_REGION,M49 geographic regions,019,Americas,BMU,BM,Bermuda
+UNSD,UNSD_M49_REGION,M49 geographic regions,019,Americas,BOL,BO,Bolivia (Plurinational State of)
+UNSD,UNSD_M49_REGION,M49 geographic regions,019,Americas,BRA,BR,Brazil
+UNSD,UNSD_M49_REGION,M49 geographic regions,019,Americas,BRB,BB,Barbados
+UNSD,UNSD_M49_REGION,M49 geographic regions,019,Americas,BVT,BV,Bouvet Island
+UNSD,UNSD_M49_REGION,M49 geographic regions,019,Americas,CAN,CA,Canada
+UNSD,UNSD_M49_REGION,M49 geographic regions,019,Americas,CHL,CL,Chile
+UNSD,UNSD_M49_REGION,M49 geographic regions,019,Americas,COL,CO,Colombia
+UNSD,UNSD_M49_REGION,M49 geographic regions,019,Americas,CRI,CR,Costa Rica
+UNSD,UNSD_M49_REGION,M49 geographic regions,019,Americas,CUB,CU,Cuba
+UNSD,UNSD_M49_REGION,M49 geographic regions,019,Americas,CUW,CW,Curaçao
+UNSD,UNSD_M49_REGION,M49 geographic regions,019,Americas,CYM,KY,Cayman Islands
+UNSD,UNSD_M49_REGION,M49 geographic regions,019,Americas,DMA,DM,Dominica
+UNSD,UNSD_M49_REGION,M49 geographic regions,019,Americas,DOM,DO,Dominican Republic
+UNSD,UNSD_M49_REGION,M49 geographic regions,019,Americas,ECU,EC,Ecuador
+UNSD,UNSD_M49_REGION,M49 geographic regions,019,Americas,FLK,FK,Falkland Islands (Malvinas)
+UNSD,UNSD_M49_REGION,M49 geographic regions,019,Americas,GLP,GP,Guadeloupe
+UNSD,UNSD_M49_REGION,M49 geographic regions,019,Americas,GRD,GD,Grenada
+UNSD,UNSD_M49_REGION,M49 geographic regions,019,Americas,GRL,GL,Greenland
+UNSD,UNSD_M49_REGION,M49 geographic regions,019,Americas,GTM,GT,Guatemala
+UNSD,UNSD_M49_REGION,M49 geographic regions,019,Americas,GUF,GF,French Guiana
+UNSD,UNSD_M49_REGION,M49 geographic regions,019,Americas,GUY,GY,Guyana
+UNSD,UNSD_M49_REGION,M49 geographic regions,019,Americas,HND,HN,Honduras
+UNSD,UNSD_M49_REGION,M49 geographic regions,019,Americas,HTI,HT,Haiti
+UNSD,UNSD_M49_REGION,M49 geographic regions,019,Americas,JAM,JM,Jamaica
+UNSD,UNSD_M49_REGION,M49 geographic regions,019,Americas,KNA,KN,Saint Kitts and Nevis
+UNSD,UNSD_M49_REGION,M49 geographic regions,019,Americas,LCA,LC,Saint Lucia
+UNSD,UNSD_M49_REGION,M49 geographic regions,019,Americas,MAF,MF,Saint Martin (French Part)
+UNSD,UNSD_M49_REGION,M49 geographic regions,019,Americas,MEX,MX,Mexico
+UNSD,UNSD_M49_REGION,M49 geographic regions,019,Americas,MSR,MS,Montserrat
+UNSD,UNSD_M49_REGION,M49 geographic regions,019,Americas,MTQ,MQ,Martinique
+UNSD,UNSD_M49_REGION,M49 geographic regions,019,Americas,NIC,NI,Nicaragua
+UNSD,UNSD_M49_REGION,M49 geographic regions,019,Americas,PAN,PA,Panama
+UNSD,UNSD_M49_REGION,M49 geographic regions,019,Americas,PER,PE,Peru
+UNSD,UNSD_M49_REGION,M49 geographic regions,019,Americas,PRI,PR,Puerto Rico
+UNSD,UNSD_M49_REGION,M49 geographic regions,019,Americas,PRY,PY,Paraguay
+UNSD,UNSD_M49_REGION,M49 geographic regions,019,Americas,SGS,GS,South Georgia and the South Sandwich Islands
+UNSD,UNSD_M49_REGION,M49 geographic regions,019,Americas,SLV,SV,El Salvador
+UNSD,UNSD_M49_REGION,M49 geographic regions,019,Americas,SPM,PM,Saint Pierre and Miquelon
+UNSD,UNSD_M49_REGION,M49 geographic regions,019,Americas,SUR,SR,Suriname
+UNSD,UNSD_M49_REGION,M49 geographic regions,019,Americas,SXM,SX,Sint Maarten (Dutch part)
+UNSD,UNSD_M49_REGION,M49 geographic regions,019,Americas,TCA,TC,Turks and Caicos Islands
+UNSD,UNSD_M49_REGION,M49 geographic regions,019,Americas,TTO,TT,Trinidad and Tobago
+UNSD,UNSD_M49_REGION,M49 geographic regions,019,Americas,URY,UY,Uruguay
+UNSD,UNSD_M49_REGION,M49 geographic regions,019,Americas,USA,US,United States of America
+UNSD,UNSD_M49_REGION,M49 geographic regions,019,Americas,VCT,VC,Saint Vincent and the Grenadines
+UNSD,UNSD_M49_REGION,M49 geographic regions,019,Americas,VEN,VE,Venezuela (Bolivarian Republic of)
+UNSD,UNSD_M49_REGION,M49 geographic regions,019,Americas,VGB,VG,British Virgin Islands
+UNSD,UNSD_M49_REGION,M49 geographic regions,019,Americas,VIR,VI,United States Virgin Islands
+UNSD,UNSD_M49_REGION,M49 geographic regions,021,Northern America,BMU,BM,Bermuda
+UNSD,UNSD_M49_REGION,M49 geographic regions,021,Northern America,CAN,CA,Canada
+UNSD,UNSD_M49_REGION,M49 geographic regions,021,Northern America,GRL,GL,Greenland
+UNSD,UNSD_M49_REGION,M49 geographic regions,021,Northern America,SPM,PM,Saint Pierre and Miquelon
+UNSD,UNSD_M49_REGION,M49 geographic regions,021,Northern America,USA,US,United States of America
+UNSD,UNSD_M49_REGION,M49 geographic regions,029,Caribbean,ABW,AW,Aruba
+UNSD,UNSD_M49_REGION,M49 geographic regions,029,Caribbean,AIA,AI,Anguilla
+UNSD,UNSD_M49_REGION,M49 geographic regions,029,Caribbean,ATG,AG,Antigua and Barbuda
+UNSD,UNSD_M49_REGION,M49 geographic regions,029,Caribbean,BES,BQ,"Bonaire, Sint Eustatius and Saba"
+UNSD,UNSD_M49_REGION,M49 geographic regions,029,Caribbean,BHS,BS,Bahamas
+UNSD,UNSD_M49_REGION,M49 geographic regions,029,Caribbean,BLM,BL,Saint Barthélemy
+UNSD,UNSD_M49_REGION,M49 geographic regions,029,Caribbean,BRB,BB,Barbados
+UNSD,UNSD_M49_REGION,M49 geographic regions,029,Caribbean,CUB,CU,Cuba
+UNSD,UNSD_M49_REGION,M49 geographic regions,029,Caribbean,CUW,CW,Curaçao
+UNSD,UNSD_M49_REGION,M49 geographic regions,029,Caribbean,CYM,KY,Cayman Islands
+UNSD,UNSD_M49_REGION,M49 geographic regions,029,Caribbean,DMA,DM,Dominica
+UNSD,UNSD_M49_REGION,M49 geographic regions,029,Caribbean,DOM,DO,Dominican Republic
+UNSD,UNSD_M49_REGION,M49 geographic regions,029,Caribbean,GLP,GP,Guadeloupe
+UNSD,UNSD_M49_REGION,M49 geographic regions,029,Caribbean,GRD,GD,Grenada
+UNSD,UNSD_M49_REGION,M49 geographic regions,029,Caribbean,HTI,HT,Haiti
+UNSD,UNSD_M49_REGION,M49 geographic regions,029,Caribbean,JAM,JM,Jamaica
+UNSD,UNSD_M49_REGION,M49 geographic regions,029,Caribbean,KNA,KN,Saint Kitts and Nevis
+UNSD,UNSD_M49_REGION,M49 geographic regions,029,Caribbean,LCA,LC,Saint Lucia
+UNSD,UNSD_M49_REGION,M49 geographic regions,029,Caribbean,MAF,MF,Saint Martin (French Part)
+UNSD,UNSD_M49_REGION,M49 geographic regions,029,Caribbean,MSR,MS,Montserrat
+UNSD,UNSD_M49_REGION,M49 geographic regions,029,Caribbean,MTQ,MQ,Martinique
+UNSD,UNSD_M49_REGION,M49 geographic regions,029,Caribbean,PRI,PR,Puerto Rico
+UNSD,UNSD_M49_REGION,M49 geographic regions,029,Caribbean,SXM,SX,Sint Maarten (Dutch part)
+UNSD,UNSD_M49_REGION,M49 geographic regions,029,Caribbean,TCA,TC,Turks and Caicos Islands
+UNSD,UNSD_M49_REGION,M49 geographic regions,029,Caribbean,TTO,TT,Trinidad and Tobago
+UNSD,UNSD_M49_REGION,M49 geographic regions,029,Caribbean,VCT,VC,Saint Vincent and the Grenadines
+UNSD,UNSD_M49_REGION,M49 geographic regions,029,Caribbean,VGB,VG,British Virgin Islands
+UNSD,UNSD_M49_REGION,M49 geographic regions,029,Caribbean,VIR,VI,United States Virgin Islands
+UNSD,UNSD_M49_REGION,M49 geographic regions,030,Eastern Asia,CHN,CN,China
+UNSD,UNSD_M49_REGION,M49 geographic regions,030,Eastern Asia,HKG,HK,"China, Hong Kong Special Administrative Region"
+UNSD,UNSD_M49_REGION,M49 geographic regions,030,Eastern Asia,JPN,JP,Japan
+UNSD,UNSD_M49_REGION,M49 geographic regions,030,Eastern Asia,KOR,KR,Republic of Korea
+UNSD,UNSD_M49_REGION,M49 geographic regions,030,Eastern Asia,MAC,MO,"China, Macao Special Administrative Region"
+UNSD,UNSD_M49_REGION,M49 geographic regions,030,Eastern Asia,MNG,MN,Mongolia
+UNSD,UNSD_M49_REGION,M49 geographic regions,030,Eastern Asia,PRK,KP,Democratic People's Republic of Korea
+UNSD,UNSD_M49_REGION,M49 geographic regions,034,Southern Asia,AFG,AF,Afghanistan
+UNSD,UNSD_M49_REGION,M49 geographic regions,034,Southern Asia,BGD,BD,Bangladesh
+UNSD,UNSD_M49_REGION,M49 geographic regions,034,Southern Asia,BTN,BT,Bhutan
+UNSD,UNSD_M49_REGION,M49 geographic regions,034,Southern Asia,IND,IN,India
+UNSD,UNSD_M49_REGION,M49 geographic regions,034,Southern Asia,IRN,IR,Iran (Islamic Republic of)
+UNSD,UNSD_M49_REGION,M49 geographic regions,034,Southern Asia,LKA,LK,Sri Lanka
+UNSD,UNSD_M49_REGION,M49 geographic regions,034,Southern Asia,MDV,MV,Maldives
+UNSD,UNSD_M49_REGION,M49 geographic regions,034,Southern Asia,NPL,NP,Nepal
+UNSD,UNSD_M49_REGION,M49 geographic regions,034,Southern Asia,PAK,PK,Pakistan
+UNSD,UNSD_M49_REGION,M49 geographic regions,035,South-Eastern Asia,BRN,BN,Brunei Darussalam
+UNSD,UNSD_M49_REGION,M49 geographic regions,035,South-Eastern Asia,IDN,ID,Indonesia
+UNSD,UNSD_M49_REGION,M49 geographic regions,035,South-Eastern Asia,KHM,KH,Cambodia
+UNSD,UNSD_M49_REGION,M49 geographic regions,035,South-Eastern Asia,LAO,LA,Lao People's Democratic Republic
+UNSD,UNSD_M49_REGION,M49 geographic regions,035,South-Eastern Asia,MMR,MM,Myanmar
+UNSD,UNSD_M49_REGION,M49 geographic regions,035,South-Eastern Asia,MYS,MY,Malaysia
+UNSD,UNSD_M49_REGION,M49 geographic regions,035,South-Eastern Asia,PHL,PH,Philippines
+UNSD,UNSD_M49_REGION,M49 geographic regions,035,South-Eastern Asia,SGP,SG,Singapore
+UNSD,UNSD_M49_REGION,M49 geographic regions,035,South-Eastern Asia,THA,TH,Thailand
+UNSD,UNSD_M49_REGION,M49 geographic regions,035,South-Eastern Asia,TLS,TL,Timor-Leste
+UNSD,UNSD_M49_REGION,M49 geographic regions,035,South-Eastern Asia,VNM,VN,Viet Nam
+UNSD,UNSD_M49_REGION,M49 geographic regions,039,Southern Europe,ALB,AL,Albania
+UNSD,UNSD_M49_REGION,M49 geographic regions,039,Southern Europe,AND,AD,Andorra
+UNSD,UNSD_M49_REGION,M49 geographic regions,039,Southern Europe,BIH,BA,Bosnia and Herzegovina
+UNSD,UNSD_M49_REGION,M49 geographic regions,039,Southern Europe,ESP,ES,Spain
+UNSD,UNSD_M49_REGION,M49 geographic regions,039,Southern Europe,GIB,GI,Gibraltar
+UNSD,UNSD_M49_REGION,M49 geographic regions,039,Southern Europe,GRC,GR,Greece
+UNSD,UNSD_M49_REGION,M49 geographic regions,039,Southern Europe,HRV,HR,Croatia
+UNSD,UNSD_M49_REGION,M49 geographic regions,039,Southern Europe,ITA,IT,Italy
+UNSD,UNSD_M49_REGION,M49 geographic regions,039,Southern Europe,MKD,MK,North Macedonia
+UNSD,UNSD_M49_REGION,M49 geographic regions,039,Southern Europe,MLT,MT,Malta
+UNSD,UNSD_M49_REGION,M49 geographic regions,039,Southern Europe,MNE,ME,Montenegro
+UNSD,UNSD_M49_REGION,M49 geographic regions,039,Southern Europe,PRT,PT,Portugal
+UNSD,UNSD_M49_REGION,M49 geographic regions,039,Southern Europe,SMR,SM,San Marino
+UNSD,UNSD_M49_REGION,M49 geographic regions,039,Southern Europe,SRB,RS,Serbia
+UNSD,UNSD_M49_REGION,M49 geographic regions,039,Southern Europe,SVN,SI,Slovenia
+UNSD,UNSD_M49_REGION,M49 geographic regions,039,Southern Europe,VAT,VA,Holy See
+UNSD,UNSD_M49_REGION,M49 geographic regions,053,Australia and New Zealand,AUS,AU,Australia
+UNSD,UNSD_M49_REGION,M49 geographic regions,053,Australia and New Zealand,CCK,CC,Cocos (Keeling) Islands
+UNSD,UNSD_M49_REGION,M49 geographic regions,053,Australia and New Zealand,CXR,CX,Christmas Island
+UNSD,UNSD_M49_REGION,M49 geographic regions,053,Australia and New Zealand,HMD,HM,Heard Island and McDonald Islands
+UNSD,UNSD_M49_REGION,M49 geographic regions,053,Australia and New Zealand,NFK,NF,Norfolk Island
+UNSD,UNSD_M49_REGION,M49 geographic regions,053,Australia and New Zealand,NZL,NZ,New Zealand
+UNSD,UNSD_M49_REGION,M49 geographic regions,054,Melanesia,FJI,FJ,Fiji
+UNSD,UNSD_M49_REGION,M49 geographic regions,054,Melanesia,NCL,NC,New Caledonia
+UNSD,UNSD_M49_REGION,M49 geographic regions,054,Melanesia,PNG,PG,Papua New Guinea
+UNSD,UNSD_M49_REGION,M49 geographic regions,054,Melanesia,SLB,SB,Solomon Islands
+UNSD,UNSD_M49_REGION,M49 geographic regions,054,Melanesia,VUT,VU,Vanuatu
+UNSD,UNSD_M49_REGION,M49 geographic regions,057,Micronesia,FSM,FM,Micronesia (Federated States of)
+UNSD,UNSD_M49_REGION,M49 geographic regions,057,Micronesia,GUM,GU,Guam
+UNSD,UNSD_M49_REGION,M49 geographic regions,057,Micronesia,KIR,KI,Kiribati
+UNSD,UNSD_M49_REGION,M49 geographic regions,057,Micronesia,MHL,MH,Marshall Islands
+UNSD,UNSD_M49_REGION,M49 geographic regions,057,Micronesia,MNP,MP,Northern Mariana Islands
+UNSD,UNSD_M49_REGION,M49 geographic regions,057,Micronesia,NRU,NR,Nauru
+UNSD,UNSD_M49_REGION,M49 geographic regions,057,Micronesia,PLW,PW,Palau
+UNSD,UNSD_M49_REGION,M49 geographic regions,057,Micronesia,UMI,UM,United States Minor Outlying Islands
+UNSD,UNSD_M49_REGION,M49 geographic regions,061,Polynesia,ASM,AS,American Samoa
+UNSD,UNSD_M49_REGION,M49 geographic regions,061,Polynesia,COK,CK,Cook Islands
+UNSD,UNSD_M49_REGION,M49 geographic regions,061,Polynesia,NIU,NU,Niue
+UNSD,UNSD_M49_REGION,M49 geographic regions,061,Polynesia,PCN,PN,Pitcairn
+UNSD,UNSD_M49_REGION,M49 geographic regions,061,Polynesia,PYF,PF,French Polynesia
+UNSD,UNSD_M49_REGION,M49 geographic regions,061,Polynesia,TKL,TK,Tokelau
+UNSD,UNSD_M49_REGION,M49 geographic regions,061,Polynesia,TON,TO,Tonga
+UNSD,UNSD_M49_REGION,M49 geographic regions,061,Polynesia,TUV,TV,Tuvalu
+UNSD,UNSD_M49_REGION,M49 geographic regions,061,Polynesia,WLF,WF,Wallis and Futuna Islands
+UNSD,UNSD_M49_REGION,M49 geographic regions,061,Polynesia,WSM,WS,Samoa
+UNSD,UNSD_M49_REGION,M49 geographic regions,142,Asia,AFG,AF,Afghanistan
+UNSD,UNSD_M49_REGION,M49 geographic regions,142,Asia,ARE,AE,United Arab Emirates
+UNSD,UNSD_M49_REGION,M49 geographic regions,142,Asia,ARM,AM,Armenia
+UNSD,UNSD_M49_REGION,M49 geographic regions,142,Asia,AZE,AZ,Azerbaijan
+UNSD,UNSD_M49_REGION,M49 geographic regions,142,Asia,BGD,BD,Bangladesh
+UNSD,UNSD_M49_REGION,M49 geographic regions,142,Asia,BHR,BH,Bahrain
+UNSD,UNSD_M49_REGION,M49 geographic regions,142,Asia,BRN,BN,Brunei Darussalam
+UNSD,UNSD_M49_REGION,M49 geographic regions,142,Asia,BTN,BT,Bhutan
+UNSD,UNSD_M49_REGION,M49 geographic regions,142,Asia,CHN,CN,China
+UNSD,UNSD_M49_REGION,M49 geographic regions,142,Asia,CYP,CY,Cyprus
+UNSD,UNSD_M49_REGION,M49 geographic regions,142,Asia,GEO,GE,Georgia
+UNSD,UNSD_M49_REGION,M49 geographic regions,142,Asia,HKG,HK,"China, Hong Kong Special Administrative Region"
+UNSD,UNSD_M49_REGION,M49 geographic regions,142,Asia,IDN,ID,Indonesia
+UNSD,UNSD_M49_REGION,M49 geographic regions,142,Asia,IND,IN,India
+UNSD,UNSD_M49_REGION,M49 geographic regions,142,Asia,IRN,IR,Iran (Islamic Republic of)
+UNSD,UNSD_M49_REGION,M49 geographic regions,142,Asia,IRQ,IQ,Iraq
+UNSD,UNSD_M49_REGION,M49 geographic regions,142,Asia,ISR,IL,Israel
+UNSD,UNSD_M49_REGION,M49 geographic regions,142,Asia,JOR,JO,Jordan
+UNSD,UNSD_M49_REGION,M49 geographic regions,142,Asia,JPN,JP,Japan
+UNSD,UNSD_M49_REGION,M49 geographic regions,142,Asia,KAZ,KZ,Kazakhstan
+UNSD,UNSD_M49_REGION,M49 geographic regions,142,Asia,KGZ,KG,Kyrgyzstan
+UNSD,UNSD_M49_REGION,M49 geographic regions,142,Asia,KHM,KH,Cambodia
+UNSD,UNSD_M49_REGION,M49 geographic regions,142,Asia,KOR,KR,Republic of Korea
+UNSD,UNSD_M49_REGION,M49 geographic regions,142,Asia,KWT,KW,Kuwait
+UNSD,UNSD_M49_REGION,M49 geographic regions,142,Asia,LAO,LA,Lao People's Democratic Republic
+UNSD,UNSD_M49_REGION,M49 geographic regions,142,Asia,LBN,LB,Lebanon
+UNSD,UNSD_M49_REGION,M49 geographic regions,142,Asia,LKA,LK,Sri Lanka
+UNSD,UNSD_M49_REGION,M49 geographic regions,142,Asia,MAC,MO,"China, Macao Special Administrative Region"
+UNSD,UNSD_M49_REGION,M49 geographic regions,142,Asia,MDV,MV,Maldives
+UNSD,UNSD_M49_REGION,M49 geographic regions,142,Asia,MMR,MM,Myanmar
+UNSD,UNSD_M49_REGION,M49 geographic regions,142,Asia,MNG,MN,Mongolia
+UNSD,UNSD_M49_REGION,M49 geographic regions,142,Asia,MYS,MY,Malaysia
+UNSD,UNSD_M49_REGION,M49 geographic regions,142,Asia,NPL,NP,Nepal
+UNSD,UNSD_M49_REGION,M49 geographic regions,142,Asia,OMN,OM,Oman
+UNSD,UNSD_M49_REGION,M49 geographic regions,142,Asia,PAK,PK,Pakistan
+UNSD,UNSD_M49_REGION,M49 geographic regions,142,Asia,PHL,PH,Philippines
+UNSD,UNSD_M49_REGION,M49 geographic regions,142,Asia,PRK,KP,Democratic People's Republic of Korea
+UNSD,UNSD_M49_REGION,M49 geographic regions,142,Asia,PSE,PS,State of Palestine
+UNSD,UNSD_M49_REGION,M49 geographic regions,142,Asia,QAT,QA,Qatar
+UNSD,UNSD_M49_REGION,M49 geographic regions,142,Asia,SAU,SA,Saudi Arabia
+UNSD,UNSD_M49_REGION,M49 geographic regions,142,Asia,SGP,SG,Singapore
+UNSD,UNSD_M49_REGION,M49 geographic regions,142,Asia,SYR,SY,Syrian Arab Republic
+UNSD,UNSD_M49_REGION,M49 geographic regions,142,Asia,THA,TH,Thailand
+UNSD,UNSD_M49_REGION,M49 geographic regions,142,Asia,TJK,TJ,Tajikistan
+UNSD,UNSD_M49_REGION,M49 geographic regions,142,Asia,TKM,TM,Turkmenistan
+UNSD,UNSD_M49_REGION,M49 geographic regions,142,Asia,TLS,TL,Timor-Leste
+UNSD,UNSD_M49_REGION,M49 geographic regions,142,Asia,TUR,TR,Türkiye
+UNSD,UNSD_M49_REGION,M49 geographic regions,142,Asia,UZB,UZ,Uzbekistan
+UNSD,UNSD_M49_REGION,M49 geographic regions,142,Asia,VNM,VN,Viet Nam
+UNSD,UNSD_M49_REGION,M49 geographic regions,142,Asia,YEM,YE,Yemen
+UNSD,UNSD_M49_REGION,M49 geographic regions,143,Central Asia,KAZ,KZ,Kazakhstan
+UNSD,UNSD_M49_REGION,M49 geographic regions,143,Central Asia,KGZ,KG,Kyrgyzstan
+UNSD,UNSD_M49_REGION,M49 geographic regions,143,Central Asia,TJK,TJ,Tajikistan
+UNSD,UNSD_M49_REGION,M49 geographic regions,143,Central Asia,TKM,TM,Turkmenistan
+UNSD,UNSD_M49_REGION,M49 geographic regions,143,Central Asia,UZB,UZ,Uzbekistan
+UNSD,UNSD_M49_REGION,M49 geographic regions,145,Western Asia,ARE,AE,United Arab Emirates
+UNSD,UNSD_M49_REGION,M49 geographic regions,145,Western Asia,ARM,AM,Armenia
+UNSD,UNSD_M49_REGION,M49 geographic regions,145,Western Asia,AZE,AZ,Azerbaijan
+UNSD,UNSD_M49_REGION,M49 geographic regions,145,Western Asia,BHR,BH,Bahrain
+UNSD,UNSD_M49_REGION,M49 geographic regions,145,Western Asia,CYP,CY,Cyprus
+UNSD,UNSD_M49_REGION,M49 geographic regions,145,Western Asia,GEO,GE,Georgia
+UNSD,UNSD_M49_REGION,M49 geographic regions,145,Western Asia,IRQ,IQ,Iraq
+UNSD,UNSD_M49_REGION,M49 geographic regions,145,Western Asia,ISR,IL,Israel
+UNSD,UNSD_M49_REGION,M49 geographic regions,145,Western Asia,JOR,JO,Jordan
+UNSD,UNSD_M49_REGION,M49 geographic regions,145,Western Asia,KWT,KW,Kuwait
+UNSD,UNSD_M49_REGION,M49 geographic regions,145,Western Asia,LBN,LB,Lebanon
+UNSD,UNSD_M49_REGION,M49 geographic regions,145,Western Asia,OMN,OM,Oman
+UNSD,UNSD_M49_REGION,M49 geographic regions,145,Western Asia,PSE,PS,State of Palestine
+UNSD,UNSD_M49_REGION,M49 geographic regions,145,Western Asia,QAT,QA,Qatar
+UNSD,UNSD_M49_REGION,M49 geographic regions,145,Western Asia,SAU,SA,Saudi Arabia
+UNSD,UNSD_M49_REGION,M49 geographic regions,145,Western Asia,SYR,SY,Syrian Arab Republic
+UNSD,UNSD_M49_REGION,M49 geographic regions,145,Western Asia,TUR,TR,Türkiye
+UNSD,UNSD_M49_REGION,M49 geographic regions,145,Western Asia,YEM,YE,Yemen
+UNSD,UNSD_M49_REGION,M49 geographic regions,150,Europe,ALA,AX,Åland Islands
+UNSD,UNSD_M49_REGION,M49 geographic regions,150,Europe,ALB,AL,Albania
+UNSD,UNSD_M49_REGION,M49 geographic regions,150,Europe,AND,AD,Andorra
+UNSD,UNSD_M49_REGION,M49 geographic regions,150,Europe,AUT,AT,Austria
+UNSD,UNSD_M49_REGION,M49 geographic regions,150,Europe,BEL,BE,Belgium
+UNSD,UNSD_M49_REGION,M49 geographic regions,150,Europe,BGR,BG,Bulgaria
+UNSD,UNSD_M49_REGION,M49 geographic regions,150,Europe,BIH,BA,Bosnia and Herzegovina
+UNSD,UNSD_M49_REGION,M49 geographic regions,150,Europe,BLR,BY,Belarus
+UNSD,UNSD_M49_REGION,M49 geographic regions,150,Europe,CHE,CH,Switzerland
+UNSD,UNSD_M49_REGION,M49 geographic regions,150,Europe,CZE,CZ,Czechia
+UNSD,UNSD_M49_REGION,M49 geographic regions,150,Europe,DEU,DE,Germany
+UNSD,UNSD_M49_REGION,M49 geographic regions,150,Europe,DNK,DK,Denmark
+UNSD,UNSD_M49_REGION,M49 geographic regions,150,Europe,ESP,ES,Spain
+UNSD,UNSD_M49_REGION,M49 geographic regions,150,Europe,EST,EE,Estonia
+UNSD,UNSD_M49_REGION,M49 geographic regions,150,Europe,FIN,FI,Finland
+UNSD,UNSD_M49_REGION,M49 geographic regions,150,Europe,FRA,FR,France
+UNSD,UNSD_M49_REGION,M49 geographic regions,150,Europe,FRO,FO,Faroe Islands
+UNSD,UNSD_M49_REGION,M49 geographic regions,150,Europe,GBR,GB,United Kingdom of Great Britain and Northern Ireland
+UNSD,UNSD_M49_REGION,M49 geographic regions,150,Europe,GGY,GG,Guernsey
+UNSD,UNSD_M49_REGION,M49 geographic regions,150,Europe,GIB,GI,Gibraltar
+UNSD,UNSD_M49_REGION,M49 geographic regions,150,Europe,GRC,GR,Greece
+UNSD,UNSD_M49_REGION,M49 geographic regions,150,Europe,HRV,HR,Croatia
+UNSD,UNSD_M49_REGION,M49 geographic regions,150,Europe,HUN,HU,Hungary
+UNSD,UNSD_M49_REGION,M49 geographic regions,150,Europe,IMN,IM,Isle of Man
+UNSD,UNSD_M49_REGION,M49 geographic regions,150,Europe,IRL,IE,Ireland
+UNSD,UNSD_M49_REGION,M49 geographic regions,150,Europe,ISL,IS,Iceland
+UNSD,UNSD_M49_REGION,M49 geographic regions,150,Europe,ITA,IT,Italy
+UNSD,UNSD_M49_REGION,M49 geographic regions,150,Europe,JEY,JE,Jersey
+UNSD,UNSD_M49_REGION,M49 geographic regions,150,Europe,LIE,LI,Liechtenstein
+UNSD,UNSD_M49_REGION,M49 geographic regions,150,Europe,LTU,LT,Lithuania
+UNSD,UNSD_M49_REGION,M49 geographic regions,150,Europe,LUX,LU,Luxembourg
+UNSD,UNSD_M49_REGION,M49 geographic regions,150,Europe,LVA,LV,Latvia
+UNSD,UNSD_M49_REGION,M49 geographic regions,150,Europe,MCO,MC,Monaco
+UNSD,UNSD_M49_REGION,M49 geographic regions,150,Europe,MDA,MD,Republic of Moldova
+UNSD,UNSD_M49_REGION,M49 geographic regions,150,Europe,MKD,MK,North Macedonia
+UNSD,UNSD_M49_REGION,M49 geographic regions,150,Europe,MLT,MT,Malta
+UNSD,UNSD_M49_REGION,M49 geographic regions,150,Europe,MNE,ME,Montenegro
+UNSD,UNSD_M49_REGION,M49 geographic regions,150,Europe,NLD,NL,Netherlands (Kingdom of the)
+UNSD,UNSD_M49_REGION,M49 geographic regions,150,Europe,NOR,NO,Norway
+UNSD,UNSD_M49_REGION,M49 geographic regions,150,Europe,POL,PL,Poland
+UNSD,UNSD_M49_REGION,M49 geographic regions,150,Europe,PRT,PT,Portugal
+UNSD,UNSD_M49_REGION,M49 geographic regions,150,Europe,ROU,RO,Romania
+UNSD,UNSD_M49_REGION,M49 geographic regions,150,Europe,RUS,RU,Russian Federation
+UNSD,UNSD_M49_REGION,M49 geographic regions,150,Europe,SJM,SJ,Svalbard and Jan Mayen Islands
+UNSD,UNSD_M49_REGION,M49 geographic regions,150,Europe,SMR,SM,San Marino
+UNSD,UNSD_M49_REGION,M49 geographic regions,150,Europe,SRB,RS,Serbia
+UNSD,UNSD_M49_REGION,M49 geographic regions,150,Europe,SVK,SK,Slovakia
+UNSD,UNSD_M49_REGION,M49 geographic regions,150,Europe,SVN,SI,Slovenia
+UNSD,UNSD_M49_REGION,M49 geographic regions,150,Europe,SWE,SE,Sweden
+UNSD,UNSD_M49_REGION,M49 geographic regions,150,Europe,UKR,UA,Ukraine
+UNSD,UNSD_M49_REGION,M49 geographic regions,150,Europe,VAT,VA,Holy See
+UNSD,UNSD_M49_REGION,M49 geographic regions,151,Eastern Europe,BGR,BG,Bulgaria
+UNSD,UNSD_M49_REGION,M49 geographic regions,151,Eastern Europe,BLR,BY,Belarus
+UNSD,UNSD_M49_REGION,M49 geographic regions,151,Eastern Europe,CZE,CZ,Czechia
+UNSD,UNSD_M49_REGION,M49 geographic regions,151,Eastern Europe,HUN,HU,Hungary
+UNSD,UNSD_M49_REGION,M49 geographic regions,151,Eastern Europe,MDA,MD,Republic of Moldova
+UNSD,UNSD_M49_REGION,M49 geographic regions,151,Eastern Europe,POL,PL,Poland
+UNSD,UNSD_M49_REGION,M49 geographic regions,151,Eastern Europe,ROU,RO,Romania
+UNSD,UNSD_M49_REGION,M49 geographic regions,151,Eastern Europe,RUS,RU,Russian Federation
+UNSD,UNSD_M49_REGION,M49 geographic regions,151,Eastern Europe,SVK,SK,Slovakia
+UNSD,UNSD_M49_REGION,M49 geographic regions,151,Eastern Europe,UKR,UA,Ukraine
+UNSD,UNSD_M49_REGION,M49 geographic regions,154,Northern Europe,ALA,AX,Åland Islands
+UNSD,UNSD_M49_REGION,M49 geographic regions,154,Northern Europe,DNK,DK,Denmark
+UNSD,UNSD_M49_REGION,M49 geographic regions,154,Northern Europe,EST,EE,Estonia
+UNSD,UNSD_M49_REGION,M49 geographic regions,154,Northern Europe,FIN,FI,Finland
+UNSD,UNSD_M49_REGION,M49 geographic regions,154,Northern Europe,FRO,FO,Faroe Islands
+UNSD,UNSD_M49_REGION,M49 geographic regions,154,Northern Europe,GBR,GB,United Kingdom of Great Britain and Northern Ireland
+UNSD,UNSD_M49_REGION,M49 geographic regions,154,Northern Europe,GGY,GG,Guernsey
+UNSD,UNSD_M49_REGION,M49 geographic regions,154,Northern Europe,IMN,IM,Isle of Man
+UNSD,UNSD_M49_REGION,M49 geographic regions,154,Northern Europe,IRL,IE,Ireland
+UNSD,UNSD_M49_REGION,M49 geographic regions,154,Northern Europe,ISL,IS,Iceland
+UNSD,UNSD_M49_REGION,M49 geographic regions,154,Northern Europe,JEY,JE,Jersey
+UNSD,UNSD_M49_REGION,M49 geographic regions,154,Northern Europe,LTU,LT,Lithuania
+UNSD,UNSD_M49_REGION,M49 geographic regions,154,Northern Europe,LVA,LV,Latvia
+UNSD,UNSD_M49_REGION,M49 geographic regions,154,Northern Europe,NOR,NO,Norway
+UNSD,UNSD_M49_REGION,M49 geographic regions,154,Northern Europe,SJM,SJ,Svalbard and Jan Mayen Islands
+UNSD,UNSD_M49_REGION,M49 geographic regions,154,Northern Europe,SWE,SE,Sweden
+UNSD,UNSD_M49_REGION,M49 geographic regions,155,Western Europe,AUT,AT,Austria
+UNSD,UNSD_M49_REGION,M49 geographic regions,155,Western Europe,BEL,BE,Belgium
+UNSD,UNSD_M49_REGION,M49 geographic regions,155,Western Europe,CHE,CH,Switzerland
+UNSD,UNSD_M49_REGION,M49 geographic regions,155,Western Europe,DEU,DE,Germany
+UNSD,UNSD_M49_REGION,M49 geographic regions,155,Western Europe,FRA,FR,France
+UNSD,UNSD_M49_REGION,M49 geographic regions,155,Western Europe,LIE,LI,Liechtenstein
+UNSD,UNSD_M49_REGION,M49 geographic regions,155,Western Europe,LUX,LU,Luxembourg
+UNSD,UNSD_M49_REGION,M49 geographic regions,155,Western Europe,MCO,MC,Monaco
+UNSD,UNSD_M49_REGION,M49 geographic regions,155,Western Europe,NLD,NL,Netherlands (Kingdom of the)
+UNSD,UNSD_M49_REGION,M49 geographic regions,202,Sub-Saharan Africa,AGO,AO,Angola
+UNSD,UNSD_M49_REGION,M49 geographic regions,202,Sub-Saharan Africa,ATF,TF,French Southern Territories
+UNSD,UNSD_M49_REGION,M49 geographic regions,202,Sub-Saharan Africa,BDI,BI,Burundi
+UNSD,UNSD_M49_REGION,M49 geographic regions,202,Sub-Saharan Africa,BEN,BJ,Benin
+UNSD,UNSD_M49_REGION,M49 geographic regions,202,Sub-Saharan Africa,BFA,BF,Burkina Faso
+UNSD,UNSD_M49_REGION,M49 geographic regions,202,Sub-Saharan Africa,BWA,BW,Botswana
+UNSD,UNSD_M49_REGION,M49 geographic regions,202,Sub-Saharan Africa,CAF,CF,Central African Republic
+UNSD,UNSD_M49_REGION,M49 geographic regions,202,Sub-Saharan Africa,CIV,CI,Côte d’Ivoire
+UNSD,UNSD_M49_REGION,M49 geographic regions,202,Sub-Saharan Africa,CMR,CM,Cameroon
+UNSD,UNSD_M49_REGION,M49 geographic regions,202,Sub-Saharan Africa,COD,CD,Democratic Republic of the Congo
+UNSD,UNSD_M49_REGION,M49 geographic regions,202,Sub-Saharan Africa,COG,CG,Congo
+UNSD,UNSD_M49_REGION,M49 geographic regions,202,Sub-Saharan Africa,COM,KM,Comoros
+UNSD,UNSD_M49_REGION,M49 geographic regions,202,Sub-Saharan Africa,CPV,CV,Cabo Verde
+UNSD,UNSD_M49_REGION,M49 geographic regions,202,Sub-Saharan Africa,DJI,DJ,Djibouti
+UNSD,UNSD_M49_REGION,M49 geographic regions,202,Sub-Saharan Africa,ERI,ER,Eritrea
+UNSD,UNSD_M49_REGION,M49 geographic regions,202,Sub-Saharan Africa,ETH,ET,Ethiopia
+UNSD,UNSD_M49_REGION,M49 geographic regions,202,Sub-Saharan Africa,GAB,GA,Gabon
+UNSD,UNSD_M49_REGION,M49 geographic regions,202,Sub-Saharan Africa,GHA,GH,Ghana
+UNSD,UNSD_M49_REGION,M49 geographic regions,202,Sub-Saharan Africa,GIN,GN,Guinea
+UNSD,UNSD_M49_REGION,M49 geographic regions,202,Sub-Saharan Africa,GMB,GM,Gambia
+UNSD,UNSD_M49_REGION,M49 geographic regions,202,Sub-Saharan Africa,GNB,GW,Guinea-Bissau
+UNSD,UNSD_M49_REGION,M49 geographic regions,202,Sub-Saharan Africa,GNQ,GQ,Equatorial Guinea
+UNSD,UNSD_M49_REGION,M49 geographic regions,202,Sub-Saharan Africa,IOT,IO,British Indian Ocean Territory
+UNSD,UNSD_M49_REGION,M49 geographic regions,202,Sub-Saharan Africa,KEN,KE,Kenya
+UNSD,UNSD_M49_REGION,M49 geographic regions,202,Sub-Saharan Africa,LBR,LR,Liberia
+UNSD,UNSD_M49_REGION,M49 geographic regions,202,Sub-Saharan Africa,LSO,LS,Lesotho
+UNSD,UNSD_M49_REGION,M49 geographic regions,202,Sub-Saharan Africa,MDG,MG,Madagascar
+UNSD,UNSD_M49_REGION,M49 geographic regions,202,Sub-Saharan Africa,MLI,ML,Mali
+UNSD,UNSD_M49_REGION,M49 geographic regions,202,Sub-Saharan Africa,MOZ,MZ,Mozambique
+UNSD,UNSD_M49_REGION,M49 geographic regions,202,Sub-Saharan Africa,MRT,MR,Mauritania
+UNSD,UNSD_M49_REGION,M49 geographic regions,202,Sub-Saharan Africa,MUS,MU,Mauritius
+UNSD,UNSD_M49_REGION,M49 geographic regions,202,Sub-Saharan Africa,MWI,MW,Malawi
+UNSD,UNSD_M49_REGION,M49 geographic regions,202,Sub-Saharan Africa,MYT,YT,Mayotte
+UNSD,UNSD_M49_REGION,M49 geographic regions,202,Sub-Saharan Africa,NAM,NA,Namibia
+UNSD,UNSD_M49_REGION,M49 geographic regions,202,Sub-Saharan Africa,NER,NE,Niger
+UNSD,UNSD_M49_REGION,M49 geographic regions,202,Sub-Saharan Africa,NGA,NG,Nigeria
+UNSD,UNSD_M49_REGION,M49 geographic regions,202,Sub-Saharan Africa,REU,RE,Réunion
+UNSD,UNSD_M49_REGION,M49 geographic regions,202,Sub-Saharan Africa,RWA,RW,Rwanda
+UNSD,UNSD_M49_REGION,M49 geographic regions,202,Sub-Saharan Africa,SEN,SN,Senegal
+UNSD,UNSD_M49_REGION,M49 geographic regions,202,Sub-Saharan Africa,SHN,SH,Saint Helena
+UNSD,UNSD_M49_REGION,M49 geographic regions,202,Sub-Saharan Africa,SLE,SL,Sierra Leone
+UNSD,UNSD_M49_REGION,M49 geographic regions,202,Sub-Saharan Africa,SOM,SO,Somalia
+UNSD,UNSD_M49_REGION,M49 geographic regions,202,Sub-Saharan Africa,SSD,SS,South Sudan
+UNSD,UNSD_M49_REGION,M49 geographic regions,202,Sub-Saharan Africa,STP,ST,Sao Tome and Principe
+UNSD,UNSD_M49_REGION,M49 geographic regions,202,Sub-Saharan Africa,SWZ,SZ,Eswatini
+UNSD,UNSD_M49_REGION,M49 geographic regions,202,Sub-Saharan Africa,SYC,SC,Seychelles
+UNSD,UNSD_M49_REGION,M49 geographic regions,202,Sub-Saharan Africa,TCD,TD,Chad
+UNSD,UNSD_M49_REGION,M49 geographic regions,202,Sub-Saharan Africa,TGO,TG,Togo
+UNSD,UNSD_M49_REGION,M49 geographic regions,202,Sub-Saharan Africa,TZA,TZ,United Republic of Tanzania
+UNSD,UNSD_M49_REGION,M49 geographic regions,202,Sub-Saharan Africa,UGA,UG,Uganda
+UNSD,UNSD_M49_REGION,M49 geographic regions,202,Sub-Saharan Africa,ZAF,ZA,South Africa
+UNSD,UNSD_M49_REGION,M49 geographic regions,202,Sub-Saharan Africa,ZMB,ZM,Zambia
+UNSD,UNSD_M49_REGION,M49 geographic regions,202,Sub-Saharan Africa,ZWE,ZW,Zimbabwe
+UNSD,UNSD_M49_REGION,M49 geographic regions,419,Latin America and the Caribbean,ABW,AW,Aruba
+UNSD,UNSD_M49_REGION,M49 geographic regions,419,Latin America and the Caribbean,AIA,AI,Anguilla
+UNSD,UNSD_M49_REGION,M49 geographic regions,419,Latin America and the Caribbean,ARG,AR,Argentina
+UNSD,UNSD_M49_REGION,M49 geographic regions,419,Latin America and the Caribbean,ATG,AG,Antigua and Barbuda
+UNSD,UNSD_M49_REGION,M49 geographic regions,419,Latin America and the Caribbean,BES,BQ,"Bonaire, Sint Eustatius and Saba"
+UNSD,UNSD_M49_REGION,M49 geographic regions,419,Latin America and the Caribbean,BHS,BS,Bahamas
+UNSD,UNSD_M49_REGION,M49 geographic regions,419,Latin America and the Caribbean,BLM,BL,Saint Barthélemy
+UNSD,UNSD_M49_REGION,M49 geographic regions,419,Latin America and the Caribbean,BLZ,BZ,Belize
+UNSD,UNSD_M49_REGION,M49 geographic regions,419,Latin America and the Caribbean,BOL,BO,Bolivia (Plurinational State of)
+UNSD,UNSD_M49_REGION,M49 geographic regions,419,Latin America and the Caribbean,BRA,BR,Brazil
+UNSD,UNSD_M49_REGION,M49 geographic regions,419,Latin America and the Caribbean,BRB,BB,Barbados
+UNSD,UNSD_M49_REGION,M49 geographic regions,419,Latin America and the Caribbean,BVT,BV,Bouvet Island
+UNSD,UNSD_M49_REGION,M49 geographic regions,419,Latin America and the Caribbean,CHL,CL,Chile
+UNSD,UNSD_M49_REGION,M49 geographic regions,419,Latin America and the Caribbean,COL,CO,Colombia
+UNSD,UNSD_M49_REGION,M49 geographic regions,419,Latin America and the Caribbean,CRI,CR,Costa Rica
+UNSD,UNSD_M49_REGION,M49 geographic regions,419,Latin America and the Caribbean,CUB,CU,Cuba
+UNSD,UNSD_M49_REGION,M49 geographic regions,419,Latin America and the Caribbean,CUW,CW,Curaçao
+UNSD,UNSD_M49_REGION,M49 geographic regions,419,Latin America and the Caribbean,CYM,KY,Cayman Islands
+UNSD,UNSD_M49_REGION,M49 geographic regions,419,Latin America and the Caribbean,DMA,DM,Dominica
+UNSD,UNSD_M49_REGION,M49 geographic regions,419,Latin America and the Caribbean,DOM,DO,Dominican Republic
+UNSD,UNSD_M49_REGION,M49 geographic regions,419,Latin America and the Caribbean,ECU,EC,Ecuador
+UNSD,UNSD_M49_REGION,M49 geographic regions,419,Latin America and the Caribbean,FLK,FK,Falkland Islands (Malvinas)
+UNSD,UNSD_M49_REGION,M49 geographic regions,419,Latin America and the Caribbean,GLP,GP,Guadeloupe
+UNSD,UNSD_M49_REGION,M49 geographic regions,419,Latin America and the Caribbean,GRD,GD,Grenada
+UNSD,UNSD_M49_REGION,M49 geographic regions,419,Latin America and the Caribbean,GTM,GT,Guatemala
+UNSD,UNSD_M49_REGION,M49 geographic regions,419,Latin America and the Caribbean,GUF,GF,French Guiana
+UNSD,UNSD_M49_REGION,M49 geographic regions,419,Latin America and the Caribbean,GUY,GY,Guyana
+UNSD,UNSD_M49_REGION,M49 geographic regions,419,Latin America and the Caribbean,HND,HN,Honduras
+UNSD,UNSD_M49_REGION,M49 geographic regions,419,Latin America and the Caribbean,HTI,HT,Haiti
+UNSD,UNSD_M49_REGION,M49 geographic regions,419,Latin America and the Caribbean,JAM,JM,Jamaica
+UNSD,UNSD_M49_REGION,M49 geographic regions,419,Latin America and the Caribbean,KNA,KN,Saint Kitts and Nevis
+UNSD,UNSD_M49_REGION,M49 geographic regions,419,Latin America and the Caribbean,LCA,LC,Saint Lucia
+UNSD,UNSD_M49_REGION,M49 geographic regions,419,Latin America and the Caribbean,MAF,MF,Saint Martin (French Part)
+UNSD,UNSD_M49_REGION,M49 geographic regions,419,Latin America and the Caribbean,MEX,MX,Mexico
+UNSD,UNSD_M49_REGION,M49 geographic regions,419,Latin America and the Caribbean,MSR,MS,Montserrat
+UNSD,UNSD_M49_REGION,M49 geographic regions,419,Latin America and the Caribbean,MTQ,MQ,Martinique
+UNSD,UNSD_M49_REGION,M49 geographic regions,419,Latin America and the Caribbean,NIC,NI,Nicaragua
+UNSD,UNSD_M49_REGION,M49 geographic regions,419,Latin America and the Caribbean,PAN,PA,Panama
+UNSD,UNSD_M49_REGION,M49 geographic regions,419,Latin America and the Caribbean,PER,PE,Peru
+UNSD,UNSD_M49_REGION,M49 geographic regions,419,Latin America and the Caribbean,PRI,PR,Puerto Rico
+UNSD,UNSD_M49_REGION,M49 geographic regions,419,Latin America and the Caribbean,PRY,PY,Paraguay
+UNSD,UNSD_M49_REGION,M49 geographic regions,419,Latin America and the Caribbean,SGS,GS,South Georgia and the South Sandwich Islands
+UNSD,UNSD_M49_REGION,M49 geographic regions,419,Latin America and the Caribbean,SLV,SV,El Salvador
+UNSD,UNSD_M49_REGION,M49 geographic regions,419,Latin America and the Caribbean,SUR,SR,Suriname
+UNSD,UNSD_M49_REGION,M49 geographic regions,419,Latin America and the Caribbean,SXM,SX,Sint Maarten (Dutch part)
+UNSD,UNSD_M49_REGION,M49 geographic regions,419,Latin America and the Caribbean,TCA,TC,Turks and Caicos Islands
+UNSD,UNSD_M49_REGION,M49 geographic regions,419,Latin America and the Caribbean,TTO,TT,Trinidad and Tobago
+UNSD,UNSD_M49_REGION,M49 geographic regions,419,Latin America and the Caribbean,URY,UY,Uruguay
+UNSD,UNSD_M49_REGION,M49 geographic regions,419,Latin America and the Caribbean,VCT,VC,Saint Vincent and the Grenadines
+UNSD,UNSD_M49_REGION,M49 geographic regions,419,Latin America and the Caribbean,VEN,VE,Venezuela (Bolivarian Republic of)
+UNSD,UNSD_M49_REGION,M49 geographic regions,419,Latin America and the Caribbean,VGB,VG,British Virgin Islands
+UNSD,UNSD_M49_REGION,M49 geographic regions,419,Latin America and the Caribbean,VIR,VI,United States Virgin Islands
+UNSD,UNSD_SDG_REGION,SDG regions,005,South America,ARG,AR,Argentina
+UNSD,UNSD_SDG_REGION,SDG regions,005,South America,BOL,BO,Bolivia (Plurinational State of)
+UNSD,UNSD_SDG_REGION,SDG regions,005,South America,BRA,BR,Brazil
+UNSD,UNSD_SDG_REGION,SDG regions,005,South America,BVT,BV,Bouvet Island
+UNSD,UNSD_SDG_REGION,SDG regions,005,South America,CHL,CL,Chile
+UNSD,UNSD_SDG_REGION,SDG regions,005,South America,COL,CO,Colombia
+UNSD,UNSD_SDG_REGION,SDG regions,005,South America,ECU,EC,Ecuador
+UNSD,UNSD_SDG_REGION,SDG regions,005,South America,FLK,FK,Falkland Islands (Malvinas)
+UNSD,UNSD_SDG_REGION,SDG regions,005,South America,GUF,GF,French Guiana
+UNSD,UNSD_SDG_REGION,SDG regions,005,South America,GUY,GY,Guyana
+UNSD,UNSD_SDG_REGION,SDG regions,005,South America,PER,PE,Peru
+UNSD,UNSD_SDG_REGION,SDG regions,005,South America,PRY,PY,Paraguay
+UNSD,UNSD_SDG_REGION,SDG regions,005,South America,SGS,GS,South Georgia and the South Sandwich Islands
+UNSD,UNSD_SDG_REGION,SDG regions,005,South America,SUR,SR,Suriname
+UNSD,UNSD_SDG_REGION,SDG regions,005,South America,URY,UY,Uruguay
+UNSD,UNSD_SDG_REGION,SDG regions,005,South America,VEN,VE,Venezuela (Bolivarian Republic of)
+UNSD,UNSD_SDG_REGION,SDG regions,009,Oceania,ASM,AS,American Samoa
+UNSD,UNSD_SDG_REGION,SDG regions,009,Oceania,AUS,AU,Australia
+UNSD,UNSD_SDG_REGION,SDG regions,009,Oceania,CCK,CC,Cocos (Keeling) Islands
+UNSD,UNSD_SDG_REGION,SDG regions,009,Oceania,COK,CK,Cook Islands
+UNSD,UNSD_SDG_REGION,SDG regions,009,Oceania,CXR,CX,Christmas Island
+UNSD,UNSD_SDG_REGION,SDG regions,009,Oceania,FJI,FJ,Fiji
+UNSD,UNSD_SDG_REGION,SDG regions,009,Oceania,FSM,FM,Micronesia (Federated States of)
+UNSD,UNSD_SDG_REGION,SDG regions,009,Oceania,GUM,GU,Guam
+UNSD,UNSD_SDG_REGION,SDG regions,009,Oceania,HMD,HM,Heard Island and McDonald Islands
+UNSD,UNSD_SDG_REGION,SDG regions,009,Oceania,KIR,KI,Kiribati
+UNSD,UNSD_SDG_REGION,SDG regions,009,Oceania,MHL,MH,Marshall Islands
+UNSD,UNSD_SDG_REGION,SDG regions,009,Oceania,MNP,MP,Northern Mariana Islands
+UNSD,UNSD_SDG_REGION,SDG regions,009,Oceania,NCL,NC,New Caledonia
+UNSD,UNSD_SDG_REGION,SDG regions,009,Oceania,NFK,NF,Norfolk Island
+UNSD,UNSD_SDG_REGION,SDG regions,009,Oceania,NIU,NU,Niue
+UNSD,UNSD_SDG_REGION,SDG regions,009,Oceania,NRU,NR,Nauru
+UNSD,UNSD_SDG_REGION,SDG regions,009,Oceania,NZL,NZ,New Zealand
+UNSD,UNSD_SDG_REGION,SDG regions,009,Oceania,PCN,PN,Pitcairn
+UNSD,UNSD_SDG_REGION,SDG regions,009,Oceania,PLW,PW,Palau
+UNSD,UNSD_SDG_REGION,SDG regions,009,Oceania,PNG,PG,Papua New Guinea
+UNSD,UNSD_SDG_REGION,SDG regions,009,Oceania,PYF,PF,French Polynesia
+UNSD,UNSD_SDG_REGION,SDG regions,009,Oceania,SLB,SB,Solomon Islands
+UNSD,UNSD_SDG_REGION,SDG regions,009,Oceania,TKL,TK,Tokelau
+UNSD,UNSD_SDG_REGION,SDG regions,009,Oceania,TON,TO,Tonga
+UNSD,UNSD_SDG_REGION,SDG regions,009,Oceania,TUV,TV,Tuvalu
+UNSD,UNSD_SDG_REGION,SDG regions,009,Oceania,UMI,UM,United States Minor Outlying Islands
+UNSD,UNSD_SDG_REGION,SDG regions,009,Oceania,VUT,VU,Vanuatu
+UNSD,UNSD_SDG_REGION,SDG regions,009,Oceania,WLF,WF,Wallis and Futuna Islands
+UNSD,UNSD_SDG_REGION,SDG regions,009,Oceania,WSM,WS,Samoa
+UNSD,UNSD_SDG_REGION,SDG regions,011,Western Africa,BEN,BJ,Benin
+UNSD,UNSD_SDG_REGION,SDG regions,011,Western Africa,BFA,BF,Burkina Faso
+UNSD,UNSD_SDG_REGION,SDG regions,011,Western Africa,CIV,CI,Côte d’Ivoire
+UNSD,UNSD_SDG_REGION,SDG regions,011,Western Africa,CPV,CV,Cabo Verde
+UNSD,UNSD_SDG_REGION,SDG regions,011,Western Africa,GHA,GH,Ghana
+UNSD,UNSD_SDG_REGION,SDG regions,011,Western Africa,GIN,GN,Guinea
+UNSD,UNSD_SDG_REGION,SDG regions,011,Western Africa,GMB,GM,Gambia
+UNSD,UNSD_SDG_REGION,SDG regions,011,Western Africa,GNB,GW,Guinea-Bissau
+UNSD,UNSD_SDG_REGION,SDG regions,011,Western Africa,LBR,LR,Liberia
+UNSD,UNSD_SDG_REGION,SDG regions,011,Western Africa,MLI,ML,Mali
+UNSD,UNSD_SDG_REGION,SDG regions,011,Western Africa,MRT,MR,Mauritania
+UNSD,UNSD_SDG_REGION,SDG regions,011,Western Africa,NER,NE,Niger
+UNSD,UNSD_SDG_REGION,SDG regions,011,Western Africa,NGA,NG,Nigeria
+UNSD,UNSD_SDG_REGION,SDG regions,011,Western Africa,SEN,SN,Senegal
+UNSD,UNSD_SDG_REGION,SDG regions,011,Western Africa,SHN,SH,Saint Helena
+UNSD,UNSD_SDG_REGION,SDG regions,011,Western Africa,SLE,SL,Sierra Leone
+UNSD,UNSD_SDG_REGION,SDG regions,011,Western Africa,TGO,TG,Togo
+UNSD,UNSD_SDG_REGION,SDG regions,013,Central America,BLZ,BZ,Belize
+UNSD,UNSD_SDG_REGION,SDG regions,013,Central America,CRI,CR,Costa Rica
+UNSD,UNSD_SDG_REGION,SDG regions,013,Central America,GTM,GT,Guatemala
+UNSD,UNSD_SDG_REGION,SDG regions,013,Central America,HND,HN,Honduras
+UNSD,UNSD_SDG_REGION,SDG regions,013,Central America,MEX,MX,Mexico
+UNSD,UNSD_SDG_REGION,SDG regions,013,Central America,NIC,NI,Nicaragua
+UNSD,UNSD_SDG_REGION,SDG regions,013,Central America,PAN,PA,Panama
+UNSD,UNSD_SDG_REGION,SDG regions,013,Central America,SLV,SV,El Salvador
+UNSD,UNSD_SDG_REGION,SDG regions,014,Eastern Africa,ATF,TF,French Southern Territories
+UNSD,UNSD_SDG_REGION,SDG regions,014,Eastern Africa,BDI,BI,Burundi
+UNSD,UNSD_SDG_REGION,SDG regions,014,Eastern Africa,COM,KM,Comoros
+UNSD,UNSD_SDG_REGION,SDG regions,014,Eastern Africa,DJI,DJ,Djibouti
+UNSD,UNSD_SDG_REGION,SDG regions,014,Eastern Africa,ERI,ER,Eritrea
+UNSD,UNSD_SDG_REGION,SDG regions,014,Eastern Africa,ETH,ET,Ethiopia
+UNSD,UNSD_SDG_REGION,SDG regions,014,Eastern Africa,IOT,IO,British Indian Ocean Territory
+UNSD,UNSD_SDG_REGION,SDG regions,014,Eastern Africa,KEN,KE,Kenya
+UNSD,UNSD_SDG_REGION,SDG regions,014,Eastern Africa,MDG,MG,Madagascar
+UNSD,UNSD_SDG_REGION,SDG regions,014,Eastern Africa,MOZ,MZ,Mozambique
+UNSD,UNSD_SDG_REGION,SDG regions,014,Eastern Africa,MUS,MU,Mauritius
+UNSD,UNSD_SDG_REGION,SDG regions,014,Eastern Africa,MWI,MW,Malawi
+UNSD,UNSD_SDG_REGION,SDG regions,014,Eastern Africa,MYT,YT,Mayotte
+UNSD,UNSD_SDG_REGION,SDG regions,014,Eastern Africa,REU,RE,Réunion
+UNSD,UNSD_SDG_REGION,SDG regions,014,Eastern Africa,RWA,RW,Rwanda
+UNSD,UNSD_SDG_REGION,SDG regions,014,Eastern Africa,SOM,SO,Somalia
+UNSD,UNSD_SDG_REGION,SDG regions,014,Eastern Africa,SSD,SS,South Sudan
+UNSD,UNSD_SDG_REGION,SDG regions,014,Eastern Africa,SYC,SC,Seychelles
+UNSD,UNSD_SDG_REGION,SDG regions,014,Eastern Africa,TZA,TZ,United Republic of Tanzania
+UNSD,UNSD_SDG_REGION,SDG regions,014,Eastern Africa,UGA,UG,Uganda
+UNSD,UNSD_SDG_REGION,SDG regions,014,Eastern Africa,ZMB,ZM,Zambia
+UNSD,UNSD_SDG_REGION,SDG regions,014,Eastern Africa,ZWE,ZW,Zimbabwe
+UNSD,UNSD_SDG_REGION,SDG regions,015,Northern Africa,DZA,DZ,Algeria
+UNSD,UNSD_SDG_REGION,SDG regions,015,Northern Africa,EGY,EG,Egypt
+UNSD,UNSD_SDG_REGION,SDG regions,015,Northern Africa,ESH,EH,Western Sahara
+UNSD,UNSD_SDG_REGION,SDG regions,015,Northern Africa,LBY,LY,Libya
+UNSD,UNSD_SDG_REGION,SDG regions,015,Northern Africa,MAR,MA,Morocco
+UNSD,UNSD_SDG_REGION,SDG regions,015,Northern Africa,SDN,SD,Sudan
+UNSD,UNSD_SDG_REGION,SDG regions,015,Northern Africa,TUN,TN,Tunisia
+UNSD,UNSD_SDG_REGION,SDG regions,017,Middle Africa,AGO,AO,Angola
+UNSD,UNSD_SDG_REGION,SDG regions,017,Middle Africa,CAF,CF,Central African Republic
+UNSD,UNSD_SDG_REGION,SDG regions,017,Middle Africa,CMR,CM,Cameroon
+UNSD,UNSD_SDG_REGION,SDG regions,017,Middle Africa,COD,CD,Democratic Republic of the Congo
+UNSD,UNSD_SDG_REGION,SDG regions,017,Middle Africa,COG,CG,Congo
+UNSD,UNSD_SDG_REGION,SDG regions,017,Middle Africa,GAB,GA,Gabon
+UNSD,UNSD_SDG_REGION,SDG regions,017,Middle Africa,GNQ,GQ,Equatorial Guinea
+UNSD,UNSD_SDG_REGION,SDG regions,017,Middle Africa,STP,ST,Sao Tome and Principe
+UNSD,UNSD_SDG_REGION,SDG regions,017,Middle Africa,TCD,TD,Chad
+UNSD,UNSD_SDG_REGION,SDG regions,018,Southern Africa,BWA,BW,Botswana
+UNSD,UNSD_SDG_REGION,SDG regions,018,Southern Africa,LSO,LS,Lesotho
+UNSD,UNSD_SDG_REGION,SDG regions,018,Southern Africa,NAM,NA,Namibia
+UNSD,UNSD_SDG_REGION,SDG regions,018,Southern Africa,SWZ,SZ,Eswatini
+UNSD,UNSD_SDG_REGION,SDG regions,018,Southern Africa,ZAF,ZA,South Africa
+UNSD,UNSD_SDG_REGION,SDG regions,021,Northern America,BMU,BM,Bermuda
+UNSD,UNSD_SDG_REGION,SDG regions,021,Northern America,CAN,CA,Canada
+UNSD,UNSD_SDG_REGION,SDG regions,021,Northern America,GRL,GL,Greenland
+UNSD,UNSD_SDG_REGION,SDG regions,021,Northern America,SPM,PM,Saint Pierre and Miquelon
+UNSD,UNSD_SDG_REGION,SDG regions,021,Northern America,USA,US,United States of America
+UNSD,UNSD_SDG_REGION,SDG regions,029,Caribbean,ABW,AW,Aruba
+UNSD,UNSD_SDG_REGION,SDG regions,029,Caribbean,AIA,AI,Anguilla
+UNSD,UNSD_SDG_REGION,SDG regions,029,Caribbean,ATG,AG,Antigua and Barbuda
+UNSD,UNSD_SDG_REGION,SDG regions,029,Caribbean,BES,BQ,"Bonaire, Sint Eustatius and Saba"
+UNSD,UNSD_SDG_REGION,SDG regions,029,Caribbean,BHS,BS,Bahamas
+UNSD,UNSD_SDG_REGION,SDG regions,029,Caribbean,BLM,BL,Saint Barthélemy
+UNSD,UNSD_SDG_REGION,SDG regions,029,Caribbean,BRB,BB,Barbados
+UNSD,UNSD_SDG_REGION,SDG regions,029,Caribbean,CUB,CU,Cuba
+UNSD,UNSD_SDG_REGION,SDG regions,029,Caribbean,CUW,CW,Curaçao
+UNSD,UNSD_SDG_REGION,SDG regions,029,Caribbean,CYM,KY,Cayman Islands
+UNSD,UNSD_SDG_REGION,SDG regions,029,Caribbean,DMA,DM,Dominica
+UNSD,UNSD_SDG_REGION,SDG regions,029,Caribbean,DOM,DO,Dominican Republic
+UNSD,UNSD_SDG_REGION,SDG regions,029,Caribbean,GLP,GP,Guadeloupe
+UNSD,UNSD_SDG_REGION,SDG regions,029,Caribbean,GRD,GD,Grenada
+UNSD,UNSD_SDG_REGION,SDG regions,029,Caribbean,HTI,HT,Haiti
+UNSD,UNSD_SDG_REGION,SDG regions,029,Caribbean,JAM,JM,Jamaica
+UNSD,UNSD_SDG_REGION,SDG regions,029,Caribbean,KNA,KN,Saint Kitts and Nevis
+UNSD,UNSD_SDG_REGION,SDG regions,029,Caribbean,LCA,LC,Saint Lucia
+UNSD,UNSD_SDG_REGION,SDG regions,029,Caribbean,MAF,MF,Saint Martin (French Part)
+UNSD,UNSD_SDG_REGION,SDG regions,029,Caribbean,MSR,MS,Montserrat
+UNSD,UNSD_SDG_REGION,SDG regions,029,Caribbean,MTQ,MQ,Martinique
+UNSD,UNSD_SDG_REGION,SDG regions,029,Caribbean,PRI,PR,Puerto Rico
+UNSD,UNSD_SDG_REGION,SDG regions,029,Caribbean,SXM,SX,Sint Maarten (Dutch part)
+UNSD,UNSD_SDG_REGION,SDG regions,029,Caribbean,TCA,TC,Turks and Caicos Islands
+UNSD,UNSD_SDG_REGION,SDG regions,029,Caribbean,TTO,TT,Trinidad and Tobago
+UNSD,UNSD_SDG_REGION,SDG regions,029,Caribbean,VCT,VC,Saint Vincent and the Grenadines
+UNSD,UNSD_SDG_REGION,SDG regions,029,Caribbean,VGB,VG,British Virgin Islands
+UNSD,UNSD_SDG_REGION,SDG regions,029,Caribbean,VIR,VI,United States Virgin Islands
+UNSD,UNSD_SDG_REGION,SDG regions,030,Eastern Asia,CHN,CN,China
+UNSD,UNSD_SDG_REGION,SDG regions,030,Eastern Asia,HKG,HK,"China, Hong Kong Special Administrative Region"
+UNSD,UNSD_SDG_REGION,SDG regions,030,Eastern Asia,JPN,JP,Japan
+UNSD,UNSD_SDG_REGION,SDG regions,030,Eastern Asia,KOR,KR,Republic of Korea
+UNSD,UNSD_SDG_REGION,SDG regions,030,Eastern Asia,MAC,MO,"China, Macao Special Administrative Region"
+UNSD,UNSD_SDG_REGION,SDG regions,030,Eastern Asia,MNG,MN,Mongolia
+UNSD,UNSD_SDG_REGION,SDG regions,030,Eastern Asia,PRK,KP,Democratic People's Republic of Korea
+UNSD,UNSD_SDG_REGION,SDG regions,034,Southern Asia,AFG,AF,Afghanistan
+UNSD,UNSD_SDG_REGION,SDG regions,034,Southern Asia,BGD,BD,Bangladesh
+UNSD,UNSD_SDG_REGION,SDG regions,034,Southern Asia,BTN,BT,Bhutan
+UNSD,UNSD_SDG_REGION,SDG regions,034,Southern Asia,IND,IN,India
+UNSD,UNSD_SDG_REGION,SDG regions,034,Southern Asia,IRN,IR,Iran (Islamic Republic of)
+UNSD,UNSD_SDG_REGION,SDG regions,034,Southern Asia,LKA,LK,Sri Lanka
+UNSD,UNSD_SDG_REGION,SDG regions,034,Southern Asia,MDV,MV,Maldives
+UNSD,UNSD_SDG_REGION,SDG regions,034,Southern Asia,NPL,NP,Nepal
+UNSD,UNSD_SDG_REGION,SDG regions,034,Southern Asia,PAK,PK,Pakistan
+UNSD,UNSD_SDG_REGION,SDG regions,035,South-Eastern Asia,BRN,BN,Brunei Darussalam
+UNSD,UNSD_SDG_REGION,SDG regions,035,South-Eastern Asia,IDN,ID,Indonesia
+UNSD,UNSD_SDG_REGION,SDG regions,035,South-Eastern Asia,KHM,KH,Cambodia
+UNSD,UNSD_SDG_REGION,SDG regions,035,South-Eastern Asia,LAO,LA,Lao People's Democratic Republic
+UNSD,UNSD_SDG_REGION,SDG regions,035,South-Eastern Asia,MMR,MM,Myanmar
+UNSD,UNSD_SDG_REGION,SDG regions,035,South-Eastern Asia,MYS,MY,Malaysia
+UNSD,UNSD_SDG_REGION,SDG regions,035,South-Eastern Asia,PHL,PH,Philippines
+UNSD,UNSD_SDG_REGION,SDG regions,035,South-Eastern Asia,SGP,SG,Singapore
+UNSD,UNSD_SDG_REGION,SDG regions,035,South-Eastern Asia,THA,TH,Thailand
+UNSD,UNSD_SDG_REGION,SDG regions,035,South-Eastern Asia,TLS,TL,Timor-Leste
+UNSD,UNSD_SDG_REGION,SDG regions,035,South-Eastern Asia,VNM,VN,Viet Nam
+UNSD,UNSD_SDG_REGION,SDG regions,039,Southern Europe,ALB,AL,Albania
+UNSD,UNSD_SDG_REGION,SDG regions,039,Southern Europe,AND,AD,Andorra
+UNSD,UNSD_SDG_REGION,SDG regions,039,Southern Europe,BIH,BA,Bosnia and Herzegovina
+UNSD,UNSD_SDG_REGION,SDG regions,039,Southern Europe,ESP,ES,Spain
+UNSD,UNSD_SDG_REGION,SDG regions,039,Southern Europe,GIB,GI,Gibraltar
+UNSD,UNSD_SDG_REGION,SDG regions,039,Southern Europe,GRC,GR,Greece
+UNSD,UNSD_SDG_REGION,SDG regions,039,Southern Europe,HRV,HR,Croatia
+UNSD,UNSD_SDG_REGION,SDG regions,039,Southern Europe,ITA,IT,Italy
+UNSD,UNSD_SDG_REGION,SDG regions,039,Southern Europe,MKD,MK,North Macedonia
+UNSD,UNSD_SDG_REGION,SDG regions,039,Southern Europe,MLT,MT,Malta
+UNSD,UNSD_SDG_REGION,SDG regions,039,Southern Europe,MNE,ME,Montenegro
+UNSD,UNSD_SDG_REGION,SDG regions,039,Southern Europe,PRT,PT,Portugal
+UNSD,UNSD_SDG_REGION,SDG regions,039,Southern Europe,SMR,SM,San Marino
+UNSD,UNSD_SDG_REGION,SDG regions,039,Southern Europe,SRB,RS,Serbia
+UNSD,UNSD_SDG_REGION,SDG regions,039,Southern Europe,SVN,SI,Slovenia
+UNSD,UNSD_SDG_REGION,SDG regions,039,Southern Europe,VAT,VA,Holy See
+UNSD,UNSD_SDG_REGION,SDG regions,053,Australia and New Zealand,AUS,AU,Australia
+UNSD,UNSD_SDG_REGION,SDG regions,053,Australia and New Zealand,CCK,CC,Cocos (Keeling) Islands
+UNSD,UNSD_SDG_REGION,SDG regions,053,Australia and New Zealand,CXR,CX,Christmas Island
+UNSD,UNSD_SDG_REGION,SDG regions,053,Australia and New Zealand,HMD,HM,Heard Island and McDonald Islands
+UNSD,UNSD_SDG_REGION,SDG regions,053,Australia and New Zealand,NFK,NF,Norfolk Island
+UNSD,UNSD_SDG_REGION,SDG regions,053,Australia and New Zealand,NZL,NZ,New Zealand
+UNSD,UNSD_SDG_REGION,SDG regions,054,Melanesia,FJI,FJ,Fiji
+UNSD,UNSD_SDG_REGION,SDG regions,054,Melanesia,NCL,NC,New Caledonia
+UNSD,UNSD_SDG_REGION,SDG regions,054,Melanesia,PNG,PG,Papua New Guinea
+UNSD,UNSD_SDG_REGION,SDG regions,054,Melanesia,SLB,SB,Solomon Islands
+UNSD,UNSD_SDG_REGION,SDG regions,054,Melanesia,VUT,VU,Vanuatu
+UNSD,UNSD_SDG_REGION,SDG regions,057,Micronesia,FSM,FM,Micronesia (Federated States of)
+UNSD,UNSD_SDG_REGION,SDG regions,057,Micronesia,GUM,GU,Guam
+UNSD,UNSD_SDG_REGION,SDG regions,057,Micronesia,KIR,KI,Kiribati
+UNSD,UNSD_SDG_REGION,SDG regions,057,Micronesia,MHL,MH,Marshall Islands
+UNSD,UNSD_SDG_REGION,SDG regions,057,Micronesia,MNP,MP,Northern Mariana Islands
+UNSD,UNSD_SDG_REGION,SDG regions,057,Micronesia,NRU,NR,Nauru
+UNSD,UNSD_SDG_REGION,SDG regions,057,Micronesia,PLW,PW,Palau
+UNSD,UNSD_SDG_REGION,SDG regions,057,Micronesia,UMI,UM,United States Minor Outlying Islands
+UNSD,UNSD_SDG_REGION,SDG regions,061,Polynesia,ASM,AS,American Samoa
+UNSD,UNSD_SDG_REGION,SDG regions,061,Polynesia,COK,CK,Cook Islands
+UNSD,UNSD_SDG_REGION,SDG regions,061,Polynesia,NIU,NU,Niue
+UNSD,UNSD_SDG_REGION,SDG regions,061,Polynesia,PCN,PN,Pitcairn
+UNSD,UNSD_SDG_REGION,SDG regions,061,Polynesia,PYF,PF,French Polynesia
+UNSD,UNSD_SDG_REGION,SDG regions,061,Polynesia,TKL,TK,Tokelau
+UNSD,UNSD_SDG_REGION,SDG regions,061,Polynesia,TON,TO,Tonga
+UNSD,UNSD_SDG_REGION,SDG regions,061,Polynesia,TUV,TV,Tuvalu
+UNSD,UNSD_SDG_REGION,SDG regions,061,Polynesia,WLF,WF,Wallis and Futuna Islands
+UNSD,UNSD_SDG_REGION,SDG regions,061,Polynesia,WSM,WS,Samoa
+UNSD,UNSD_SDG_REGION,SDG regions,062,Central and Southern Asia,AFG,AF,Afghanistan
+UNSD,UNSD_SDG_REGION,SDG regions,062,Central and Southern Asia,BGD,BD,Bangladesh
+UNSD,UNSD_SDG_REGION,SDG regions,062,Central and Southern Asia,BTN,BT,Bhutan
+UNSD,UNSD_SDG_REGION,SDG regions,062,Central and Southern Asia,IND,IN,India
+UNSD,UNSD_SDG_REGION,SDG regions,062,Central and Southern Asia,IRN,IR,Iran (Islamic Republic of)
+UNSD,UNSD_SDG_REGION,SDG regions,062,Central and Southern Asia,KAZ,KZ,Kazakhstan
+UNSD,UNSD_SDG_REGION,SDG regions,062,Central and Southern Asia,KGZ,KG,Kyrgyzstan
+UNSD,UNSD_SDG_REGION,SDG regions,062,Central and Southern Asia,LKA,LK,Sri Lanka
+UNSD,UNSD_SDG_REGION,SDG regions,062,Central and Southern Asia,MDV,MV,Maldives
+UNSD,UNSD_SDG_REGION,SDG regions,062,Central and Southern Asia,NPL,NP,Nepal
+UNSD,UNSD_SDG_REGION,SDG regions,062,Central and Southern Asia,PAK,PK,Pakistan
+UNSD,UNSD_SDG_REGION,SDG regions,062,Central and Southern Asia,TJK,TJ,Tajikistan
+UNSD,UNSD_SDG_REGION,SDG regions,062,Central and Southern Asia,TKM,TM,Turkmenistan
+UNSD,UNSD_SDG_REGION,SDG regions,062,Central and Southern Asia,UZB,UZ,Uzbekistan
+UNSD,UNSD_SDG_REGION,SDG regions,143,Central Asia,KAZ,KZ,Kazakhstan
+UNSD,UNSD_SDG_REGION,SDG regions,143,Central Asia,KGZ,KG,Kyrgyzstan
+UNSD,UNSD_SDG_REGION,SDG regions,143,Central Asia,TJK,TJ,Tajikistan
+UNSD,UNSD_SDG_REGION,SDG regions,143,Central Asia,TKM,TM,Turkmenistan
+UNSD,UNSD_SDG_REGION,SDG regions,143,Central Asia,UZB,UZ,Uzbekistan
+UNSD,UNSD_SDG_REGION,SDG regions,145,Western Asia,ARE,AE,United Arab Emirates
+UNSD,UNSD_SDG_REGION,SDG regions,145,Western Asia,ARM,AM,Armenia
+UNSD,UNSD_SDG_REGION,SDG regions,145,Western Asia,AZE,AZ,Azerbaijan
+UNSD,UNSD_SDG_REGION,SDG regions,145,Western Asia,BHR,BH,Bahrain
+UNSD,UNSD_SDG_REGION,SDG regions,145,Western Asia,CYP,CY,Cyprus
+UNSD,UNSD_SDG_REGION,SDG regions,145,Western Asia,GEO,GE,Georgia
+UNSD,UNSD_SDG_REGION,SDG regions,145,Western Asia,IRQ,IQ,Iraq
+UNSD,UNSD_SDG_REGION,SDG regions,145,Western Asia,ISR,IL,Israel
+UNSD,UNSD_SDG_REGION,SDG regions,145,Western Asia,JOR,JO,Jordan
+UNSD,UNSD_SDG_REGION,SDG regions,145,Western Asia,KWT,KW,Kuwait
+UNSD,UNSD_SDG_REGION,SDG regions,145,Western Asia,LBN,LB,Lebanon
+UNSD,UNSD_SDG_REGION,SDG regions,145,Western Asia,OMN,OM,Oman
+UNSD,UNSD_SDG_REGION,SDG regions,145,Western Asia,PSE,PS,State of Palestine
+UNSD,UNSD_SDG_REGION,SDG regions,145,Western Asia,QAT,QA,Qatar
+UNSD,UNSD_SDG_REGION,SDG regions,145,Western Asia,SAU,SA,Saudi Arabia
+UNSD,UNSD_SDG_REGION,SDG regions,145,Western Asia,SYR,SY,Syrian Arab Republic
+UNSD,UNSD_SDG_REGION,SDG regions,145,Western Asia,TUR,TR,Türkiye
+UNSD,UNSD_SDG_REGION,SDG regions,145,Western Asia,YEM,YE,Yemen
+UNSD,UNSD_SDG_REGION,SDG regions,150,Europe,ALA,AX,Åland Islands
+UNSD,UNSD_SDG_REGION,SDG regions,150,Europe,ALB,AL,Albania
+UNSD,UNSD_SDG_REGION,SDG regions,150,Europe,AND,AD,Andorra
+UNSD,UNSD_SDG_REGION,SDG regions,150,Europe,AUT,AT,Austria
+UNSD,UNSD_SDG_REGION,SDG regions,150,Europe,BEL,BE,Belgium
+UNSD,UNSD_SDG_REGION,SDG regions,150,Europe,BGR,BG,Bulgaria
+UNSD,UNSD_SDG_REGION,SDG regions,150,Europe,BIH,BA,Bosnia and Herzegovina
+UNSD,UNSD_SDG_REGION,SDG regions,150,Europe,BLR,BY,Belarus
+UNSD,UNSD_SDG_REGION,SDG regions,150,Europe,CHE,CH,Switzerland
+UNSD,UNSD_SDG_REGION,SDG regions,150,Europe,CZE,CZ,Czechia
+UNSD,UNSD_SDG_REGION,SDG regions,150,Europe,DEU,DE,Germany
+UNSD,UNSD_SDG_REGION,SDG regions,150,Europe,DNK,DK,Denmark
+UNSD,UNSD_SDG_REGION,SDG regions,150,Europe,ESP,ES,Spain
+UNSD,UNSD_SDG_REGION,SDG regions,150,Europe,EST,EE,Estonia
+UNSD,UNSD_SDG_REGION,SDG regions,150,Europe,FIN,FI,Finland
+UNSD,UNSD_SDG_REGION,SDG regions,150,Europe,FRA,FR,France
+UNSD,UNSD_SDG_REGION,SDG regions,150,Europe,FRO,FO,Faroe Islands
+UNSD,UNSD_SDG_REGION,SDG regions,150,Europe,GBR,GB,United Kingdom of Great Britain and Northern Ireland
+UNSD,UNSD_SDG_REGION,SDG regions,150,Europe,GGY,GG,Guernsey
+UNSD,UNSD_SDG_REGION,SDG regions,150,Europe,GIB,GI,Gibraltar
+UNSD,UNSD_SDG_REGION,SDG regions,150,Europe,GRC,GR,Greece
+UNSD,UNSD_SDG_REGION,SDG regions,150,Europe,HRV,HR,Croatia
+UNSD,UNSD_SDG_REGION,SDG regions,150,Europe,HUN,HU,Hungary
+UNSD,UNSD_SDG_REGION,SDG regions,150,Europe,IMN,IM,Isle of Man
+UNSD,UNSD_SDG_REGION,SDG regions,150,Europe,IRL,IE,Ireland
+UNSD,UNSD_SDG_REGION,SDG regions,150,Europe,ISL,IS,Iceland
+UNSD,UNSD_SDG_REGION,SDG regions,150,Europe,ITA,IT,Italy
+UNSD,UNSD_SDG_REGION,SDG regions,150,Europe,JEY,JE,Jersey
+UNSD,UNSD_SDG_REGION,SDG regions,150,Europe,LIE,LI,Liechtenstein
+UNSD,UNSD_SDG_REGION,SDG regions,150,Europe,LTU,LT,Lithuania
+UNSD,UNSD_SDG_REGION,SDG regions,150,Europe,LUX,LU,Luxembourg
+UNSD,UNSD_SDG_REGION,SDG regions,150,Europe,LVA,LV,Latvia
+UNSD,UNSD_SDG_REGION,SDG regions,150,Europe,MCO,MC,Monaco
+UNSD,UNSD_SDG_REGION,SDG regions,150,Europe,MDA,MD,Republic of Moldova
+UNSD,UNSD_SDG_REGION,SDG regions,150,Europe,MKD,MK,North Macedonia
+UNSD,UNSD_SDG_REGION,SDG regions,150,Europe,MLT,MT,Malta
+UNSD,UNSD_SDG_REGION,SDG regions,150,Europe,MNE,ME,Montenegro
+UNSD,UNSD_SDG_REGION,SDG regions,150,Europe,NLD,NL,Netherlands (Kingdom of the)
+UNSD,UNSD_SDG_REGION,SDG regions,150,Europe,NOR,NO,Norway
+UNSD,UNSD_SDG_REGION,SDG regions,150,Europe,POL,PL,Poland
+UNSD,UNSD_SDG_REGION,SDG regions,150,Europe,PRT,PT,Portugal
+UNSD,UNSD_SDG_REGION,SDG regions,150,Europe,ROU,RO,Romania
+UNSD,UNSD_SDG_REGION,SDG regions,150,Europe,RUS,RU,Russian Federation
+UNSD,UNSD_SDG_REGION,SDG regions,150,Europe,SJM,SJ,Svalbard and Jan Mayen Islands
+UNSD,UNSD_SDG_REGION,SDG regions,150,Europe,SMR,SM,San Marino
+UNSD,UNSD_SDG_REGION,SDG regions,150,Europe,SRB,RS,Serbia
+UNSD,UNSD_SDG_REGION,SDG regions,150,Europe,SVK,SK,Slovakia
+UNSD,UNSD_SDG_REGION,SDG regions,150,Europe,SVN,SI,Slovenia
+UNSD,UNSD_SDG_REGION,SDG regions,150,Europe,SWE,SE,Sweden
+UNSD,UNSD_SDG_REGION,SDG regions,150,Europe,UKR,UA,Ukraine
+UNSD,UNSD_SDG_REGION,SDG regions,150,Europe,VAT,VA,Holy See
+UNSD,UNSD_SDG_REGION,SDG regions,151,Eastern Europe,BGR,BG,Bulgaria
+UNSD,UNSD_SDG_REGION,SDG regions,151,Eastern Europe,BLR,BY,Belarus
+UNSD,UNSD_SDG_REGION,SDG regions,151,Eastern Europe,CZE,CZ,Czechia
+UNSD,UNSD_SDG_REGION,SDG regions,151,Eastern Europe,HUN,HU,Hungary
+UNSD,UNSD_SDG_REGION,SDG regions,151,Eastern Europe,MDA,MD,Republic of Moldova
+UNSD,UNSD_SDG_REGION,SDG regions,151,Eastern Europe,POL,PL,Poland
+UNSD,UNSD_SDG_REGION,SDG regions,151,Eastern Europe,ROU,RO,Romania
+UNSD,UNSD_SDG_REGION,SDG regions,151,Eastern Europe,RUS,RU,Russian Federation
+UNSD,UNSD_SDG_REGION,SDG regions,151,Eastern Europe,SVK,SK,Slovakia
+UNSD,UNSD_SDG_REGION,SDG regions,151,Eastern Europe,UKR,UA,Ukraine
+UNSD,UNSD_SDG_REGION,SDG regions,154,Northern Europe,ALA,AX,Åland Islands
+UNSD,UNSD_SDG_REGION,SDG regions,154,Northern Europe,DNK,DK,Denmark
+UNSD,UNSD_SDG_REGION,SDG regions,154,Northern Europe,EST,EE,Estonia
+UNSD,UNSD_SDG_REGION,SDG regions,154,Northern Europe,FIN,FI,Finland
+UNSD,UNSD_SDG_REGION,SDG regions,154,Northern Europe,FRO,FO,Faroe Islands
+UNSD,UNSD_SDG_REGION,SDG regions,154,Northern Europe,GBR,GB,United Kingdom of Great Britain and Northern Ireland
+UNSD,UNSD_SDG_REGION,SDG regions,154,Northern Europe,GGY,GG,Guernsey
+UNSD,UNSD_SDG_REGION,SDG regions,154,Northern Europe,IMN,IM,Isle of Man
+UNSD,UNSD_SDG_REGION,SDG regions,154,Northern Europe,IRL,IE,Ireland
+UNSD,UNSD_SDG_REGION,SDG regions,154,Northern Europe,ISL,IS,Iceland
+UNSD,UNSD_SDG_REGION,SDG regions,154,Northern Europe,JEY,JE,Jersey
+UNSD,UNSD_SDG_REGION,SDG regions,154,Northern Europe,LTU,LT,Lithuania
+UNSD,UNSD_SDG_REGION,SDG regions,154,Northern Europe,LVA,LV,Latvia
+UNSD,UNSD_SDG_REGION,SDG regions,154,Northern Europe,NOR,NO,Norway
+UNSD,UNSD_SDG_REGION,SDG regions,154,Northern Europe,SJM,SJ,Svalbard and Jan Mayen Islands
+UNSD,UNSD_SDG_REGION,SDG regions,154,Northern Europe,SWE,SE,Sweden
+UNSD,UNSD_SDG_REGION,SDG regions,155,Western Europe,AUT,AT,Austria
+UNSD,UNSD_SDG_REGION,SDG regions,155,Western Europe,BEL,BE,Belgium
+UNSD,UNSD_SDG_REGION,SDG regions,155,Western Europe,CHE,CH,Switzerland
+UNSD,UNSD_SDG_REGION,SDG regions,155,Western Europe,DEU,DE,Germany
+UNSD,UNSD_SDG_REGION,SDG regions,155,Western Europe,FRA,FR,France
+UNSD,UNSD_SDG_REGION,SDG regions,155,Western Europe,LIE,LI,Liechtenstein
+UNSD,UNSD_SDG_REGION,SDG regions,155,Western Europe,LUX,LU,Luxembourg
+UNSD,UNSD_SDG_REGION,SDG regions,155,Western Europe,MCO,MC,Monaco
+UNSD,UNSD_SDG_REGION,SDG regions,155,Western Europe,NLD,NL,Netherlands (Kingdom of the)
+UNSD,UNSD_SDG_REGION,SDG regions,202,Sub-Saharan Africa,AGO,AO,Angola
+UNSD,UNSD_SDG_REGION,SDG regions,202,Sub-Saharan Africa,ATF,TF,French Southern Territories
+UNSD,UNSD_SDG_REGION,SDG regions,202,Sub-Saharan Africa,BDI,BI,Burundi
+UNSD,UNSD_SDG_REGION,SDG regions,202,Sub-Saharan Africa,BEN,BJ,Benin
+UNSD,UNSD_SDG_REGION,SDG regions,202,Sub-Saharan Africa,BFA,BF,Burkina Faso
+UNSD,UNSD_SDG_REGION,SDG regions,202,Sub-Saharan Africa,BWA,BW,Botswana
+UNSD,UNSD_SDG_REGION,SDG regions,202,Sub-Saharan Africa,CAF,CF,Central African Republic
+UNSD,UNSD_SDG_REGION,SDG regions,202,Sub-Saharan Africa,CIV,CI,Côte d’Ivoire
+UNSD,UNSD_SDG_REGION,SDG regions,202,Sub-Saharan Africa,CMR,CM,Cameroon
+UNSD,UNSD_SDG_REGION,SDG regions,202,Sub-Saharan Africa,COD,CD,Democratic Republic of the Congo
+UNSD,UNSD_SDG_REGION,SDG regions,202,Sub-Saharan Africa,COG,CG,Congo
+UNSD,UNSD_SDG_REGION,SDG regions,202,Sub-Saharan Africa,COM,KM,Comoros
+UNSD,UNSD_SDG_REGION,SDG regions,202,Sub-Saharan Africa,CPV,CV,Cabo Verde
+UNSD,UNSD_SDG_REGION,SDG regions,202,Sub-Saharan Africa,DJI,DJ,Djibouti
+UNSD,UNSD_SDG_REGION,SDG regions,202,Sub-Saharan Africa,ERI,ER,Eritrea
+UNSD,UNSD_SDG_REGION,SDG regions,202,Sub-Saharan Africa,ETH,ET,Ethiopia
+UNSD,UNSD_SDG_REGION,SDG regions,202,Sub-Saharan Africa,GAB,GA,Gabon
+UNSD,UNSD_SDG_REGION,SDG regions,202,Sub-Saharan Africa,GHA,GH,Ghana
+UNSD,UNSD_SDG_REGION,SDG regions,202,Sub-Saharan Africa,GIN,GN,Guinea
+UNSD,UNSD_SDG_REGION,SDG regions,202,Sub-Saharan Africa,GMB,GM,Gambia
+UNSD,UNSD_SDG_REGION,SDG regions,202,Sub-Saharan Africa,GNB,GW,Guinea-Bissau
+UNSD,UNSD_SDG_REGION,SDG regions,202,Sub-Saharan Africa,GNQ,GQ,Equatorial Guinea
+UNSD,UNSD_SDG_REGION,SDG regions,202,Sub-Saharan Africa,IOT,IO,British Indian Ocean Territory
+UNSD,UNSD_SDG_REGION,SDG regions,202,Sub-Saharan Africa,KEN,KE,Kenya
+UNSD,UNSD_SDG_REGION,SDG regions,202,Sub-Saharan Africa,LBR,LR,Liberia
+UNSD,UNSD_SDG_REGION,SDG regions,202,Sub-Saharan Africa,LSO,LS,Lesotho
+UNSD,UNSD_SDG_REGION,SDG regions,202,Sub-Saharan Africa,MDG,MG,Madagascar
+UNSD,UNSD_SDG_REGION,SDG regions,202,Sub-Saharan Africa,MLI,ML,Mali
+UNSD,UNSD_SDG_REGION,SDG regions,202,Sub-Saharan Africa,MOZ,MZ,Mozambique
+UNSD,UNSD_SDG_REGION,SDG regions,202,Sub-Saharan Africa,MRT,MR,Mauritania
+UNSD,UNSD_SDG_REGION,SDG regions,202,Sub-Saharan Africa,MUS,MU,Mauritius
+UNSD,UNSD_SDG_REGION,SDG regions,202,Sub-Saharan Africa,MWI,MW,Malawi
+UNSD,UNSD_SDG_REGION,SDG regions,202,Sub-Saharan Africa,MYT,YT,Mayotte
+UNSD,UNSD_SDG_REGION,SDG regions,202,Sub-Saharan Africa,NAM,NA,Namibia
+UNSD,UNSD_SDG_REGION,SDG regions,202,Sub-Saharan Africa,NER,NE,Niger
+UNSD,UNSD_SDG_REGION,SDG regions,202,Sub-Saharan Africa,NGA,NG,Nigeria
+UNSD,UNSD_SDG_REGION,SDG regions,202,Sub-Saharan Africa,REU,RE,Réunion
+UNSD,UNSD_SDG_REGION,SDG regions,202,Sub-Saharan Africa,RWA,RW,Rwanda
+UNSD,UNSD_SDG_REGION,SDG regions,202,Sub-Saharan Africa,SEN,SN,Senegal
+UNSD,UNSD_SDG_REGION,SDG regions,202,Sub-Saharan Africa,SHN,SH,Saint Helena
+UNSD,UNSD_SDG_REGION,SDG regions,202,Sub-Saharan Africa,SLE,SL,Sierra Leone
+UNSD,UNSD_SDG_REGION,SDG regions,202,Sub-Saharan Africa,SOM,SO,Somalia
+UNSD,UNSD_SDG_REGION,SDG regions,202,Sub-Saharan Africa,SSD,SS,South Sudan
+UNSD,UNSD_SDG_REGION,SDG regions,202,Sub-Saharan Africa,STP,ST,Sao Tome and Principe
+UNSD,UNSD_SDG_REGION,SDG regions,202,Sub-Saharan Africa,SWZ,SZ,Eswatini
+UNSD,UNSD_SDG_REGION,SDG regions,202,Sub-Saharan Africa,SYC,SC,Seychelles
+UNSD,UNSD_SDG_REGION,SDG regions,202,Sub-Saharan Africa,TCD,TD,Chad
+UNSD,UNSD_SDG_REGION,SDG regions,202,Sub-Saharan Africa,TGO,TG,Togo
+UNSD,UNSD_SDG_REGION,SDG regions,202,Sub-Saharan Africa,TZA,TZ,United Republic of Tanzania
+UNSD,UNSD_SDG_REGION,SDG regions,202,Sub-Saharan Africa,UGA,UG,Uganda
+UNSD,UNSD_SDG_REGION,SDG regions,202,Sub-Saharan Africa,ZAF,ZA,South Africa
+UNSD,UNSD_SDG_REGION,SDG regions,202,Sub-Saharan Africa,ZMB,ZM,Zambia
+UNSD,UNSD_SDG_REGION,SDG regions,202,Sub-Saharan Africa,ZWE,ZW,Zimbabwe
+UNSD,UNSD_SDG_REGION,SDG regions,419,Latin America and the Caribbean,ABW,AW,Aruba
+UNSD,UNSD_SDG_REGION,SDG regions,419,Latin America and the Caribbean,AIA,AI,Anguilla
+UNSD,UNSD_SDG_REGION,SDG regions,419,Latin America and the Caribbean,ARG,AR,Argentina
+UNSD,UNSD_SDG_REGION,SDG regions,419,Latin America and the Caribbean,ATG,AG,Antigua and Barbuda
+UNSD,UNSD_SDG_REGION,SDG regions,419,Latin America and the Caribbean,BES,BQ,"Bonaire, Sint Eustatius and Saba"
+UNSD,UNSD_SDG_REGION,SDG regions,419,Latin America and the Caribbean,BHS,BS,Bahamas
+UNSD,UNSD_SDG_REGION,SDG regions,419,Latin America and the Caribbean,BLM,BL,Saint Barthélemy
+UNSD,UNSD_SDG_REGION,SDG regions,419,Latin America and the Caribbean,BLZ,BZ,Belize
+UNSD,UNSD_SDG_REGION,SDG regions,419,Latin America and the Caribbean,BOL,BO,Bolivia (Plurinational State of)
+UNSD,UNSD_SDG_REGION,SDG regions,419,Latin America and the Caribbean,BRA,BR,Brazil
+UNSD,UNSD_SDG_REGION,SDG regions,419,Latin America and the Caribbean,BRB,BB,Barbados
+UNSD,UNSD_SDG_REGION,SDG regions,419,Latin America and the Caribbean,BVT,BV,Bouvet Island
+UNSD,UNSD_SDG_REGION,SDG regions,419,Latin America and the Caribbean,CHL,CL,Chile
+UNSD,UNSD_SDG_REGION,SDG regions,419,Latin America and the Caribbean,COL,CO,Colombia
+UNSD,UNSD_SDG_REGION,SDG regions,419,Latin America and the Caribbean,CRI,CR,Costa Rica
+UNSD,UNSD_SDG_REGION,SDG regions,419,Latin America and the Caribbean,CUB,CU,Cuba
+UNSD,UNSD_SDG_REGION,SDG regions,419,Latin America and the Caribbean,CUW,CW,Curaçao
+UNSD,UNSD_SDG_REGION,SDG regions,419,Latin America and the Caribbean,CYM,KY,Cayman Islands
+UNSD,UNSD_SDG_REGION,SDG regions,419,Latin America and the Caribbean,DMA,DM,Dominica
+UNSD,UNSD_SDG_REGION,SDG regions,419,Latin America and the Caribbean,DOM,DO,Dominican Republic
+UNSD,UNSD_SDG_REGION,SDG regions,419,Latin America and the Caribbean,ECU,EC,Ecuador
+UNSD,UNSD_SDG_REGION,SDG regions,419,Latin America and the Caribbean,FLK,FK,Falkland Islands (Malvinas)
+UNSD,UNSD_SDG_REGION,SDG regions,419,Latin America and the Caribbean,GLP,GP,Guadeloupe
+UNSD,UNSD_SDG_REGION,SDG regions,419,Latin America and the Caribbean,GRD,GD,Grenada
+UNSD,UNSD_SDG_REGION,SDG regions,419,Latin America and the Caribbean,GTM,GT,Guatemala
+UNSD,UNSD_SDG_REGION,SDG regions,419,Latin America and the Caribbean,GUF,GF,French Guiana
+UNSD,UNSD_SDG_REGION,SDG regions,419,Latin America and the Caribbean,GUY,GY,Guyana
+UNSD,UNSD_SDG_REGION,SDG regions,419,Latin America and the Caribbean,HND,HN,Honduras
+UNSD,UNSD_SDG_REGION,SDG regions,419,Latin America and the Caribbean,HTI,HT,Haiti
+UNSD,UNSD_SDG_REGION,SDG regions,419,Latin America and the Caribbean,JAM,JM,Jamaica
+UNSD,UNSD_SDG_REGION,SDG regions,419,Latin America and the Caribbean,KNA,KN,Saint Kitts and Nevis
+UNSD,UNSD_SDG_REGION,SDG regions,419,Latin America and the Caribbean,LCA,LC,Saint Lucia
+UNSD,UNSD_SDG_REGION,SDG regions,419,Latin America and the Caribbean,MAF,MF,Saint Martin (French Part)
+UNSD,UNSD_SDG_REGION,SDG regions,419,Latin America and the Caribbean,MEX,MX,Mexico
+UNSD,UNSD_SDG_REGION,SDG regions,419,Latin America and the Caribbean,MSR,MS,Montserrat
+UNSD,UNSD_SDG_REGION,SDG regions,419,Latin America and the Caribbean,MTQ,MQ,Martinique
+UNSD,UNSD_SDG_REGION,SDG regions,419,Latin America and the Caribbean,NIC,NI,Nicaragua
+UNSD,UNSD_SDG_REGION,SDG regions,419,Latin America and the Caribbean,PAN,PA,Panama
+UNSD,UNSD_SDG_REGION,SDG regions,419,Latin America and the Caribbean,PER,PE,Peru
+UNSD,UNSD_SDG_REGION,SDG regions,419,Latin America and the Caribbean,PRI,PR,Puerto Rico
+UNSD,UNSD_SDG_REGION,SDG regions,419,Latin America and the Caribbean,PRY,PY,Paraguay
+UNSD,UNSD_SDG_REGION,SDG regions,419,Latin America and the Caribbean,SGS,GS,South Georgia and the South Sandwich Islands
+UNSD,UNSD_SDG_REGION,SDG regions,419,Latin America and the Caribbean,SLV,SV,El Salvador
+UNSD,UNSD_SDG_REGION,SDG regions,419,Latin America and the Caribbean,SUR,SR,Suriname
+UNSD,UNSD_SDG_REGION,SDG regions,419,Latin America and the Caribbean,SXM,SX,Sint Maarten (Dutch part)
+UNSD,UNSD_SDG_REGION,SDG regions,419,Latin America and the Caribbean,TCA,TC,Turks and Caicos Islands
+UNSD,UNSD_SDG_REGION,SDG regions,419,Latin America and the Caribbean,TTO,TT,Trinidad and Tobago
+UNSD,UNSD_SDG_REGION,SDG regions,419,Latin America and the Caribbean,URY,UY,Uruguay
+UNSD,UNSD_SDG_REGION,SDG regions,419,Latin America and the Caribbean,VCT,VC,Saint Vincent and the Grenadines
+UNSD,UNSD_SDG_REGION,SDG regions,419,Latin America and the Caribbean,VEN,VE,Venezuela (Bolivarian Republic of)
+UNSD,UNSD_SDG_REGION,SDG regions,419,Latin America and the Caribbean,VGB,VG,British Virgin Islands
+UNSD,UNSD_SDG_REGION,SDG regions,419,Latin America and the Caribbean,VIR,VI,United States Virgin Islands
+UNSD,UNSD_SDG_REGION,SDG regions,513,Europe and Northern America,ALA,AX,Åland Islands
+UNSD,UNSD_SDG_REGION,SDG regions,513,Europe and Northern America,ALB,AL,Albania
+UNSD,UNSD_SDG_REGION,SDG regions,513,Europe and Northern America,AND,AD,Andorra
+UNSD,UNSD_SDG_REGION,SDG regions,513,Europe and Northern America,AUT,AT,Austria
+UNSD,UNSD_SDG_REGION,SDG regions,513,Europe and Northern America,BEL,BE,Belgium
+UNSD,UNSD_SDG_REGION,SDG regions,513,Europe and Northern America,BGR,BG,Bulgaria
+UNSD,UNSD_SDG_REGION,SDG regions,513,Europe and Northern America,BIH,BA,Bosnia and Herzegovina
+UNSD,UNSD_SDG_REGION,SDG regions,513,Europe and Northern America,BLR,BY,Belarus
+UNSD,UNSD_SDG_REGION,SDG regions,513,Europe and Northern America,BMU,BM,Bermuda
+UNSD,UNSD_SDG_REGION,SDG regions,513,Europe and Northern America,CAN,CA,Canada
+UNSD,UNSD_SDG_REGION,SDG regions,513,Europe and Northern America,CHE,CH,Switzerland
+UNSD,UNSD_SDG_REGION,SDG regions,513,Europe and Northern America,CZE,CZ,Czechia
+UNSD,UNSD_SDG_REGION,SDG regions,513,Europe and Northern America,DEU,DE,Germany
+UNSD,UNSD_SDG_REGION,SDG regions,513,Europe and Northern America,DNK,DK,Denmark
+UNSD,UNSD_SDG_REGION,SDG regions,513,Europe and Northern America,ESP,ES,Spain
+UNSD,UNSD_SDG_REGION,SDG regions,513,Europe and Northern America,EST,EE,Estonia
+UNSD,UNSD_SDG_REGION,SDG regions,513,Europe and Northern America,FIN,FI,Finland
+UNSD,UNSD_SDG_REGION,SDG regions,513,Europe and Northern America,FRA,FR,France
+UNSD,UNSD_SDG_REGION,SDG regions,513,Europe and Northern America,FRO,FO,Faroe Islands
+UNSD,UNSD_SDG_REGION,SDG regions,513,Europe and Northern America,GBR,GB,United Kingdom of Great Britain and Northern Ireland
+UNSD,UNSD_SDG_REGION,SDG regions,513,Europe and Northern America,GGY,GG,Guernsey
+UNSD,UNSD_SDG_REGION,SDG regions,513,Europe and Northern America,GIB,GI,Gibraltar
+UNSD,UNSD_SDG_REGION,SDG regions,513,Europe and Northern America,GRC,GR,Greece
+UNSD,UNSD_SDG_REGION,SDG regions,513,Europe and Northern America,GRL,GL,Greenland
+UNSD,UNSD_SDG_REGION,SDG regions,513,Europe and Northern America,HRV,HR,Croatia
+UNSD,UNSD_SDG_REGION,SDG regions,513,Europe and Northern America,HUN,HU,Hungary
+UNSD,UNSD_SDG_REGION,SDG regions,513,Europe and Northern America,IMN,IM,Isle of Man
+UNSD,UNSD_SDG_REGION,SDG regions,513,Europe and Northern America,IRL,IE,Ireland
+UNSD,UNSD_SDG_REGION,SDG regions,513,Europe and Northern America,ISL,IS,Iceland
+UNSD,UNSD_SDG_REGION,SDG regions,513,Europe and Northern America,ITA,IT,Italy
+UNSD,UNSD_SDG_REGION,SDG regions,513,Europe and Northern America,JEY,JE,Jersey
+UNSD,UNSD_SDG_REGION,SDG regions,513,Europe and Northern America,LIE,LI,Liechtenstein
+UNSD,UNSD_SDG_REGION,SDG regions,513,Europe and Northern America,LTU,LT,Lithuania
+UNSD,UNSD_SDG_REGION,SDG regions,513,Europe and Northern America,LUX,LU,Luxembourg
+UNSD,UNSD_SDG_REGION,SDG regions,513,Europe and Northern America,LVA,LV,Latvia
+UNSD,UNSD_SDG_REGION,SDG regions,513,Europe and Northern America,MCO,MC,Monaco
+UNSD,UNSD_SDG_REGION,SDG regions,513,Europe and Northern America,MDA,MD,Republic of Moldova
+UNSD,UNSD_SDG_REGION,SDG regions,513,Europe and Northern America,MKD,MK,North Macedonia
+UNSD,UNSD_SDG_REGION,SDG regions,513,Europe and Northern America,MLT,MT,Malta
+UNSD,UNSD_SDG_REGION,SDG regions,513,Europe and Northern America,MNE,ME,Montenegro
+UNSD,UNSD_SDG_REGION,SDG regions,513,Europe and Northern America,NLD,NL,Netherlands (Kingdom of the)
+UNSD,UNSD_SDG_REGION,SDG regions,513,Europe and Northern America,NOR,NO,Norway
+UNSD,UNSD_SDG_REGION,SDG regions,513,Europe and Northern America,POL,PL,Poland
+UNSD,UNSD_SDG_REGION,SDG regions,513,Europe and Northern America,PRT,PT,Portugal
+UNSD,UNSD_SDG_REGION,SDG regions,513,Europe and Northern America,ROU,RO,Romania
+UNSD,UNSD_SDG_REGION,SDG regions,513,Europe and Northern America,RUS,RU,Russian Federation
+UNSD,UNSD_SDG_REGION,SDG regions,513,Europe and Northern America,SJM,SJ,Svalbard and Jan Mayen Islands
+UNSD,UNSD_SDG_REGION,SDG regions,513,Europe and Northern America,SMR,SM,San Marino
+UNSD,UNSD_SDG_REGION,SDG regions,513,Europe and Northern America,SPM,PM,Saint Pierre and Miquelon
+UNSD,UNSD_SDG_REGION,SDG regions,513,Europe and Northern America,SRB,RS,Serbia
+UNSD,UNSD_SDG_REGION,SDG regions,513,Europe and Northern America,SVK,SK,Slovakia
+UNSD,UNSD_SDG_REGION,SDG regions,513,Europe and Northern America,SVN,SI,Slovenia
+UNSD,UNSD_SDG_REGION,SDG regions,513,Europe and Northern America,SWE,SE,Sweden
+UNSD,UNSD_SDG_REGION,SDG regions,513,Europe and Northern America,UKR,UA,Ukraine
+UNSD,UNSD_SDG_REGION,SDG regions,513,Europe and Northern America,USA,US,United States of America
+UNSD,UNSD_SDG_REGION,SDG regions,513,Europe and Northern America,VAT,VA,Holy See
+UNSD,UNSD_SDG_REGION,SDG regions,747,Northern Africa and Western Asia,ARE,AE,United Arab Emirates
+UNSD,UNSD_SDG_REGION,SDG regions,747,Northern Africa and Western Asia,ARM,AM,Armenia
+UNSD,UNSD_SDG_REGION,SDG regions,747,Northern Africa and Western Asia,AZE,AZ,Azerbaijan
+UNSD,UNSD_SDG_REGION,SDG regions,747,Northern Africa and Western Asia,BHR,BH,Bahrain
+UNSD,UNSD_SDG_REGION,SDG regions,747,Northern Africa and Western Asia,CYP,CY,Cyprus
+UNSD,UNSD_SDG_REGION,SDG regions,747,Northern Africa and Western Asia,DZA,DZ,Algeria
+UNSD,UNSD_SDG_REGION,SDG regions,747,Northern Africa and Western Asia,EGY,EG,Egypt
+UNSD,UNSD_SDG_REGION,SDG regions,747,Northern Africa and Western Asia,ESH,EH,Western Sahara
+UNSD,UNSD_SDG_REGION,SDG regions,747,Northern Africa and Western Asia,GEO,GE,Georgia
+UNSD,UNSD_SDG_REGION,SDG regions,747,Northern Africa and Western Asia,IRQ,IQ,Iraq
+UNSD,UNSD_SDG_REGION,SDG regions,747,Northern Africa and Western Asia,ISR,IL,Israel
+UNSD,UNSD_SDG_REGION,SDG regions,747,Northern Africa and Western Asia,JOR,JO,Jordan
+UNSD,UNSD_SDG_REGION,SDG regions,747,Northern Africa and Western Asia,KWT,KW,Kuwait
+UNSD,UNSD_SDG_REGION,SDG regions,747,Northern Africa and Western Asia,LBN,LB,Lebanon
+UNSD,UNSD_SDG_REGION,SDG regions,747,Northern Africa and Western Asia,LBY,LY,Libya
+UNSD,UNSD_SDG_REGION,SDG regions,747,Northern Africa and Western Asia,MAR,MA,Morocco
+UNSD,UNSD_SDG_REGION,SDG regions,747,Northern Africa and Western Asia,OMN,OM,Oman
+UNSD,UNSD_SDG_REGION,SDG regions,747,Northern Africa and Western Asia,PSE,PS,State of Palestine
+UNSD,UNSD_SDG_REGION,SDG regions,747,Northern Africa and Western Asia,QAT,QA,Qatar
+UNSD,UNSD_SDG_REGION,SDG regions,747,Northern Africa and Western Asia,SAU,SA,Saudi Arabia
+UNSD,UNSD_SDG_REGION,SDG regions,747,Northern Africa and Western Asia,SDN,SD,Sudan
+UNSD,UNSD_SDG_REGION,SDG regions,747,Northern Africa and Western Asia,SYR,SY,Syrian Arab Republic
+UNSD,UNSD_SDG_REGION,SDG regions,747,Northern Africa and Western Asia,TUN,TN,Tunisia
+UNSD,UNSD_SDG_REGION,SDG regions,747,Northern Africa and Western Asia,TUR,TR,Türkiye
+UNSD,UNSD_SDG_REGION,SDG regions,747,Northern Africa and Western Asia,YEM,YE,Yemen
+UNSD,UNSD_SDG_REGION,SDG regions,753,Eastern and South-Eastern Asia,BRN,BN,Brunei Darussalam
+UNSD,UNSD_SDG_REGION,SDG regions,753,Eastern and South-Eastern Asia,CHN,CN,China
+UNSD,UNSD_SDG_REGION,SDG regions,753,Eastern and South-Eastern Asia,HKG,HK,"China, Hong Kong Special Administrative Region"
+UNSD,UNSD_SDG_REGION,SDG regions,753,Eastern and South-Eastern Asia,IDN,ID,Indonesia
+UNSD,UNSD_SDG_REGION,SDG regions,753,Eastern and South-Eastern Asia,JPN,JP,Japan
+UNSD,UNSD_SDG_REGION,SDG regions,753,Eastern and South-Eastern Asia,KHM,KH,Cambodia
+UNSD,UNSD_SDG_REGION,SDG regions,753,Eastern and South-Eastern Asia,KOR,KR,Republic of Korea
+UNSD,UNSD_SDG_REGION,SDG regions,753,Eastern and South-Eastern Asia,LAO,LA,Lao People's Democratic Republic
+UNSD,UNSD_SDG_REGION,SDG regions,753,Eastern and South-Eastern Asia,MAC,MO,"China, Macao Special Administrative Region"
+UNSD,UNSD_SDG_REGION,SDG regions,753,Eastern and South-Eastern Asia,MMR,MM,Myanmar
+UNSD,UNSD_SDG_REGION,SDG regions,753,Eastern and South-Eastern Asia,MNG,MN,Mongolia
+UNSD,UNSD_SDG_REGION,SDG regions,753,Eastern and South-Eastern Asia,MYS,MY,Malaysia
+UNSD,UNSD_SDG_REGION,SDG regions,753,Eastern and South-Eastern Asia,PHL,PH,Philippines
+UNSD,UNSD_SDG_REGION,SDG regions,753,Eastern and South-Eastern Asia,PRK,KP,Democratic People's Republic of Korea
+UNSD,UNSD_SDG_REGION,SDG regions,753,Eastern and South-Eastern Asia,SGP,SG,Singapore
+UNSD,UNSD_SDG_REGION,SDG regions,753,Eastern and South-Eastern Asia,THA,TH,Thailand
+UNSD,UNSD_SDG_REGION,SDG regions,753,Eastern and South-Eastern Asia,TLS,TL,Timor-Leste
+UNSD,UNSD_SDG_REGION,SDG regions,753,Eastern and South-Eastern Asia,VNM,VN,Viet Nam
+UNSD,UNSD_SIDS,Small Island Developing States (SIDS),722,Small Island Developing States (SIDS),ABW,AW,Aruba
+UNSD,UNSD_SIDS,Small Island Developing States (SIDS),722,Small Island Developing States (SIDS),AIA,AI,Anguilla
+UNSD,UNSD_SIDS,Small Island Developing States (SIDS),722,Small Island Developing States (SIDS),ASM,AS,American Samoa
+UNSD,UNSD_SIDS,Small Island Developing States (SIDS),722,Small Island Developing States (SIDS),ATG,AG,Antigua and Barbuda
+UNSD,UNSD_SIDS,Small Island Developing States (SIDS),722,Small Island Developing States (SIDS),BES,BQ,"Bonaire, Sint Eustatius and Saba"
+UNSD,UNSD_SIDS,Small Island Developing States (SIDS),722,Small Island Developing States (SIDS),BHS,BS,Bahamas
+UNSD,UNSD_SIDS,Small Island Developing States (SIDS),722,Small Island Developing States (SIDS),BLZ,BZ,Belize
+UNSD,UNSD_SIDS,Small Island Developing States (SIDS),722,Small Island Developing States (SIDS),BRB,BB,Barbados
+UNSD,UNSD_SIDS,Small Island Developing States (SIDS),722,Small Island Developing States (SIDS),COK,CK,Cook Islands
+UNSD,UNSD_SIDS,Small Island Developing States (SIDS),722,Small Island Developing States (SIDS),COM,KM,Comoros
+UNSD,UNSD_SIDS,Small Island Developing States (SIDS),722,Small Island Developing States (SIDS),CPV,CV,Cabo Verde
+UNSD,UNSD_SIDS,Small Island Developing States (SIDS),722,Small Island Developing States (SIDS),CUB,CU,Cuba
+UNSD,UNSD_SIDS,Small Island Developing States (SIDS),722,Small Island Developing States (SIDS),CUW,CW,Curaçao
+UNSD,UNSD_SIDS,Small Island Developing States (SIDS),722,Small Island Developing States (SIDS),DMA,DM,Dominica
+UNSD,UNSD_SIDS,Small Island Developing States (SIDS),722,Small Island Developing States (SIDS),DOM,DO,Dominican Republic
+UNSD,UNSD_SIDS,Small Island Developing States (SIDS),722,Small Island Developing States (SIDS),FJI,FJ,Fiji
+UNSD,UNSD_SIDS,Small Island Developing States (SIDS),722,Small Island Developing States (SIDS),FSM,FM,Micronesia (Federated States of)
+UNSD,UNSD_SIDS,Small Island Developing States (SIDS),722,Small Island Developing States (SIDS),GNB,GW,Guinea-Bissau
+UNSD,UNSD_SIDS,Small Island Developing States (SIDS),722,Small Island Developing States (SIDS),GRD,GD,Grenada
+UNSD,UNSD_SIDS,Small Island Developing States (SIDS),722,Small Island Developing States (SIDS),GUM,GU,Guam
+UNSD,UNSD_SIDS,Small Island Developing States (SIDS),722,Small Island Developing States (SIDS),GUY,GY,Guyana
+UNSD,UNSD_SIDS,Small Island Developing States (SIDS),722,Small Island Developing States (SIDS),HTI,HT,Haiti
+UNSD,UNSD_SIDS,Small Island Developing States (SIDS),722,Small Island Developing States (SIDS),JAM,JM,Jamaica
+UNSD,UNSD_SIDS,Small Island Developing States (SIDS),722,Small Island Developing States (SIDS),KIR,KI,Kiribati
+UNSD,UNSD_SIDS,Small Island Developing States (SIDS),722,Small Island Developing States (SIDS),KNA,KN,Saint Kitts and Nevis
+UNSD,UNSD_SIDS,Small Island Developing States (SIDS),722,Small Island Developing States (SIDS),LCA,LC,Saint Lucia
+UNSD,UNSD_SIDS,Small Island Developing States (SIDS),722,Small Island Developing States (SIDS),MDV,MV,Maldives
+UNSD,UNSD_SIDS,Small Island Developing States (SIDS),722,Small Island Developing States (SIDS),MHL,MH,Marshall Islands
+UNSD,UNSD_SIDS,Small Island Developing States (SIDS),722,Small Island Developing States (SIDS),MNP,MP,Northern Mariana Islands
+UNSD,UNSD_SIDS,Small Island Developing States (SIDS),722,Small Island Developing States (SIDS),MSR,MS,Montserrat
+UNSD,UNSD_SIDS,Small Island Developing States (SIDS),722,Small Island Developing States (SIDS),MUS,MU,Mauritius
+UNSD,UNSD_SIDS,Small Island Developing States (SIDS),722,Small Island Developing States (SIDS),NCL,NC,New Caledonia
+UNSD,UNSD_SIDS,Small Island Developing States (SIDS),722,Small Island Developing States (SIDS),NIU,NU,Niue
+UNSD,UNSD_SIDS,Small Island Developing States (SIDS),722,Small Island Developing States (SIDS),NRU,NR,Nauru
+UNSD,UNSD_SIDS,Small Island Developing States (SIDS),722,Small Island Developing States (SIDS),PLW,PW,Palau
+UNSD,UNSD_SIDS,Small Island Developing States (SIDS),722,Small Island Developing States (SIDS),PNG,PG,Papua New Guinea
+UNSD,UNSD_SIDS,Small Island Developing States (SIDS),722,Small Island Developing States (SIDS),PRI,PR,Puerto Rico
+UNSD,UNSD_SIDS,Small Island Developing States (SIDS),722,Small Island Developing States (SIDS),PYF,PF,French Polynesia
+UNSD,UNSD_SIDS,Small Island Developing States (SIDS),722,Small Island Developing States (SIDS),SGP,SG,Singapore
+UNSD,UNSD_SIDS,Small Island Developing States (SIDS),722,Small Island Developing States (SIDS),SLB,SB,Solomon Islands
+UNSD,UNSD_SIDS,Small Island Developing States (SIDS),722,Small Island Developing States (SIDS),STP,ST,Sao Tome and Principe
+UNSD,UNSD_SIDS,Small Island Developing States (SIDS),722,Small Island Developing States (SIDS),SUR,SR,Suriname
+UNSD,UNSD_SIDS,Small Island Developing States (SIDS),722,Small Island Developing States (SIDS),SXM,SX,Sint Maarten (Dutch part)
+UNSD,UNSD_SIDS,Small Island Developing States (SIDS),722,Small Island Developing States (SIDS),SYC,SC,Seychelles
+UNSD,UNSD_SIDS,Small Island Developing States (SIDS),722,Small Island Developing States (SIDS),TLS,TL,Timor-Leste
+UNSD,UNSD_SIDS,Small Island Developing States (SIDS),722,Small Island Developing States (SIDS),TON,TO,Tonga
+UNSD,UNSD_SIDS,Small Island Developing States (SIDS),722,Small Island Developing States (SIDS),TTO,TT,Trinidad and Tobago
+UNSD,UNSD_SIDS,Small Island Developing States (SIDS),722,Small Island Developing States (SIDS),TUV,TV,Tuvalu
+UNSD,UNSD_SIDS,Small Island Developing States (SIDS),722,Small Island Developing States (SIDS),VCT,VC,Saint Vincent and the Grenadines
+UNSD,UNSD_SIDS,Small Island Developing States (SIDS),722,Small Island Developing States (SIDS),VGB,VG,British Virgin Islands
+UNSD,UNSD_SIDS,Small Island Developing States (SIDS),722,Small Island Developing States (SIDS),VIR,VI,United States Virgin Islands
+UNSD,UNSD_SIDS,Small Island Developing States (SIDS),722,Small Island Developing States (SIDS),VUT,VU,Vanuatu
+UNSD,UNSD_SIDS,Small Island Developing States (SIDS),722,Small Island Developing States (SIDS),WSM,WS,Samoa

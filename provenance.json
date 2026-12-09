@@ -1,0 +1,44 @@
+{
+  "oecd": {
+    "agency": "OECD",
+    "last_changed": "2026-12-09",
+    "rows": 61,
+    "sha256": "dd9b72b5c830fedf4ebb24d90228e099f0b4cc5ee3d0c7cf4de10627632f273d",
+    "url": "https://sdmx.oecd.org/dcd-public/rest/hierarchicalcodelist/OECD.DCD.FSD/HCL_DACRECIPIENTS/latest/"
+  },
+  "uis": {
+    "agency": "UNESCO_UIS",
+    "last_changed": "2026-12-09",
+    "rows": 475,
+    "sha256": "cdf38e2d6e49dbab68efaa7c88d4d497836dc924c3e565e7c39926f5fe19ae8e",
+    "url": "https://download.uis.unesco.org/bdds/{month}/SCN-SDG.zip"
+  },
+  "unicef": {
+    "agency": "UNICEF",
+    "last_changed": "2026-12-09",
+    "rows": 518,
+    "sha256": "41b27fa5246c7d938117ea326c2a734d3b1226af10cfdddd33ce101cdb2794a1",
+    "url": "https://sdmx.data.unicef.org/sdmx/v2/data/dataflow/UNICEF/UNICEF_REGIONS_CLASSIFICATION/1.0/?format=sdmx-csv-1.0.0"
+  },
+  "unsd": {
+    "agency": "UNSD",
+    "last_changed": "2026-12-09",
+    "rows": 1273,
+    "sha256": "1481f25b02a4b3bbf135312e49aee426713346abe3632e30e9e7239ec8449b63",
+    "url": "https://unstats.un.org/sdgs/UNSDGAPIV5/v1/sdg/GeoArea/Tree"
+  },
+  "who": {
+    "agency": "WHO",
+    "last_changed": "2026-12-09",
+    "rows": 227,
+    "sha256": "380e041fbee2060298a305f310675f4e059208210a08e6c42f83f651a33dbe91",
+    "url": "https://ghoapi.azureedge.net/api/DIMENSION/COUNTRY/DimensionValues"
+  },
+  "world_bank": {
+    "agency": "WORLD_BANK",
+    "last_changed": "2026-12-09",
+    "rows": 782,
+    "sha256": "a5efdc996479cd0169871b9b63968b706ae85e495a8de2c8a50ddf45d15093bc",
+    "url": "https://api.worldbank.org/v2/country?format=json&per_page=1000"
+  }
+}

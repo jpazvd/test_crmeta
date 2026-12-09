@@ -1,0 +1,3 @@
+# provenance.json records a sha256 for every file here, so the bytes that are
+# committed must be the bytes that land on disk on every platform.
+* -text

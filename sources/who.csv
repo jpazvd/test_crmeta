@@ -1,0 +1,228 @@
+source_agency,aggregate_type_id,aggregate_type,native_aggregate_code,native_aggregate_name,country_iso3,country_iso2,native_country_name
+WHO,WHO_REG_GLOBAL,WHO regions,AFR,Africa,AGO,,Angola
+WHO,WHO_REG_GLOBAL,WHO regions,AFR,Africa,BDI,,Burundi
+WHO,WHO_REG_GLOBAL,WHO regions,AFR,Africa,BEN,,Benin
+WHO,WHO_REG_GLOBAL,WHO regions,AFR,Africa,BFA,,Burkina Faso
+WHO,WHO_REG_GLOBAL,WHO regions,AFR,Africa,BWA,,Botswana
+WHO,WHO_REG_GLOBAL,WHO regions,AFR,Africa,CAF,,Central African Republic
+WHO,WHO_REG_GLOBAL,WHO regions,AFR,Africa,CIV,,Cote d'Ivoire
+WHO,WHO_REG_GLOBAL,WHO regions,AFR,Africa,CMR,,Cameroon
+WHO,WHO_REG_GLOBAL,WHO regions,AFR,Africa,COD,,Democratic Republic of the Congo
+WHO,WHO_REG_GLOBAL,WHO regions,AFR,Africa,COG,,Congo
+WHO,WHO_REG_GLOBAL,WHO regions,AFR,Africa,COM,,Comoros
+WHO,WHO_REG_GLOBAL,WHO regions,AFR,Africa,CPV,,Cabo Verde
+WHO,WHO_REG_GLOBAL,WHO regions,AFR,Africa,DZA,,Algeria
+WHO,WHO_REG_GLOBAL,WHO regions,AFR,Africa,ERI,,Eritrea
+WHO,WHO_REG_GLOBAL,WHO regions,AFR,Africa,ETH,,Ethiopia
+WHO,WHO_REG_GLOBAL,WHO regions,AFR,Africa,GAB,,Gabon
+WHO,WHO_REG_GLOBAL,WHO regions,AFR,Africa,GHA,,Ghana
+WHO,WHO_REG_GLOBAL,WHO regions,AFR,Africa,GIN,,Guinea
+WHO,WHO_REG_GLOBAL,WHO regions,AFR,Africa,GMB,,Gambia
+WHO,WHO_REG_GLOBAL,WHO regions,AFR,Africa,GNB,,Guinea-Bissau
+WHO,WHO_REG_GLOBAL,WHO regions,AFR,Africa,GNQ,,Equatorial Guinea
+WHO,WHO_REG_GLOBAL,WHO regions,AFR,Africa,KEN,,Kenya
+WHO,WHO_REG_GLOBAL,WHO regions,AFR,Africa,LBR,,Liberia
+WHO,WHO_REG_GLOBAL,WHO regions,AFR,Africa,LSO,,Lesotho
+WHO,WHO_REG_GLOBAL,WHO regions,AFR,Africa,MDG,,Madagascar
+WHO,WHO_REG_GLOBAL,WHO regions,AFR,Africa,MLI,,Mali
+WHO,WHO_REG_GLOBAL,WHO regions,AFR,Africa,MOZ,,Mozambique
+WHO,WHO_REG_GLOBAL,WHO regions,AFR,Africa,MRT,,Mauritania
+WHO,WHO_REG_GLOBAL,WHO regions,AFR,Africa,MUS,,Mauritius
+WHO,WHO_REG_GLOBAL,WHO regions,AFR,Africa,MWI,,Malawi
+WHO,WHO_REG_GLOBAL,WHO regions,AFR,Africa,MYT,,Mayotte
+WHO,WHO_REG_GLOBAL,WHO regions,AFR,Africa,NAM,,Namibia
+WHO,WHO_REG_GLOBAL,WHO regions,AFR,Africa,NER,,Niger
+WHO,WHO_REG_GLOBAL,WHO regions,AFR,Africa,NGA,,Nigeria
+WHO,WHO_REG_GLOBAL,WHO regions,AFR,Africa,REU,,Reunion
+WHO,WHO_REG_GLOBAL,WHO regions,AFR,Africa,RWA,,Rwanda
+WHO,WHO_REG_GLOBAL,WHO regions,AFR,Africa,SEN,,Senegal
+WHO,WHO_REG_GLOBAL,WHO regions,AFR,Africa,SHN,,"St Helena, Ascension and Tristan da Cunha"
+WHO,WHO_REG_GLOBAL,WHO regions,AFR,Africa,SLE,,Sierra Leone
+WHO,WHO_REG_GLOBAL,WHO regions,AFR,Africa,SSD,,South Sudan
+WHO,WHO_REG_GLOBAL,WHO regions,AFR,Africa,STP,,Sao Tome and Principe
+WHO,WHO_REG_GLOBAL,WHO regions,AFR,Africa,SWZ,,Eswatini
+WHO,WHO_REG_GLOBAL,WHO regions,AFR,Africa,SYC,,Seychelles
+WHO,WHO_REG_GLOBAL,WHO regions,AFR,Africa,TCD,,Chad
+WHO,WHO_REG_GLOBAL,WHO regions,AFR,Africa,TGO,,Togo
+WHO,WHO_REG_GLOBAL,WHO regions,AFR,Africa,TZA,,United Republic of Tanzania
+WHO,WHO_REG_GLOBAL,WHO regions,AFR,Africa,UGA,,Uganda
+WHO,WHO_REG_GLOBAL,WHO regions,AFR,Africa,ZAF,,South Africa
+WHO,WHO_REG_GLOBAL,WHO regions,AFR,Africa,ZMB,,Zambia
+WHO,WHO_REG_GLOBAL,WHO regions,AFR,Africa,ZWE,,Zimbabwe
+WHO,WHO_REG_GLOBAL,WHO regions,AMR,Americas,ABW,,Aruba
+WHO,WHO_REG_GLOBAL,WHO regions,AMR,Americas,AIA,,Anguilla
+WHO,WHO_REG_GLOBAL,WHO regions,AMR,Americas,ARG,,Argentina
+WHO,WHO_REG_GLOBAL,WHO regions,AMR,Americas,ATG,,Antigua and Barbuda
+WHO,WHO_REG_GLOBAL,WHO regions,AMR,Americas,BES,,"Bonaire, Saint Eustatius and Saba"
+WHO,WHO_REG_GLOBAL,WHO regions,AMR,Americas,BHS,,Bahamas
+WHO,WHO_REG_GLOBAL,WHO regions,AMR,Americas,BLZ,,Belize
+WHO,WHO_REG_GLOBAL,WHO regions,AMR,Americas,BMU,,Bermuda
+WHO,WHO_REG_GLOBAL,WHO regions,AMR,Americas,BOL,,Bolivia (Plurinational State of)
+WHO,WHO_REG_GLOBAL,WHO regions,AMR,Americas,BRA,,Brazil
+WHO,WHO_REG_GLOBAL,WHO regions,AMR,Americas,BRB,,Barbados
+WHO,WHO_REG_GLOBAL,WHO regions,AMR,Americas,CAN,,Canada
+WHO,WHO_REG_GLOBAL,WHO regions,AMR,Americas,CHL,,Chile
+WHO,WHO_REG_GLOBAL,WHO regions,AMR,Americas,COL,,Colombia
+WHO,WHO_REG_GLOBAL,WHO regions,AMR,Americas,CRI,,Costa Rica
+WHO,WHO_REG_GLOBAL,WHO regions,AMR,Americas,CUB,,Cuba
+WHO,WHO_REG_GLOBAL,WHO regions,AMR,Americas,CUW,,Curaçao
+WHO,WHO_REG_GLOBAL,WHO regions,AMR,Americas,CYM,,Cayman Islands
+WHO,WHO_REG_GLOBAL,WHO regions,AMR,Americas,DMA,,Dominica
+WHO,WHO_REG_GLOBAL,WHO regions,AMR,Americas,DOM,,Dominican Republic
+WHO,WHO_REG_GLOBAL,WHO regions,AMR,Americas,ECU,,Ecuador
+WHO,WHO_REG_GLOBAL,WHO regions,AMR,Americas,FLK,,Falkland Islands (Malvinas)
+WHO,WHO_REG_GLOBAL,WHO regions,AMR,Americas,GLP,,Guadeloupe
+WHO,WHO_REG_GLOBAL,WHO regions,AMR,Americas,GRD,,Grenada
+WHO,WHO_REG_GLOBAL,WHO regions,AMR,Americas,GTM,,Guatemala
+WHO,WHO_REG_GLOBAL,WHO regions,AMR,Americas,GUF,,French Guiana
+WHO,WHO_REG_GLOBAL,WHO regions,AMR,Americas,GUY,,Guyana
+WHO,WHO_REG_GLOBAL,WHO regions,AMR,Americas,HND,,Honduras
+WHO,WHO_REG_GLOBAL,WHO regions,AMR,Americas,HTI,,Haiti
+WHO,WHO_REG_GLOBAL,WHO regions,AMR,Americas,JAM,,Jamaica
+WHO,WHO_REG_GLOBAL,WHO regions,AMR,Americas,KNA,,Saint Kitts and Nevis
+WHO,WHO_REG_GLOBAL,WHO regions,AMR,Americas,LCA,,Saint Lucia
+WHO,WHO_REG_GLOBAL,WHO regions,AMR,Americas,MEX,,Mexico
+WHO,WHO_REG_GLOBAL,WHO regions,AMR,Americas,MSR,,Montserrat
+WHO,WHO_REG_GLOBAL,WHO regions,AMR,Americas,MTQ,,Martinique
+WHO,WHO_REG_GLOBAL,WHO regions,AMR,Americas,NIC,,Nicaragua
+WHO,WHO_REG_GLOBAL,WHO regions,AMR,Americas,PAN,,Panama
+WHO,WHO_REG_GLOBAL,WHO regions,AMR,Americas,PER,,Peru
+WHO,WHO_REG_GLOBAL,WHO regions,AMR,Americas,PRI,,Puerto Rico
+WHO,WHO_REG_GLOBAL,WHO regions,AMR,Americas,PRY,,Paraguay
+WHO,WHO_REG_GLOBAL,WHO regions,AMR,Americas,SLV,,El Salvador
+WHO,WHO_REG_GLOBAL,WHO regions,AMR,Americas,SPM,,Saint Pierre and Miquelon
+WHO,WHO_REG_GLOBAL,WHO regions,AMR,Americas,SUR,,Suriname
+WHO,WHO_REG_GLOBAL,WHO regions,AMR,Americas,SXM,,Sint Maarten (Dutch part)
+WHO,WHO_REG_GLOBAL,WHO regions,AMR,Americas,TCA,,Turks and Caicos Islands
+WHO,WHO_REG_GLOBAL,WHO regions,AMR,Americas,TTO,,Trinidad and Tobago
+WHO,WHO_REG_GLOBAL,WHO regions,AMR,Americas,URY,,Uruguay
+WHO,WHO_REG_GLOBAL,WHO regions,AMR,Americas,USA,,United States of America
+WHO,WHO_REG_GLOBAL,WHO regions,AMR,Americas,VCT,,Saint Vincent and the Grenadines
+WHO,WHO_REG_GLOBAL,WHO regions,AMR,Americas,VEN,,Venezuela (Bolivarian Republic of)
+WHO,WHO_REG_GLOBAL,WHO regions,AMR,Americas,VGB,,British Virgin Islands
+WHO,WHO_REG_GLOBAL,WHO regions,AMR,Americas,VIR,,Virgin Islands (USA)
+WHO,WHO_REG_GLOBAL,WHO regions,EMR,Eastern Mediterranean,AFG,,Afghanistan
+WHO,WHO_REG_GLOBAL,WHO regions,EMR,Eastern Mediterranean,ARE,,United Arab Emirates
+WHO,WHO_REG_GLOBAL,WHO regions,EMR,Eastern Mediterranean,BHR,,Bahrain
+WHO,WHO_REG_GLOBAL,WHO regions,EMR,Eastern Mediterranean,DJI,,Djibouti
+WHO,WHO_REG_GLOBAL,WHO regions,EMR,Eastern Mediterranean,EGY,,Egypt
+WHO,WHO_REG_GLOBAL,WHO regions,EMR,Eastern Mediterranean,IRN,,Iran (Islamic Republic of)
+WHO,WHO_REG_GLOBAL,WHO regions,EMR,Eastern Mediterranean,IRQ,,Iraq
+WHO,WHO_REG_GLOBAL,WHO regions,EMR,Eastern Mediterranean,JOR,,Jordan
+WHO,WHO_REG_GLOBAL,WHO regions,EMR,Eastern Mediterranean,KWT,,Kuwait
+WHO,WHO_REG_GLOBAL,WHO regions,EMR,Eastern Mediterranean,LBN,,Lebanon
+WHO,WHO_REG_GLOBAL,WHO regions,EMR,Eastern Mediterranean,LBY,,Libya
+WHO,WHO_REG_GLOBAL,WHO regions,EMR,Eastern Mediterranean,MAR,,Morocco
+WHO,WHO_REG_GLOBAL,WHO regions,EMR,Eastern Mediterranean,OMN,,Oman
+WHO,WHO_REG_GLOBAL,WHO regions,EMR,Eastern Mediterranean,PAK,,Pakistan
+WHO,WHO_REG_GLOBAL,WHO regions,EMR,Eastern Mediterranean,PSE,,"occupied Palestinian territory, including east Jerusalem"
+WHO,WHO_REG_GLOBAL,WHO regions,EMR,Eastern Mediterranean,QAT,,Qatar
+WHO,WHO_REG_GLOBAL,WHO regions,EMR,Eastern Mediterranean,SAU,,Saudi Arabia
+WHO,WHO_REG_GLOBAL,WHO regions,EMR,Eastern Mediterranean,SDN,,Sudan
+WHO,WHO_REG_GLOBAL,WHO regions,EMR,Eastern Mediterranean,SOM,,Somalia
+WHO,WHO_REG_GLOBAL,WHO regions,EMR,Eastern Mediterranean,SYR,,Syrian Arab Republic
+WHO,WHO_REG_GLOBAL,WHO regions,EMR,Eastern Mediterranean,TUN,,Tunisia
+WHO,WHO_REG_GLOBAL,WHO regions,EMR,Eastern Mediterranean,YEM,,Yemen
+WHO,WHO_REG_GLOBAL,WHO regions,EUR,Europe,ALB,,Albania
+WHO,WHO_REG_GLOBAL,WHO regions,EUR,Europe,AND,,Andorra
+WHO,WHO_REG_GLOBAL,WHO regions,EUR,Europe,ARM,,Armenia
+WHO,WHO_REG_GLOBAL,WHO regions,EUR,Europe,AUT,,Austria
+WHO,WHO_REG_GLOBAL,WHO regions,EUR,Europe,AZE,,Azerbaijan
+WHO,WHO_REG_GLOBAL,WHO regions,EUR,Europe,BEL,,Belgium
+WHO,WHO_REG_GLOBAL,WHO regions,EUR,Europe,BGR,,Bulgaria
+WHO,WHO_REG_GLOBAL,WHO regions,EUR,Europe,BIH,,Bosnia and Herzegovina
+WHO,WHO_REG_GLOBAL,WHO regions,EUR,Europe,BLR,,Belarus
+WHO,WHO_REG_GLOBAL,WHO regions,EUR,Europe,CHE,,Switzerland
+WHO,WHO_REG_GLOBAL,WHO regions,EUR,Europe,CYP,,Cyprus
+WHO,WHO_REG_GLOBAL,WHO regions,EUR,Europe,CZE,,Czechia
+WHO,WHO_REG_GLOBAL,WHO regions,EUR,Europe,DEU,,Germany
+WHO,WHO_REG_GLOBAL,WHO regions,EUR,Europe,DNK,,Denmark
+WHO,WHO_REG_GLOBAL,WHO regions,EUR,Europe,ESP,,Spain
+WHO,WHO_REG_GLOBAL,WHO regions,EUR,Europe,EST,,Estonia
+WHO,WHO_REG_GLOBAL,WHO regions,EUR,Europe,FIN,,Finland
+WHO,WHO_REG_GLOBAL,WHO regions,EUR,Europe,FRA,,France
+WHO,WHO_REG_GLOBAL,WHO regions,EUR,Europe,FRO,,Faroe Islands
+WHO,WHO_REG_GLOBAL,WHO regions,EUR,Europe,GBR,,United Kingdom of Great Britain and Northern Ireland
+WHO,WHO_REG_GLOBAL,WHO regions,EUR,Europe,GEO,,Georgia
+WHO,WHO_REG_GLOBAL,WHO regions,EUR,Europe,GIB,,Gibraltar
+WHO,WHO_REG_GLOBAL,WHO regions,EUR,Europe,GRC,,Greece
+WHO,WHO_REG_GLOBAL,WHO regions,EUR,Europe,GRL,,Greenland
+WHO,WHO_REG_GLOBAL,WHO regions,EUR,Europe,HRV,,Croatia
+WHO,WHO_REG_GLOBAL,WHO regions,EUR,Europe,HUN,,Hungary
+WHO,WHO_REG_GLOBAL,WHO regions,EUR,Europe,IMN,,Isle of Man
+WHO,WHO_REG_GLOBAL,WHO regions,EUR,Europe,IRL,,Ireland
+WHO,WHO_REG_GLOBAL,WHO regions,EUR,Europe,ISL,,Iceland
+WHO,WHO_REG_GLOBAL,WHO regions,EUR,Europe,ISR,,Israel
+WHO,WHO_REG_GLOBAL,WHO regions,EUR,Europe,ITA,,Italy
+WHO,WHO_REG_GLOBAL,WHO regions,EUR,Europe,KAZ,,Kazakhstan
+WHO,WHO_REG_GLOBAL,WHO regions,EUR,Europe,KGZ,,Kyrgyzstan
+WHO,WHO_REG_GLOBAL,WHO regions,EUR,Europe,LIE,,Liechtenstein
+WHO,WHO_REG_GLOBAL,WHO regions,EUR,Europe,LTU,,Lithuania
+WHO,WHO_REG_GLOBAL,WHO regions,EUR,Europe,LUX,,Luxembourg
+WHO,WHO_REG_GLOBAL,WHO regions,EUR,Europe,LVA,,Latvia
+WHO,WHO_REG_GLOBAL,WHO regions,EUR,Europe,MCO,,Monaco
+WHO,WHO_REG_GLOBAL,WHO regions,EUR,Europe,MDA,,Republic of Moldova
+WHO,WHO_REG_GLOBAL,WHO regions,EUR,Europe,MKD,,North Macedonia
+WHO,WHO_REG_GLOBAL,WHO regions,EUR,Europe,MLT,,Malta
+WHO,WHO_REG_GLOBAL,WHO regions,EUR,Europe,MNE,,Montenegro
+WHO,WHO_REG_GLOBAL,WHO regions,EUR,Europe,NLD,,Netherlands (Kingdom of the)
+WHO,WHO_REG_GLOBAL,WHO regions,EUR,Europe,NOR,,Norway
+WHO,WHO_REG_GLOBAL,WHO regions,EUR,Europe,POL,,Poland
+WHO,WHO_REG_GLOBAL,WHO regions,EUR,Europe,PRT,,Portugal
+WHO,WHO_REG_GLOBAL,WHO regions,EUR,Europe,ROU,,Romania
+WHO,WHO_REG_GLOBAL,WHO regions,EUR,Europe,RUS,,Russian Federation
+WHO,WHO_REG_GLOBAL,WHO regions,EUR,Europe,SMR,,San Marino
+WHO,WHO_REG_GLOBAL,WHO regions,EUR,Europe,SRB,,Serbia
+WHO,WHO_REG_GLOBAL,WHO regions,EUR,Europe,SVK,,Slovakia
+WHO,WHO_REG_GLOBAL,WHO regions,EUR,Europe,SVN,,Slovenia
+WHO,WHO_REG_GLOBAL,WHO regions,EUR,Europe,SWE,,Sweden
+WHO,WHO_REG_GLOBAL,WHO regions,EUR,Europe,TJK,,Tajikistan
+WHO,WHO_REG_GLOBAL,WHO regions,EUR,Europe,TKM,,Turkmenistan
+WHO,WHO_REG_GLOBAL,WHO regions,EUR,Europe,TUR,,Türkiye
+WHO,WHO_REG_GLOBAL,WHO regions,EUR,Europe,UKR,,Ukraine
+WHO,WHO_REG_GLOBAL,WHO regions,EUR,Europe,UZB,,Uzbekistan
+WHO,WHO_REG_GLOBAL,WHO regions,SEAR,South-East Asia,BGD,,Bangladesh
+WHO,WHO_REG_GLOBAL,WHO regions,SEAR,South-East Asia,BTN,,Bhutan
+WHO,WHO_REG_GLOBAL,WHO regions,SEAR,South-East Asia,IND,,India
+WHO,WHO_REG_GLOBAL,WHO regions,SEAR,South-East Asia,LKA,,Sri Lanka
+WHO,WHO_REG_GLOBAL,WHO regions,SEAR,South-East Asia,MDV,,Maldives
+WHO,WHO_REG_GLOBAL,WHO regions,SEAR,South-East Asia,MMR,,Myanmar
+WHO,WHO_REG_GLOBAL,WHO regions,SEAR,South-East Asia,NPL,,Nepal
+WHO,WHO_REG_GLOBAL,WHO regions,SEAR,South-East Asia,PRK,,Democratic People's Republic of Korea
+WHO,WHO_REG_GLOBAL,WHO regions,SEAR,South-East Asia,THA,,Thailand
+WHO,WHO_REG_GLOBAL,WHO regions,SEAR,South-East Asia,TLS,,Timor-Leste
+WHO,WHO_REG_GLOBAL,WHO regions,WPR,Western Pacific,ASM,,American Samoa
+WHO,WHO_REG_GLOBAL,WHO regions,WPR,Western Pacific,AUS,,Australia
+WHO,WHO_REG_GLOBAL,WHO regions,WPR,Western Pacific,BRN,,Brunei Darussalam
+WHO,WHO_REG_GLOBAL,WHO regions,WPR,Western Pacific,CHN,,China
+WHO,WHO_REG_GLOBAL,WHO regions,WPR,Western Pacific,COK,,Cook Islands
+WHO,WHO_REG_GLOBAL,WHO regions,WPR,Western Pacific,FJI,,Fiji
+WHO,WHO_REG_GLOBAL,WHO regions,WPR,Western Pacific,FSM,,Micronesia (Federated States of)
+WHO,WHO_REG_GLOBAL,WHO regions,WPR,Western Pacific,GUM,,Guam
+WHO,WHO_REG_GLOBAL,WHO regions,WPR,Western Pacific,IDN,,Indonesia
+WHO,WHO_REG_GLOBAL,WHO regions,WPR,Western Pacific,JPN,,Japan
+WHO,WHO_REG_GLOBAL,WHO regions,WPR,Western Pacific,KHM,,Cambodia
+WHO,WHO_REG_GLOBAL,WHO regions,WPR,Western Pacific,KIR,,Kiribati
+WHO,WHO_REG_GLOBAL,WHO regions,WPR,Western Pacific,KOR,,Republic of Korea
+WHO,WHO_REG_GLOBAL,WHO regions,WPR,Western Pacific,LAO,,Lao People's Democratic Republic
+WHO,WHO_REG_GLOBAL,WHO regions,WPR,Western Pacific,MHL,,Marshall Islands
+WHO,WHO_REG_GLOBAL,WHO regions,WPR,Western Pacific,MNG,,Mongolia
+WHO,WHO_REG_GLOBAL,WHO regions,WPR,Western Pacific,MNP,,Northern Mariana Islands
+WHO,WHO_REG_GLOBAL,WHO regions,WPR,Western Pacific,MYS,,Malaysia
+WHO,WHO_REG_GLOBAL,WHO regions,WPR,Western Pacific,NCL,,New Caledonia
+WHO,WHO_REG_GLOBAL,WHO regions,WPR,Western Pacific,NIU,,Niue
+WHO,WHO_REG_GLOBAL,WHO regions,WPR,Western Pacific,NRU,,Naoero
+WHO,WHO_REG_GLOBAL,WHO regions,WPR,Western Pacific,NZL,,New Zealand
+WHO,WHO_REG_GLOBAL,WHO regions,WPR,Western Pacific,PHL,,Philippines
+WHO,WHO_REG_GLOBAL,WHO regions,WPR,Western Pacific,PLW,,Palau
+WHO,WHO_REG_GLOBAL,WHO regions,WPR,Western Pacific,PNG,,Papua New Guinea
+WHO,WHO_REG_GLOBAL,WHO regions,WPR,Western Pacific,PYF,,French Polynesia
+WHO,WHO_REG_GLOBAL,WHO regions,WPR,Western Pacific,SGP,,Singapore
+WHO,WHO_REG_GLOBAL,WHO regions,WPR,Western Pacific,SLB,,Solomon Islands
+WHO,WHO_REG_GLOBAL,WHO regions,WPR,Western Pacific,TKL,,Tokelau
+WHO,WHO_REG_GLOBAL,WHO regions,WPR,Western Pacific,TON,,Tonga
+WHO,WHO_REG_GLOBAL,WHO regions,WPR,Western Pacific,TUV,,Tuvalu
+WHO,WHO_REG_GLOBAL,WHO regions,WPR,Western Pacific,VNM,,Viet Nam
+WHO,WHO_REG_GLOBAL,WHO regions,WPR,Western Pacific,VUT,,Vanuatu
+WHO,WHO_REG_GLOBAL,WHO regions,WPR,Western Pacific,WLF,,Wallis and Futuna Islands
+WHO,WHO_REG_GLOBAL,WHO regions,WPR,Western Pacific,WSM,,Samoa
