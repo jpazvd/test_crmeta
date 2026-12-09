@@ -251,6 +251,17 @@ url = "https://www.who.int/countries"
 min_rows = 190
 max_shrink = 0.02
 
+# WHO's Associate Members: kept by hand from Health Assembly documents (see
+# static/who_associates.md). The Member States are read daily by [who_members].
+[who_associates]
+agency = "WHO"
+enabled = true
+file = "static/who_associates.csv"
+url = "https://apps.who.int/gb/ebwha/pdf_files/WHA78/A78_R19-en.pdf"
+rows = 3
+min_rows = 3
+max_shrink = 0.05
+
 [world_bank]
 agency = "WORLD_BANK"
 enabled = true
