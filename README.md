@@ -156,6 +156,19 @@ own group, under the bank's own heading, and are not members.
 members, WTO members, ILO regions and others). The API lists those by name
 only, with no member countries.
 
+**Not included: Gavi's catalytic phase.** Gavi publishes a rule for this
+phase, not a list of countries. Under its 2026 funding guidelines (Part C,
+section 6), a country qualifies if the World Bank classifies it as
+lower-middle income or it is eligible to borrow from the International
+Development Association, unless it is already in one of the three phases in
+`GAVI_ELIGIBILITY`. This table carries only lists an agency publishes, so it
+does not compute this one. Anyone can apply the rule to the table itself:
+take the countries with `WB_INCOME` = `LMC` or `WB_LENDING` = `IDX` or
+`IDB`, and drop those with a `GAVI_ELIGIBILITY` row. That gives the rule's
+answer for the World Bank's current classification, which may differ from
+the list Gavi uses (Gavi may apply another year's data or treat particular
+economies differently).
+
 **Lists kept by hand.** A grouping that a program cannot read from the agency
 (a table in a report, a page behind a browser check) is kept as
 `static/<name>.csv`, beside `static/<name>.md`, a note of where it was read,
