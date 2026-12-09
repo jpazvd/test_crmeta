@@ -20,6 +20,16 @@ def dumps(rows: list[dict]) -> bytes:
     return buffer.getvalue().encode("utf-8")
 
 
+def dumps_table(rows: list[dict], columns: tuple[str, ...]) -> bytes:
+    """Any table as CSV bytes, in the given column order and the rows' own order."""
+    buffer = io.StringIO(newline="")
+    writer = csv.writer(buffer, lineterminator="\n", quoting=csv.QUOTE_MINIMAL)
+    writer.writerow(columns)
+    for row in rows:
+        writer.writerow([row[c] for c in columns])
+    return buffer.getvalue().encode("utf-8")
+
+
 def read(path: Path) -> list[dict[str, str]] | None:
     """The rows of a committed file, or None when there is no such file."""
     if not path.is_file():
