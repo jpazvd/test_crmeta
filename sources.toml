@@ -1,0 +1,60 @@
+# One table per source. A source that is `enabled` is fetched on every run.
+#
+#   min_rows     fewer rows than this is never accepted
+#   max_shrink   largest accepted drop against the published file (0.05 = 5%)
+#
+# A source that fails any check is HELD: its published file is left as it is,
+# the hold is recorded in alerts.json, and an issue is opened. To retire a
+# source on purpose, set enabled = false and delete its file from the data
+# branch.
+#
+# Every endpoint here is public and needs no key.
+
+[oecd]
+agency = "OECD"
+enabled = true
+url = "https://sdmx.oecd.org/dcd-public/rest/hierarchicalcodelist/OECD.DCD.FSD/HCL_DACRECIPIENTS/latest/"
+names_url = "https://sdmx.oecd.org/dcd-public/rest/codelist/OECD.DCD.FSD/CL_AREA_ORG/latest"
+min_rows = 30
+max_shrink = 0.25
+
+[uis]
+agency = "UNESCO_UIS"
+enabled = true
+# {month} is the release folder, found at run time. See pipeline/sources/uis.py.
+url = "https://download.uis.unesco.org/bdds/{month}/SCN-SDG.zip"
+versions_url = "https://api.uis.unesco.org/api/public/versions"
+min_rows = 350
+max_shrink = 0.05
+
+[unicef]
+agency = "UNICEF"
+enabled = true
+url = "https://sdmx.data.unicef.org/sdmx/v2/data/dataflow/UNICEF/UNICEF_REGIONS_CLASSIFICATION/1.0/?format=sdmx-csv-1.0.0"
+min_rows = 400
+max_shrink = 0.05
+
+[unsd]
+agency = "UNSD"
+enabled = true
+url = "https://unstats.un.org/sdgs/UNSDGAPIV5/v1/sdg/GeoArea/Tree"
+m49_url = "https://unstats.un.org/UNSDWebsiteAPI/Home/get-m49"
+# Tree areas with no ISO code in the M49 list (former states, parts of
+# countries). More than this many and the source is held.
+max_unmapped = 40
+min_rows = 900
+max_shrink = 0.05
+
+[who]
+agency = "WHO"
+enabled = true
+url = "https://ghoapi.azureedge.net/api/DIMENSION/COUNTRY/DimensionValues"
+min_rows = 180
+max_shrink = 0.05
+
+[world_bank]
+agency = "WORLD_BANK"
+enabled = true
+url = "https://api.worldbank.org/v2/country?format=json&per_page=1000"
+min_rows = 700
+max_shrink = 0.05
