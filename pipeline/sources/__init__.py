@@ -3,10 +3,16 @@
 parse() is pure, so the tests feed it a recorded payload. fetch() is the only
 part that touches the network.
 """
-from . import oecd, uis, unicef, unsd, who, world_bank
+from . import au, fao, m49, oecd, static, uis, unicef, unsd, who, world_bank
 
-#: Source id in sources.toml -> the function that returns its rows.
+#: Source id in sources.toml -> the function that returns its rows. A source
+#: whose table has a `file` instead of a `url` is a hand-kept list and is read
+#: by "static".
 FETCHERS = {
+    "au": au.fetch,
+    "fao": fao.fetch,
+    "static": static.fetch,
+    "m49": m49.fetch,
     "oecd": oecd.fetch,
     "uis": uis.fetch,
     "unicef": unicef.fetch,

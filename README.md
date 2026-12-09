@@ -35,11 +35,28 @@ Columns:
 | `source_agency` | who publishes the grouping |
 | `aggregate_type_id`, `aggregate_type` | the classification, as an id and as a name |
 | `native_aggregate_code`, `native_aggregate_name` | the group, in the agency's own code and words |
-| `country_iso3`, `country_iso2` | the country; `country_iso2` is empty where the agency does not give one |
+| `country_iso3` | the country, as the agency identifies it |
+| `country_iso2`, `country_m49` | its ISO alpha-2 and UN M49 codes, from the UN M49 list; empty for an area that list does not carry |
 | `native_country_name` | the country's name as the agency writes it |
 
 Every value is text. Read the file with type guessing switched off, or
 Namibia's `NA` becomes a missing value.
+
+### Every classification and every group has a code and a label
+
+| | code | label |
+| --- | --- | --- |
+| the classification | `aggregate_type_id`, e.g. `WB_INCOME` | `aggregate_type`, e.g. `Income Level` |
+| the group within it | `native_aggregate_code`, e.g. `UMC` | `native_aggregate_name`, e.g. `Upper middle income` |
+
+None of the four is ever blank; a source that returns a group without a
+label fails its checks and is held. Codes and labels are the agency's own.
+Two cases to know:
+
+- **An agency that names its groups and gives them no code** (UIS regions,
+  African Union regions): the name is used as the code too.
+- **UN groups** are coded with their M49 number, written with three digits
+  (`002` Africa, `419` Latin America and the Caribbean).
 
 ## How the daily run behaves
 
@@ -51,8 +68,8 @@ therefore the history of real changes, and each one is a readable diff.
 **A source that does not answer is held, not removed.** If a source errors,
 returns nothing, or returns something that fails a check, then:
 
-1. its published file is left exactly as it was, so the rows it last
-   published are still published;
+1. the memberships it last published stay published (only the codes
+   stamped from the M49 list are refreshed);
 2. `alerts.json` records the source, the reason and the date;
 3. an issue labelled `source-alert` is opened, and that day's run goes red.
 
@@ -76,17 +93,33 @@ in `sources.toml` and delete its file from the `data` branch.
 
 ## Sources
 
-| source | groupings |
-| --- | --- |
-| World Bank | region, income level, lending type, administrative region |
-| WHO | the six WHO regions |
-| UN Statistics Division | SDG regions, M49 geographic regions, LDC, LLDC, SIDS |
-| UNICEF | reporting regions, programme regions, two Strategic Plan groups |
-| OECD | fragile contexts |
-| UNESCO Institute for Statistics | UIS regions, UNESCO's SIDS list |
+| source | read from | groupings |
+| --- | --- | --- |
+| World Bank | API | region, income level, lending type, administrative region, and the Fragility, Conflict, and Violence (FCV) situations group |
+| WHO | API | the six WHO regions |
+| UN Statistics Division | API | SDG regions, continental (M49) regions, the older MDG regions, LDC, LLDC, SIDS and their sub-groups |
+| UNICEF | API (data warehouse) | reporting regions, programme regions, two Strategic Plan groups |
+| OECD | API | fragile contexts |
+| UNESCO Institute for Statistics | bulk file | UIS regions, UNESCO's SIDS list |
+| African Union | web page | the five African Union regions |
+| FAO | web page | Low-Income Food-Deficit Countries |
 
-Endpoints and thresholds are in [`sources.toml`](sources.toml). Every
-endpoint is public and needs no key.
+One more query runs every day: the **UN M49 country list**. It is not a
+grouping. It stamps every row of every source with the country's M49 code,
+and it is kept at `reference/m49.csv`.
+
+Endpoints and thresholds are in [`sources.toml`](sources.toml). Every one is
+public and needs no key.
+
+**Not read from the UN tree:** its "Custom groupings of data providers" (DAC
+members, WTO members, ILO regions and others). The API lists those by name
+only, with no member countries.
+
+**Lists kept by hand.** A grouping that no agency publishes in a form a
+program can read (a table in a report, say) can be kept as
+`static/<name>.csv` beside a note of where it came from. It changes only
+through a pull request and goes through the same checks as a queried source.
+None is included yet.
 
 ## Branches
 
@@ -130,7 +163,7 @@ sources.toml                 the sources, their endpoints and thresholds
 pipeline/run.py              one run: fetch, check, hold or write
 pipeline/validate.py         the checks
 pipeline/store.py            deterministic CSV and JSON
-pipeline/sources/            one module per source
+pipeline/sources/            one module per source, plus the M49 list and hand-kept lists
 pipeline/alerts.py           holds as GitHub issues
 pipeline/sqlite_build.py     the SQLite file, built from the CSV
 tests/                       offline tests and recorded payloads

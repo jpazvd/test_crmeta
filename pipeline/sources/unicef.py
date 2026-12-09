@@ -1,16 +1,17 @@
 """UNICEF: reporting regions, programme regions and two Strategic Plan groups.
 
-One public SDMX dataflow lists every membership as a row: the classification,
-the group, the country. The dataflow gives codes only, so the two name
-columns stay empty for groups and countries; the classification names are
-declared here.
+Queried directly from UNICEF's data warehouse. One public SDMX dataflow,
+UNICEF_REGIONS_CLASSIFICATION, lists every membership as a row: the
+classification, the group, the country. It gives codes only, so country
+names come from a second query, the warehouse's own country codelist; they
+are optional, and without them the rows still stand.
 """
 from __future__ import annotations
 
 import csv
 import io
 
-from .. import http
+from .. import http, sdmx
 
 AGENCY = "UNICEF"
 
@@ -25,7 +26,8 @@ TYPE_NAMES = {
 NEEDED = ("CLASSIFICATION_TYPE", "CODE_PARENT", "CODE_CHILD", "TIME_PERIOD", "OBS_VALUE")
 
 
-def parse(payload: bytes) -> list[dict]:
+def parse(payload: bytes, names: dict[str, str] | None = None) -> list[dict]:
+    names = names or {}
     records = list(csv.DictReader(io.StringIO(payload.decode("utf-8-sig"))))
     if not records or any(column not in records[0] for column in NEEDED):
         raise ValueError("UNICEF: the payload is not the regions classification table")
@@ -47,13 +49,19 @@ def parse(payload: bytes) -> list[dict]:
             # name, so a new one shows up instead of being dropped.
             "aggregate_type": TYPE_NAMES.get(kind, kind),
             "native_aggregate_code": r["CODE_PARENT"],
-            "native_aggregate_name": "",
+            "native_aggregate_name": names.get(r["CODE_PARENT"], ""),
             "country_iso3": r["CODE_CHILD"],
             "country_iso2": "",
-            "native_country_name": "",
+            "native_country_name": names.get(r["CODE_CHILD"], ""),
         })
     return rows
 
 
 def fetch(config: dict, get=http.get) -> list[dict]:
-    return parse(get(config["url"]))
+    names = {}
+    if config.get("names_url"):
+        try:
+            names = sdmx.names(get(config["names_url"]))
+        except Exception:
+            names = {}                # names are a courtesy, as for the OECD
+    return parse(get(config["url"]), names)

@@ -4,10 +4,15 @@ Two public endpoints. The SDG geographic-area tree gives the groupings, with
 areas identified by their M49 number. The M49 list gives the ISO alpha-3 and
 alpha-2 code for each number.
 
-Five trees are read, each as its own classification. In the two regional
-trees a country belongs to every region above it, so it gets one row per
-level below the world total. In the three list trees (LDC, LLDC, SIDS) it
-gets one row for the list itself.
+Six trees are read, each as its own classification. In the three regional
+trees (SDG, continental, and the older MDG regions) a country belongs to
+every region above it, so it gets one row per level below the world total.
+In the three list trees (LDC, LLDC, SIDS) it gets one row for the list
+itself and one for the sub-group of the list it sits in.
+
+The seventh tree, "Custom groupings of data providers", is not read: the API
+lists its groups (DAC members, WTO members, ILO regions and so on) by name
+only, with no member countries under any of them.
 
 The trees also hold areas that are not in the M49 country list: former
 states, parts of countries, "other non-specified" areas. An area with no ISO
@@ -23,15 +28,22 @@ from .. import http
 
 AGENCY = "UNSD"
 
-#: root name in the tree -> (aggregate_type_id, aggregate_type, nested?)
+#: root name in the tree -> (aggregate_type_id, aggregate_type, is the root a
+#: group?). The classification is named as the UN names its tree. The root of
+#: a regional tree is the world total, which every country is in, so it is not
+#: a group; the root of a list tree is the list.
 TREES = {
-    "World (total) by SDG regions": ("UNSD_SDG_REGION", "SDG regions", True),
-    "World (total) by continental regions": ("UNSD_M49_REGION", "M49 geographic regions", True),
-    "Least Developed Countries (LDC)": ("UNSD_LDC", "Least Developed Countries (LDC)", False),
+    "World (total) by SDG regions": (
+        "UNSD_SDG_REGION", "World (total) by SDG regions", False),
+    "World (total) by continental regions": (
+        "UNSD_M49_REGION", "World (total) by continental regions", False),
+    "World (total) by MDG regions": (
+        "UNSD_MDG_REGION", "World (total) by MDG regions", False),
+    "Least Developed Countries (LDC)": ("UNSD_LDC", "Least Developed Countries (LDC)", True),
     "Land Locked Developing Countries (LLDC)": (
-        "UNSD_LLDC", "Land Locked Developing Countries (LLDC)", False),
+        "UNSD_LLDC", "Land Locked Developing Countries (LLDC)", True),
     "Small Island Developing States (SIDS)": (
-        "UNSD_SIDS", "Small Island Developing States (SIDS)", False),
+        "UNSD_SIDS", "Small Island Developing States (SIDS)", True),
 }
 
 
@@ -66,13 +78,13 @@ def parse(payload: bytes, countries: dict[str, dict], max_unmapped: int = 40) ->
     unmapped: set[str] = set()
 
     def walk(node: dict, above: list[dict], spec: tuple, root: dict) -> None:
-        type_id, type_name, nested = spec
+        type_id, type_name, root_is_group = spec
         if node.get("type") == "Country":
             entry = countries.get(m49(node["geoAreaCode"]))
             if entry is None:
                 unmapped.add(f"{m49(node['geoAreaCode'])} {node.get('geoAreaName', '')}".strip())
                 return
-            groups = above if nested else [root]
+            groups = ([root] if root_is_group else []) + above
             for group in groups:
                 code = m49(group["geoAreaCode"])
                 rows[(type_id, code, entry["isoAlpha3"])] = {
