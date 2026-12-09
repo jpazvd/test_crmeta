@@ -116,6 +116,13 @@ in `sources.toml` and delete its file from the `data` branch.
 | BIS | API | advanced economies, emerging market and developing economies, offshore centres, and their regional sub-groups |
 | UNCTAD | file | developing and developed economies by region, LDCs, LLDCs, SIDS, and the membership of the OECD, G20, G-77, European Union, BRICS, MERCOSUR and others (78 groups) |
 | African Union | web page | the five African Union regions |
+| World Bank Group | web page | member countries of IBRD, IDA, IFC, MIGA and ICSID |
+| Inter-American Development Bank | web page | borrowing and non-borrowing member countries |
+| EBRD | web page | shareholders |
+| Asian Infrastructure Investment Bank | data file behind its members page | regional, non-regional and prospective members |
+| Islamic Development Bank | web page | member countries |
+| Caribbean Development Bank | web page | borrowing and non-borrowing members |
+| New Development Bank | web page | founding, new and prospective members |
 | FAO | web page | Low-Income Food-Deficit Countries |
 
 One more query runs every day: the **UN M49 country list**. It is not a
@@ -124,6 +131,18 @@ and it is kept at `reference/m49.csv`.
 
 Endpoints and thresholds are in [`sources.toml`](sources.toml). Every one is
 public and needs no key.
+
+**Not included: the Asian Development Bank and the African Development Bank.**
+Their sites answer a program with a browser check instead of the page.
+Getting past that would mean pretending to be a browser, which this pipeline
+does not do.
+
+**Sources that give names, not codes.** The bank pages, the African Union and
+FAO name countries without coding them. Names are matched to ISO codes by
+`pipeline/names.py`, which never guesses: a spelling it has not been told
+about leaves the country code empty, the checks fail, and the source is held
+until a person declares the spelling. "Prospective members" are kept as their
+own group, under the bank's own heading, and are not members.
 
 **Not read from the UN tree:** its "Custom groupings of data providers" (DAC
 members, WTO members, ILO regions and others). The API lists those by name
@@ -178,6 +197,7 @@ pipeline/run.py              one run: fetch, check, hold or write
 pipeline/validate.py         the checks
 pipeline/store.py            deterministic CSV and JSON
 pipeline/sources/            one module per source, plus the M49 list and hand-kept lists
+pipeline/names.py            country names to ISO codes, by declared spellings only
 pipeline/alerts.py           holds as GitHub issues
 pipeline/sqlite_build.py     the SQLite file, built from the CSV
 tests/                       offline tests and recorded payloads
