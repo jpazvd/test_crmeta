@@ -188,6 +188,13 @@
     "sha256": "d5e7a538ac1bb7b4bb359829818d19a6af9b6cf3658d2c6d3dd517b2c88474e5",
     "url": "https://ghoapi.azureedge.net/api/DIMENSION/COUNTRY/DimensionValues"
   },
+  "who_members": {
+    "agency": "WHO",
+    "last_changed": "2026-12-09",
+    "rows": 194,
+    "sha256": "8b7dad7671f9cb8fb3115cc65fb659f27255f71a559ec02eb41fb31a9a477e04",
+    "url": "https://www.who.int/countries"
+  },
   "wmr": {
     "agency": "WHO",
     "last_changed": "2026-12-09",
