@@ -1,4 +1,18 @@
 {
+  "adb": {
+    "agency": "ADB",
+    "last_changed": "2026-12-09",
+    "rows": 69,
+    "sha256": "3609da26e9be84ac52057af8937a15b329a68461e852989e8e8797cb2183ea3e",
+    "url": "https://www.adb.org/who-we-are/about#members"
+  },
+  "afdb": {
+    "agency": "AFDB",
+    "last_changed": "2026-12-09",
+    "rows": 81,
+    "sha256": "4bcdbaed3d1f4e6b1b0dda868d163dec8006a05dfbe6f6f8b03e8fbd35334c70",
+    "url": "https://www.afdb.org/en/about-us/corporate-information/members"
+  },
   "aiib": {
     "agency": "AIIB",
     "last_changed": "2026-12-09",

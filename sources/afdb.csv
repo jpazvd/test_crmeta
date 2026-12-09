@@ -1,0 +1,82 @@
+source_agency,aggregate_type_id,aggregate_type,native_aggregate_code,native_aggregate_name,country_iso3,country_iso2,country_m49,native_country_name
+AFDB,AFDB_MEMBERS,African Development Bank member countries,Non-regional member countries,Non-regional member countries,ARG,AR,032,Argentina
+AFDB,AFDB_MEMBERS,African Development Bank member countries,Non-regional member countries,Non-regional member countries,AUT,AT,040,Austria
+AFDB,AFDB_MEMBERS,African Development Bank member countries,Non-regional member countries,Non-regional member countries,BEL,BE,056,Belgium
+AFDB,AFDB_MEMBERS,African Development Bank member countries,Non-regional member countries,Non-regional member countries,BRA,BR,076,Brazil
+AFDB,AFDB_MEMBERS,African Development Bank member countries,Non-regional member countries,Non-regional member countries,CAN,CA,124,Canada
+AFDB,AFDB_MEMBERS,African Development Bank member countries,Non-regional member countries,Non-regional member countries,CHE,CH,756,Switzerland
+AFDB,AFDB_MEMBERS,African Development Bank member countries,Non-regional member countries,Non-regional member countries,CHN,CN,156,China
+AFDB,AFDB_MEMBERS,African Development Bank member countries,Non-regional member countries,Non-regional member countries,DEU,DE,276,Germany
+AFDB,AFDB_MEMBERS,African Development Bank member countries,Non-regional member countries,Non-regional member countries,DNK,DK,208,Denmark
+AFDB,AFDB_MEMBERS,African Development Bank member countries,Non-regional member countries,Non-regional member countries,ESP,ES,724,Spain
+AFDB,AFDB_MEMBERS,African Development Bank member countries,Non-regional member countries,Non-regional member countries,FIN,FI,246,Finland
+AFDB,AFDB_MEMBERS,African Development Bank member countries,Non-regional member countries,Non-regional member countries,FRA,FR,250,France
+AFDB,AFDB_MEMBERS,African Development Bank member countries,Non-regional member countries,Non-regional member countries,GBR,GB,826,United Kingdom
+AFDB,AFDB_MEMBERS,African Development Bank member countries,Non-regional member countries,Non-regional member countries,IND,IN,356,India
+AFDB,AFDB_MEMBERS,African Development Bank member countries,Non-regional member countries,Non-regional member countries,IRL,IE,372,Ireland
+AFDB,AFDB_MEMBERS,African Development Bank member countries,Non-regional member countries,Non-regional member countries,ITA,IT,380,Italy
+AFDB,AFDB_MEMBERS,African Development Bank member countries,Non-regional member countries,Non-regional member countries,JPN,JP,392,Japan
+AFDB,AFDB_MEMBERS,African Development Bank member countries,Non-regional member countries,Non-regional member countries,KOR,KR,410,Korea
+AFDB,AFDB_MEMBERS,African Development Bank member countries,Non-regional member countries,Non-regional member countries,KWT,KW,414,Kuwait
+AFDB,AFDB_MEMBERS,African Development Bank member countries,Non-regional member countries,Non-regional member countries,LUX,LU,442,Luxembourg
+AFDB,AFDB_MEMBERS,African Development Bank member countries,Non-regional member countries,Non-regional member countries,NLD,NL,528,Netherlands
+AFDB,AFDB_MEMBERS,African Development Bank member countries,Non-regional member countries,Non-regional member countries,NOR,NO,578,Norway
+AFDB,AFDB_MEMBERS,African Development Bank member countries,Non-regional member countries,Non-regional member countries,PRT,PT,620,Portugal
+AFDB,AFDB_MEMBERS,African Development Bank member countries,Non-regional member countries,Non-regional member countries,SAU,SA,682,Saudi Arabia
+AFDB,AFDB_MEMBERS,African Development Bank member countries,Non-regional member countries,Non-regional member countries,SWE,SE,752,Sweden
+AFDB,AFDB_MEMBERS,African Development Bank member countries,Non-regional member countries,Non-regional member countries,TUR,TR,792,Türkiye
+AFDB,AFDB_MEMBERS,African Development Bank member countries,Non-regional member countries,Non-regional member countries,USA,US,840,United States of America
+AFDB,AFDB_MEMBERS,African Development Bank member countries,Regional member countries,Regional member countries,AGO,AO,024,Angola
+AFDB,AFDB_MEMBERS,African Development Bank member countries,Regional member countries,Regional member countries,BDI,BI,108,Burundi
+AFDB,AFDB_MEMBERS,African Development Bank member countries,Regional member countries,Regional member countries,BEN,BJ,204,Benin
+AFDB,AFDB_MEMBERS,African Development Bank member countries,Regional member countries,Regional member countries,BFA,BF,854,Burkina Faso
+AFDB,AFDB_MEMBERS,African Development Bank member countries,Regional member countries,Regional member countries,BWA,BW,072,Botswana
+AFDB,AFDB_MEMBERS,African Development Bank member countries,Regional member countries,Regional member countries,CAF,CF,140,Central African Republic
+AFDB,AFDB_MEMBERS,African Development Bank member countries,Regional member countries,Regional member countries,CIV,CI,384,Côte d’Ivoire
+AFDB,AFDB_MEMBERS,African Development Bank member countries,Regional member countries,Regional member countries,CMR,CM,120,Cameroon
+AFDB,AFDB_MEMBERS,African Development Bank member countries,Regional member countries,Regional member countries,COD,CD,180,Democratic Republic of Congo
+AFDB,AFDB_MEMBERS,African Development Bank member countries,Regional member countries,Regional member countries,COG,CG,178,Congo
+AFDB,AFDB_MEMBERS,African Development Bank member countries,Regional member countries,Regional member countries,COM,KM,174,Comoros
+AFDB,AFDB_MEMBERS,African Development Bank member countries,Regional member countries,Regional member countries,CPV,CV,132,Cabo Verde
+AFDB,AFDB_MEMBERS,African Development Bank member countries,Regional member countries,Regional member countries,DJI,DJ,262,Djibouti
+AFDB,AFDB_MEMBERS,African Development Bank member countries,Regional member countries,Regional member countries,DZA,DZ,012,Algeria
+AFDB,AFDB_MEMBERS,African Development Bank member countries,Regional member countries,Regional member countries,EGY,EG,818,Egypt
+AFDB,AFDB_MEMBERS,African Development Bank member countries,Regional member countries,Regional member countries,ERI,ER,232,Eritrea
+AFDB,AFDB_MEMBERS,African Development Bank member countries,Regional member countries,Regional member countries,ETH,ET,231,Ethiopia
+AFDB,AFDB_MEMBERS,African Development Bank member countries,Regional member countries,Regional member countries,GAB,GA,266,Gabon
+AFDB,AFDB_MEMBERS,African Development Bank member countries,Regional member countries,Regional member countries,GHA,GH,288,Ghana
+AFDB,AFDB_MEMBERS,African Development Bank member countries,Regional member countries,Regional member countries,GIN,GN,324,Guinea
+AFDB,AFDB_MEMBERS,African Development Bank member countries,Regional member countries,Regional member countries,GMB,GM,270,Gambia
+AFDB,AFDB_MEMBERS,African Development Bank member countries,Regional member countries,Regional member countries,GNB,GW,624,Guinea-Bissau
+AFDB,AFDB_MEMBERS,African Development Bank member countries,Regional member countries,Regional member countries,GNQ,GQ,226,Equatorial Guinea
+AFDB,AFDB_MEMBERS,African Development Bank member countries,Regional member countries,Regional member countries,KEN,KE,404,Kenya
+AFDB,AFDB_MEMBERS,African Development Bank member countries,Regional member countries,Regional member countries,LBR,LR,430,Liberia
+AFDB,AFDB_MEMBERS,African Development Bank member countries,Regional member countries,Regional member countries,LBY,LY,434,Libya
+AFDB,AFDB_MEMBERS,African Development Bank member countries,Regional member countries,Regional member countries,LSO,LS,426,Lesotho
+AFDB,AFDB_MEMBERS,African Development Bank member countries,Regional member countries,Regional member countries,MAR,MA,504,Morocco
+AFDB,AFDB_MEMBERS,African Development Bank member countries,Regional member countries,Regional member countries,MDG,MG,450,Madagascar
+AFDB,AFDB_MEMBERS,African Development Bank member countries,Regional member countries,Regional member countries,MLI,ML,466,Mali
+AFDB,AFDB_MEMBERS,African Development Bank member countries,Regional member countries,Regional member countries,MOZ,MZ,508,Mozambique
+AFDB,AFDB_MEMBERS,African Development Bank member countries,Regional member countries,Regional member countries,MRT,MR,478,Mauritania
+AFDB,AFDB_MEMBERS,African Development Bank member countries,Regional member countries,Regional member countries,MUS,MU,480,Mauritius
+AFDB,AFDB_MEMBERS,African Development Bank member countries,Regional member countries,Regional member countries,MWI,MW,454,Malawi
+AFDB,AFDB_MEMBERS,African Development Bank member countries,Regional member countries,Regional member countries,NAM,NA,516,Namibia
+AFDB,AFDB_MEMBERS,African Development Bank member countries,Regional member countries,Regional member countries,NER,NE,562,Niger
+AFDB,AFDB_MEMBERS,African Development Bank member countries,Regional member countries,Regional member countries,NGA,NG,566,Nigeria
+AFDB,AFDB_MEMBERS,African Development Bank member countries,Regional member countries,Regional member countries,RWA,RW,646,Rwanda
+AFDB,AFDB_MEMBERS,African Development Bank member countries,Regional member countries,Regional member countries,SDN,SD,729,Sudan
+AFDB,AFDB_MEMBERS,African Development Bank member countries,Regional member countries,Regional member countries,SEN,SN,686,Senegal
+AFDB,AFDB_MEMBERS,African Development Bank member countries,Regional member countries,Regional member countries,SLE,SL,694,Sierra Leone
+AFDB,AFDB_MEMBERS,African Development Bank member countries,Regional member countries,Regional member countries,SOM,SO,706,Somalia
+AFDB,AFDB_MEMBERS,African Development Bank member countries,Regional member countries,Regional member countries,SSD,SS,728,South Sudan
+AFDB,AFDB_MEMBERS,African Development Bank member countries,Regional member countries,Regional member countries,STP,ST,678,São Tomé and Príncipe
+AFDB,AFDB_MEMBERS,African Development Bank member countries,Regional member countries,Regional member countries,SWZ,SZ,748,Eswatini
+AFDB,AFDB_MEMBERS,African Development Bank member countries,Regional member countries,Regional member countries,SYC,SC,690,Seychelles
+AFDB,AFDB_MEMBERS,African Development Bank member countries,Regional member countries,Regional member countries,TCD,TD,148,Chad
+AFDB,AFDB_MEMBERS,African Development Bank member countries,Regional member countries,Regional member countries,TGO,TG,768,Togo
+AFDB,AFDB_MEMBERS,African Development Bank member countries,Regional member countries,Regional member countries,TUN,TN,788,Tunisia
+AFDB,AFDB_MEMBERS,African Development Bank member countries,Regional member countries,Regional member countries,TZA,TZ,834,Tanzania
+AFDB,AFDB_MEMBERS,African Development Bank member countries,Regional member countries,Regional member countries,UGA,UG,800,Uganda
+AFDB,AFDB_MEMBERS,African Development Bank member countries,Regional member countries,Regional member countries,ZAF,ZA,710,South Africa
+AFDB,AFDB_MEMBERS,African Development Bank member countries,Regional member countries,Regional member countries,ZMB,ZM,894,Zambia
+AFDB,AFDB_MEMBERS,African Development Bank member countries,Regional member countries,Regional member countries,ZWE,ZW,716,Zimbabwe

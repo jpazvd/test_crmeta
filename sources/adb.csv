@@ -1,0 +1,70 @@
+source_agency,aggregate_type_id,aggregate_type,native_aggregate_code,native_aggregate_name,country_iso3,country_iso2,country_m49,native_country_name
+ADB,ADB_MEMBERS,Asian Development Bank members,Nonregional Members,Nonregional Members,AUT,AT,040,Austria
+ADB,ADB_MEMBERS,Asian Development Bank members,Nonregional Members,Nonregional Members,BEL,BE,056,Belgium
+ADB,ADB_MEMBERS,Asian Development Bank members,Nonregional Members,Nonregional Members,CAN,CA,124,Canada
+ADB,ADB_MEMBERS,Asian Development Bank members,Nonregional Members,Nonregional Members,CHE,CH,756,Switzerland
+ADB,ADB_MEMBERS,Asian Development Bank members,Nonregional Members,Nonregional Members,DEU,DE,276,Germany
+ADB,ADB_MEMBERS,Asian Development Bank members,Nonregional Members,Nonregional Members,DNK,DK,208,Denmark
+ADB,ADB_MEMBERS,Asian Development Bank members,Nonregional Members,Nonregional Members,ESP,ES,724,Spain
+ADB,ADB_MEMBERS,Asian Development Bank members,Nonregional Members,Nonregional Members,FIN,FI,246,Finland
+ADB,ADB_MEMBERS,Asian Development Bank members,Nonregional Members,Nonregional Members,FRA,FR,250,France
+ADB,ADB_MEMBERS,Asian Development Bank members,Nonregional Members,Nonregional Members,GBR,GB,826,United Kingdom
+ADB,ADB_MEMBERS,Asian Development Bank members,Nonregional Members,Nonregional Members,IRL,IE,372,Ireland
+ADB,ADB_MEMBERS,Asian Development Bank members,Nonregional Members,Nonregional Members,ISR,IL,376,Israel
+ADB,ADB_MEMBERS,Asian Development Bank members,Nonregional Members,Nonregional Members,ITA,IT,380,Italy
+ADB,ADB_MEMBERS,Asian Development Bank members,Nonregional Members,Nonregional Members,LUX,LU,442,Luxembourg
+ADB,ADB_MEMBERS,Asian Development Bank members,Nonregional Members,Nonregional Members,NLD,NL,528,Netherlands
+ADB,ADB_MEMBERS,Asian Development Bank members,Nonregional Members,Nonregional Members,NOR,NO,578,Norway
+ADB,ADB_MEMBERS,Asian Development Bank members,Nonregional Members,Nonregional Members,PRT,PT,620,Portugal
+ADB,ADB_MEMBERS,Asian Development Bank members,Nonregional Members,Nonregional Members,SWE,SE,752,Sweden
+ADB,ADB_MEMBERS,Asian Development Bank members,Nonregional Members,Nonregional Members,USA,US,840,United States
+ADB,ADB_MEMBERS,Asian Development Bank members,Regional Members,Regional Members,AFG,AF,004,Afghanistan
+ADB,ADB_MEMBERS,Asian Development Bank members,Regional Members,Regional Members,ARM,AM,051,Armenia
+ADB,ADB_MEMBERS,Asian Development Bank members,Regional Members,Regional Members,AUS,AU,036,Australia
+ADB,ADB_MEMBERS,Asian Development Bank members,Regional Members,Regional Members,AZE,AZ,031,Azerbaijan
+ADB,ADB_MEMBERS,Asian Development Bank members,Regional Members,Regional Members,BGD,BD,050,Bangladesh
+ADB,ADB_MEMBERS,Asian Development Bank members,Regional Members,Regional Members,BRN,BN,096,Brunei Darussalam
+ADB,ADB_MEMBERS,Asian Development Bank members,Regional Members,Regional Members,BTN,BT,064,Bhutan
+ADB,ADB_MEMBERS,Asian Development Bank members,Regional Members,Regional Members,CHN,CN,156,People's Republic of China
+ADB,ADB_MEMBERS,Asian Development Bank members,Regional Members,Regional Members,COK,CK,184,Cook Islands
+ADB,ADB_MEMBERS,Asian Development Bank members,Regional Members,Regional Members,FJI,FJ,242,Fiji
+ADB,ADB_MEMBERS,Asian Development Bank members,Regional Members,Regional Members,FSM,FM,583,Federated States of Micronesia
+ADB,ADB_MEMBERS,Asian Development Bank members,Regional Members,Regional Members,GEO,GE,268,Georgia
+ADB,ADB_MEMBERS,Asian Development Bank members,Regional Members,Regional Members,HKG,HK,344,"Hong Kong, China"
+ADB,ADB_MEMBERS,Asian Development Bank members,Regional Members,Regional Members,IDN,ID,360,Indonesia
+ADB,ADB_MEMBERS,Asian Development Bank members,Regional Members,Regional Members,IND,IN,356,India
+ADB,ADB_MEMBERS,Asian Development Bank members,Regional Members,Regional Members,JPN,JP,392,Japan
+ADB,ADB_MEMBERS,Asian Development Bank members,Regional Members,Regional Members,KAZ,KZ,398,Kazakhstan
+ADB,ADB_MEMBERS,Asian Development Bank members,Regional Members,Regional Members,KGZ,KG,417,Kyrgyz Republic
+ADB,ADB_MEMBERS,Asian Development Bank members,Regional Members,Regional Members,KHM,KH,116,Cambodia
+ADB,ADB_MEMBERS,Asian Development Bank members,Regional Members,Regional Members,KIR,KI,296,Kiribati
+ADB,ADB_MEMBERS,Asian Development Bank members,Regional Members,Regional Members,KOR,KR,410,Republic of Korea
+ADB,ADB_MEMBERS,Asian Development Bank members,Regional Members,Regional Members,LAO,LA,418,Lao People's Democratic Republic
+ADB,ADB_MEMBERS,Asian Development Bank members,Regional Members,Regional Members,LKA,LK,144,Sri Lanka
+ADB,ADB_MEMBERS,Asian Development Bank members,Regional Members,Regional Members,MDV,MV,462,Maldives
+ADB,ADB_MEMBERS,Asian Development Bank members,Regional Members,Regional Members,MHL,MH,584,Marshall Islands
+ADB,ADB_MEMBERS,Asian Development Bank members,Regional Members,Regional Members,MMR,MM,104,Myanmar
+ADB,ADB_MEMBERS,Asian Development Bank members,Regional Members,Regional Members,MNG,MN,496,Mongolia
+ADB,ADB_MEMBERS,Asian Development Bank members,Regional Members,Regional Members,MYS,MY,458,Malaysia
+ADB,ADB_MEMBERS,Asian Development Bank members,Regional Members,Regional Members,NIU,NU,570,Niue
+ADB,ADB_MEMBERS,Asian Development Bank members,Regional Members,Regional Members,NPL,NP,524,Nepal
+ADB,ADB_MEMBERS,Asian Development Bank members,Regional Members,Regional Members,NRU,NR,520,Naoero
+ADB,ADB_MEMBERS,Asian Development Bank members,Regional Members,Regional Members,NZL,NZ,554,New Zealand
+ADB,ADB_MEMBERS,Asian Development Bank members,Regional Members,Regional Members,PAK,PK,586,Pakistan
+ADB,ADB_MEMBERS,Asian Development Bank members,Regional Members,Regional Members,PHL,PH,608,Philippines
+ADB,ADB_MEMBERS,Asian Development Bank members,Regional Members,Regional Members,PLW,PW,585,Palau
+ADB,ADB_MEMBERS,Asian Development Bank members,Regional Members,Regional Members,PNG,PG,598,Papua New Guinea
+ADB,ADB_MEMBERS,Asian Development Bank members,Regional Members,Regional Members,SGP,SG,702,Singapore
+ADB,ADB_MEMBERS,Asian Development Bank members,Regional Members,Regional Members,SLB,SB,090,Solomon Islands
+ADB,ADB_MEMBERS,Asian Development Bank members,Regional Members,Regional Members,THA,TH,764,Thailand
+ADB,ADB_MEMBERS,Asian Development Bank members,Regional Members,Regional Members,TJK,TJ,762,Tajikistan
+ADB,ADB_MEMBERS,Asian Development Bank members,Regional Members,Regional Members,TKM,TM,795,Turkmenistan
+ADB,ADB_MEMBERS,Asian Development Bank members,Regional Members,Regional Members,TLS,TL,626,Timor-Leste
+ADB,ADB_MEMBERS,Asian Development Bank members,Regional Members,Regional Members,TON,TO,776,Tonga
+ADB,ADB_MEMBERS,Asian Development Bank members,Regional Members,Regional Members,TUR,TR,792,Türkiye
+ADB,ADB_MEMBERS,Asian Development Bank members,Regional Members,Regional Members,TUV,TV,798,Tuvalu
+ADB,ADB_MEMBERS,Asian Development Bank members,Regional Members,Regional Members,TWN,,,"Taipei,China"
+ADB,ADB_MEMBERS,Asian Development Bank members,Regional Members,Regional Members,UZB,UZ,860,Uzbekistan
+ADB,ADB_MEMBERS,Asian Development Bank members,Regional Members,Regional Members,VNM,VN,704,Viet Nam
+ADB,ADB_MEMBERS,Asian Development Bank members,Regional Members,Regional Members,VUT,VU,548,Vanuatu
+ADB,ADB_MEMBERS,Asian Development Bank members,Regional Members,Regional Members,WSM,WS,882,Samoa
