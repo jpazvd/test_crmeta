@@ -1,0 +1,4 @@
+source_agency,aggregate_type_id,aggregate_type,native_aggregate_code,native_aggregate_name,country_iso3,country_iso2,country_m49,native_country_name
+WHO,WHO_ASSOCIATE_MEMBERS,WHO Associate Members,Associate Members,Associate Members,FRO,FO,234,Faroe Islands
+WHO,WHO_ASSOCIATE_MEMBERS,WHO Associate Members,Associate Members,Associate Members,PRI,PR,630,Puerto Rico
+WHO,WHO_ASSOCIATE_MEMBERS,WHO Associate Members,Associate Members,Associate Members,TKL,TK,772,Tokelau

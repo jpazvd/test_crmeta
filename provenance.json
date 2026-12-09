@@ -188,6 +188,13 @@
     "sha256": "d5e7a538ac1bb7b4bb359829818d19a6af9b6cf3658d2c6d3dd517b2c88474e5",
     "url": "https://ghoapi.azureedge.net/api/DIMENSION/COUNTRY/DimensionValues"
   },
+  "who_associates": {
+    "agency": "WHO",
+    "last_changed": "2026-12-09",
+    "rows": 3,
+    "sha256": "576d420313f6fc3bcf826bd4d2005608c53b00f9c710284bca55fd9e729c6457",
+    "url": "https://apps.who.int/gb/ebwha/pdf_files/WHA78/A78_R19-en.pdf"
+  },
   "who_members": {
     "agency": "WHO",
     "last_changed": "2026-12-09",
