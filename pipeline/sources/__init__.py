@@ -17,6 +17,7 @@ FETCHERS = {
     "ebrd": dev_banks.fetch_ebrd,
     "fao": fao.fetch,
     "gavi": gavi.fetch,
+    "gavi_partners": gavi.fetch_partners,
     "idb": dev_banks.fetch_idb,
     "isdb": dev_banks.fetch_isdb,
     "static": static.fetch,
