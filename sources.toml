@@ -241,6 +241,16 @@ m49_url = "https://unstats.un.org/UNSDWebsiteAPI/Home/get-m49"
 min_rows = 60
 max_shrink = 0.15
 
+# WHO's Member States: its countries page, one link per Member State to
+# /countries/<ISO alpha-3>. A web page, not an API; held to the count the page
+# states. See pipeline/sources/who.py.
+[who_members]
+agency = "WHO"
+enabled = true
+url = "https://www.who.int/countries"
+min_rows = 190
+max_shrink = 0.02
+
 [world_bank]
 agency = "WORLD_BANK"
 enabled = true

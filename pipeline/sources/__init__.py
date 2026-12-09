@@ -30,6 +30,7 @@ FETCHERS = {
     "unsd": unsd.fetch,
     "wbg": dev_banks.fetch_wbg,
     "who": who.fetch,
+    "who_members": who.fetch_members,
     "wmr": wmr.fetch,
     "world_bank": world_bank.fetch,
 }
