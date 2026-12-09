@@ -58,6 +58,18 @@ Two cases to know:
 - **UN groups** are coded with their M49 number, written with three digits
   (`002` Africa, `419` Latin America and the Caribbean).
 
+### Membership indicators
+
+Some classifications say only whether a country is in a group: the World
+Bank's FCV situations, HIPC, the G20. These hold **one group each**, and a
+country has a row if it is a member and no row if it is not. To turn one into
+a 0/1 column, mark the countries that have a row. For the World Bank each
+such group is its own classification (`WB_FCV`, `WB_HPC`, `WB_OED`); for
+UNCTAD they are groups within `UNCTAD_GROUP`, picked by
+`native_aggregate_code` (`3916` is the G20).
+
+Labels are kept exactly as the agency publishes them.
+
 ## How the daily run behaves
 
 **It commits only when something changed.** Files are written in a fixed
@@ -95,12 +107,14 @@ in `sources.toml` and delete its file from the `data` branch.
 
 | source | read from | groupings |
 | --- | --- | --- |
-| World Bank | API | region, income level, lending type, administrative region, and the Fragility, Conflict, and Violence (FCV) situations group |
+| World Bank | API | region, income level, lending status (IBRD, Blend, IDA), administrative region, and 31 analytical groups as membership indicators: FCV situations, HIPC, small states, OECD members, European Union, euro area, Arab World, demographic-dividend groups and others |
 | WHO | API | the six WHO regions |
 | UN Statistics Division | API | SDG regions, continental (M49) regions, the older MDG regions, LDC, LLDC, SIDS and their sub-groups |
 | UNICEF | API (data warehouse) | reporting regions, programme regions, two Strategic Plan groups |
 | OECD | API | fragile contexts |
 | UNESCO Institute for Statistics | bulk file | UIS regions, UNESCO's SIDS list |
+| BIS | API | advanced economies, emerging market and developing economies, offshore centres, and their regional sub-groups |
+| UNCTAD | file | developing and developed economies by region, LDCs, LLDCs, SIDS, and the membership of the OECD, G20, G-77, European Union, BRICS, MERCOSUR and others (78 groups) |
 | African Union | web page | the five African Union regions |
 | FAO | web page | Low-Income Food-Deficit Countries |
 

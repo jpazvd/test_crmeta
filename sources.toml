@@ -18,6 +18,16 @@ url = "https://au.int/en/member_states/countryprofiles2"
 min_rows = 50
 max_shrink = 0.05
 
+[bis]
+agency = "BIS"
+enabled = true
+url = "https://stats.bis.org/api/v2/structure/hierarchicalcodelist/BIS/WS_BS_CTPY_COUNTRY_HIERARCHY_COUNTRY/+"
+labels_url = "https://stats.bis.org/api/v2/structure/codelist/BIS/CL_BIS_IF_REF_AREA/+?detail=full"
+m49_url = "https://unstats.un.org/UNSDWebsiteAPI/Home/get-m49"
+max_unmapped = 60
+min_rows = 300
+max_shrink = 0.05
+
 [fao]
 agency = "FAO"
 enabled = true
@@ -53,6 +63,16 @@ versions_url = "https://api.uis.unesco.org/api/public/versions"
 min_rows = 350
 max_shrink = 0.05
 
+[unctad]
+agency = "UNCTAD"
+enabled = true
+# A file at a fixed address, not an API.
+url = "https://unctadstat.unctad.org/EN/Classifications/Dim_Countries_Hierarchy_UnctadStat_All_Flat.csv"
+m49_url = "https://unstats.un.org/UNSDWebsiteAPI/Home/get-m49"
+max_unmapped = 60
+min_rows = 2500
+max_shrink = 0.05
+
 [unicef]
 agency = "UNICEF"
 enabled = true
@@ -84,10 +104,16 @@ agency = "WORLD_BANK"
 enabled = true
 url = "https://api.worldbank.org/v2/country?format=json&per_page=1000"
 # Analytical groups read besides the four classifications, by the API's own
-# code. Each becomes the classification WB_<code>. The API lists 44 such
-# codes at groups_list_url (HPC, SST, OED and others); add one here to read it.
-groups = ["FCV"]
+# code. Each becomes the classification WB_<code> and is a membership
+# indicator: a row means the economy is in the group. These are all the codes
+# at groups_list_url except the world total and the regions and
+# administrative regions already read from the country list.
+groups = [
+    "AFE", "AFR", "AFW", "ARB", "CAA", "CEA", "CEB", "CEU", "CLA", "CME", "CSA",
+    "CSS", "EAR", "EMU", "EUU", "FCV", "HPC", "LDC", "LTE", "MDE", "NAF", "NRS",
+    "OED", "OSS", "PRE", "PSS", "PST", "RRS", "SST", "SXZ", "XZN",
+]
 groups_url = "https://api.worldbank.org/v2/region/{code}/country?format=json&per_page=1000"
 groups_list_url = "https://api.worldbank.org/v2/region?format=json&per_page=1000"
-min_rows = 700
+min_rows = 1500
 max_shrink = 0.05

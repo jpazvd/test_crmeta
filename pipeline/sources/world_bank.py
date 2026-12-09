@@ -7,11 +7,20 @@ and are left out.
 
 ANALYTICAL GROUPS. The API also keeps groups that are not one of those four
 classifications, such as FCV, "Fragility, Conflict, and Violence (FCV)
-situations". Each is asked for by its code and answers with its member
-economies. Which ones are read is declared in sources.toml (`groups`), and
-each becomes its own classification, WB_<code>, labelled as the API labels
-it. A group the API has no label for is refused: every classification here
-has a code and a label.
+situations", HPC, "Heavily indebted poor countries (HIPC)", and OED, "OECD
+members". Each is asked for by its code and answers with its member
+economies. Which ones are read is declared in sources.toml (`groups`).
+
+EACH GROUP IS A MEMBERSHIP INDICATOR. It becomes its own classification,
+WB_<code>, holding one group: an economy has a row if it is a member and no
+row if it is not. Nothing else is implied by the row.
+
+A group the API has no label for is refused, and so is one that answers with
+no members: every classification here has a code, a label and at least one
+member, or the source is held.
+
+LENDING STATUS is one of the four classifications above, WB_LENDING: IBRD,
+Blend, IDA or Not classified, for every economy.
 """
 from __future__ import annotations
 
@@ -78,6 +87,8 @@ def parse_group(payload: bytes, code: str, label: str) -> list[dict]:
         raise ValueError(f"World Bank: group {code} did not answer with [metadata, records]")
     if int(document[0].get("pages", 1)) > 1:
         raise ValueError(f"World Bank: group {code} came back in several pages")
+    if not document[1]:
+        raise ValueError(f"World Bank: group {code} answered with no members")
     return [{
         "source_agency": AGENCY,
         "aggregate_type_id": f"WB_{code}",

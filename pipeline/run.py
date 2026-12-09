@@ -14,7 +14,7 @@ from dataclasses import asdict, dataclass, field
 from pathlib import Path
 
 from . import store, validate
-from .schema import key, sort_rows
+from .schema import COLUMNS, key, sort_rows
 
 SOURCES_DIR = "sources"
 REFERENCE_DIR = "reference"
@@ -211,24 +211,42 @@ def run(config: dict, data_dir: Path, fetchers: dict, today: str,
     return report
 
 
+def _header(raw: bytes) -> tuple[str, ...]:
+    return tuple(raw.split(b"\n", 1)[0].decode("utf-8").strip("\r").split(","))
+
+
 def check(data_dir: Path) -> list[str]:
-    """Problems with what is committed. An empty list means none."""
+    """Problems with what is committed. An empty list means none.
+
+    A FILE WRITTEN BEFORE A COLUMN WAS ADDED IS IN AN OLDER LAYOUT, and that is
+    not a problem: the next run rewrites it. Its bytes are still verified
+    against provenance.json, so an edit by hand is caught either way. What it
+    is excused from is today's layout and today's required columns, which it
+    could not have known about.
+    """
     problems = []
     provenance = store.read_json(data_dir / PROVENANCE, {})
     combined = []
+    older_layout = False
     for path in sorted((data_dir / SOURCES_DIR).glob("*.csv")):
         source, raw = path.stem, path.read_bytes()
         rows = store.read(path) or []
         combined.extend(rows)
-        problems += [f"{source}: {p}" for p in validate.structural(sort_rows(rows))]
-        if store.dumps(rows) != raw:
-            problems.append(f"{source}: the file is not in the canonical form this pipeline writes")
+        if _header(raw) == COLUMNS:
+            problems += [f"{source}: {p}" for p in validate.structural(sort_rows(rows))]
+            if store.dumps(rows) != raw:
+                problems.append(
+                    f"{source}: the file is not in the canonical form this pipeline writes")
+        else:
+            older_layout = True
         recorded = provenance.get(source, {}).get("sha256")
         if recorded != store.sha256(raw):
             problems.append(f"{source}: sha256 differs from {PROVENANCE}")
     target = data_dir / COMBINED
     if not combined and not target.exists():
         return problems                      # nothing published yet
+    if older_layout:
+        return problems                      # the union is rebuilt by the next run
     if not target.is_file() or target.read_bytes() != store.dumps(combined):
         problems.append(f"{COMBINED} is not the union of the per-source files")
     return problems
