@@ -49,6 +49,26 @@ class Parsers(unittest.TestCase):
                          {"WB_REG_GLOBAL", "WB_INCOME", "WB_LENDING", "WB_ADMIN_REGION"})
         self.assertEqual(by_country["CHE"], {"WB_REG_GLOBAL", "WB_INCOME", "WB_LENDING"})
 
+    def test_world_bank_group_is_its_own_classification_with_the_apis_label(self):
+        labels = world_bank.parse_group_labels(json.dumps(
+            [{"page": 1}, [{"code": "FCV", "name": "Fragility, Conflict, and  Violence (FCV) situations"},
+                           {"code": "HPC", "name": "Heavily indebted poor countries (HIPC)"}]]).encode())
+        members = json.dumps([{"page": 1, "pages": 1},
+                              [{"id": "AFG", "iso2Code": "AF", "name": "Afghanistan"},
+                               {"id": "HTI", "iso2Code": "HT", "name": "Haiti"}]]).encode()
+        rows = world_bank.parse_group(members, "FCV", labels["FCV"])
+        self.assertEqual({(r["aggregate_type_id"], r["aggregate_type"], r["native_aggregate_code"],
+                           r["native_aggregate_name"]) for r in rows},
+                         {("WB_FCV", "Fragility, Conflict, and Violence (FCV) situations", "FCV",
+                           "Fragility, Conflict, and Violence (FCV) situations")})
+        self.assertEqual(sorted(r["country_iso3"] for r in rows), ["AFG", "HTI"])
+        with self.assertRaises(ValueError):
+            world_bank.parse_group(members, "XXX", labels.get("XXX", ""))
+
+    def test_a_group_with_no_label_fails_the_checks(self):
+        rows = sort_rows([dict(WHO[0], native_aggregate_name="")] + WHO[1:])
+        self.assertTrue(any("empty native_aggregate_name" in p for p in validate.structural(rows)))
+
     def test_namibias_alpha2_survives_as_text(self):
         with tempfile.TemporaryDirectory() as tmp:
             path = Path(tmp) / "wb.csv"

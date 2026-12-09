@@ -42,6 +42,22 @@ Columns:
 Every value is text. Read the file with type guessing switched off, or
 Namibia's `NA` becomes a missing value.
 
+### Every classification and every group has a code and a label
+
+| | code | label |
+| --- | --- | --- |
+| the classification | `aggregate_type_id`, e.g. `WB_INCOME` | `aggregate_type`, e.g. `Income Level` |
+| the group within it | `native_aggregate_code`, e.g. `UMC` | `native_aggregate_name`, e.g. `Upper middle income` |
+
+None of the four is ever blank; a source that returns a group without a
+label fails its checks and is held. Codes and labels are the agency's own.
+Two cases to know:
+
+- **An agency that names its groups and gives them no code** (UIS regions,
+  African Union regions): the name is used as the code too.
+- **UN groups** are coded with their M49 number, written with three digits
+  (`002` Africa, `419` Latin America and the Caribbean).
+
 ## How the daily run behaves
 
 **It commits only when something changed.** Files are written in a fixed
@@ -79,7 +95,7 @@ in `sources.toml` and delete its file from the `data` branch.
 
 | source | read from | groupings |
 | --- | --- | --- |
-| World Bank | API | region, income level, lending type, administrative region |
+| World Bank | API | region, income level, lending type, administrative region, and the Fragility, Conflict, and Violence (FCV) situations group |
 | WHO | API | the six WHO regions |
 | UN Statistics Division | API | SDG regions, continental (M49) regions, the older MDG regions, LDC, LLDC, SIDS and their sub-groups |
 | UNICEF | API (data warehouse) | reporting regions, programme regions, two Strategic Plan groups |
