@@ -83,5 +83,11 @@ max_shrink = 0.05
 agency = "WORLD_BANK"
 enabled = true
 url = "https://api.worldbank.org/v2/country?format=json&per_page=1000"
+# Analytical groups read besides the four classifications, by the API's own
+# code. Each becomes the classification WB_<code>. The API lists 44 such
+# codes at groups_list_url (HPC, SST, OED and others); add one here to read it.
+groups = ["FCV"]
+groups_url = "https://api.worldbank.org/v2/region/{code}/country?format=json&per_page=1000"
+groups_list_url = "https://api.worldbank.org/v2/region?format=json&per_page=1000"
 min_rows = 700
 max_shrink = 0.05

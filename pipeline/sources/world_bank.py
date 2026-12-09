@@ -4,6 +4,14 @@ One public endpoint lists every economy with all four classifications
 attached. The same list also carries the Bank's own aggregates ("World",
 "Low income"), marked by a region of "Aggregates"; those are not countries
 and are left out.
+
+ANALYTICAL GROUPS. The API also keeps groups that are not one of those four
+classifications, such as FCV, "Fragility, Conflict, and Violence (FCV)
+situations". Each is asked for by its code and answers with its member
+economies. Which ones are read is declared in sources.toml (`groups`), and
+each becomes its own classification, WB_<code>, labelled as the API labels
+it. A group the API has no label for is refused: every classification here
+has a code and a label.
 """
 from __future__ import annotations
 
@@ -52,5 +60,42 @@ def parse(payload: bytes) -> list[dict]:
     return rows
 
 
+def parse_group_labels(payload: bytes) -> dict[str, str]:
+    """Group code -> the API's label for it, from the region list."""
+    document = json.loads(payload)
+    if not isinstance(document, list) or len(document) < 2 or not isinstance(document[1], list):
+        raise ValueError("World Bank: the group list is not [metadata, records]")
+    return {(r.get("code") or "").strip(): " ".join((r.get("name") or "").split())
+            for r in document[1]}
+
+
+def parse_group(payload: bytes, code: str, label: str) -> list[dict]:
+    """The members of one analytical group."""
+    if not label:
+        raise ValueError(f"World Bank: the API has no label for group {code}")
+    document = json.loads(payload)
+    if not isinstance(document, list) or len(document) < 2 or not isinstance(document[1], list):
+        raise ValueError(f"World Bank: group {code} did not answer with [metadata, records]")
+    if int(document[0].get("pages", 1)) > 1:
+        raise ValueError(f"World Bank: group {code} came back in several pages")
+    return [{
+        "source_agency": AGENCY,
+        "aggregate_type_id": f"WB_{code}",
+        "aggregate_type": label,
+        "native_aggregate_code": code,
+        "native_aggregate_name": label,
+        "country_iso3": record.get("id", ""),
+        "country_iso2": record.get("iso2Code", ""),
+        "native_country_name": record.get("name", ""),
+    } for record in document[1]]
+
+
 def fetch(config: dict, get=http.get) -> list[dict]:
-    return parse(get(config["url"]))
+    rows = parse(get(config["url"]))
+    groups = config.get("groups") or []
+    if groups:
+        labels = parse_group_labels(get(config["groups_list_url"]))
+        for code in groups:
+            rows += parse_group(get(config["groups_url"].format(code=code)), code,
+                                labels.get(code, ""))
+    return rows
