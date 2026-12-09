@@ -1,0 +1,65 @@
+source_agency,aggregate_type_id,aggregate_type,native_aggregate_code,native_aggregate_name,country_iso3,native_country_name
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,AFG,Afghanistan
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,AGO,Angola
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,BDI,Burundi
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,BEN,Benin
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,BFA,Burkina Faso
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,BGD,Bangladesh
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,BOL,Bolivia
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,BWA,Botswana
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,CAF,Central African Republic
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,CIV,Cote d'Ivoire
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,CMR,Cameroon
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,COD,Congo DR
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,COG,Congo
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,COM,Comoros
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,DJI,Djibouti
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,ERI,Eritrea
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,ETH,Ethiopia
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,GAB,Gabon
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,GHA,Ghana
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,GIN,Guinea
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,GMB,Gambia
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,GNB,Guinea-Bissau
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,GNQ,Equatorial Guinea
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,HTI,Haiti
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,IND,India
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,KEN,Kenya
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,KHM,Cambodia
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,KIR,Kiribati
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,LAO,Lao PDR
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,LBR,Liberia
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,LSO,Lesotho
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,MDG,Madagascar
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,MLI,Mali
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,MMR,Myanmar
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,MOZ,Mozambique
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,MRT,Mauritania
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,MWI,Malawi
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,NAM,Namibia
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,NER,Niger
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,NGA,Nigeria
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,NPL,Nepal
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,PAK,Pakistan
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,PHL,Philippines
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,PNG,Papua New Guinea
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,PRK,Democratic People's Republic of Korea
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,RWA,Rwanda
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,SDN,Sudan
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,SEN,Senegal
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,SLE,Sierra Leone
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,SOM,Somalia
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,SSD,South Sudan
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,STP,Sao Tome and Principe
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,SWZ,Eswatini
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,TCD,Chad
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,TGO,Togo
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,TJK,Tajikistan
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,TKM,Turkmenistan
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,TLS,Timor-Leste
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,TZA,Tanzania
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,UGA,Uganda
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,YEM,Yemen
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,ZAF,South Africa
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,ZMB,Zambia
+UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,PRIORITY,Vitamin A supplementation priority countries,ZWE,Zimbabwe

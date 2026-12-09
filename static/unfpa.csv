@@ -1,0 +1,154 @@
+source_agency,aggregate_type_id,aggregate_type,native_aggregate_code,native_aggregate_name,country_iso3,native_country_name
+UNFPA,UNFPA_REGIONS,UNFPA regions,Arab States,Arab States,DJI,Djibouti
+UNFPA,UNFPA_REGIONS,UNFPA regions,Arab States,Arab States,DZA,Algeria
+UNFPA,UNFPA_REGIONS,UNFPA regions,Arab States,Arab States,EGY,Egypt
+UNFPA,UNFPA_REGIONS,UNFPA regions,Arab States,Arab States,IRQ,Iraq
+UNFPA,UNFPA_REGIONS,UNFPA regions,Arab States,Arab States,JOR,Jordan
+UNFPA,UNFPA_REGIONS,UNFPA regions,Arab States,Arab States,LBN,Lebanon
+UNFPA,UNFPA_REGIONS,UNFPA regions,Arab States,Arab States,LBY,Libya
+UNFPA,UNFPA_REGIONS,UNFPA regions,Arab States,Arab States,MAR,Morocco
+UNFPA,UNFPA_REGIONS,UNFPA regions,Arab States,Arab States,PSE,State of Palestine
+UNFPA,UNFPA_REGIONS,UNFPA regions,Arab States,Arab States,SDN,Sudan
+UNFPA,UNFPA_REGIONS,UNFPA regions,Arab States,Arab States,SOM,Somalia
+UNFPA,UNFPA_REGIONS,UNFPA regions,Arab States,Arab States,SYR,Syrian Arab Republic
+UNFPA,UNFPA_REGIONS,UNFPA regions,Arab States,Arab States,TUN,Tunisia
+UNFPA,UNFPA_REGIONS,UNFPA regions,Arab States,Arab States,YEM,Yemen
+UNFPA,UNFPA_REGIONS,UNFPA regions,Asia and the Pacific,Asia and the Pacific,AFG,Afghanistan
+UNFPA,UNFPA_REGIONS,UNFPA regions,Asia and the Pacific,Asia and the Pacific,BGD,Bangladesh
+UNFPA,UNFPA_REGIONS,UNFPA regions,Asia and the Pacific,Asia and the Pacific,BTN,Bhutan
+UNFPA,UNFPA_REGIONS,UNFPA regions,Asia and the Pacific,Asia and the Pacific,CHN,China
+UNFPA,UNFPA_REGIONS,UNFPA regions,Asia and the Pacific,Asia and the Pacific,COK,Cook Islands
+UNFPA,UNFPA_REGIONS,UNFPA regions,Asia and the Pacific,Asia and the Pacific,FJI,Fiji
+UNFPA,UNFPA_REGIONS,UNFPA regions,Asia and the Pacific,Asia and the Pacific,FSM,Federated States of Micronesia
+UNFPA,UNFPA_REGIONS,UNFPA regions,Asia and the Pacific,Asia and the Pacific,IDN,Indonesia
+UNFPA,UNFPA_REGIONS,UNFPA regions,Asia and the Pacific,Asia and the Pacific,IND,India
+UNFPA,UNFPA_REGIONS,UNFPA regions,Asia and the Pacific,Asia and the Pacific,IRN,Iran (Islamic Republic of)
+UNFPA,UNFPA_REGIONS,UNFPA regions,Asia and the Pacific,Asia and the Pacific,JPN,Japan
+UNFPA,UNFPA_REGIONS,UNFPA regions,Asia and the Pacific,Asia and the Pacific,KHM,Cambodia
+UNFPA,UNFPA_REGIONS,UNFPA regions,Asia and the Pacific,Asia and the Pacific,KIR,Kiribati
+UNFPA,UNFPA_REGIONS,UNFPA regions,Asia and the Pacific,Asia and the Pacific,LAO,Lao People's Democratic Republic
+UNFPA,UNFPA_REGIONS,UNFPA regions,Asia and the Pacific,Asia and the Pacific,LKA,Sri Lanka
+UNFPA,UNFPA_REGIONS,UNFPA regions,Asia and the Pacific,Asia and the Pacific,MDV,Maldives
+UNFPA,UNFPA_REGIONS,UNFPA regions,Asia and the Pacific,Asia and the Pacific,MHL,Marshall Islands
+UNFPA,UNFPA_REGIONS,UNFPA regions,Asia and the Pacific,Asia and the Pacific,MMR,Myanmar
+UNFPA,UNFPA_REGIONS,UNFPA regions,Asia and the Pacific,Asia and the Pacific,MNG,Mongolia
+UNFPA,UNFPA_REGIONS,UNFPA regions,Asia and the Pacific,Asia and the Pacific,MYS,Malaysia
+UNFPA,UNFPA_REGIONS,UNFPA regions,Asia and the Pacific,Asia and the Pacific,NIU,Niue
+UNFPA,UNFPA_REGIONS,UNFPA regions,Asia and the Pacific,Asia and the Pacific,NPL,Nepal
+UNFPA,UNFPA_REGIONS,UNFPA regions,Asia and the Pacific,Asia and the Pacific,NRU,Nauru
+UNFPA,UNFPA_REGIONS,UNFPA regions,Asia and the Pacific,Asia and the Pacific,PAK,Pakistan
+UNFPA,UNFPA_REGIONS,UNFPA regions,Asia and the Pacific,Asia and the Pacific,PHL,Philippines
+UNFPA,UNFPA_REGIONS,UNFPA regions,Asia and the Pacific,Asia and the Pacific,PLW,Palau
+UNFPA,UNFPA_REGIONS,UNFPA regions,Asia and the Pacific,Asia and the Pacific,PNG,Papua New Guinea
+UNFPA,UNFPA_REGIONS,UNFPA regions,Asia and the Pacific,Asia and the Pacific,PRK,Democratic People's Republic of Korea
+UNFPA,UNFPA_REGIONS,UNFPA regions,Asia and the Pacific,Asia and the Pacific,SLB,Solomon Islands
+UNFPA,UNFPA_REGIONS,UNFPA regions,Asia and the Pacific,Asia and the Pacific,THA,Thailand
+UNFPA,UNFPA_REGIONS,UNFPA regions,Asia and the Pacific,Asia and the Pacific,TKL,Tokelau Islands
+UNFPA,UNFPA_REGIONS,UNFPA regions,Asia and the Pacific,Asia and the Pacific,TLS,Timor-Leste
+UNFPA,UNFPA_REGIONS,UNFPA regions,Asia and the Pacific,Asia and the Pacific,TON,Tonga
+UNFPA,UNFPA_REGIONS,UNFPA regions,Asia and the Pacific,Asia and the Pacific,TUV,Tuvalu
+UNFPA,UNFPA_REGIONS,UNFPA regions,Asia and the Pacific,Asia and the Pacific,VNM,Viet Nam
+UNFPA,UNFPA_REGIONS,UNFPA regions,Asia and the Pacific,Asia and the Pacific,VUT,Vanuatu
+UNFPA,UNFPA_REGIONS,UNFPA regions,Asia and the Pacific,Asia and the Pacific,WSM,Samoa
+UNFPA,UNFPA_REGIONS,UNFPA regions,East and Southern Africa,East and Southern Africa,AGO,Angola
+UNFPA,UNFPA_REGIONS,UNFPA regions,East and Southern Africa,East and Southern Africa,BDI,Burundi
+UNFPA,UNFPA_REGIONS,UNFPA regions,East and Southern Africa,East and Southern Africa,BWA,Botswana
+UNFPA,UNFPA_REGIONS,UNFPA regions,East and Southern Africa,East and Southern Africa,COD,Democratic Republic of the Congo
+UNFPA,UNFPA_REGIONS,UNFPA regions,East and Southern Africa,East and Southern Africa,COM,Comoros
+UNFPA,UNFPA_REGIONS,UNFPA regions,East and Southern Africa,East and Southern Africa,ERI,Eritrea
+UNFPA,UNFPA_REGIONS,UNFPA regions,East and Southern Africa,East and Southern Africa,ETH,Ethiopia
+UNFPA,UNFPA_REGIONS,UNFPA regions,East and Southern Africa,East and Southern Africa,KEN,Kenya
+UNFPA,UNFPA_REGIONS,UNFPA regions,East and Southern Africa,East and Southern Africa,LSO,Lesotho
+UNFPA,UNFPA_REGIONS,UNFPA regions,East and Southern Africa,East and Southern Africa,MDG,Madagascar
+UNFPA,UNFPA_REGIONS,UNFPA regions,East and Southern Africa,East and Southern Africa,MOZ,Mozambique
+UNFPA,UNFPA_REGIONS,UNFPA regions,East and Southern Africa,East and Southern Africa,MWI,Malawi
+UNFPA,UNFPA_REGIONS,UNFPA regions,East and Southern Africa,East and Southern Africa,NAM,Namibia
+UNFPA,UNFPA_REGIONS,UNFPA regions,East and Southern Africa,East and Southern Africa,RWA,Rwanda
+UNFPA,UNFPA_REGIONS,UNFPA regions,East and Southern Africa,East and Southern Africa,SSD,South Sudan
+UNFPA,UNFPA_REGIONS,UNFPA regions,East and Southern Africa,East and Southern Africa,SWZ,Eswatini
+UNFPA,UNFPA_REGIONS,UNFPA regions,East and Southern Africa,East and Southern Africa,SYC,Seychelles
+UNFPA,UNFPA_REGIONS,UNFPA regions,East and Southern Africa,East and Southern Africa,TZA,United Republic of Tanzania
+UNFPA,UNFPA_REGIONS,UNFPA regions,East and Southern Africa,East and Southern Africa,UGA,Uganda
+UNFPA,UNFPA_REGIONS,UNFPA regions,East and Southern Africa,East and Southern Africa,ZAF,South Africa
+UNFPA,UNFPA_REGIONS,UNFPA regions,East and Southern Africa,East and Southern Africa,ZMB,Zambia
+UNFPA,UNFPA_REGIONS,UNFPA regions,East and Southern Africa,East and Southern Africa,ZWE,Zimbabwe
+UNFPA,UNFPA_REGIONS,UNFPA regions,Eastern Europe and Central Asia,Eastern Europe and Central Asia,ALB,Albania
+UNFPA,UNFPA_REGIONS,UNFPA regions,Eastern Europe and Central Asia,Eastern Europe and Central Asia,ARM,Armenia
+UNFPA,UNFPA_REGIONS,UNFPA regions,Eastern Europe and Central Asia,Eastern Europe and Central Asia,BIH,Bosnia and Herzegovina
+UNFPA,UNFPA_REGIONS,UNFPA regions,Eastern Europe and Central Asia,Eastern Europe and Central Asia,BLR,Belarus
+UNFPA,UNFPA_REGIONS,UNFPA regions,Eastern Europe and Central Asia,Eastern Europe and Central Asia,GEO,Georgia
+UNFPA,UNFPA_REGIONS,UNFPA regions,Eastern Europe and Central Asia,Eastern Europe and Central Asia,KAZ,Kazakhstan
+UNFPA,UNFPA_REGIONS,UNFPA regions,Eastern Europe and Central Asia,Eastern Europe and Central Asia,KGZ,Kyrgyzstan
+UNFPA,UNFPA_REGIONS,UNFPA regions,Eastern Europe and Central Asia,Eastern Europe and Central Asia,MDA,Republic of Moldova
+UNFPA,UNFPA_REGIONS,UNFPA regions,Eastern Europe and Central Asia,Eastern Europe and Central Asia,MKD,North Macedonia
+UNFPA,UNFPA_REGIONS,UNFPA regions,Eastern Europe and Central Asia,Eastern Europe and Central Asia,SRB,Serbia
+UNFPA,UNFPA_REGIONS,UNFPA regions,Eastern Europe and Central Asia,Eastern Europe and Central Asia,TJK,Tajikistan
+UNFPA,UNFPA_REGIONS,UNFPA regions,Eastern Europe and Central Asia,Eastern Europe and Central Asia,TKM,Turkmenistan
+UNFPA,UNFPA_REGIONS,UNFPA regions,Eastern Europe and Central Asia,Eastern Europe and Central Asia,TUR,Türkiye
+UNFPA,UNFPA_REGIONS,UNFPA regions,Eastern Europe and Central Asia,Eastern Europe and Central Asia,UKR,Ukraine
+UNFPA,UNFPA_REGIONS,UNFPA regions,Eastern Europe and Central Asia,Eastern Europe and Central Asia,UZB,Uzbekistan
+UNFPA,UNFPA_REGIONS,UNFPA regions,Eastern Europe and Central Asia,Eastern Europe and Central Asia,XKX,Kosovo (UNSCR 1244)
+UNFPA,UNFPA_REGIONS,UNFPA regions,Latin America and the Caribbean,Latin America and the Caribbean,ABW,Aruba
+UNFPA,UNFPA_REGIONS,UNFPA regions,Latin America and the Caribbean,Latin America and the Caribbean,AIA,Anguilla
+UNFPA,UNFPA_REGIONS,UNFPA regions,Latin America and the Caribbean,Latin America and the Caribbean,ARG,Argentina
+UNFPA,UNFPA_REGIONS,UNFPA regions,Latin America and the Caribbean,Latin America and the Caribbean,ATG,Antigua and Barbuda
+UNFPA,UNFPA_REGIONS,UNFPA regions,Latin America and the Caribbean,Latin America and the Caribbean,BHS,Bahamas
+UNFPA,UNFPA_REGIONS,UNFPA regions,Latin America and the Caribbean,Latin America and the Caribbean,BLZ,Belize
+UNFPA,UNFPA_REGIONS,UNFPA regions,Latin America and the Caribbean,Latin America and the Caribbean,BMU,Bermuda
+UNFPA,UNFPA_REGIONS,UNFPA regions,Latin America and the Caribbean,Latin America and the Caribbean,BOL,Bolivia (Plurinational State of)
+UNFPA,UNFPA_REGIONS,UNFPA regions,Latin America and the Caribbean,Latin America and the Caribbean,BRA,Brazil
+UNFPA,UNFPA_REGIONS,UNFPA regions,Latin America and the Caribbean,Latin America and the Caribbean,BRB,Barbados
+UNFPA,UNFPA_REGIONS,UNFPA regions,Latin America and the Caribbean,Latin America and the Caribbean,COL,Colombia
+UNFPA,UNFPA_REGIONS,UNFPA regions,Latin America and the Caribbean,Latin America and the Caribbean,CRI,Costa Rica
+UNFPA,UNFPA_REGIONS,UNFPA regions,Latin America and the Caribbean,Latin America and the Caribbean,CUB,Cuba
+UNFPA,UNFPA_REGIONS,UNFPA regions,Latin America and the Caribbean,Latin America and the Caribbean,CUW,Curacao
+UNFPA,UNFPA_REGIONS,UNFPA regions,Latin America and the Caribbean,Latin America and the Caribbean,CYM,Cayman Islands
+UNFPA,UNFPA_REGIONS,UNFPA regions,Latin America and the Caribbean,Latin America and the Caribbean,DMA,Dominica
+UNFPA,UNFPA_REGIONS,UNFPA regions,Latin America and the Caribbean,Latin America and the Caribbean,DOM,Dominican Republic
+UNFPA,UNFPA_REGIONS,UNFPA regions,Latin America and the Caribbean,Latin America and the Caribbean,ECU,Ecuador
+UNFPA,UNFPA_REGIONS,UNFPA regions,Latin America and the Caribbean,Latin America and the Caribbean,GRD,Grenada
+UNFPA,UNFPA_REGIONS,UNFPA regions,Latin America and the Caribbean,Latin America and the Caribbean,GTM,Guatemala
+UNFPA,UNFPA_REGIONS,UNFPA regions,Latin America and the Caribbean,Latin America and the Caribbean,GUY,Guyana
+UNFPA,UNFPA_REGIONS,UNFPA regions,Latin America and the Caribbean,Latin America and the Caribbean,HND,Honduras
+UNFPA,UNFPA_REGIONS,UNFPA regions,Latin America and the Caribbean,Latin America and the Caribbean,HTI,Haiti
+UNFPA,UNFPA_REGIONS,UNFPA regions,Latin America and the Caribbean,Latin America and the Caribbean,JAM,Jamaica
+UNFPA,UNFPA_REGIONS,UNFPA regions,Latin America and the Caribbean,Latin America and the Caribbean,KNA,St. Kitts and Nevis
+UNFPA,UNFPA_REGIONS,UNFPA regions,Latin America and the Caribbean,Latin America and the Caribbean,LCA,St. Lucia
+UNFPA,UNFPA_REGIONS,UNFPA regions,Latin America and the Caribbean,Latin America and the Caribbean,MEX,Mexico
+UNFPA,UNFPA_REGIONS,UNFPA regions,Latin America and the Caribbean,Latin America and the Caribbean,MSR,Montserrat
+UNFPA,UNFPA_REGIONS,UNFPA regions,Latin America and the Caribbean,Latin America and the Caribbean,NIC,Nicaragua
+UNFPA,UNFPA_REGIONS,UNFPA regions,Latin America and the Caribbean,Latin America and the Caribbean,PAN,Panama
+UNFPA,UNFPA_REGIONS,UNFPA regions,Latin America and the Caribbean,Latin America and the Caribbean,PER,Peru
+UNFPA,UNFPA_REGIONS,UNFPA regions,Latin America and the Caribbean,Latin America and the Caribbean,PRY,Paraguay
+UNFPA,UNFPA_REGIONS,UNFPA regions,Latin America and the Caribbean,Latin America and the Caribbean,SLV,El Salvador
+UNFPA,UNFPA_REGIONS,UNFPA regions,Latin America and the Caribbean,Latin America and the Caribbean,SUR,Suriname
+UNFPA,UNFPA_REGIONS,UNFPA regions,Latin America and the Caribbean,Latin America and the Caribbean,SXM,Sint Maarten
+UNFPA,UNFPA_REGIONS,UNFPA regions,Latin America and the Caribbean,Latin America and the Caribbean,TCA,Turks and Caicos Islands
+UNFPA,UNFPA_REGIONS,UNFPA regions,Latin America and the Caribbean,Latin America and the Caribbean,TTO,Trinidad and Tobago
+UNFPA,UNFPA_REGIONS,UNFPA regions,Latin America and the Caribbean,Latin America and the Caribbean,URY,Uruguay
+UNFPA,UNFPA_REGIONS,UNFPA regions,Latin America and the Caribbean,Latin America and the Caribbean,VCT,St. Vincent and the Grenadines
+UNFPA,UNFPA_REGIONS,UNFPA regions,Latin America and the Caribbean,Latin America and the Caribbean,VEN,Venezuela (Bolivarian Republic of)
+UNFPA,UNFPA_REGIONS,UNFPA regions,Latin America and the Caribbean,Latin America and the Caribbean,VGB,British Virgin Islands
+UNFPA,UNFPA_REGIONS,UNFPA regions,West and Central Africa,West and Central Africa,BEN,Benin
+UNFPA,UNFPA_REGIONS,UNFPA regions,West and Central Africa,West and Central Africa,BFA,Burkina Faso
+UNFPA,UNFPA_REGIONS,UNFPA regions,West and Central Africa,West and Central Africa,CAF,Central African Republic
+UNFPA,UNFPA_REGIONS,UNFPA regions,West and Central Africa,West and Central Africa,CIV,Cote d'Ivoire
+UNFPA,UNFPA_REGIONS,UNFPA regions,West and Central Africa,West and Central Africa,CMR,Cameroon
+UNFPA,UNFPA_REGIONS,UNFPA regions,West and Central Africa,West and Central Africa,COG,Republic of the Congo
+UNFPA,UNFPA_REGIONS,UNFPA regions,West and Central Africa,West and Central Africa,CPV,Cabo Verde
+UNFPA,UNFPA_REGIONS,UNFPA regions,West and Central Africa,West and Central Africa,GAB,Gabon
+UNFPA,UNFPA_REGIONS,UNFPA regions,West and Central Africa,West and Central Africa,GHA,Ghana
+UNFPA,UNFPA_REGIONS,UNFPA regions,West and Central Africa,West and Central Africa,GIN,Guinea
+UNFPA,UNFPA_REGIONS,UNFPA regions,West and Central Africa,West and Central Africa,GMB,Gambia
+UNFPA,UNFPA_REGIONS,UNFPA regions,West and Central Africa,West and Central Africa,GNB,Guinea-Bissau
+UNFPA,UNFPA_REGIONS,UNFPA regions,West and Central Africa,West and Central Africa,GNQ,Equatorial Guinea
+UNFPA,UNFPA_REGIONS,UNFPA regions,West and Central Africa,West and Central Africa,LBR,Liberia
+UNFPA,UNFPA_REGIONS,UNFPA regions,West and Central Africa,West and Central Africa,MLI,Mali
+UNFPA,UNFPA_REGIONS,UNFPA regions,West and Central Africa,West and Central Africa,MRT,Mauritania
+UNFPA,UNFPA_REGIONS,UNFPA regions,West and Central Africa,West and Central Africa,NER,Niger
+UNFPA,UNFPA_REGIONS,UNFPA regions,West and Central Africa,West and Central Africa,NGA,Nigeria
+UNFPA,UNFPA_REGIONS,UNFPA regions,West and Central Africa,West and Central Africa,SEN,Senegal
+UNFPA,UNFPA_REGIONS,UNFPA regions,West and Central Africa,West and Central Africa,SLE,Sierra Leone
+UNFPA,UNFPA_REGIONS,UNFPA regions,West and Central Africa,West and Central Africa,STP,Sao Tome and Principe
+UNFPA,UNFPA_REGIONS,UNFPA regions,West and Central Africa,West and Central Africa,TCD,Chad
+UNFPA,UNFPA_REGIONS,UNFPA regions,West and Central Africa,West and Central Africa,TGO,Togo
