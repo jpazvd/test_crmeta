@@ -111,7 +111,7 @@ in `sources.toml` and delete its file from the `data` branch.
 | World Bank | API | region, income level, lending status (IBRD, Blend, IDA), administrative region, and 31 analytical groups as membership indicators: FCV situations, HIPC, small states, OECD members, European Union, euro area, Arab World, demographic-dividend groups and others |
 | WHO | API | the six WHO regions |
 | WHO World malaria report | file (Annex 3A of the latest edition) | malaria-endemic countries and areas, as a membership indicator |
-| Gavi, the Vaccine Alliance | web page | countries eligible for Gavi support, by phase: initial self-financing, preparatory transition, accelerated transition |
+| Gavi, the Vaccine Alliance | web pages | countries eligible for Gavi support, by phase: initial self-financing, preparatory transition, accelerated transition; and Gavi's partner countries (eligible now or formerly), by region |
 | UNFPA | list kept by hand | the six UNFPA regions |
 | UNICEF (nutrition) | list kept by hand | vitamin A supplementation priority countries, as a membership indicator |
 | UN regional commissions (ECA, ECE, ECLAC, ESCAP, ESCWA) | lists kept by hand | members and associate members of ECE, ECLAC, ESCAP and ESCWA; the subregions ECA, ESCAP and ESCWA publish |
