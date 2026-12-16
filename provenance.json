@@ -162,9 +162,9 @@
   },
   "unsd": {
     "agency": "UNSD",
-    "last_changed": "2026-12-09",
-    "rows": 1886,
-    "sha256": "3db7852c3ce9c749097b8309948c473594044984c14bfa1447082f885dd51183",
+    "last_changed": "2026-12-16",
+    "rows": 1884,
+    "sha256": "57dc84ecd67946894a6026fa7506ab93c94f26a02382aaae267afeb15a0cbabe",
     "url": "https://unstats.un.org/sdgs/UNSDGAPIV5/v1/sdg/GeoArea/Tree"
   },
   "vas_priority": {
