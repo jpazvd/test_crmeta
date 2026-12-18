@@ -42,17 +42,17 @@ class WhoMembership(unittest.TestCase):
         self.assertEqual([(r["country_iso3"], r["country_iso2"], r["native_country_name"]) for r in rows],
                          [("AFG", "AF", "Afghanistan"), ("CIV", "CI", "Côte d’Ivoire"),
                           ("USA", "US", "United States of America")])
-        self.assertEqual({(r["aggregate_type_id"], r["native_aggregate_code"]) for r in rows},
-                         {("WHO_MEMBERS", "Member States")})
+        self.assertEqual({(r["aggregate_type_id"], r["aggregate_type"], r["native_aggregate_code"],
+                           r["native_aggregate_name"]) for r in rows},
+                         {("WHO_MEMBERS", "WHO Member States", "M", "Member State")})
         self.assertEqual(validate.structural(sort_rows(rows)), [])
 
-    def test_associate_members_are_status_a_under_their_published_codes(self):
+    def test_associate_members_are_status_a_under_whos_own_code_and_label(self):
         rows = who.parse_status(RECORDS, "A")
         self.assertEqual([r["country_iso3"] for r in rows], ["PRI", "TKL"])
         self.assertEqual({(r["aggregate_type_id"], r["aggregate_type"], r["native_aggregate_code"],
                            r["native_aggregate_name"]) for r in rows},
-                         {("WHO_ASSOCIATE_MEMBERS", "WHO Associate Members", "Associate Members",
-                           "Associate Members")})
+                         {("WHO_ASSOCIATE_MEMBERS", "WHO Associate Members", "A", "Associate Member")})
 
     def test_territories_and_non_members_are_in_neither(self):
         codes = {r["country_iso3"] for s in ("M", "A") for r in who.parse_status(RECORDS, s)}
