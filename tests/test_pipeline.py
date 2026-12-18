@@ -25,9 +25,10 @@ WHO = who.parse_regions(json.loads((FIXTURES / "who_groups.json").read_bytes())[
                         json.loads((FIXTURES / "who_countries.json").read_bytes())["value"])
 
 CONFIG = {
-    "who": {"agency": "WHO", "enabled": True, "url": "who://", "min_rows": 2, "max_shrink": 0.3},
+    "who": {"agency": "WHO", "enabled": True, "url": "who://", "min_rows": 2, "max_shrink": 0.3,
+            "country_id": "M49"},
     "world_bank": {"agency": "WORLD_BANK", "enabled": True, "url": "wb://", "min_rows": 2,
-                   "max_shrink": 0.3},
+                   "max_shrink": 0.3, "country_id": "ISO3"},
     "planned": {"agency": "X", "enabled": False, "url": "x://"},
 }
 
@@ -386,6 +387,15 @@ class MoreParsers(unittest.TestCase):
                 self.assertEqual({r["source_agency"] for r in rows}, {settings["agency"]})
                 self.assertTrue((ROOT / settings["file"]).with_suffix(".md").is_file())
 
+    def test_every_source_in_sources_toml_says_what_identifies_a_country(self):
+        config = run_module.load_config(ROOT / "sources.toml")
+        for source, settings in config.items():
+            with self.subTest(source=source):
+                self.assertIn(settings.get("country_id"), run_module.COUNTRY_IDS)
+                # A hand-kept list is coded by hand, and only a hand-kept list is.
+                self.assertEqual(settings["country_id"] == "name, coded by hand",
+                                 bool(settings.get("file")))
+
     def test_a_world_bank_group_with_no_members_is_refused(self):
         with self.assertRaises(ValueError):
             world_bank.parse_group(json.dumps([{"page": 1, "pages": 1}, []]).encode(), "FCV", "x")
@@ -680,7 +690,32 @@ class Runs(unittest.TestCase):
     def test_the_m49_list_has_country_codes_but_no_groups(self):
         report = self.with_m49(lambda s: m49.parse(M49), returning(WHO), "2026-01-01")
         row = self.summary_row(report, "m49")
-        self.assertEqual((row["groups"], row["unique country codes"]), ("", "3"))
+        self.assertEqual((row["groups"], row["unique country codes"], row["countries with a group"],
+                          row["missing fields"]), ("", "3", "", "none"))
+
+    def test_the_summary_names_each_agencys_country_id_and_checks_every_field(self):
+        report = self.go(returning(WHO))
+        who_row = self.summary_row(report, "who")
+        self.assertEqual((who_row["agency's country id"], who_row["countries with a group"],
+                          who_row["missing fields"]), ("M49", "4", "none"))
+        self.assertEqual(self.summary_row(report, "world_bank")["agency's country id"], "ISO3")
+
+    def test_a_blank_country_name_is_published_and_counted(self):
+        unnamed = [dict(r, native_country_name="") if r["country_iso3"] == "KEN" else r for r in WHO]
+        report = self.go(returning(unnamed))
+        row = self.summary_row(report, "who")
+        self.assertEqual((row["status"], row["missing fields"], row["countries with a group"]),
+                         ("new", "country name: 1", "4"))
+
+    def test_a_country_listed_without_a_group_code_shows_in_the_counts(self):
+        # The checks refuse such a row before it is published; the counts are
+        # there to show it if one ever gets through.
+        outcome = run_module.Outcome(source="who", status="unchanged")
+        rows = [dict(r, native_aggregate_code="") if r["country_iso3"] == "KEN" else r for r in WHO]
+        rows.append(dict(WHO[0], country_iso3=" "))          # and one with no country code
+        run_module._count(outcome, rows)
+        self.assertEqual((outcome.countries, outcome.countries_with_group, outcome.missing),
+                         (4, 3, {"country code": 1, "group code": 1}))
 
     def assert_held(self, failing_fetch, reason_part):
         self.go(returning(WHO))
