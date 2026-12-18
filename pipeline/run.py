@@ -93,6 +93,10 @@ class Outcome:
     rows: int = 0                    # rows now published for this source
     added: int = 0
     removed: int = 0
+    #: In the rows now published: groups (a code within a classification) and
+    #: distinct country codes (ISO alpha-3). The M49 list has no groups: None.
+    groups: int | None = None
+    countries: int = 0
     reasons: list[str] = field(default_factory=list)
     #: Classifications held inside a source that otherwise updated, with why.
     held_parts: dict[str, str] = field(default_factory=dict)
@@ -156,6 +160,7 @@ def _m49_reference(settings: dict, data_dir: Path, fetch, today: str,
             report.still_held.append(M49)
     published = store.read(path) or []
     outcome.rows = len(published)
+    outcome.countries = len({e["country_iso3"] for e in published if e.get("country_iso3")})
     report.outcomes.append(outcome)
     return {e["country_iso3"]: e for e in published}, wrote
 
@@ -172,6 +177,13 @@ def _stamp(rows: list[dict], reference: dict) -> list[dict]:
             if not row.get("country_iso2"):
                 row["country_iso2"] = entry["country_iso2"]
     return rows
+
+
+def _count(outcome: Outcome, rows: list[dict]) -> None:
+    """The groups and distinct country codes in the rows published for a source."""
+    outcome.groups = len({(r.get("aggregate_type_id"), r.get("native_aggregate_code"))
+                          for r in rows})
+    outcome.countries = len({r.get("country_iso3") for r in rows if r.get("country_iso3")})
 
 
 def _keep_held_parts(answer: list[dict], previous: list[dict] | None) -> tuple[list[dict], dict]:
@@ -282,6 +294,7 @@ def run(config: dict, data_dir: Path, fetchers: dict, today: str,
                 # Rewriting them daily would commit a file every day for a
                 # message that merely alternates between two transport errors.
                 report.still_held.append(source)
+            _count(outcome, previous or [])
             report.outcomes.append(outcome)
             _timed(log, outcome, started)
             continue
@@ -310,6 +323,7 @@ def run(config: dict, data_dir: Path, fetchers: dict, today: str,
             # the sha256 stay, because the bytes are the same.
             provenance[source]["url"] = settings.get("url", "")
         outcome.rows = len(rows)
+        _count(outcome, rows)
         if source in alerts:
             del alerts[source]
             report.recovered.append(source)
@@ -373,12 +387,15 @@ def check(data_dir: Path) -> list[str]:
 def summary(report: Report) -> str:
     """The run in Markdown, for the job summary and the release notes."""
     lines = [f"## Country groupings refresh, {report.date}", "",
-             "| source | status | rows published | added | removed | note |",
-             "| --- | --- | ---: | ---: | ---: | --- |"]
+             "| source | status | rows published | groups | unique country codes | added "
+             "| removed | note |",
+             "| --- | --- | ---: | ---: | ---: | ---: | ---: | --- |"]
     for o in report.outcomes:
         notes = list(o.reasons) + [f"{t} held: {r}" for t, r in sorted(o.held_parts.items())]
         note = "; ".join(notes)
-        lines.append(f"| {o.source} | {o.status} | {o.rows} | {o.added} | {o.removed} | {note} |")
+        groups = "" if o.groups is None else o.groups
+        lines.append(f"| {o.source} | {o.status} | {o.rows} | {groups} | {o.countries} "
+                     f"| {o.added} | {o.removed} | {note} |")
     if report.new_holds or report.still_held:
         held = ", ".join(report.new_holds + report.still_held)
         lines += ["", f"**Held: {held}.** The rows published for a held source, or for a held "
