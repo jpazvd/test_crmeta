@@ -48,12 +48,15 @@ def get(url: str, timeout: int = 60, attempts: int = 3, pause: float = 10.0,
     raise FetchError(f"{url} failed after {attempts} attempts ({last})")
 
 
-def get_all(urls: list[str], get=get, workers: int = 6) -> list[bytes]:
+def get_all(urls: list[str], get=get, workers: int = 6,
+            return_exceptions: bool = False) -> list:
     """The bodies of `urls`, in the order given, fetched `workers` at a time.
 
     For a source that asks one API many questions: the source then takes about
     as long as its slowest answer, not the sum of them all. If any URL fails,
-    no new one is started and the first failure is raised.
+    no new one is started and the first failure is raised. With
+    `return_exceptions`, every URL is asked and a failure takes the place of
+    its body in the list, for a source that can use the answers it did get.
 
     The threads are daemons, not a ThreadPoolExecutor's. When a source runs
     past its time budget the run gives up on it (see run.py), and threads still
@@ -74,7 +77,12 @@ def get_all(urls: list[str], get=get, workers: int = 6) -> list[bytes]:
                 return
             try:
                 bodies[index] = get(url)
-            except BaseException as exc:          # raised again below, in the caller
+            except Exception as exc:
+                if not return_exceptions:
+                    errors.append(exc)            # raised again below, in the caller
+                    return
+                bodies[index] = exc
+            except BaseException as exc:          # never kept in the list
                 errors.append(exc)
                 return
 

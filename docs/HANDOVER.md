@@ -36,7 +36,10 @@ These were settled with the owner; keep them when adding anything.
    unchanged source makes no commit.
 2. **Hold, never delete.** A source that fails, returns nothing or fails a
    check keeps its last published rows; the hold goes to `alerts.json` and a
-   `source-alert` issue. No answer never means "the grouping is gone".
+   `source-alert` issue. No answer never means "the grouping is gone". A
+   source made of separate queries (the World Bank's groups) holds only the
+   classification that failed, as `<source>:<classification>`, and updates
+   the rest.
 3. **Every classification and every group has a code and a label.** Where an
    agency gives a group no code, its name is the code.
 4. **Only lists an agency publishes.** The table does not compute groupings

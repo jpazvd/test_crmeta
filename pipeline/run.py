@@ -13,6 +13,12 @@ that has not answered by then is held like any other failure, and the run
 moves on. Without the budget, a source that does not answer stops the whole
 run: on 11 and 18 Dec 2026 the job reached its time limit and was cancelled,
 so nothing was committed for any source and no alert was raised.
+
+A SOURCE CAN HOLD ONE CLASSIFICATION AND UPDATE THE REST. A source made of
+many separate queries (the World Bank's groups) returns a schema.Partial
+naming the classifications it could not read. Those keep their published
+rows and are held one by one, as `<source>:<aggregate_type_id>`, with their
+own alert and issue; the rest of the source is checked and written as usual.
 """
 from __future__ import annotations
 
@@ -47,19 +53,26 @@ class OverBudget(TimeoutError):
     """The source did not answer within its time budget."""
 
 
-def _within(fetch, settings: dict):
+def _within(fetch, settings: dict, published: list[dict] | None = None):
     """fetch(settings), or OverBudget if it has not returned in time.
 
     The fetch runs in a daemon thread. A thread cannot be stopped from outside,
     so one that overruns is abandoned, not killed: its answer, if it ever
     comes, is never read, and it does not keep the process open at exit.
+
+    A fetcher marked `uses_published` is also given a copy of the rows last
+    published for its source, for what it may reuse when part of its answer
+    fails (the World Bank's group labels).
     """
     seconds = float(settings.get("budget_seconds", DEFAULT_BUDGET))
     box: dict = {}
 
     def work() -> None:
         try:
-            box["rows"] = fetch(settings)
+            if getattr(fetch, "uses_published", False):
+                box["rows"] = fetch(settings, published=[dict(r) for r in published or []])
+            else:
+                box["rows"] = fetch(settings)
         except BaseException as exc:              # raised again below, in the run
             box["error"] = exc
 
@@ -81,6 +94,8 @@ class Outcome:
     added: int = 0
     removed: int = 0
     reasons: list[str] = field(default_factory=list)
+    #: Classifications held inside a source that otherwise updated, with why.
+    held_parts: dict[str, str] = field(default_factory=dict)
 
 
 @dataclass
@@ -159,10 +174,49 @@ def _stamp(rows: list[dict], reference: dict) -> list[dict]:
     return rows
 
 
+def _keep_held_parts(answer: list[dict], previous: list[dict] | None) -> tuple[list[dict], dict]:
+    """The answer, with the published rows of each classification it could not read.
+
+    A source that read only some of its classifications says so by returning
+    a schema.Partial. Its held classifications keep the rows last published,
+    so to the checks and to the file they look as they did yesterday.
+    """
+    held = dict(getattr(answer, "held", {}))
+    rows = [r for r in answer if r.get("aggregate_type_id") not in held]
+    rows += [dict(r) for r in previous or [] if r["aggregate_type_id"] in held]
+    return rows, held
+
+
+def _part_alerts(source: str, outcome: Outcome, previous: list[dict] | None, alerts: dict,
+                 report: Report, today: str) -> None:
+    """One hold per classification held inside a source, `<source>:<id>`.
+
+    They follow the rule for a source: a hold is reported on the day it
+    starts, keeps the reasons of that day, and ends when the classification
+    is read again (or is no longer asked for). Called only when the source
+    itself updated: a source held whole says nothing about its parts.
+    """
+    prefix = f"{source}:"
+    for type_id, reason in sorted(outcome.held_parts.items()):
+        name = prefix + type_id
+        if name in alerts:
+            report.still_held.append(name)
+            continue
+        report.new_holds.append(name)
+        alerts[name] = {"since": today, "reasons": [f"fetch failed: {reason}"],
+                        "published_rows": sum(1 for r in previous or []
+                                              if r["aggregate_type_id"] == type_id)}
+    for name in sorted(k for k in alerts if k.startswith(prefix)):
+        if name[len(prefix):] not in outcome.held_parts:
+            del alerts[name]
+            report.recovered.append(name)
+
+
 def _timed(log, outcome: Outcome, started: float) -> None:
     """One line per source as it finishes, so a slow source is named in the log."""
     if log:
-        log(f"{outcome.source}: {outcome.status} in {time.monotonic() - started:.1f}s")
+        parts = f"; held: {', '.join(sorted(outcome.held_parts))}" if outcome.held_parts else ""
+        log(f"{outcome.source}: {outcome.status} in {time.monotonic() - started:.1f}s{parts}")
 
 
 def run(config: dict, data_dir: Path, fetchers: dict, today: str,
@@ -195,7 +249,8 @@ def run(config: dict, data_dir: Path, fetchers: dict, today: str,
             fetch = fetchers.get(source) or (fetchers.get("static") if settings.get("file") else None)
             if fetch is None:
                 raise LookupError("enabled in sources.toml but no fetcher is registered")
-            rows = sort_rows(_stamp(_within(fetch, settings), reference))
+            rows, outcome.held_parts = _keep_held_parts(_within(fetch, settings, previous), previous)
+            rows = sort_rows(_stamp(rows, reference))
             outcome.reasons = validate.structural(rows, int(settings.get("min_rows", 1)))
         except Exception as exc:                      # held, whatever went wrong
             rows = []
@@ -206,6 +261,7 @@ def run(config: dict, data_dir: Path, fetchers: dict, today: str,
                 previous, rows, float(settings.get("max_shrink", 0.05)))
 
         if outcome.reasons:
+            outcome.held_parts = {}       # held whole: its parts are not reported apart
             # HELD. The memberships last published stay published. Only the
             # codes stamped from the M49 list are refreshed, which also brings
             # an older file up to the current columns; with no change in the
@@ -252,6 +308,7 @@ def run(config: dict, data_dir: Path, fetchers: dict, today: str,
         if source in alerts:
             del alerts[source]
             report.recovered.append(source)
+        _part_alerts(source, outcome, previous, alerts, report, today)
         report.outcomes.append(outcome)
         _timed(log, outcome, started)
 
@@ -314,12 +371,14 @@ def summary(report: Report) -> str:
              "| source | status | rows published | added | removed | note |",
              "| --- | --- | ---: | ---: | ---: | --- |"]
     for o in report.outcomes:
-        note = "; ".join(o.reasons) if o.reasons else ""
+        notes = list(o.reasons) + [f"{t} held: {r}" for t, r in sorted(o.held_parts.items())]
+        note = "; ".join(notes)
         lines.append(f"| {o.source} | {o.status} | {o.rows} | {o.added} | {o.removed} | {note} |")
     if report.new_holds or report.still_held:
         held = ", ".join(report.new_holds + report.still_held)
-        lines += ["", f"**Held: {held}.** The rows published for a held source are the ones from "
-                      "its last good run. Nothing was removed."]
+        lines += ["", f"**Held: {held}.** The rows published for a held source, or for a held "
+                      "classification (`source:classification`), are the ones from its last good "
+                      "run. Nothing was removed."]
     if report.recovered:
         lines += ["", f"Recovered: {', '.join(report.recovered)}."]
     if not report.files_changed:
