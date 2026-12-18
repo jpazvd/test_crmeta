@@ -1,6 +1,8 @@
 """One GET, with retries for the failures that are worth retrying."""
 from __future__ import annotations
 
+import queue
+import threading
 import time
 import urllib.error
 import urllib.request
@@ -44,3 +46,44 @@ def get(url: str, timeout: int = 60, attempts: int = 3, pause: float = 10.0,
         if attempt < attempts:
             time.sleep(pause * attempt)
     raise FetchError(f"{url} failed after {attempts} attempts ({last})")
+
+
+def get_all(urls: list[str], get=get, workers: int = 6) -> list[bytes]:
+    """The bodies of `urls`, in the order given, fetched `workers` at a time.
+
+    For a source that asks one API many questions: the source then takes about
+    as long as its slowest answer, not the sum of them all. If any URL fails,
+    no new one is started and the first failure is raised.
+
+    The threads are daemons, not a ThreadPoolExecutor's. When a source runs
+    past its time budget the run gives up on it (see run.py), and threads still
+    waiting on the API must not keep the process open at exit. An executor's
+    threads would: the interpreter waits for them, queued work included.
+    """
+    jobs: queue.Queue = queue.Queue()
+    for index, url in enumerate(urls):
+        jobs.put((index, url))
+    bodies: list = [None] * len(urls)
+    errors: list[BaseException] = []
+
+    def work() -> None:
+        while not errors:
+            try:
+                index, url = jobs.get_nowait()
+            except queue.Empty:
+                return
+            try:
+                bodies[index] = get(url)
+            except BaseException as exc:          # raised again below, in the caller
+                errors.append(exc)
+                return
+
+    threads = [threading.Thread(target=work, daemon=True)
+               for _ in range(max(1, min(workers, len(urls))))]
+    for thread in threads:
+        thread.start()
+    for thread in threads:
+        thread.join()
+    if errors:
+        raise errors[0]
+    return bodies

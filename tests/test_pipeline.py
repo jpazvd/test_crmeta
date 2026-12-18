@@ -6,13 +6,14 @@ import json
 import sqlite3
 import sys
 import tempfile
+import threading
 import unittest
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 
-from pipeline import alerts, run as run_module, sqlite_build, store, validate  # noqa: E402
+from pipeline import alerts, http, run as run_module, sqlite_build, store, validate  # noqa: E402
 from pipeline.http import FetchError  # noqa: E402
 from pipeline.schema import COLUMNS, sort_rows  # noqa: E402
 from pipeline.sources import (au, bis, fao, m49, oecd, static, uis, unctad, unicef, unsd,  # noqa: E402
@@ -65,6 +66,22 @@ class Parsers(unittest.TestCase):
         self.assertEqual(sorted(r["country_iso3"] for r in rows), ["AFG", "HTI"])
         with self.assertRaises(ValueError):
             world_bank.parse_group(members, "XXX", labels.get("XXX", ""))
+
+    def test_world_bank_reads_every_group_through_get_all_in_order(self):
+        labels = json.dumps([{"page": 1}, [{"code": "FCV", "name": "FCV situations"},
+                                           {"code": "HPC", "name": "HIPC"}]]).encode()
+        members = {"FCV": [{"id": "AFG", "iso2Code": "AF", "name": "Afghanistan"}],
+                   "HPC": [{"id": "HTI", "iso2Code": "HT", "name": "Haiti"}]}
+        pages = {"wb://countries": (FIXTURES / "world_bank.json").read_bytes(),
+                 "wb://groups": labels}
+        pages.update({f"wb://group/{code}": json.dumps([{"page": 1, "pages": 1}, records]).encode()
+                      for code, records in members.items()})
+        config = {"url": "wb://countries", "groups_list_url": "wb://groups",
+                  "groups_url": "wb://group/{code}", "groups": ["FCV", "HPC"]}
+        rows = world_bank.fetch(config, get=pages.__getitem__)
+        self.assertEqual(rows[:len(WB)], WB)
+        self.assertEqual([(r["aggregate_type_id"], r["country_iso3"]) for r in rows[len(WB):]],
+                         [("WB_FCV", "AFG"), ("WB_HPC", "HTI")])
 
     def test_a_group_with_no_label_fails_the_checks(self):
         rows = sort_rows([dict(WHO[0], native_aggregate_name="")] + WHO[1:])
@@ -400,6 +417,48 @@ class MoreParsers(unittest.TestCase):
 
         with self.assertRaises(FetchError):
             uis.fetch(config, get=outage, today=day)
+
+
+class GetAll(unittest.TestCase):
+    def test_bodies_come_back_in_the_order_asked_whatever_finishes_first(self):
+        first_may_finish = threading.Event()
+
+        def get(url):
+            if url == "a":
+                first_may_finish.wait(2)        # "a" answers last
+            elif url == "d":
+                first_may_finish.set()
+            return url.encode()
+
+        self.assertEqual(http.get_all(["a", "b", "c", "d"], get=get, workers=4),
+                         [b"a", b"b", b"c", b"d"])
+
+    def test_the_questions_are_asked_at_the_same_time(self):
+        # Each answer waits until three questions are open at once. Asked one
+        # after another, the barrier would time out and the call would fail.
+        barrier = threading.Barrier(3, timeout=5)
+
+        def get(url):
+            barrier.wait()
+            return url.encode()
+
+        self.assertEqual(http.get_all(["x", "y", "z"], get=get, workers=3), [b"x", b"y", b"z"])
+
+    def test_one_failure_fails_the_whole_call_and_starts_nothing_new(self):
+        asked = []
+
+        def get(url):
+            asked.append(url)
+            if url == "b":
+                raise FetchError("b failed after 3 attempts (HTTP 503)")
+            return url.encode()
+
+        with self.assertRaisesRegex(FetchError, "b failed"):
+            http.get_all(["a", "b", "c"], get=get, workers=1)
+        self.assertEqual(asked, ["a", "b"])
+
+    def test_no_urls_is_an_empty_list(self):
+        self.assertEqual(http.get_all([], get=lambda url: b"never"), [])
 
 
 class Determinism(unittest.TestCase):

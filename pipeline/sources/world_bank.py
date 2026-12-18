@@ -101,12 +101,21 @@ def parse_group(payload: bytes, code: str, label: str) -> list[dict]:
     } for record in document[1]]
 
 
+#: Groups asked for at once. The API answers most group queries in a second,
+#: but on 18 Dec 2026 some took a minute or more, and EMU answered only on
+#: its third attempt, after 152 seconds. Asked one after another that day,
+#: the groups had not finished after four minutes. Asked six at a time, the
+#: source takes about as long as its slowest group.
+WORKERS = 6
+
+
 def fetch(config: dict, get=http.get) -> list[dict]:
     rows = parse(get(config["url"]))
     groups = config.get("groups") or []
     if groups:
         labels = parse_group_labels(get(config["groups_list_url"]))
-        for code in groups:
-            rows += parse_group(get(config["groups_url"].format(code=code)), code,
-                                labels.get(code, ""))
+        payloads = http.get_all([config["groups_url"].format(code=code) for code in groups],
+                                get=get, workers=WORKERS)
+        for code, payload in zip(groups, payloads):
+            rows += parse_group(payload, code, labels.get(code, ""))
     return rows
