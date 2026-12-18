@@ -183,10 +183,10 @@
   },
   "who": {
     "agency": "WHO",
-    "last_changed": "2026-12-09",
-    "rows": 227,
-    "sha256": "d5e7a538ac1bb7b4bb359829818d19a6af9b6cf3658d2c6d3dd517b2c88474e5",
-    "url": "https://ghoapi.azureedge.net/api/DIMENSION/COUNTRY/DimensionValues"
+    "last_changed": "2026-12-18",
+    "rows": 238,
+    "sha256": "7bf202a48f39c3b3d9355a26f810e5c5a80d3969d2615ab385177c73dfacb8b2",
+    "url": "https://xmart-api-public.who.int/REFMART/REF_GROUPS_CURRENT"
   },
   "who_associates": {
     "agency": "WHO",

@@ -7875,7 +7875,7 @@ WHO,WHO_REG_GLOBAL,WHO regions,AFR,Africa,BEN,BJ,204,Benin
 WHO,WHO_REG_GLOBAL,WHO regions,AFR,Africa,BFA,BF,854,Burkina Faso
 WHO,WHO_REG_GLOBAL,WHO regions,AFR,Africa,BWA,BW,072,Botswana
 WHO,WHO_REG_GLOBAL,WHO regions,AFR,Africa,CAF,CF,140,Central African Republic
-WHO,WHO_REG_GLOBAL,WHO regions,AFR,Africa,CIV,CI,384,Cote d'Ivoire
+WHO,WHO_REG_GLOBAL,WHO regions,AFR,Africa,CIV,CI,384,Côte d’Ivoire
 WHO,WHO_REG_GLOBAL,WHO regions,AFR,Africa,CMR,CM,120,Cameroon
 WHO,WHO_REG_GLOBAL,WHO regions,AFR,Africa,COD,CD,180,Democratic Republic of the Congo
 WHO,WHO_REG_GLOBAL,WHO regions,AFR,Africa,COG,CG,178,Congo
@@ -7883,6 +7883,7 @@ WHO,WHO_REG_GLOBAL,WHO regions,AFR,Africa,COM,KM,174,Comoros
 WHO,WHO_REG_GLOBAL,WHO regions,AFR,Africa,CPV,CV,132,Cabo Verde
 WHO,WHO_REG_GLOBAL,WHO regions,AFR,Africa,DZA,DZ,012,Algeria
 WHO,WHO_REG_GLOBAL,WHO regions,AFR,Africa,ERI,ER,232,Eritrea
+WHO,WHO_REG_GLOBAL,WHO regions,AFR,Africa,ESH,EH,732,Western Sahara
 WHO,WHO_REG_GLOBAL,WHO regions,AFR,Africa,ETH,ET,231,Ethiopia
 WHO,WHO_REG_GLOBAL,WHO regions,AFR,Africa,GAB,GA,266,Gabon
 WHO,WHO_REG_GLOBAL,WHO regions,AFR,Africa,GHA,GH,288,Ghana
@@ -7903,10 +7904,10 @@ WHO,WHO_REG_GLOBAL,WHO regions,AFR,Africa,MYT,YT,175,Mayotte
 WHO,WHO_REG_GLOBAL,WHO regions,AFR,Africa,NAM,NA,516,Namibia
 WHO,WHO_REG_GLOBAL,WHO regions,AFR,Africa,NER,NE,562,Niger
 WHO,WHO_REG_GLOBAL,WHO regions,AFR,Africa,NGA,NG,566,Nigeria
-WHO,WHO_REG_GLOBAL,WHO regions,AFR,Africa,REU,RE,638,Reunion
+WHO,WHO_REG_GLOBAL,WHO regions,AFR,Africa,REU,RE,638,Réunion
 WHO,WHO_REG_GLOBAL,WHO regions,AFR,Africa,RWA,RW,646,Rwanda
 WHO,WHO_REG_GLOBAL,WHO regions,AFR,Africa,SEN,SN,686,Senegal
-WHO,WHO_REG_GLOBAL,WHO regions,AFR,Africa,SHN,SH,654,"St Helena, Ascension and Tristan da Cunha"
+WHO,WHO_REG_GLOBAL,WHO regions,AFR,Africa,SHN,SH,654,Saint Helena
 WHO,WHO_REG_GLOBAL,WHO regions,AFR,Africa,SLE,SL,694,Sierra Leone
 WHO,WHO_REG_GLOBAL,WHO regions,AFR,Africa,SSD,SS,728,South Sudan
 WHO,WHO_REG_GLOBAL,WHO regions,AFR,Africa,STP,ST,678,Sao Tome and Principe
@@ -7923,8 +7924,9 @@ WHO,WHO_REG_GLOBAL,WHO regions,AMR,Americas,ABW,AW,533,Aruba
 WHO,WHO_REG_GLOBAL,WHO regions,AMR,Americas,AIA,AI,660,Anguilla
 WHO,WHO_REG_GLOBAL,WHO regions,AMR,Americas,ARG,AR,032,Argentina
 WHO,WHO_REG_GLOBAL,WHO regions,AMR,Americas,ATG,AG,028,Antigua and Barbuda
-WHO,WHO_REG_GLOBAL,WHO regions,AMR,Americas,BES,BQ,535,"Bonaire, Saint Eustatius and Saba"
+WHO,WHO_REG_GLOBAL,WHO regions,AMR,Americas,BES,BQ,535,"Bonaire, Sint Eustatius and Saba"
 WHO,WHO_REG_GLOBAL,WHO regions,AMR,Americas,BHS,BS,044,Bahamas
+WHO,WHO_REG_GLOBAL,WHO regions,AMR,Americas,BLM,BL,652,Saint Barthélemy
 WHO,WHO_REG_GLOBAL,WHO regions,AMR,Americas,BLZ,BZ,084,Belize
 WHO,WHO_REG_GLOBAL,WHO regions,AMR,Americas,BMU,BM,060,Bermuda
 WHO,WHO_REG_GLOBAL,WHO regions,AMR,Americas,BOL,BO,068,Bolivia (Plurinational State of)
@@ -7951,6 +7953,7 @@ WHO,WHO_REG_GLOBAL,WHO regions,AMR,Americas,HTI,HT,332,Haiti
 WHO,WHO_REG_GLOBAL,WHO regions,AMR,Americas,JAM,JM,388,Jamaica
 WHO,WHO_REG_GLOBAL,WHO regions,AMR,Americas,KNA,KN,659,Saint Kitts and Nevis
 WHO,WHO_REG_GLOBAL,WHO regions,AMR,Americas,LCA,LC,662,Saint Lucia
+WHO,WHO_REG_GLOBAL,WHO regions,AMR,Americas,MAF,MF,663,Saint Martin (French part)
 WHO,WHO_REG_GLOBAL,WHO regions,AMR,Americas,MEX,MX,484,Mexico
 WHO,WHO_REG_GLOBAL,WHO regions,AMR,Americas,MSR,MS,500,Montserrat
 WHO,WHO_REG_GLOBAL,WHO regions,AMR,Americas,MTQ,MQ,474,Martinique
@@ -7970,7 +7973,7 @@ WHO,WHO_REG_GLOBAL,WHO regions,AMR,Americas,USA,US,840,United States of America
 WHO,WHO_REG_GLOBAL,WHO regions,AMR,Americas,VCT,VC,670,Saint Vincent and the Grenadines
 WHO,WHO_REG_GLOBAL,WHO regions,AMR,Americas,VEN,VE,862,Venezuela (Bolivarian Republic of)
 WHO,WHO_REG_GLOBAL,WHO regions,AMR,Americas,VGB,VG,092,British Virgin Islands
-WHO,WHO_REG_GLOBAL,WHO regions,AMR,Americas,VIR,VI,850,Virgin Islands (USA)
+WHO,WHO_REG_GLOBAL,WHO regions,AMR,Americas,VIR,VI,850,United States Virgin Islands
 WHO,WHO_REG_GLOBAL,WHO regions,EMR,Eastern Mediterranean,AFG,AF,004,Afghanistan
 WHO,WHO_REG_GLOBAL,WHO regions,EMR,Eastern Mediterranean,ARE,AE,784,United Arab Emirates
 WHO,WHO_REG_GLOBAL,WHO regions,EMR,Eastern Mediterranean,BHR,BH,048,Bahrain
@@ -8014,6 +8017,7 @@ WHO,WHO_REG_GLOBAL,WHO regions,EUR,Europe,FRA,FR,250,France
 WHO,WHO_REG_GLOBAL,WHO regions,EUR,Europe,FRO,FO,234,Faroe Islands
 WHO,WHO_REG_GLOBAL,WHO regions,EUR,Europe,GBR,GB,826,United Kingdom of Great Britain and Northern Ireland
 WHO,WHO_REG_GLOBAL,WHO regions,EUR,Europe,GEO,GE,268,Georgia
+WHO,WHO_REG_GLOBAL,WHO regions,EUR,Europe,GGY,GG,831,Guernsey
 WHO,WHO_REG_GLOBAL,WHO regions,EUR,Europe,GIB,GI,292,Gibraltar
 WHO,WHO_REG_GLOBAL,WHO regions,EUR,Europe,GRC,GR,300,Greece
 WHO,WHO_REG_GLOBAL,WHO regions,EUR,Europe,GRL,GL,304,Greenland
@@ -8024,6 +8028,7 @@ WHO,WHO_REG_GLOBAL,WHO regions,EUR,Europe,IRL,IE,372,Ireland
 WHO,WHO_REG_GLOBAL,WHO regions,EUR,Europe,ISL,IS,352,Iceland
 WHO,WHO_REG_GLOBAL,WHO regions,EUR,Europe,ISR,IL,376,Israel
 WHO,WHO_REG_GLOBAL,WHO regions,EUR,Europe,ITA,IT,380,Italy
+WHO,WHO_REG_GLOBAL,WHO regions,EUR,Europe,JEY,JE,832,Jersey
 WHO,WHO_REG_GLOBAL,WHO regions,EUR,Europe,KAZ,KZ,398,Kazakhstan
 WHO,WHO_REG_GLOBAL,WHO regions,EUR,Europe,KGZ,KG,417,Kyrgyzstan
 WHO,WHO_REG_GLOBAL,WHO regions,EUR,Europe,LIE,LI,438,Liechtenstein
@@ -8041,6 +8046,7 @@ WHO,WHO_REG_GLOBAL,WHO regions,EUR,Europe,POL,PL,616,Poland
 WHO,WHO_REG_GLOBAL,WHO regions,EUR,Europe,PRT,PT,620,Portugal
 WHO,WHO_REG_GLOBAL,WHO regions,EUR,Europe,ROU,RO,642,Romania
 WHO,WHO_REG_GLOBAL,WHO regions,EUR,Europe,RUS,RU,643,Russian Federation
+WHO,WHO_REG_GLOBAL,WHO regions,EUR,Europe,SJM,SJ,744,Svalbard and Jan Mayen
 WHO,WHO_REG_GLOBAL,WHO regions,EUR,Europe,SMR,SM,674,San Marino
 WHO,WHO_REG_GLOBAL,WHO regions,EUR,Europe,SRB,RS,688,Serbia
 WHO,WHO_REG_GLOBAL,WHO regions,EUR,Europe,SVK,SK,703,Slovakia
@@ -8051,6 +8057,7 @@ WHO,WHO_REG_GLOBAL,WHO regions,EUR,Europe,TKM,TM,795,Turkmenistan
 WHO,WHO_REG_GLOBAL,WHO regions,EUR,Europe,TUR,TR,792,Türkiye
 WHO,WHO_REG_GLOBAL,WHO regions,EUR,Europe,UKR,UA,804,Ukraine
 WHO,WHO_REG_GLOBAL,WHO regions,EUR,Europe,UZB,UZ,860,Uzbekistan
+WHO,WHO_REG_GLOBAL,WHO regions,EUR,Europe,VAT,VA,336,Holy See
 WHO,WHO_REG_GLOBAL,WHO regions,SEAR,South-East Asia,BGD,BD,050,Bangladesh
 WHO,WHO_REG_GLOBAL,WHO regions,SEAR,South-East Asia,BTN,BT,064,Bhutan
 WHO,WHO_REG_GLOBAL,WHO regions,SEAR,South-East Asia,IND,IN,356,India
@@ -8064,8 +8071,10 @@ WHO,WHO_REG_GLOBAL,WHO regions,SEAR,South-East Asia,TLS,TL,626,Timor-Leste
 WHO,WHO_REG_GLOBAL,WHO regions,WPR,Western Pacific,ASM,AS,016,American Samoa
 WHO,WHO_REG_GLOBAL,WHO regions,WPR,Western Pacific,AUS,AU,036,Australia
 WHO,WHO_REG_GLOBAL,WHO regions,WPR,Western Pacific,BRN,BN,096,Brunei Darussalam
+WHO,WHO_REG_GLOBAL,WHO regions,WPR,Western Pacific,CCK,CC,166,Cocos (Keeling) Islands
 WHO,WHO_REG_GLOBAL,WHO regions,WPR,Western Pacific,CHN,CN,156,China
 WHO,WHO_REG_GLOBAL,WHO regions,WPR,Western Pacific,COK,CK,184,Cook Islands
+WHO,WHO_REG_GLOBAL,WHO regions,WPR,Western Pacific,CXR,CX,162,Christmas Island
 WHO,WHO_REG_GLOBAL,WHO regions,WPR,Western Pacific,FJI,FJ,242,Fiji
 WHO,WHO_REG_GLOBAL,WHO regions,WPR,Western Pacific,FSM,FM,583,Micronesia (Federated States of)
 WHO,WHO_REG_GLOBAL,WHO regions,WPR,Western Pacific,GUM,GU,316,Guam
@@ -8080,9 +8089,11 @@ WHO,WHO_REG_GLOBAL,WHO regions,WPR,Western Pacific,MNG,MN,496,Mongolia
 WHO,WHO_REG_GLOBAL,WHO regions,WPR,Western Pacific,MNP,MP,580,Northern Mariana Islands
 WHO,WHO_REG_GLOBAL,WHO regions,WPR,Western Pacific,MYS,MY,458,Malaysia
 WHO,WHO_REG_GLOBAL,WHO regions,WPR,Western Pacific,NCL,NC,540,New Caledonia
+WHO,WHO_REG_GLOBAL,WHO regions,WPR,Western Pacific,NFK,NF,574,Norfolk Island
 WHO,WHO_REG_GLOBAL,WHO regions,WPR,Western Pacific,NIU,NU,570,Niue
 WHO,WHO_REG_GLOBAL,WHO regions,WPR,Western Pacific,NRU,NR,520,Naoero
 WHO,WHO_REG_GLOBAL,WHO regions,WPR,Western Pacific,NZL,NZ,554,New Zealand
+WHO,WHO_REG_GLOBAL,WHO regions,WPR,Western Pacific,PCN,PN,612,Pitcairn
 WHO,WHO_REG_GLOBAL,WHO regions,WPR,Western Pacific,PHL,PH,608,Philippines
 WHO,WHO_REG_GLOBAL,WHO regions,WPR,Western Pacific,PLW,PW,585,Palau
 WHO,WHO_REG_GLOBAL,WHO regions,WPR,Western Pacific,PNG,PG,598,Papua New Guinea
@@ -8094,7 +8105,7 @@ WHO,WHO_REG_GLOBAL,WHO regions,WPR,Western Pacific,TON,TO,776,Tonga
 WHO,WHO_REG_GLOBAL,WHO regions,WPR,Western Pacific,TUV,TV,798,Tuvalu
 WHO,WHO_REG_GLOBAL,WHO regions,WPR,Western Pacific,VNM,VN,704,Viet Nam
 WHO,WHO_REG_GLOBAL,WHO regions,WPR,Western Pacific,VUT,VU,548,Vanuatu
-WHO,WHO_REG_GLOBAL,WHO regions,WPR,Western Pacific,WLF,WF,876,Wallis and Futuna Islands
+WHO,WHO_REG_GLOBAL,WHO regions,WPR,Western Pacific,WLF,WF,876,Wallis and Futuna
 WHO,WHO_REG_GLOBAL,WHO regions,WPR,Western Pacific,WSM,WS,882,Samoa
 WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,AFG,AF,004,Afghanistan
 WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,ENDEMIC,Malaria endemic countries and areas,AGO,AO,024,Angola
