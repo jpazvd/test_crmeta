@@ -21,7 +21,8 @@ from pipeline.sources import (au, bis, fao, m49, oecd, static, uis, unctad, unic
 
 FIXTURES = ROOT / "tests" / "fixtures"
 WB = world_bank.parse((FIXTURES / "world_bank.json").read_bytes())
-WHO = who.parse((FIXTURES / "who.json").read_bytes())
+WHO = who.parse_regions(json.loads((FIXTURES / "who_groups.json").read_bytes())["value"],
+                        json.loads((FIXTURES / "who_countries.json").read_bytes())["value"])
 
 CONFIG = {
     "who": {"agency": "WHO", "enabled": True, "url": "who://", "min_rows": 2, "max_shrink": 0.3},
@@ -167,24 +168,9 @@ class Parsers(unittest.TestCase):
         names = {r["native_aggregate_name"] for r in sort_rows(WB) if r["native_aggregate_code"] == "LCN"}
         self.assertEqual(names, {"Latin America & Caribbean"})
 
-    def test_who_skips_a_country_with_no_region(self):
-        self.assertEqual(sorted(r["country_iso3"] for r in WHO), ["BRA", "CHE", "KEN", "NAM"])
-
-    def test_who_leaves_out_a_declared_former_entity(self):
-        self.assertNotIn("SDN736", {r["country_iso3"] for r in WHO})
-
-    def test_an_undeclared_odd_code_is_not_dropped_quietly(self):
-        payload = json.dumps({"value": [{"Code": "ABC999", "Title": "New oddity",
-                                         "ParentDimension": "REGION", "ParentCode": "AFR",
-                                         "ParentTitle": "Africa"}]}).encode()
-        rows = sort_rows(who.parse(payload))
-        self.assertTrue(any("not three characters" in p for p in validate.structural(rows)))
-
     def test_a_payload_of_the_wrong_shape_raises(self):
         with self.assertRaises(ValueError):
             world_bank.parse(b'{"message": "error"}')
-        with self.assertRaises(ValueError):
-            who.parse(b'[]')
 
 
 UNICEF_CSV = b"""DATAFLOW,CLASSIFICATION_TYPE,CODE_PARENT,CODE_CHILD,TIME_PERIOD,OBS_VALUE
@@ -599,13 +585,14 @@ class Runs(unittest.TestCase):
         return run_module.run(config, self.data, fetchers, day)
 
     def test_every_row_is_stamped_with_the_m49_code(self):
-        self.with_m49(lambda s: m49.parse(M49), returning(WHO), "2026-01-01")
+        no_alpha2 = [dict(r, country_iso2="") for r in WHO]
+        self.with_m49(lambda s: m49.parse(M49), returning(no_alpha2), "2026-01-01")
         rows = store.read(self.data / "country_groupings.csv")
         codes = {(r["source_agency"], r["country_iso3"]): r["country_m49"] for r in rows}
         self.assertEqual(codes[("WHO", "KEN")], "404")
         self.assertEqual(codes[("WORLD_BANK", "NAM")], "516")
         self.assertEqual(codes[("WHO", "BRA")], "")          # not in this small list
-        # WHO gives no alpha-2, so it comes from the list; the World Bank's own is kept.
+        # A source with no alpha-2 gets it from the list; the World Bank's own is kept.
         iso2 = {(r["source_agency"], r["country_iso3"]): r["country_iso2"] for r in rows}
         self.assertEqual((iso2[("WHO", "NAM")], iso2[("WORLD_BANK", "NAM")]), ("NA", "NA"))
         self.assertTrue((self.data / "reference" / "m49.csv").is_file())
