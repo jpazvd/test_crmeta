@@ -19,13 +19,13 @@ note is for whoever picks the work up next.
 On 9 December 2026 the table held **10,773 rows in 76 classifications**,
 from 31 sources and the UN M49 list:
 
-- **Read daily (21):** World Bank (API), WHO regions (API), WHO Member States,
-  UNSD SDG/M49/LDC/LLDC/SIDS (API), UNICEF (SDMX), OECD (SDMX), UIS (bulk
+- **Read daily (22):** World Bank (API), WHO regions (API), WHO Member States
+  and WHO Associate Members (API), UNSD SDG/M49/LDC/LLDC/SIDS (API), UNICEF (SDMX), OECD (SDMX), UIS (bulk
   file), BIS (SDMX), UNCTAD (file), African Union, FAO, World Bank Group,
   EBRD, IDB, CDB, IsDB, NDB, AIIB, Gavi eligibility, Gavi partner countries,
   WHO World malaria report.
-- **Kept by hand (10), in `static/`:** ADB, AfDB, UNFPA, UNICEF vitamin A
-  priority countries, ECA, ECE, ECLAC, ESCAP, ESCWA, WHO Associate Members.
+- **Kept by hand (9), in `static/`:** ADB, AfDB, UNFPA, UNICEF vitamin A
+  priority countries, ECA, ECE, ECLAC, ESCAP, ESCWA.
   Each has a `.md` note beside it: sources, date last checked, how to update.
 
 ## The rules this project keeps
@@ -50,7 +50,7 @@ These were settled with the owner; keep them when adding anything.
    that is not public.
 6. **No guessing of names.** `pipeline/names.py` resolves only declared
    spellings; an unknown one empties the code and holds the source. Where a
-   page carries codes (WHO's country links), use them.
+   source carries codes, use them.
 7. **No getting past bot checks.** A site that answers a program with a
    browser check is not read by the pipeline; its list is kept by hand. Copies
    from the Internet Archive were used only where the owner approved it, case
@@ -70,8 +70,8 @@ These were settled with the owner; keep them when adding anything.
 - **ECLAC still lists the United States** as a member State, with its January
   2026 withdrawal notice. Kept as listed; drop it when ECLAC's page does.
 - **WHO still lists the United States** among its 194 Member States, its
-  withdrawal pending before WHO's governing bodies. The daily run follows the
-  page.
+  withdrawal pending before WHO's governing bodies. The daily run follows
+  WHO's reference data API, which lists it as a Member State.
 - **ECA is incomplete:** West Africa's countries and ECA's list of its 54
   member States were not found published anywhere. North Africa comes from a
   2020 page; Southern Africa's wording is old.
