@@ -653,6 +653,35 @@ class Runs(unittest.TestCase):
         self.assertEqual(provenance["who"]["last_changed"], "2026-01-02")
         self.assertEqual(provenance["world_bank"]["last_changed"], "2026-01-01")
 
+    def summary_row(self, report, source):
+        """One source's row of the Markdown summary, by column name."""
+        lines = run_module.summary(report).splitlines()
+        cells = lambda line: [c.strip() for c in line.strip().strip("|").split("|")]
+        header = cells(lines[2])
+        return dict(zip(header, cells(next(l for l in lines if l.startswith(f"| {source} |")))))
+
+    def test_the_summary_counts_each_sources_groups_and_country_codes(self):
+        report = self.go(returning(WHO))
+        # WHO: BRA in AMR, NAM and KEN in AFR, CHE in EUR.
+        who_row = self.summary_row(report, "who")
+        self.assertEqual((who_row["groups"], who_row["unique country codes"]), ("3", "4"))
+        # World Bank fixture: 11 rows, 9 groups across its classifications, 3 economies.
+        wb_row = self.summary_row(report, "world_bank")
+        self.assertEqual((wb_row["rows published"], wb_row["groups"], wb_row["unique country codes"]),
+                         ("11", "9", "3"))
+
+    def test_a_held_source_is_counted_on_the_rows_it_keeps(self):
+        self.go(returning(WHO))
+        report = self.go(returning(WHO[:1]), day="2026-01-02")     # too few rows: held
+        row = self.summary_row(report, "who")
+        self.assertEqual((row["status"], row["rows published"], row["groups"],
+                          row["unique country codes"]), ("held", "4", "3", "4"))
+
+    def test_the_m49_list_has_country_codes_but_no_groups(self):
+        report = self.with_m49(lambda s: m49.parse(M49), returning(WHO), "2026-01-01")
+        row = self.summary_row(report, "m49")
+        self.assertEqual((row["groups"], row["unique country codes"]), ("", "3"))
+
     def assert_held(self, failing_fetch, reason_part):
         self.go(returning(WHO))
         published = (self.data / "sources" / "who.csv").read_bytes()
