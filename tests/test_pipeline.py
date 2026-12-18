@@ -6,13 +6,14 @@ import json
 import sqlite3
 import sys
 import tempfile
+import threading
 import unittest
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 
-from pipeline import alerts, run as run_module, sqlite_build, store, validate  # noqa: E402
+from pipeline import alerts, http, run as run_module, sqlite_build, store, validate  # noqa: E402
 from pipeline.http import FetchError  # noqa: E402
 from pipeline.schema import COLUMNS, sort_rows  # noqa: E402
 from pipeline.sources import (au, bis, fao, m49, oecd, static, uis, unctad, unicef, unsd,  # noqa: E402
@@ -65,6 +66,22 @@ class Parsers(unittest.TestCase):
         self.assertEqual(sorted(r["country_iso3"] for r in rows), ["AFG", "HTI"])
         with self.assertRaises(ValueError):
             world_bank.parse_group(members, "XXX", labels.get("XXX", ""))
+
+    def test_world_bank_reads_every_group_through_get_all_in_order(self):
+        labels = json.dumps([{"page": 1}, [{"code": "FCV", "name": "FCV situations"},
+                                           {"code": "HPC", "name": "HIPC"}]]).encode()
+        members = {"FCV": [{"id": "AFG", "iso2Code": "AF", "name": "Afghanistan"}],
+                   "HPC": [{"id": "HTI", "iso2Code": "HT", "name": "Haiti"}]}
+        pages = {"wb://countries": (FIXTURES / "world_bank.json").read_bytes(),
+                 "wb://groups": labels}
+        pages.update({f"wb://group/{code}": json.dumps([{"page": 1, "pages": 1}, records]).encode()
+                      for code, records in members.items()})
+        config = {"url": "wb://countries", "groups_list_url": "wb://groups",
+                  "groups_url": "wb://group/{code}", "groups": ["FCV", "HPC"]}
+        rows = world_bank.fetch(config, get=pages.__getitem__)
+        self.assertEqual(rows[:len(WB)], WB)
+        self.assertEqual([(r["aggregate_type_id"], r["country_iso3"]) for r in rows[len(WB):]],
+                         [("WB_FCV", "AFG"), ("WB_HPC", "HTI")])
 
     def test_a_group_with_no_label_fails_the_checks(self):
         rows = sort_rows([dict(WHO[0], native_aggregate_name="")] + WHO[1:])
@@ -402,6 +419,48 @@ class MoreParsers(unittest.TestCase):
             uis.fetch(config, get=outage, today=day)
 
 
+class GetAll(unittest.TestCase):
+    def test_bodies_come_back_in_the_order_asked_whatever_finishes_first(self):
+        first_may_finish = threading.Event()
+
+        def get(url):
+            if url == "a":
+                first_may_finish.wait(2)        # "a" answers last
+            elif url == "d":
+                first_may_finish.set()
+            return url.encode()
+
+        self.assertEqual(http.get_all(["a", "b", "c", "d"], get=get, workers=4),
+                         [b"a", b"b", b"c", b"d"])
+
+    def test_the_questions_are_asked_at_the_same_time(self):
+        # Each answer waits until three questions are open at once. Asked one
+        # after another, the barrier would time out and the call would fail.
+        barrier = threading.Barrier(3, timeout=5)
+
+        def get(url):
+            barrier.wait()
+            return url.encode()
+
+        self.assertEqual(http.get_all(["x", "y", "z"], get=get, workers=3), [b"x", b"y", b"z"])
+
+    def test_one_failure_fails_the_whole_call_and_starts_nothing_new(self):
+        asked = []
+
+        def get(url):
+            asked.append(url)
+            if url == "b":
+                raise FetchError("b failed after 3 attempts (HTTP 503)")
+            return url.encode()
+
+        with self.assertRaisesRegex(FetchError, "b failed"):
+            http.get_all(["a", "b", "c"], get=get, workers=1)
+        self.assertEqual(asked, ["a", "b"])
+
+    def test_no_urls_is_an_empty_list(self):
+        self.assertEqual(http.get_all([], get=lambda url: b"never"), [])
+
+
 class Determinism(unittest.TestCase):
     def test_row_order_does_not_change_the_bytes(self):
         self.assertEqual(store.dumps(WB), store.dumps(list(reversed(WB))))
@@ -598,6 +657,37 @@ class Runs(unittest.TestCase):
         self.go(returning(WHO))
         report = self.go(returning([]), day="2026-01-02", accept=("who",))
         self.assertEqual(self.status(report)["who"], "held")
+
+    def test_a_source_past_its_time_budget_is_held_and_the_others_still_run(self):
+        self.go(returning(WHO))
+        published = (self.data / "sources" / "who.csv").read_bytes()
+        release = threading.Event()
+        self.addCleanup(release.set)
+
+        def hangs(settings):
+            release.wait(10)
+            return [dict(r) for r in WHO]
+
+        config = dict(CONFIG, who=dict(CONFIG["who"], budget_seconds=0.2))
+        fetchers = {"who": hangs, "world_bank": returning(WB)}
+        report = run_module.run(config, self.data, fetchers, "2026-01-02")
+        self.assertEqual(self.status(report), {"who": "held", "world_bank": "unchanged"})
+        self.assertEqual(report.new_holds, ["who"])
+        self.assertEqual((self.data / "sources" / "who.csv").read_bytes(), published)
+        alert = json.loads((self.data / "alerts.json").read_text(encoding="utf-8"))["who"]
+        self.assertTrue(any("OverBudget" in r and "0.2 seconds" in r for r in alert["reasons"]),
+                        alert["reasons"])
+
+    def test_a_fetch_error_inside_the_budget_keeps_its_own_name(self):
+        report = self.assert_held(raising, "FetchError: who:// failed after 3 attempts")
+        self.assertEqual(report.new_holds, ["who"])
+
+    def test_each_source_logs_one_line_when_it_finishes(self):
+        lines = []
+        self.go(returning(WHO), log=lines.append)
+        self.assertEqual([line.split(" in ")[0] for line in lines],
+                         ["who: new", "world_bank: new"])
+        self.assertTrue(all(line.endswith("s") for line in lines), lines)
 
     def test_a_source_that_fails_on_its_first_run_publishes_nothing(self):
         report = self.go(raising)
