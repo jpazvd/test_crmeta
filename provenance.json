@@ -193,14 +193,14 @@
     "last_changed": "2026-12-09",
     "rows": 3,
     "sha256": "576d420313f6fc3bcf826bd4d2005608c53b00f9c710284bca55fd9e729c6457",
-    "url": "https://apps.who.int/gb/ebwha/pdf_files/WHA78/A78_R19-en.pdf"
+    "url": "https://xmart-api-public.who.int/REFMART/REF_COUNTRY"
   },
   "who_members": {
     "agency": "WHO",
     "last_changed": "2026-12-09",
     "rows": 194,
     "sha256": "8b7dad7671f9cb8fb3115cc65fb659f27255f71a559ec02eb41fb31a9a477e04",
-    "url": "https://www.who.int/countries"
+    "url": "https://xmart-api-public.who.int/REFMART/REF_COUNTRY"
   },
   "wmr": {
     "agency": "WHO",
