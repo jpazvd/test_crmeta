@@ -43,7 +43,8 @@ def main(argv: list[str] | None = None) -> int:
         today = datetime.datetime.now(datetime.timezone.utc).date().isoformat()
         report = run_module.run(
             run_module.load_config(args.config), args.data, FETCHERS, today,
-            accept=tuple(args.accept.split()), only=tuple(args.only.split()))
+            accept=tuple(args.accept.split()), only=tuple(args.only.split()),
+            log=lambda line: print(line, file=sys.stderr, flush=True))
         text = run_module.summary(report)
         print(text)
         if args.report:

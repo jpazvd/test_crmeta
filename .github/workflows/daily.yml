@@ -38,7 +38,11 @@ concurrency:
 jobs:
   refresh:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    # Every source has a time budget (run.py, 300 seconds unless sources.toml
+    # says otherwise), and one that overruns is held, so the run ends. A
+    # normal run takes about two minutes; 30 leaves room for a few sources to
+    # use their whole budget on the same day.
+    timeout-minutes: 30
     env:
       GH_TOKEN: ${{ github.token }}
     steps:
