@@ -17,7 +17,20 @@ row if it is not. Nothing else is implied by the row.
 
 A group the API has no label for is refused, and so is one that answers with
 no members: every classification here has a code, a label and at least one
-member, or the source is held.
+member, or it is held.
+
+A GROUP IS HELD ON ITS OWN. A group that fails to answer, or answers with
+something refused above, is held by itself: the rows last published for
+WB_<code> stay published, the hold is recorded as `world_bank:WB_<code>`, and
+the rest of the source updates as usual. The four classifications come from
+one query, so if it fails the whole source is held. So is it when more than a
+quarter of the groups fail at once: that is the API down, not one group.
+
+THE GROUP LIST gives every group its label. If it fails, the labels last
+published are used instead (they are the API's own, from its last good
+answer) and the list is held as `world_bank:WB_GROUP_LIST`, with its alert
+and issue. A group with no published label is then held on its own. On a
+first run, with nothing published, a failed list holds the whole source.
 
 LENDING STATUS is one of the four classifications above, WB_LENDING: IBRD,
 Blend, IDA or Not classified, for every economy.
@@ -27,6 +40,7 @@ from __future__ import annotations
 import json
 
 from .. import http
+from ..schema import Partial
 
 AGENCY = "WORLD_BANK"
 
@@ -108,14 +122,51 @@ def parse_group(payload: bytes, code: str, label: str) -> list[dict]:
 #: source takes about as long as its slowest group.
 WORKERS = 6
 
+#: More than this share of the groups failing at once holds the whole source.
+MAX_HELD_SHARE = 0.25
 
-def fetch(config: dict, get=http.get) -> list[dict]:
+#: The hold recorded when the group list fails and published labels are used.
+GROUP_LIST = "WB_GROUP_LIST"
+
+
+def published_labels(published: list[dict]) -> dict[str, str]:
+    """Group code -> label, from the group rows last published."""
+    return {r["native_aggregate_code"]: r["aggregate_type"] for r in published
+            if r.get("source_agency") == AGENCY
+            and r.get("aggregate_type_id") == f"WB_{r.get('native_aggregate_code')}"}
+
+
+def fetch(config: dict, get=http.get, published: list[dict] | None = None) -> list[dict]:
     rows = parse(get(config["url"]))
     groups = config.get("groups") or []
-    if groups:
+    if not groups:
+        return rows
+    held = {}
+    try:
         labels = parse_group_labels(get(config["groups_list_url"]))
-        payloads = http.get_all([config["groups_url"].format(code=code) for code in groups],
-                                get=get, workers=WORKERS)
-        for code, payload in zip(groups, payloads):
-            rows += parse_group(payload, code, labels.get(code, ""))
-    return rows
+    except Exception as exc:
+        labels = published_labels(published or [])
+        if not labels:
+            raise
+        held[GROUP_LIST] = (f"{type(exc).__name__}: {exc}; "
+                            "the group labels last published were used")
+    answers = http.get_all([config["groups_url"].format(code=code) for code in groups],
+                           get=get, workers=WORKERS, return_exceptions=True)
+    failed = {}
+    for code, answer in zip(groups, answers):
+        try:
+            if isinstance(answer, Exception):
+                raise answer
+            rows += parse_group(answer, code, labels.get(code, ""))
+        except Exception as exc:
+            failed[f"WB_{code}"] = f"{type(exc).__name__}: {exc}"
+    if len(failed) > len(groups) * MAX_HELD_SHARE:
+        first = next(iter(failed.items()))
+        raise http.FetchError(f"World Bank: {len(failed)} of {len(groups)} groups failed, "
+                              f"e.g. {first[0]}: {first[1]}")
+    held.update(failed)
+    return Partial(rows, held) if held else rows
+
+
+#: run.py gives this fetcher the rows last published, for published_labels.
+fetch.uses_published = True

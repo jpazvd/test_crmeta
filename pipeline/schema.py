@@ -37,6 +37,24 @@ REQUIRED = (
 ISO3 = re.compile(r"^[A-Z0-9]{3}$")
 
 
+class Partial(list):
+    """The rows of a source that could read some of its classifications only.
+
+    `held` maps each aggregate_type_id the source could not read to the
+    reason. The run keeps the rows last published for those classifications,
+    holds each one on its own (alert `<source>:<aggregate_type_id>`), and
+    takes the rest of the answer as usual. A key may also name another part
+    of the answer that failed and was replaced by what was last published,
+    such as the World Bank's group list: it has no rows of its own, but it is
+    held and alerted the same way. A source that returns a plain list read
+    everything.
+    """
+
+    def __init__(self, rows=(), held: dict[str, str] | None = None):
+        super().__init__(rows)
+        self.held = dict(held or {})
+
+
 def clean(row: dict) -> dict[str, str]:
     """Every column present, every value a string with tidy whitespace.
 

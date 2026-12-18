@@ -15,7 +15,7 @@ sys.path.insert(0, str(ROOT))
 
 from pipeline import alerts, http, run as run_module, sqlite_build, store, validate  # noqa: E402
 from pipeline.http import FetchError  # noqa: E402
-from pipeline.schema import COLUMNS, sort_rows  # noqa: E402
+from pipeline.schema import COLUMNS, Partial, sort_rows  # noqa: E402
 from pipeline.sources import (au, bis, fao, m49, oecd, static, uis, unctad, unicef, unsd,  # noqa: E402
                               who, world_bank)
 
@@ -82,6 +82,75 @@ class Parsers(unittest.TestCase):
         self.assertEqual(rows[:len(WB)], WB)
         self.assertEqual([(r["aggregate_type_id"], r["country_iso3"]) for r in rows[len(WB):]],
                          [("WB_FCV", "AFG"), ("WB_HPC", "HTI")])
+
+    @staticmethod
+    def world_bank_api(codes, broken=(), empty=(), list_broken=False):
+        """A stand-in for the API: groups of one member each, some broken."""
+        labels = json.dumps([{"page": 1}, [{"code": c, "name": f"Group {c}"} for c in codes]])
+        pages = {"wb://countries": (FIXTURES / "world_bank.json").read_bytes(),
+                 "wb://groups": labels.encode()}
+        for code in codes:
+            members = [] if code in empty else [{"id": "AFG", "iso2Code": "AF", "name": "Afghanistan"}]
+            pages[f"wb://group/{code}"] = json.dumps([{"page": 1, "pages": 1}, members]).encode()
+
+        def get(url):
+            if any(url == f"wb://group/{code}" for code in broken) or (
+                    list_broken and url == "wb://groups"):
+                raise FetchError(f"{url} failed after 3 attempts (HTTP 502)")
+            return pages[url]
+
+        config = {"url": "wb://countries", "groups_list_url": "wb://groups",
+                  "groups_url": "wb://group/{code}", "groups": list(codes)}
+        return config, get
+
+    def test_a_world_bank_group_that_fails_is_held_alone(self):
+        config, get = self.world_bank_api(["AAA", "BBB", "CCC", "MDE"], broken=["MDE"])
+        rows = world_bank.fetch(config, get=get)
+        self.assertEqual(list(rows.held), ["WB_MDE"])
+        self.assertIn("HTTP 502", rows.held["WB_MDE"])
+        self.assertEqual(sorted({r["aggregate_type_id"] for r in rows[len(WB):]}),
+                         ["WB_AAA", "WB_BBB", "WB_CCC"])
+
+    def test_a_world_bank_group_with_no_members_is_held_alone(self):
+        config, get = self.world_bank_api(["AAA", "BBB", "CCC", "DDD"], empty=["DDD"])
+        rows = world_bank.fetch(config, get=get)
+        self.assertEqual(list(rows.held), ["WB_DDD"])
+        self.assertIn("no members", rows.held["WB_DDD"])
+
+    def test_more_than_a_quarter_of_the_groups_failing_holds_the_whole_source(self):
+        config, get = self.world_bank_api(["AAA", "BBB", "CCC", "DDD"], broken=["AAA", "BBB"])
+        with self.assertRaisesRegex(FetchError, "2 of 4 groups failed"):
+            world_bank.fetch(config, get=get)
+
+    def test_a_world_bank_source_that_reads_everything_returns_a_plain_list(self):
+        config, get = self.world_bank_api(["AAA", "BBB"])
+        self.assertFalse(hasattr(world_bank.fetch(config, get=get), "held"))
+
+    def test_a_failed_group_list_uses_the_published_labels_and_is_held(self):
+        codes = ["AAA", "BBB", "CCC", "DDD"]
+        config, get = self.world_bank_api(codes)
+        published = sort_rows(world_bank.fetch(config, get=get))
+        config, get = self.world_bank_api(codes, list_broken=True)
+        rows = world_bank.fetch(config, get=get, published=published)
+        self.assertEqual(list(rows.held), [world_bank.GROUP_LIST])
+        self.assertIn("labels last published were used", rows.held[world_bank.GROUP_LIST])
+        self.assertEqual(sort_rows(rows), published)          # same rows, same labels
+
+    def test_a_failed_group_list_holds_a_group_with_no_published_label(self):
+        config, get = self.world_bank_api(["AAA", "BBB", "CCC"])
+        published = sort_rows(world_bank.fetch(config, get=get))
+        config, get = self.world_bank_api(["AAA", "BBB", "CCC", "NEW"], list_broken=True)
+        rows = world_bank.fetch(config, get=get, published=published)
+        self.assertEqual(sorted(rows.held), [world_bank.GROUP_LIST, "WB_NEW"])
+        self.assertIn("no label", rows.held["WB_NEW"])
+
+    def test_a_failed_group_list_with_nothing_published_holds_the_whole_source(self):
+        config, get = self.world_bank_api(["AAA", "BBB"], list_broken=True)
+        with self.assertRaisesRegex(FetchError, "wb://groups failed"):
+            world_bank.fetch(config, get=get, published=[])
+
+    def test_the_run_gives_the_world_bank_fetcher_its_published_rows(self):
+        self.assertTrue(world_bank.fetch.uses_published)
 
     def test_a_group_with_no_label_fails_the_checks(self):
         rows = sort_rows([dict(WHO[0], native_aggregate_name="")] + WHO[1:])
@@ -460,6 +529,20 @@ class GetAll(unittest.TestCase):
     def test_no_urls_is_an_empty_list(self):
         self.assertEqual(http.get_all([], get=lambda url: b"never"), [])
 
+    def test_with_return_exceptions_every_url_is_asked_and_a_failure_keeps_its_place(self):
+        asked = []
+
+        def get(url):
+            asked.append(url)
+            if url == "b":
+                raise FetchError("b failed after 3 attempts (HTTP 503)")
+            return url.encode()
+
+        answers = http.get_all(["a", "b", "c"], get=get, workers=1, return_exceptions=True)
+        self.assertEqual(asked, ["a", "b", "c"])
+        self.assertEqual((answers[0], answers[2]), (b"a", b"c"))
+        self.assertIsInstance(answers[1], FetchError)
+
 
 class Determinism(unittest.TestCase):
     def test_row_order_does_not_change_the_bytes(self):
@@ -689,6 +772,106 @@ class Runs(unittest.TestCase):
                          ["who: new", "world_bank: new"])
         self.assertTrue(all(line.endswith("s") for line in lines), lines)
 
+    # A World Bank answer that could not read WB_LENDING, and moved Namibia to
+    # high income: one held classification inside an ordinary change.
+    PART = "world_bank:WB_LENDING"
+
+    def partial(self):
+        moved = [dict(r, native_aggregate_code="HIC", native_aggregate_name="High income")
+                 if (r["country_iso3"], r["aggregate_type_id"]) == ("NAM", "WB_INCOME") else r
+                 for r in WB if r["aggregate_type_id"] != "WB_LENDING"]
+        return lambda settings: Partial([dict(r) for r in moved],
+                                        {"WB_LENDING": "FetchError: wb:// failed (HTTP 502)"})
+
+    def lending(self):
+        return [r for r in store.read(self.data / "sources" / "world_bank.csv")
+                if r["aggregate_type_id"] == "WB_LENDING"]
+
+    def test_a_held_classification_keeps_its_rows_and_the_rest_updates(self):
+        self.go(returning(WHO))
+        published = self.lending()
+        self.assertTrue(published)
+        report = self.go(returning(WHO), wb_fetch=self.partial(), day="2026-01-02")
+        self.assertEqual(self.status(report), {"who": "unchanged", "world_bank": "changed"})
+        self.assertEqual(self.lending(), published)
+        income = {r["country_iso3"]: r["native_aggregate_code"]
+                  for r in store.read(self.data / "sources" / "world_bank.csv")
+                  if r["aggregate_type_id"] == "WB_INCOME"}
+        self.assertEqual(income["NAM"], "HIC")
+        self.assertEqual(report.new_holds, [self.PART])
+        self.assertEqual(report.exit_code, run_module.EXIT_NEW_HOLD)
+        alert = json.loads((self.data / "alerts.json").read_text(encoding="utf-8"))[self.PART]
+        self.assertEqual((alert["since"], alert["published_rows"]), ("2026-01-02", len(published)))
+        self.assertIn("HTTP 502", alert["reasons"][0])
+        self.assertIn("WB_LENDING held: FetchError", run_module.summary(report))
+        self.assertIn(f"{self.PART} held", run_module.commit_message(report))
+
+    def test_a_held_classification_stays_quiet_then_recovers(self):
+        self.go(returning(WHO))
+        self.go(returning(WHO), wb_fetch=self.partial(), day="2026-01-02")
+        before = self.snapshot()
+        again = self.go(returning(WHO), wb_fetch=self.partial(), day="2026-01-03")
+        self.assertEqual((again.new_holds, again.still_held), ([], [self.PART]))
+        self.assertEqual(again.exit_code, 0)
+        self.assertEqual(self.snapshot(), before)
+        back = self.go(returning(WHO), day="2026-01-04")
+        self.assertEqual(back.recovered, [self.PART])
+        self.assertEqual(json.loads((self.data / "alerts.json").read_text(encoding="utf-8")), {})
+
+    def test_a_source_held_whole_recovers_into_a_held_classification(self):
+        self.go(returning(WHO))
+        whole = self.go(returning(WHO), wb_fetch=raising, day="2026-01-02")
+        self.assertEqual(whole.new_holds, ["world_bank"])
+        report = self.go(returning(WHO), wb_fetch=self.partial(), day="2026-01-03")
+        self.assertEqual((report.recovered, report.new_holds), (["world_bank"], [self.PART]))
+        self.assertEqual(sorted(json.loads((self.data / "alerts.json").read_text(encoding="utf-8"))),
+                         [self.PART])
+
+    def test_a_source_held_whole_leaves_its_classification_holds_alone(self):
+        self.go(returning(WHO))
+        self.go(returning(WHO), wb_fetch=self.partial(), day="2026-01-02")
+        report = self.go(returning(WHO), wb_fetch=raising, day="2026-01-03")
+        self.assertEqual((report.new_holds, report.recovered), (["world_bank"], []))
+        alerts_now = json.loads((self.data / "alerts.json").read_text(encoding="utf-8"))
+        self.assertEqual(sorted(alerts_now), ["world_bank", self.PART])
+        self.assertEqual(alerts_now[self.PART]["since"], "2026-01-02")
+        self.assertEqual(report.outcomes[-1].held_parts, {})
+
+    def test_a_fetcher_that_asks_is_given_a_copy_of_what_was_published(self):
+        seen = []
+
+        def wb_fetch(settings, published):
+            seen.append(published)
+            if published:
+                published[0]["country_iso3"] = "XXX"        # a copy: changes nothing
+            return [dict(r) for r in WB]
+
+        wb_fetch.uses_published = True
+        self.go(returning(WHO), wb_fetch=wb_fetch)
+        self.go(returning(WHO), wb_fetch=wb_fetch, day="2026-01-02")
+        self.assertEqual((len(seen[0]), len(seen[1])), (0, len(WB)))
+        self.assertNotIn("XXX", {r["country_iso3"]
+                                 for r in store.read(self.data / "sources" / "world_bank.csv")})
+
+    def test_a_held_part_with_no_rows_of_its_own_is_alerted_and_changes_no_rows(self):
+        self.go(returning(WHO))
+        before = (self.data / "sources" / "world_bank.csv").read_bytes()
+        answer = lambda settings: Partial([dict(r) for r in WB],  # noqa: E731
+                                          {"WB_GROUP_LIST": "FetchError: list failed (HTTP 502)"})
+        report = self.go(returning(WHO), wb_fetch=answer, day="2026-01-02")
+        self.assertEqual(self.status(report)["world_bank"], "unchanged")
+        self.assertEqual(report.new_holds, ["world_bank:WB_GROUP_LIST"])
+        self.assertEqual((self.data / "sources" / "world_bank.csv").read_bytes(), before)
+        alert = json.loads((self.data / "alerts.json").read_text(encoding="utf-8"))
+        self.assertEqual(alert["world_bank:WB_GROUP_LIST"]["published_rows"], 0)
+
+    def test_a_held_classification_is_named_in_the_log(self):
+        self.go(returning(WHO))
+        lines = []
+        self.go(returning(WHO), wb_fetch=self.partial(), day="2026-01-02", log=lines.append)
+        self.assertTrue(lines[-1].startswith("world_bank: changed in "), lines)
+        self.assertTrue(lines[-1].endswith("; held: WB_LENDING"), lines)
+
     def test_a_source_that_fails_on_its_first_run_publishes_nothing(self):
         report = self.go(raising)
         self.assertEqual(self.status(report)["who"], "held")
@@ -761,6 +944,40 @@ class Issues(unittest.TestCase):
         calls = []
         alerts.sync({"date": "d", "new_holds": [], "recovered": []}, {}, gh=lambda *a: calls.append(a))
         self.assertEqual(calls, [])
+
+    def test_a_held_classification_gets_its_own_issue_saying_the_rest_updated(self):
+        calls = []
+
+        def gh(*args):
+            calls.append(args)
+            return "[]" if args[:2] == ("issue", "list") else ""
+
+        name = "world_bank:WB_MDE"
+        current = {name: {"since": "2026-01-02", "published_rows": 8,
+                          "reasons": ["fetch failed: FetchError: MDE failed (HTTP 502)"]}}
+        done = alerts.sync({"date": "2026-01-02", "new_holds": [name], "recovered": []}, current, gh=gh)
+        self.assertEqual(done, [f"opened: {name}"])
+        created = next(c for c in calls if c[:2] == ("issue", "create"))
+        self.assertIn(f"Source held: {name}", created)
+        body = created[-1]
+        self.assertIn("The rest of `world_bank` updated as usual", body)
+        self.assertIn("The 8 rows published for `WB_MDE`", body)
+        self.assertIn("sources.toml", body)
+
+    def test_a_held_part_with_no_rows_says_what_stays_in_use(self):
+        calls = []
+
+        def gh(*args):
+            calls.append(args)
+            return "[]" if args[:2] == ("issue", "list") else ""
+
+        name = "world_bank:WB_GROUP_LIST"
+        current = {name: {"since": "2026-01-02", "published_rows": 0,
+                          "reasons": ["fetch failed: FetchError: list failed (HTTP 502)"]}}
+        alerts.sync({"date": "2026-01-02", "new_holds": [name], "recovered": []}, current, gh=gh)
+        body = next(c for c in calls if c[:2] == ("issue", "create"))[-1]
+        self.assertIn("What was last published for `WB_GROUP_LIST` stays in use", body)
+        self.assertNotIn("sources.toml", body)
 
 
 if __name__ == "__main__":
