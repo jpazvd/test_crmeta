@@ -64,21 +64,20 @@ def fetch(config: dict, get=http.get) -> list[dict]:
 # areas that are neither. Each status read here is one classification, a
 # membership indicator: a country has a row if it has that status.
 #
-# The two classifications and their groups keep the codes and names they had
-# when they were first published (from WHO's countries page and from Health
-# Assembly resolutions), so the switch to this API moved no membership.
-# WHO's own codes for them, M and A, are what is matched. The label that goes
-# with each code is checked too: if WHO ever gives a code another meaning,
-# the source is held and a person looks.
+# Each group is WHO's own: its code is the status code (M, A) and its name
+# the label WHO gives it ("Member State", "Associate Member"). Until 18 Dec
+# 2026 the groups were coded "Member States" and "Associate Members", names
+# from WHO's countries page and Health Assembly resolutions, read before this
+# API was found. The label that goes with each code is checked: if WHO ever
+# gives a code another meaning, the source is held and a person looks.
 #
 # The United States is listed as a Member State while its withdrawal notice
 # is pending before WHO's governing bodies; it stays while WHO lists it.
 
-#: WHO's status code -> (its label in the API, aggregate_type_id, aggregate_type, group).
+#: WHO's status code -> (its label in the API, aggregate_type_id, aggregate_type).
 STATUS = {
-    "M": ("Member State", "WHO_MEMBERS", "WHO Member States", "Member States"),
-    "A": ("Associate Member", "WHO_ASSOCIATE_MEMBERS", "WHO Associate Members",
-          "Associate Members"),
+    "M": ("Member State", "WHO_MEMBERS", "WHO Member States"),
+    "A": ("Associate Member", "WHO_ASSOCIATE_MEMBERS", "WHO Associate Members"),
 }
 
 
@@ -100,7 +99,7 @@ def xmart_records(url: str, get=http.get) -> list[dict]:
 
 def parse_status(records: list[dict], status: str) -> list[dict]:
     """The countries WHO gives one legal status, as one classification."""
-    label, type_id, type_name, group = STATUS[status]
+    label, type_id, type_name = STATUS[status]
     if not any("WHO_LEGAL_STATUS" in r for r in records):
         raise ValueError("WHO xMart: the records carry no WHO_LEGAL_STATUS")
     titles = {r.get("WHO_LEGAL_STATUS_TITLE") for r in records if r.get("WHO_LEGAL_STATUS") == status}
@@ -111,8 +110,8 @@ def parse_status(records: list[dict], status: str) -> list[dict]:
         "source_agency": AGENCY,
         "aggregate_type_id": type_id,
         "aggregate_type": type_name,
-        "native_aggregate_code": group,
-        "native_aggregate_name": group,
+        "native_aggregate_code": status,
+        "native_aggregate_name": label,
         "country_iso3": r.get("CODE_ISO_3") or "",
         "country_iso2": r.get("CODE_ISO_2") or "",
         "native_country_name": r.get("NAME_SHORT_EN") or "",
