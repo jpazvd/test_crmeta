@@ -36,14 +36,32 @@ def sync(report: dict, alerts: dict, gh=_gh) -> list[str]:
             continue
         entry = alerts.get(source, {})
         reasons = "\n".join(f"- {r}" for r in entry.get("reasons", [])) or "- (no reason recorded)"
-        body = (
-            f"The daily run of {report['date']} could not accept new data for `{source}`.\n\n"
-            f"{reasons}\n\n"
-            f"**Nothing was removed.** The {entry.get('published_rows', 0)} rows published for this "
-            "source are the ones from its last good run, and they stay published until the source "
-            "passes its checks again. This issue closes by itself when it does.\n\n"
-            "If the change is real, run the workflow by hand and name this source in `accept`."
-        )
+        if ":" in source:
+            # One classification held inside a source that otherwise updated.
+            whole, part = source.split(":", 1)
+            rows = entry.get("published_rows", 0)
+            kept = (f"The {rows} rows published for `{part}` are the ones from its last good run, "
+                    "and they stay published until it is read again." if rows else
+                    f"What was last published for `{part}` stays in use until it is read again.")
+            retired = (f"\n\nIf the agency has retired it, take it out of `{whole}` in "
+                       f"`sources.toml`, then run the workflow by hand and name `{whole}` in "
+                       "`accept`." if rows else "")
+            body = (
+                f"The daily run of {report['date']} could not read `{part}` from `{whole}`. "
+                f"The rest of `{whole}` updated as usual.\n\n"
+                f"{reasons}\n\n"
+                f"**Nothing was removed.** {kept} This issue closes by itself when it is."
+                f"{retired}"
+            )
+        else:
+            body = (
+                f"The daily run of {report['date']} could not accept new data for `{source}`.\n\n"
+                f"{reasons}\n\n"
+                f"**Nothing was removed.** The {entry.get('published_rows', 0)} rows published for "
+                "this source are the ones from its last good run, and they stay published until the "
+                "source passes its checks again. This issue closes by itself when it does.\n\n"
+                "If the change is real, run the workflow by hand and name this source in `accept`."
+            )
         gh("issue", "create", "--title", title(source), "--label", LABEL, "--body", body)
         actions.append(f"opened: {source}")
 

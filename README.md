@@ -92,6 +92,15 @@ The hold stays quiet after the first day. When the source passes its checks
 again, the entry is removed and the issue closes by itself. No answer is an
 alert about the source. It is never read as "these groupings no longer exist".
 
+**One classification can be held while the rest of its source updates.** The
+World Bank's analytical groups are read one query each. A group that fails
+is held by itself, as `world_bank:WB_<code>`: its published rows stay, it
+gets its own entry in `alerts.json` and its own issue, and the rest of the
+World Bank source updates as usual. If the group list, which gives every
+group its label, fails, the labels last published are used and the list is
+held as `world_bank:WB_GROUP_LIST`. The source is held whole if its country
+list fails, or if more than a quarter of the groups fail at once.
+
 **The checks** a new extraction must pass before it replaces the published
 file:
 
