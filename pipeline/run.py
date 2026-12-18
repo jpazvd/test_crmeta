@@ -304,6 +304,11 @@ def run(config: dict, data_dir: Path, fetchers: dict, today: str,
                 "sha256": store.sha256(data),
                 "last_changed": today,
             }
+        elif source in provenance and provenance[source].get("url") != settings.get("url", ""):
+            # Read from a new address with the same result: the rows did not
+            # change, but where they come from did. Say so; last_changed and
+            # the sha256 stay, because the bytes are the same.
+            provenance[source]["url"] = settings.get("url", "")
         outcome.rows = len(rows)
         if source in alerts:
             del alerts[source]

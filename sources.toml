@@ -241,25 +241,24 @@ m49_url = "https://unstats.un.org/UNSDWebsiteAPI/Home/get-m49"
 min_rows = 60
 max_shrink = 0.15
 
-# WHO's Member States: its countries page, one link per Member State to
-# /countries/<ISO alpha-3>. A web page, not an API; held to the count the page
-# states. See pipeline/sources/who.py.
+# WHO's Member States and Associate Members: its reference data API (xMart
+# REFMART), which gives every country, territory and area WHO lists a legal
+# status in WHO. Member States are status M, Associate Members status A. See
+# pipeline/sources/who.py.
 [who_members]
 agency = "WHO"
 enabled = true
-url = "https://www.who.int/countries"
+url = "https://xmart-api-public.who.int/REFMART/REF_COUNTRY"
 min_rows = 190
 max_shrink = 0.02
 
-# WHO's Associate Members: kept by hand from Health Assembly documents (see
-# static/who_associates.md). The Member States are read daily by [who_members].
+# Associate Members are few (three in December 2026), so any loss holds the
+# source; a real change goes through `accept`.
 [who_associates]
 agency = "WHO"
 enabled = true
-file = "static/who_associates.csv"
-url = "https://apps.who.int/gb/ebwha/pdf_files/WHA78/A78_R19-en.pdf"
-rows = 3
-min_rows = 3
+url = "https://xmart-api-public.who.int/REFMART/REF_COUNTRY"
+min_rows = 1
 max_shrink = 0.05
 
 [world_bank]
