@@ -658,6 +658,37 @@ class Runs(unittest.TestCase):
         report = self.go(returning([]), day="2026-01-02", accept=("who",))
         self.assertEqual(self.status(report)["who"], "held")
 
+    def test_a_source_past_its_time_budget_is_held_and_the_others_still_run(self):
+        self.go(returning(WHO))
+        published = (self.data / "sources" / "who.csv").read_bytes()
+        release = threading.Event()
+        self.addCleanup(release.set)
+
+        def hangs(settings):
+            release.wait(10)
+            return [dict(r) for r in WHO]
+
+        config = dict(CONFIG, who=dict(CONFIG["who"], budget_seconds=0.2))
+        fetchers = {"who": hangs, "world_bank": returning(WB)}
+        report = run_module.run(config, self.data, fetchers, "2026-01-02")
+        self.assertEqual(self.status(report), {"who": "held", "world_bank": "unchanged"})
+        self.assertEqual(report.new_holds, ["who"])
+        self.assertEqual((self.data / "sources" / "who.csv").read_bytes(), published)
+        alert = json.loads((self.data / "alerts.json").read_text(encoding="utf-8"))["who"]
+        self.assertTrue(any("OverBudget" in r and "0.2 seconds" in r for r in alert["reasons"]),
+                        alert["reasons"])
+
+    def test_a_fetch_error_inside_the_budget_keeps_its_own_name(self):
+        report = self.assert_held(raising, "FetchError: who:// failed after 3 attempts")
+        self.assertEqual(report.new_holds, ["who"])
+
+    def test_each_source_logs_one_line_when_it_finishes(self):
+        lines = []
+        self.go(returning(WHO), log=lines.append)
+        self.assertEqual([line.split(" in ")[0] for line in lines],
+                         ["who: new", "world_bank: new"])
+        self.assertTrue(all(line.endswith("s") for line in lines), lines)
+
     def test_a_source_that_fails_on_its_first_run_publishes_nothing(self):
         report = self.go(raising)
         self.assertEqual(self.status(report)["who"], "held")

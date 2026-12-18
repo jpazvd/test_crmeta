@@ -6,9 +6,18 @@ touched, so what was published yesterday is still what is published today,
 and the hold is recorded in data/alerts.json with its reason and start date.
 A missing answer is an alert about the source. It is never a statement that
 the agency's groupings no longer exist.
+
+A SOURCE THAT IS TOO SLOW IS HELD TOO. Each source has a time budget,
+retries included (`budget_seconds` in sources.toml, else DEFAULT_BUDGET). One
+that has not answered by then is held like any other failure, and the run
+moves on. Without the budget, a source that does not answer stops the whole
+run: on 11 and 18 Dec 2026 the job reached its time limit and was cancelled,
+so nothing was committed for any source and no alert was raised.
 """
 from __future__ import annotations
 
+import threading
+import time
 import tomllib
 from dataclasses import asdict, dataclass, field
 from pathlib import Path
@@ -26,6 +35,42 @@ PROVENANCE = "provenance.json"
 #: Exit status when a hold STARTED in this run. A hold that was already
 #: recorded does not repeat it: one red run and one issue per incident.
 EXIT_NEW_HOLD = 3
+
+#: Seconds a source may take, retries included, when sources.toml sets no
+#: `budget_seconds`. Every source answers in seconds on a normal day. One URL
+#: that fails all three attempts takes 210 seconds (http.get), so this leaves
+#: room for that and still bounds the run.
+DEFAULT_BUDGET = 300
+
+
+class OverBudget(TimeoutError):
+    """The source did not answer within its time budget."""
+
+
+def _within(fetch, settings: dict):
+    """fetch(settings), or OverBudget if it has not returned in time.
+
+    The fetch runs in a daemon thread. A thread cannot be stopped from outside,
+    so one that overruns is abandoned, not killed: its answer, if it ever
+    comes, is never read, and it does not keep the process open at exit.
+    """
+    seconds = float(settings.get("budget_seconds", DEFAULT_BUDGET))
+    box: dict = {}
+
+    def work() -> None:
+        try:
+            box["rows"] = fetch(settings)
+        except BaseException as exc:              # raised again below, in the run
+            box["error"] = exc
+
+    thread = threading.Thread(target=work, daemon=True)
+    thread.start()
+    thread.join(seconds)
+    if thread.is_alive():
+        raise OverBudget(f"no answer within the time budget of {seconds:g} seconds")
+    if "error" in box:
+        raise box["error"]
+    return box["rows"]
 
 
 @dataclass
@@ -73,7 +118,7 @@ def _m49_reference(settings: dict, data_dir: Path, fetch, today: str,
     outcome = Outcome(source=M49, status="held")
     wrote = False
     try:
-        entries = sorted(fetch(settings), key=lambda e: e["country_iso3"])
+        entries = sorted(_within(fetch, settings), key=lambda e: e["country_iso3"])
         if len(entries) < int(settings.get("min_rows", 1)):
             raise ValueError(f"{len(entries)} countries, fewer than the minimum of "
                              f"{settings.get('min_rows')}")
@@ -114,8 +159,14 @@ def _stamp(rows: list[dict], reference: dict) -> list[dict]:
     return rows
 
 
+def _timed(log, outcome: Outcome, started: float) -> None:
+    """One line per source as it finishes, so a slow source is named in the log."""
+    if log:
+        log(f"{outcome.source}: {outcome.status} in {time.monotonic() - started:.1f}s")
+
+
 def run(config: dict, data_dir: Path, fetchers: dict, today: str,
-        accept: tuple[str, ...] = (), only: tuple[str, ...] = ()) -> Report:
+        accept: tuple[str, ...] = (), only: tuple[str, ...] = (), log=None) -> Report:
     report = Report(date=today)
     sources_dir = data_dir / SOURCES_DIR
     alerts = store.read_json(data_dir / ALERTS, {})
@@ -124,8 +175,10 @@ def run(config: dict, data_dir: Path, fetchers: dict, today: str,
 
     reference: dict = {}
     if config.get(M49, {}).get("enabled") and M49 in fetchers:
+        started = time.monotonic()
         reference, wrote = _m49_reference(config[M49], data_dir, fetchers[M49], today,
                                           alerts, report)
+        _timed(log, report.outcomes[-1], started)
 
     for source in sorted(config):
         settings = config[source]
@@ -133,6 +186,7 @@ def run(config: dict, data_dir: Path, fetchers: dict, today: str,
             continue
         if not settings.get("enabled") or (only and source not in only):
             continue
+        started = time.monotonic()
         path = sources_dir / f"{source}.csv"
         previous = store.read(path)
         outcome = Outcome(source=source, status="held", rows=len(previous or []))
@@ -141,7 +195,7 @@ def run(config: dict, data_dir: Path, fetchers: dict, today: str,
             fetch = fetchers.get(source) or (fetchers.get("static") if settings.get("file") else None)
             if fetch is None:
                 raise LookupError("enabled in sources.toml but no fetcher is registered")
-            rows = sort_rows(_stamp(fetch(settings), reference))
+            rows = sort_rows(_stamp(_within(fetch, settings), reference))
             outcome.reasons = validate.structural(rows, int(settings.get("min_rows", 1)))
         except Exception as exc:                      # held, whatever went wrong
             rows = []
@@ -173,6 +227,7 @@ def run(config: dict, data_dir: Path, fetchers: dict, today: str,
                 # message that merely alternates between two transport errors.
                 report.still_held.append(source)
             report.outcomes.append(outcome)
+            _timed(log, outcome, started)
             continue
 
         data = store.dumps(rows)
@@ -198,6 +253,7 @@ def run(config: dict, data_dir: Path, fetchers: dict, today: str,
             del alerts[source]
             report.recovered.append(source)
         report.outcomes.append(outcome)
+        _timed(log, outcome, started)
 
     # The combined table is always rebuilt from the committed per-source
     # files, so a held source contributes the rows it last published.
