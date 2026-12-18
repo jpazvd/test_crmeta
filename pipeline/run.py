@@ -42,6 +42,16 @@ PROVENANCE = "provenance.json"
 #: recorded does not repeat it: one red run and one issue per incident.
 EXIT_NEW_HOLD = 3
 
+#: The values `country_id` may take in sources.toml: what an agency identifies
+#: a country by. A name is matched to ISO3 by the pipeline, or coded by hand
+#: in a hand-kept list.
+COUNTRY_IDS = ("ISO3", "ISO2", "M49", "name", "ISO3, else name", "name, coded by hand")
+
+#: The fields the run summary checks for blanks, as (label, column).
+FIELDS = (("country code", "country_iso3"), ("country name", "native_country_name"),
+          ("group code", "native_aggregate_code"), ("group name", "native_aggregate_name"))
+M49_FIELDS = (("country code", "country_iso3"), ("country name", "name_en"))
+
 #: Seconds a source may take, retries included, when sources.toml sets no
 #: `budget_seconds`. Every source answers in seconds on a normal day. One URL
 #: that fails all three attempts takes 210 seconds (http.get), so this leaves
@@ -93,10 +103,16 @@ class Outcome:
     rows: int = 0                    # rows now published for this source
     added: int = 0
     removed: int = 0
-    #: In the rows now published: groups (a code within a classification) and
-    #: distinct country codes (ISO alpha-3). The M49 list has no groups: None.
+    #: What the agency identifies a country by (`country_id` in sources.toml).
+    country_id: str = ""
+    #: In the rows now published: groups (a code within a classification),
+    #: distinct country codes (ISO alpha-3), and how many of those countries
+    #: have a group code. The M49 list has no groups: None.
     groups: int | None = None
     countries: int = 0
+    countries_with_group: int | None = None
+    #: Rows with a blank field, by field, e.g. {"country name": 3}. Empty if none.
+    missing: dict[str, int] = field(default_factory=dict)
     reasons: list[str] = field(default_factory=list)
     #: Classifications held inside a source that otherwise updated, with why.
     held_parts: dict[str, str] = field(default_factory=dict)
@@ -134,7 +150,7 @@ def _m49_reference(settings: dict, data_dir: Path, fetch, today: str,
     list is used as it stands and the hold is recorded.
     """
     path = data_dir / REFERENCE_DIR / "m49.csv"
-    outcome = Outcome(source=M49, status="held")
+    outcome = Outcome(source=M49, status="held", country_id=settings.get("country_id", ""))
     wrote = False
     try:
         entries = sorted(_within(fetch, settings), key=lambda e: e["country_iso3"])
@@ -161,6 +177,7 @@ def _m49_reference(settings: dict, data_dir: Path, fetch, today: str,
     published = store.read(path) or []
     outcome.rows = len(published)
     outcome.countries = len({e["country_iso3"] for e in published if e.get("country_iso3")})
+    outcome.missing = _missing(published, M49_FIELDS)
     report.outcomes.append(outcome)
     return {e["country_iso3"]: e for e in published}, wrote
 
@@ -179,11 +196,25 @@ def _stamp(rows: list[dict], reference: dict) -> list[dict]:
     return rows
 
 
+def _blank(value) -> bool:
+    return not (value or "").strip()
+
+
+def _missing(rows: list[dict], fields) -> dict[str, int]:
+    """For each field with blanks, how many rows leave it blank."""
+    counts = {label: sum(1 for r in rows if _blank(r.get(column))) for label, column in fields}
+    return {label: n for label, n in counts.items() if n}
+
+
 def _count(outcome: Outcome, rows: list[dict]) -> None:
-    """The groups and distinct country codes in the rows published for a source."""
+    """What the run summary says about the rows published for a source."""
     outcome.groups = len({(r.get("aggregate_type_id"), r.get("native_aggregate_code"))
                           for r in rows})
-    outcome.countries = len({r.get("country_iso3") for r in rows if r.get("country_iso3")})
+    coded = [r for r in rows if not _blank(r.get("country_iso3"))]
+    outcome.countries = len({r["country_iso3"] for r in coded})
+    outcome.countries_with_group = len({r["country_iso3"] for r in coded
+                                        if not _blank(r.get("native_aggregate_code"))})
+    outcome.missing = _missing(rows, FIELDS)
 
 
 def _keep_held_parts(answer: list[dict], previous: list[dict] | None) -> tuple[list[dict], dict]:
@@ -255,7 +286,8 @@ def run(config: dict, data_dir: Path, fetchers: dict, today: str,
         started = time.monotonic()
         path = sources_dir / f"{source}.csv"
         previous = store.read(path)
-        outcome = Outcome(source=source, status="held", rows=len(previous or []))
+        outcome = Outcome(source=source, status="held", rows=len(previous or []),
+                          country_id=settings.get("country_id", ""))
 
         try:
             fetch = fetchers.get(source) or (fetchers.get("static") if settings.get("file") else None)
@@ -387,15 +419,19 @@ def check(data_dir: Path) -> list[str]:
 def summary(report: Report) -> str:
     """The run in Markdown, for the job summary and the release notes."""
     lines = [f"## Country groupings refresh, {report.date}", "",
-             "| source | status | rows published | groups | unique country codes | added "
+             "| source | status | agency's country id | rows published | groups "
+             "| unique country codes | countries with a group | missing fields | added "
              "| removed | note |",
-             "| --- | --- | ---: | ---: | ---: | ---: | ---: | --- |"]
+             "| --- | --- | --- | ---: | ---: | ---: | ---: | --- | ---: | ---: | --- |"]
     for o in report.outcomes:
         notes = list(o.reasons) + [f"{t} held: {r}" for t, r in sorted(o.held_parts.items())]
         note = "; ".join(notes)
         groups = "" if o.groups is None else o.groups
-        lines.append(f"| {o.source} | {o.status} | {o.rows} | {groups} | {o.countries} "
-                     f"| {o.added} | {o.removed} | {note} |")
+        with_group = "" if o.countries_with_group is None else o.countries_with_group
+        missing = "; ".join(f"{label}: {n}" for label, n in o.missing.items()) or "none"
+        lines.append(f"| {o.source} | {o.status} | {o.country_id} | {o.rows} | {groups} "
+                     f"| {o.countries} | {with_group} | {missing} | {o.added} | {o.removed} "
+                     f"| {note} |")
     if report.new_holds or report.still_held:
         held = ", ".join(report.new_holds + report.still_held)
         lines += ["", f"**Held: {held}.** The rows published for a held source, or for a held "
