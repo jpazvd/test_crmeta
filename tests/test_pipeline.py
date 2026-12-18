@@ -872,6 +872,28 @@ class Runs(unittest.TestCase):
         self.assertTrue(lines[-1].startswith("world_bank: changed in "), lines)
         self.assertTrue(lines[-1].endswith("; held: WB_LENDING"), lines)
 
+    def test_a_new_address_with_the_same_rows_updates_only_the_provenance_url(self):
+        self.go(returning(WHO))
+        before = self.snapshot()
+        config = dict(CONFIG, who=dict(CONFIG["who"], url="who-api://"))
+        fetchers = {"who": returning(WHO), "world_bank": returning(WB)}
+        report = run_module.run(config, self.data, fetchers, "2026-01-02")
+        self.assertEqual(self.status(report)["who"], "unchanged")
+        self.assertFalse(report.data_changed)
+        self.assertTrue(report.files_changed)
+        after = self.snapshot()
+        self.assertEqual({k for k in after if after[k] != before[k]}, {"provenance.json"})
+        old = json.loads(before["provenance.json"])["who"]
+        new = json.loads(after["provenance.json"])["who"]
+        self.assertEqual(new, dict(old, url="who-api://"))
+
+    def test_a_held_source_keeps_the_address_its_rows_came_from(self):
+        self.go(returning(WHO))
+        config = dict(CONFIG, who=dict(CONFIG["who"], url="who-api://"))
+        run_module.run(config, self.data, {"who": raising, "world_bank": returning(WB)}, "2026-01-02")
+        provenance = json.loads((self.data / "provenance.json").read_text(encoding="utf-8"))
+        self.assertEqual(provenance["who"]["url"], "who://")
+
     def test_a_source_that_fails_on_its_first_run_publishes_nothing(self):
         report = self.go(raising)
         self.assertEqual(self.status(report)["who"], "held")
