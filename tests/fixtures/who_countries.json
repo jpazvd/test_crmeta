@@ -1,0 +1,7 @@
+{"@odata.context": "https://xmart-api-public.who.int/REFMART/$metadata#REF_COUNTRY",
+ "value": [
+  {"GEO_M49_CODE": "076", "CODE_ISO_2": "BR", "CODE_ISO_3": "BRA", "NAME_SHORT_EN": "Brazil", "WHO_LEGAL_STATUS": "M", "WHO_LEGAL_STATUS_TITLE": "Member State"},
+  {"GEO_M49_CODE": "516", "CODE_ISO_2": "NA", "CODE_ISO_3": "NAM", "NAME_SHORT_EN": "Namibia", "WHO_LEGAL_STATUS": "M", "WHO_LEGAL_STATUS_TITLE": "Member State"},
+  {"GEO_M49_CODE": "404", "CODE_ISO_2": "KE", "CODE_ISO_3": "KEN", "NAME_SHORT_EN": "Kenya", "WHO_LEGAL_STATUS": "M", "WHO_LEGAL_STATUS_TITLE": "Member State"},
+  {"GEO_M49_CODE": "756", "CODE_ISO_2": "CH", "CODE_ISO_3": "CHE", "NAME_SHORT_EN": "Switzerland", "WHO_LEGAL_STATUS": "M", "WHO_LEGAL_STATUS_TITLE": "Member State"}
+ ]}

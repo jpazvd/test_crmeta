@@ -223,10 +223,14 @@ rows = 64
 min_rows = 64
 max_shrink = 0.05
 
+# WHO's six regions: its reference data API (xMart REFMART), the WHO_REGION
+# groups of the current-groups table, with ISO codes and names from the
+# country table. See pipeline/sources/who.py.
 [who]
 agency = "WHO"
 enabled = true
-url = "https://ghoapi.azureedge.net/api/DIMENSION/COUNTRY/DimensionValues"
+url = "https://xmart-api-public.who.int/REFMART/REF_GROUPS_CURRENT"
+countries_url = "https://xmart-api-public.who.int/REFMART/REF_COUNTRY"
 min_rows = 180
 max_shrink = 0.05
 
