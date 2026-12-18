@@ -1,7 +1,8 @@
-"""Offline tests for the WHO Member States source.
+"""Offline tests for WHO's Member States and Associate Members (xMart REFMART).
 
 Run from the repository root:  python -m unittest discover -s tests
 """
+import json
 import sys
 import unittest
 from pathlib import Path
@@ -14,37 +15,79 @@ from pipeline.schema import sort_rows  # noqa: E402
 from pipeline.sources import who  # noqa: E402
 
 
-def page(stated, members):
-    links = "".join(f'<li><a href="/countries/{code}">{name}</a></li>' for code, name in members)
-    return (f"<p>Members of WHO are grouped according to regional distribution "
-            f"({stated} Member States).</p><a href=\"#letter-0\">A</a><ul>{links}</ul>").encode()
+def record(iso3, iso2, name, status, title):
+    return {"CODE_ISO_3": iso3, "CODE_ISO_2": iso2, "NAME_SHORT_EN": name,
+            "WHO_LEGAL_STATUS": status, "WHO_LEGAL_STATUS_TITLE": title}
 
 
-MEMBERS = [("afg", "Afghanistan"), ("civ", "C&ocirc;te d&rsquo;Ivoire"),
-           ("usa", "United States of America *")]
+RECORDS = [
+    record("AFG", "AF", "Afghanistan", "M", "Member State"),
+    record("CIV", "CI", "Côte d’Ivoire", "M", "Member State"),
+    record("USA", "US", "United States of America", "M", "Member State"),
+    record("PRI", "PR", "Puerto Rico", "A", "Associate Member"),
+    record("TKL", "TK", "Tokelau", "A", "Associate Member"),
+    record("ABW", "AW", "Aruba", "T", "Territory or Area"),
+    record("LIE", "LI", "Liechtenstein", "N", "Not a Member State of WHO"),
+]
 
 
-class WhoMembers(unittest.TestCase):
-    def test_codes_come_from_the_links_and_footnote_marks_are_dropped(self):
-        rows = who.parse_members(page(3, MEMBERS))
-        self.assertEqual([(r["country_iso3"], r["native_country_name"]) for r in rows],
-                         [("AFG", "Afghanistan"), ("CIV", "Côte d’Ivoire"),
-                          ("USA", "United States of America")])
-        self.assertEqual({r["aggregate_type_id"] for r in rows}, {"WHO_MEMBERS"})
+def api(pages):
+    """A stand-in for the API: url -> one OData page."""
+    return lambda url: json.dumps(pages[url]).encode()
+
+
+class WhoMembership(unittest.TestCase):
+    def test_member_states_are_status_m_with_their_codes_and_names(self):
+        rows = who.parse_status(RECORDS, "M")
+        self.assertEqual([(r["country_iso3"], r["country_iso2"], r["native_country_name"]) for r in rows],
+                         [("AFG", "AF", "Afghanistan"), ("CIV", "CI", "Côte d’Ivoire"),
+                          ("USA", "US", "United States of America")])
+        self.assertEqual({(r["aggregate_type_id"], r["native_aggregate_code"]) for r in rows},
+                         {("WHO_MEMBERS", "Member States")})
         self.assertEqual(validate.structural(sort_rows(rows)), [])
 
-    def test_the_list_is_held_to_the_number_the_page_states(self):
-        with self.assertRaises(ValueError):
-            who.parse_members(page(4, MEMBERS))
+    def test_associate_members_are_status_a_under_their_published_codes(self):
+        rows = who.parse_status(RECORDS, "A")
+        self.assertEqual([r["country_iso3"] for r in rows], ["PRI", "TKL"])
+        self.assertEqual({(r["aggregate_type_id"], r["aggregate_type"], r["native_aggregate_code"],
+                           r["native_aggregate_name"]) for r in rows},
+                         {("WHO_ASSOCIATE_MEMBERS", "WHO Associate Members", "Associate Members",
+                           "Associate Members")})
 
-    def test_a_page_that_states_no_count_is_refused(self):
-        with self.assertRaises(ValueError):
-            who.parse_members(b'<a href="/countries/afg">Afghanistan</a>')
+    def test_territories_and_non_members_are_in_neither(self):
+        codes = {r["country_iso3"] for s in ("M", "A") for r in who.parse_status(RECORDS, s)}
+        self.assertNotIn("ABW", codes)
+        self.assertNotIn("LIE", codes)
 
-    def test_letter_anchors_and_other_links_are_not_members(self):
-        rows = who.parse_members(page(1, [("afg", "Afghanistan")]) +
-                                 b'<a href="/countries/afg/news">News</a><a href="/countries">All</a>')
-        self.assertEqual([r["country_iso3"] for r in rows], ["AFG"])
+    def test_a_code_with_another_label_is_refused(self):
+        relabelled = RECORDS + [record("XXK", "XK", "Somewhere", "M", "Member (provisional)")]
+        with self.assertRaisesRegex(ValueError, "status M is labelled"):
+            who.parse_status(relabelled, "M")
+
+    def test_records_without_a_legal_status_are_refused(self):
+        with self.assertRaisesRegex(ValueError, "no WHO_LEGAL_STATUS"):
+            who.parse_status([{"CODE_ISO_3": "AFG"}], "M")
+
+    def test_a_status_nobody_has_gives_no_rows_for_the_checks_to_hold(self):
+        rows = who.parse_status([r for r in RECORDS if r["WHO_LEGAL_STATUS"] != "A"], "A")
+        self.assertEqual(rows, [])
+        self.assertEqual(validate.structural(rows), ["the source returned no rows"])
+
+    def test_every_page_of_the_table_is_read(self):
+        pages = {"x://t": {"value": RECORDS[:4], "@odata.nextLink": "x://t?page=2"},
+                 "x://t?page=2": {"value": RECORDS[4:]}}
+        self.assertEqual(who.xmart_records("x://t", api(pages)), RECORDS)
+        rows = who.fetch_associates({"url": "x://t"}, get=api(pages))
+        self.assertEqual([r["country_iso3"] for r in rows], ["PRI", "TKL"])
+
+    def test_next_page_links_that_loop_are_refused(self):
+        pages = {"x://t": {"value": RECORDS[:1], "@odata.nextLink": "x://t"}}
+        with self.assertRaisesRegex(ValueError, "loop"):
+            who.xmart_records("x://t", api(pages))
+
+    def test_a_payload_of_the_wrong_shape_is_refused(self):
+        with self.assertRaisesRegex(ValueError, "no 'value' list"):
+            who.xmart_records("x://t", api({"x://t": {"error": "down"}}))
 
 
 if __name__ == "__main__":
