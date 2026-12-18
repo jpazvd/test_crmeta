@@ -1,17 +1,29 @@
-"""WHO: the six regions, and who its Member States and Associate Members are.
+"""WHO: its six regions, and who its Member States and Associate Members are.
 
-REGIONS come from the Global Health Observatory (GHO) country dimension.
-Each country value names its parent region. A handful carry no parent at all;
-they belong to no WHO region and produce no row.
+All of it comes from WHO's reference data API (xMart REFMART): the regions
+from its table of current groups, membership from its country table.
 
-MEMBERSHIP comes from WHO's reference data API (xMart REFMART), further down.
-The GHO cannot give it: its 234 countries, territories and areas include 40
-that are not Member States, with nothing to tell them apart.
+REGIONS. The groups table holds the WHO_REGION groups, one row per country,
+territory or area, with its M49 code. The country table gives that area's ISO
+codes and name. The table also repeats other agencies' groupings (UNSD's, the
+World Bank's); those are not read here, since each is read from its own
+agency.
 
-The dimension also lists entities that no longer exist, under codes that are
-not country codes. Those are named in FORMER and left out. The list is
-declared, not inferred from the shape of the code, so a new odd code is not
-dropped quietly: it fails the checks, the source is held, and a person looks.
+Until 18 Dec 2026 the regions came from the Global Health Observatory (GHO)
+country dimension. The two agree on every area the GHO places in a region;
+the reference data places 11 more (territories and areas such as Guernsey,
+Western Sahara and the Holy See).
+
+REGION CODES. A region keeps the code it has always had in this table, AFR,
+AMR, EUR, EMR, SEAR or WPR, which the reference data gives as each region's
+legacy code (and the GHO uses). Its current code there is a number, 953 to
+960; it is not used, so that nothing matched on AFR or WPR breaks. A region
+with no legacy code is refused.
+
+NOTHING IS GUESSED. An area whose M49 code is not in the country table has no
+ISO code: it fails the checks and the source is held. An area with no M49
+code is refused, and so is an area in two regions, since WHO's regions divide
+the world without overlap.
 """
 from __future__ import annotations
 
@@ -23,38 +35,45 @@ AGENCY = "WHO"
 TYPE_ID = "WHO_REG_GLOBAL"
 TYPE_NAME = "WHO regions"
 
-#: Entities WHO still lists that are not current countries.
-FORMER = {
-    "SDN736": "Sudan (former), the country before South Sudan's independence",
-}
+#: GROUP_TYPE_CODE of the WHO regions in REF_GROUPS_CURRENT.
+REGION_TYPE = "WHO_REGION"
 
 
-def parse(payload: bytes) -> list[dict]:
-    document = json.loads(payload)
-    values = document.get("value") if isinstance(document, dict) else None
-    if not isinstance(values, list):
-        raise ValueError("WHO: the payload has no 'value' list")
+def parse_regions(groups: list[dict], countries: list[dict]) -> list[dict]:
+    """One row per area and its WHO region."""
+    regions = [g for g in groups if g.get("GROUP_TYPE_CODE") == REGION_TYPE]
+    if not regions:
+        raise ValueError(f"WHO xMart: the groups table has no {REGION_TYPE} groups")
+    by_m49 = {c.get("GEO_M49_CODE"): c for c in countries}
+    placed: dict[str, str] = {}
     rows = []
-    for item in values:
-        if item.get("ParentDimension") != "REGION" or not item.get("ParentCode"):
-            continue
-        if item.get("Code") in FORMER:
-            continue
+    for group in regions:
+        code = (group.get("GROUP_LEGACY_CODE") or "").strip()
+        if not code:
+            raise ValueError(f"WHO xMart: region {group.get('GROUP_CODE')} "
+                             f"({group.get('GROUP_NAME')}) has no legacy code")
+        m49 = (group.get("GEO_CODE_M49") or "").strip()
+        if not m49:
+            raise ValueError(f"WHO xMart: an area in region {code} has no M49 code")
+        if placed.setdefault(m49, code) != code:
+            raise ValueError(f"WHO xMart: area {m49} is in two regions, {placed[m49]} and {code}")
+        country = by_m49.get(m49, {})
         rows.append({
             "source_agency": AGENCY,
             "aggregate_type_id": TYPE_ID,
             "aggregate_type": TYPE_NAME,
-            "native_aggregate_code": item["ParentCode"],
-            "native_aggregate_name": item.get("ParentTitle", ""),
-            "country_iso3": item.get("Code", ""),
-            "country_iso2": "",
-            "native_country_name": item.get("Title", ""),
+            "native_aggregate_code": code,
+            "native_aggregate_name": group.get("GROUP_NAME") or "",
+            "country_iso3": country.get("CODE_ISO_3") or "",
+            "country_iso2": country.get("CODE_ISO_2") or "",
+            "native_country_name": country.get("NAME_SHORT_EN") or group.get("GEO_NAME_SHORT") or "",
         })
     return rows
 
 
 def fetch(config: dict, get=http.get) -> list[dict]:
-    return parse(get(config["url"]))
+    return parse_regions(xmart_records(config["url"], get),
+                         xmart_records(config["countries_url"], get))
 
 
 # ------------------------------------- Member States and Associate Members

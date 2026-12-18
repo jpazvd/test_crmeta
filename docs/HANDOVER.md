@@ -19,8 +19,8 @@ note is for whoever picks the work up next.
 On 9 December 2026 the table held **10,773 rows in 76 classifications**,
 from 31 sources and the UN M49 list:
 
-- **Read daily (22):** World Bank (API), WHO regions (API), WHO Member States
-  and WHO Associate Members (API), UNSD SDG/M49/LDC/LLDC/SIDS (API), UNICEF (SDMX), OECD (SDMX), UIS (bulk
+- **Read daily (22):** World Bank (API), WHO regions, WHO Member States
+  and WHO Associate Members (WHO reference data API), UNSD SDG/M49/LDC/LLDC/SIDS (API), UNICEF (SDMX), OECD (SDMX), UIS (bulk
   file), BIS (SDMX), UNCTAD (file), African Union, FAO, World Bank Group,
   EBRD, IDB, CDB, IsDB, NDB, AIIB, Gavi eligibility, Gavi partner countries,
   WHO World malaria report.
