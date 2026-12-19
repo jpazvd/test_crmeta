@@ -717,6 +717,76 @@ class Runs(unittest.TestCase):
         self.assertEqual((outcome.countries, outcome.countries_with_group, outcome.missing),
                          (4, 3, {"country code": 1, "group code": 1}))
 
+    def agency_table(self, report):
+        """The summary's table by agency: {agency: {column: cell}}."""
+        lines = run_module.summary(report).splitlines()
+        table = [l for l in lines[lines.index("### By agency"):] if l.startswith("|")]
+        cells = lambda line: [c.strip() for c in line.strip().strip("|").split("|")]
+        header = cells(table[0])
+        return {row[0]: dict(zip(header, row)) for row in map(cells, table[2:])}
+
+    def test_the_summary_counts_each_agency_and_the_whole_table(self):
+        report = self.go(returning(WHO))
+        columns = ("sources", "rows published", "groups", "unique country codes",
+                   "countries with a group", "missing fields")
+        table = self.agency_table(report)
+        self.assertEqual(list(table), ["WHO", "WORLD_BANK", "**all agencies**"])
+        self.assertEqual({agency: tuple(row[c] for c in columns) for agency, row in table.items()},
+                         {"WHO": ("who", "4", "3", "4", "4", "none"),
+                          "WORLD_BANK": ("world_bank", "11", "9", "3", "3", "none"),
+                          # BRA, CHE and NAM are in both: four countries, not seven.
+                          "**all agencies**": ("2 sources", "15", "12", "4", "4", "none")})
+        saved = json.loads(json.dumps(report.to_dict()))          # as report.json has it
+        self.assertEqual([a["agency"] for a in saved["agencies"]], ["WHO", "WORLD_BANK"])
+        self.assertEqual(saved["total"]["sources"], ["who", "world_bank"])
+
+    def test_an_agency_with_two_sources_counts_a_shared_country_once(self):
+        members = [dict(r, aggregate_type_id="WHO_MEMBERSHIP", aggregate_type="WHO membership",
+                        native_aggregate_code="M", native_aggregate_name="Member State")
+                   for r in WHO]
+        config = dict(CONFIG, who_members={"agency": "WHO", "enabled": True, "url": "whom://",
+                                           "min_rows": 2, "country_id": "M49"})
+        fetchers = {"who": returning(WHO), "who_members": returning(members),
+                    "world_bank": returning(WB)}
+        report = run_module.run(config, self.data, fetchers, "2026-01-01")
+        table = self.agency_table(report)
+        row = table["WHO"]
+        self.assertEqual((row["sources"], row["rows published"], row["groups"],
+                          row["unique country codes"], row["countries with a group"]),
+                         ("who, who_members", "8", "4", "4", "4"))
+        self.assertEqual(table["**all agencies**"]["sources"], "3 sources")
+
+    def test_an_agency_shows_a_country_listed_without_a_group_code(self):
+        # The checks refuse such a row before it is published, as above.
+        rows = [dict(r, native_aggregate_code="") if r["country_iso3"] == "KEN" else r for r in WHO]
+        report = run_module.Report(date="2026-01-01",
+                                   agencies=[run_module._agency("WHO", {"who"}, rows)])
+        row = self.agency_table(report)["WHO"]
+        self.assertEqual((row["unique country codes"], row["countries with a group"],
+                          row["missing fields"]), ("4", "3", "group code: 1"))
+
+    def test_a_code_in_two_classifications_is_two_groups(self):
+        outcome = run_module.Outcome(source="who", status="unchanged")
+        run_module._count(outcome, WHO + [dict(WHO[0], aggregate_type_id="WHO_OTHER")])
+        self.assertEqual(outcome.groups, 4)
+
+    def test_a_held_source_counts_in_its_agency_with_the_rows_it_keeps(self):
+        self.go(returning(WHO))
+        report = self.go(returning(WHO[:1]), day="2026-01-02")     # too few rows: held
+        row = self.agency_table(report)["WHO"]
+        self.assertEqual((row["rows published"], row["unique country codes"]), ("4", "4"))
+
+    def test_a_blank_field_shows_in_its_agency_and_in_the_whole_table(self):
+        unnamed = [dict(r, native_country_name="") if r["country_iso3"] == "KEN" else r for r in WHO]
+        table = self.agency_table(self.go(returning(unnamed)))
+        self.assertEqual((table["WHO"]["missing fields"], table["WORLD_BANK"]["missing fields"],
+                          table["**all agencies**"]["missing fields"]),
+                         ("country name: 1", "none", "country name: 1"))
+
+    def test_the_m49_list_is_not_an_agency_in_the_table(self):
+        report = self.with_m49(lambda s: m49.parse(M49), returning(WHO), "2026-01-01")
+        self.assertEqual(list(self.agency_table(report)), ["WHO", "WORLD_BANK", "**all agencies**"])
+
     def assert_held(self, failing_fetch, reason_part):
         self.go(returning(WHO))
         published = (self.data / "sources" / "who.csv").read_bytes()
