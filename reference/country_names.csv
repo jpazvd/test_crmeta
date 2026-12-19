@@ -1,0 +1,3306 @@
+source,country_iso3,country_m49,native_country_name,m49_name,match,name_is
+adb,AFG,004,Afghanistan,Afghanistan,M49 name,AFG
+adb,ARM,051,Armenia,Armenia,M49 name,ARM
+adb,AUS,036,Australia,Australia,M49 name,AUS
+adb,AUT,040,Austria,Austria,M49 name,AUT
+adb,AZE,031,Azerbaijan,Azerbaijan,M49 name,AZE
+adb,BEL,056,Belgium,Belgium,M49 name,BEL
+adb,BGD,050,Bangladesh,Bangladesh,M49 name,BGD
+adb,BRN,096,Brunei Darussalam,Brunei Darussalam,M49 name,BRN
+adb,BTN,064,Bhutan,Bhutan,M49 name,BTN
+adb,CAN,124,Canada,Canada,M49 name,CAN
+adb,CHE,756,Switzerland,Switzerland,M49 name,CHE
+adb,CHN,156,People's Republic of China,China,other spelling,CHN
+adb,COK,184,Cook Islands,Cook Islands,M49 name,COK
+adb,DEU,276,Germany,Germany,M49 name,DEU
+adb,DNK,208,Denmark,Denmark,M49 name,DNK
+adb,ESP,724,Spain,Spain,M49 name,ESP
+adb,FIN,246,Finland,Finland,M49 name,FIN
+adb,FJI,242,Fiji,Fiji,M49 name,FJI
+adb,FRA,250,France,France,M49 name,FRA
+adb,FSM,583,Federated States of Micronesia,Micronesia (Federated States of),other spelling,FSM
+adb,GBR,826,United Kingdom,United Kingdom of Great Britain and Northern Ireland,other spelling,GBR
+adb,GEO,268,Georgia,Georgia,M49 name,GEO
+adb,HKG,344,"Hong Kong, China","China, Hong Kong Special Administrative Region",other spelling,HKG
+adb,IDN,360,Indonesia,Indonesia,M49 name,IDN
+adb,IND,356,India,India,M49 name,IND
+adb,IRL,372,Ireland,Ireland,M49 name,IRL
+adb,ISR,376,Israel,Israel,M49 name,ISR
+adb,ITA,380,Italy,Italy,M49 name,ITA
+adb,JPN,392,Japan,Japan,M49 name,JPN
+adb,KAZ,398,Kazakhstan,Kazakhstan,M49 name,KAZ
+adb,KGZ,417,Kyrgyz Republic,Kyrgyzstan,other spelling,KGZ
+adb,KHM,116,Cambodia,Cambodia,M49 name,KHM
+adb,KIR,296,Kiribati,Kiribati,M49 name,KIR
+adb,KOR,410,Republic of Korea,Republic of Korea,M49 name,KOR
+adb,LAO,418,Lao People's Democratic Republic,Lao People's Democratic Republic,M49 name,LAO
+adb,LKA,144,Sri Lanka,Sri Lanka,M49 name,LKA
+adb,LUX,442,Luxembourg,Luxembourg,M49 name,LUX
+adb,MDV,462,Maldives,Maldives,M49 name,MDV
+adb,MHL,584,Marshall Islands,Marshall Islands,M49 name,MHL
+adb,MMR,104,Myanmar,Myanmar,M49 name,MMR
+adb,MNG,496,Mongolia,Mongolia,M49 name,MNG
+adb,MYS,458,Malaysia,Malaysia,M49 name,MYS
+adb,NIU,570,Niue,Niue,M49 name,NIU
+adb,NLD,528,Netherlands,Netherlands (Kingdom of the),other spelling,NLD
+adb,NOR,578,Norway,Norway,M49 name,NOR
+adb,NPL,524,Nepal,Nepal,M49 name,NPL
+adb,NRU,520,Naoero,Nauru,other spelling,NRU
+adb,NZL,554,New Zealand,New Zealand,M49 name,NZL
+adb,PAK,586,Pakistan,Pakistan,M49 name,PAK
+adb,PHL,608,Philippines,Philippines,M49 name,PHL
+adb,PLW,585,Palau,Palau,M49 name,PLW
+adb,PNG,598,Papua New Guinea,Papua New Guinea,M49 name,PNG
+adb,PRT,620,Portugal,Portugal,M49 name,PRT
+adb,SGP,702,Singapore,Singapore,M49 name,SGP
+adb,SLB,090,Solomon Islands,Solomon Islands,M49 name,SLB
+adb,SWE,752,Sweden,Sweden,M49 name,SWE
+adb,THA,764,Thailand,Thailand,M49 name,THA
+adb,TJK,762,Tajikistan,Tajikistan,M49 name,TJK
+adb,TKM,795,Turkmenistan,Turkmenistan,M49 name,TKM
+adb,TLS,626,Timor-Leste,Timor-Leste,M49 name,TLS
+adb,TON,776,Tonga,Tonga,M49 name,TON
+adb,TUR,792,Türkiye,Türkiye,M49 name,TUR
+adb,TUV,798,Tuvalu,Tuvalu,M49 name,TUV
+adb,TWN,,"Taipei,China",,not matched,
+adb,USA,840,United States,United States of America,other spelling,USA
+adb,UZB,860,Uzbekistan,Uzbekistan,M49 name,UZB
+adb,VNM,704,Viet Nam,Viet Nam,M49 name,VNM
+adb,VUT,548,Vanuatu,Vanuatu,M49 name,VUT
+adb,WSM,882,Samoa,Samoa,M49 name,WSM
+afdb,AGO,024,Angola,Angola,M49 name,AGO
+afdb,ARG,032,Argentina,Argentina,M49 name,ARG
+afdb,AUT,040,Austria,Austria,M49 name,AUT
+afdb,BDI,108,Burundi,Burundi,M49 name,BDI
+afdb,BEL,056,Belgium,Belgium,M49 name,BEL
+afdb,BEN,204,Benin,Benin,M49 name,BEN
+afdb,BFA,854,Burkina Faso,Burkina Faso,M49 name,BFA
+afdb,BRA,076,Brazil,Brazil,M49 name,BRA
+afdb,BWA,072,Botswana,Botswana,M49 name,BWA
+afdb,CAF,140,Central African Republic,Central African Republic,M49 name,CAF
+afdb,CAN,124,Canada,Canada,M49 name,CAN
+afdb,CHE,756,Switzerland,Switzerland,M49 name,CHE
+afdb,CHN,156,China,China,M49 name,CHN
+afdb,CIV,384,Côte d’Ivoire,Côte d’Ivoire,M49 name,CIV
+afdb,CMR,120,Cameroon,Cameroon,M49 name,CMR
+afdb,COD,180,Democratic Republic of Congo,Democratic Republic of the Congo,other spelling,COD
+afdb,COG,178,Congo,Congo,M49 name,COG
+afdb,COM,174,Comoros,Comoros,M49 name,COM
+afdb,CPV,132,Cabo Verde,Cabo Verde,M49 name,CPV
+afdb,DEU,276,Germany,Germany,M49 name,DEU
+afdb,DJI,262,Djibouti,Djibouti,M49 name,DJI
+afdb,DNK,208,Denmark,Denmark,M49 name,DNK
+afdb,DZA,012,Algeria,Algeria,M49 name,DZA
+afdb,EGY,818,Egypt,Egypt,M49 name,EGY
+afdb,ERI,232,Eritrea,Eritrea,M49 name,ERI
+afdb,ESP,724,Spain,Spain,M49 name,ESP
+afdb,ETH,231,Ethiopia,Ethiopia,M49 name,ETH
+afdb,FIN,246,Finland,Finland,M49 name,FIN
+afdb,FRA,250,France,France,M49 name,FRA
+afdb,GAB,266,Gabon,Gabon,M49 name,GAB
+afdb,GBR,826,United Kingdom,United Kingdom of Great Britain and Northern Ireland,other spelling,GBR
+afdb,GHA,288,Ghana,Ghana,M49 name,GHA
+afdb,GIN,324,Guinea,Guinea,M49 name,GIN
+afdb,GMB,270,Gambia,Gambia,M49 name,GMB
+afdb,GNB,624,Guinea-Bissau,Guinea-Bissau,M49 name,GNB
+afdb,GNQ,226,Equatorial Guinea,Equatorial Guinea,M49 name,GNQ
+afdb,IND,356,India,India,M49 name,IND
+afdb,IRL,372,Ireland,Ireland,M49 name,IRL
+afdb,ITA,380,Italy,Italy,M49 name,ITA
+afdb,JPN,392,Japan,Japan,M49 name,JPN
+afdb,KEN,404,Kenya,Kenya,M49 name,KEN
+afdb,KOR,410,Korea,Republic of Korea,other spelling,KOR
+afdb,KWT,414,Kuwait,Kuwait,M49 name,KWT
+afdb,LBR,430,Liberia,Liberia,M49 name,LBR
+afdb,LBY,434,Libya,Libya,M49 name,LBY
+afdb,LSO,426,Lesotho,Lesotho,M49 name,LSO
+afdb,LUX,442,Luxembourg,Luxembourg,M49 name,LUX
+afdb,MAR,504,Morocco,Morocco,M49 name,MAR
+afdb,MDG,450,Madagascar,Madagascar,M49 name,MDG
+afdb,MLI,466,Mali,Mali,M49 name,MLI
+afdb,MOZ,508,Mozambique,Mozambique,M49 name,MOZ
+afdb,MRT,478,Mauritania,Mauritania,M49 name,MRT
+afdb,MUS,480,Mauritius,Mauritius,M49 name,MUS
+afdb,MWI,454,Malawi,Malawi,M49 name,MWI
+afdb,NAM,516,Namibia,Namibia,M49 name,NAM
+afdb,NER,562,Niger,Niger,M49 name,NER
+afdb,NGA,566,Nigeria,Nigeria,M49 name,NGA
+afdb,NLD,528,Netherlands,Netherlands (Kingdom of the),other spelling,NLD
+afdb,NOR,578,Norway,Norway,M49 name,NOR
+afdb,PRT,620,Portugal,Portugal,M49 name,PRT
+afdb,RWA,646,Rwanda,Rwanda,M49 name,RWA
+afdb,SAU,682,Saudi Arabia,Saudi Arabia,M49 name,SAU
+afdb,SDN,729,Sudan,Sudan,M49 name,SDN
+afdb,SEN,686,Senegal,Senegal,M49 name,SEN
+afdb,SLE,694,Sierra Leone,Sierra Leone,M49 name,SLE
+afdb,SOM,706,Somalia,Somalia,M49 name,SOM
+afdb,SSD,728,South Sudan,South Sudan,M49 name,SSD
+afdb,STP,678,São Tomé and Príncipe,Sao Tome and Principe,M49 name,STP
+afdb,SWE,752,Sweden,Sweden,M49 name,SWE
+afdb,SWZ,748,Eswatini,Eswatini,M49 name,SWZ
+afdb,SYC,690,Seychelles,Seychelles,M49 name,SYC
+afdb,TCD,148,Chad,Chad,M49 name,TCD
+afdb,TGO,768,Togo,Togo,M49 name,TGO
+afdb,TUN,788,Tunisia,Tunisia,M49 name,TUN
+afdb,TUR,792,Türkiye,Türkiye,M49 name,TUR
+afdb,TZA,834,Tanzania,United Republic of Tanzania,other spelling,TZA
+afdb,UGA,800,Uganda,Uganda,M49 name,UGA
+afdb,USA,840,United States of America,United States of America,M49 name,USA
+afdb,ZAF,710,South Africa,South Africa,M49 name,ZAF
+afdb,ZMB,894,Zambia,Zambia,M49 name,ZMB
+afdb,ZWE,716,Zimbabwe,Zimbabwe,M49 name,ZWE
+aiib,AFG,004,Afghanistan,Afghanistan,M49 name,AFG
+aiib,ARE,784,UAE,United Arab Emirates,other spelling,ARE
+aiib,ARG,032,Argentina,Argentina,M49 name,ARG
+aiib,ARM,051,Armenia,Armenia,M49 name,ARM
+aiib,AUS,036,Australia,Australia,M49 name,AUS
+aiib,AUT,040,Austria,Austria,M49 name,AUT
+aiib,AZE,031,Azerbaijan,Azerbaijan,M49 name,AZE
+aiib,BEL,056,Belgium,Belgium,M49 name,BEL
+aiib,BEN,204,Benin,Benin,M49 name,BEN
+aiib,BGD,050,Bangladesh,Bangladesh,M49 name,BGD
+aiib,BHR,048,Bahrain,Bahrain,M49 name,BHR
+aiib,BLR,112,Belarus,Belarus,M49 name,BLR
+aiib,BRA,076,Brazil,Brazil,M49 name,BRA
+aiib,BRN,096,Brunei Darussalam,Brunei Darussalam,M49 name,BRN
+aiib,CAN,124,Canada,Canada,M49 name,CAN
+aiib,CHE,756,Switzerland,Switzerland,M49 name,CHE
+aiib,CHL,152,Chile,Chile,M49 name,CHL
+aiib,CHN,156,China,China,M49 name,CHN
+aiib,CIV,384,Côte d'Ivoire,Côte d’Ivoire,M49 name,CIV
+aiib,COK,184,Cook Islands,Cook Islands,M49 name,COK
+aiib,CYP,196,Cyprus,Cyprus,M49 name,CYP
+aiib,DEU,276,Germany,Germany,M49 name,DEU
+aiib,DJI,262,Djibouti,Djibouti,M49 name,DJI
+aiib,DNK,208,Denmark,Denmark,M49 name,DNK
+aiib,DZA,012,Algeria,Algeria,M49 name,DZA
+aiib,ECU,218,Ecuador,Ecuador,M49 name,ECU
+aiib,EGY,818,Egypt,Egypt,M49 name,EGY
+aiib,ESP,724,Spain,Spain,M49 name,ESP
+aiib,ETH,231,Ethiopia,Ethiopia,M49 name,ETH
+aiib,FIN,246,Finland,Finland,M49 name,FIN
+aiib,FJI,242,Fiji,Fiji,M49 name,FJI
+aiib,FRA,250,France,France,M49 name,FRA
+aiib,GBR,826,United Kingdom,United Kingdom of Great Britain and Northern Ireland,other spelling,GBR
+aiib,GEO,268,Georgia,Georgia,M49 name,GEO
+aiib,GHA,288,Ghana,Ghana,M49 name,GHA
+aiib,GIN,324,Guinea,Guinea,M49 name,GIN
+aiib,GRC,300,Greece,Greece,M49 name,GRC
+aiib,HKG,344,"Hong Kong, China","China, Hong Kong Special Administrative Region",other spelling,HKG
+aiib,HRV,191,Croatia,Croatia,M49 name,HRV
+aiib,HUN,348,Hungary,Hungary,M49 name,HUN
+aiib,IDN,360,Indonesia,Indonesia,M49 name,IDN
+aiib,IND,356,India,India,M49 name,IND
+aiib,IRL,372,Ireland,Ireland,M49 name,IRL
+aiib,IRN,364,Iran,Iran (Islamic Republic of),other spelling,IRN
+aiib,IRQ,368,Iraq,Iraq,M49 name,IRQ
+aiib,ISL,352,Iceland,Iceland,M49 name,ISL
+aiib,ISR,376,Israel,Israel,M49 name,ISR
+aiib,ITA,380,Italy,Italy,M49 name,ITA
+aiib,JOR,400,Jordan,Jordan,M49 name,JOR
+aiib,KAZ,398,Kazakhstan,Kazakhstan,M49 name,KAZ
+aiib,KEN,404,Kenya,Kenya,M49 name,KEN
+aiib,KGZ,417,Kyrgyzstan,Kyrgyzstan,M49 name,KGZ
+aiib,KHM,116,Cambodia,Cambodia,M49 name,KHM
+aiib,KOR,410,Korea,Republic of Korea,other spelling,KOR
+aiib,KWT,414,Kuwait,Kuwait,M49 name,KWT
+aiib,LAO,418,Lao PDR,Lao People's Democratic Republic,other spelling,LAO
+aiib,LBN,422,Lebanon,Lebanon,M49 name,LBN
+aiib,LBR,430,Liberia,Liberia,M49 name,LBR
+aiib,LBY,434,Libya,Libya,M49 name,LBY
+aiib,LKA,144,Sri Lanka,Sri Lanka,M49 name,LKA
+aiib,LUX,442,Luxembourg,Luxembourg,M49 name,LUX
+aiib,MAR,504,Morocco,Morocco,M49 name,MAR
+aiib,MDG,450,Madagascar,Madagascar,M49 name,MDG
+aiib,MDV,462,Maldives,Maldives,M49 name,MDV
+aiib,MLT,470,Malta,Malta,M49 name,MLT
+aiib,MMR,104,Myanmar,Myanmar,M49 name,MMR
+aiib,MNG,496,Mongolia,Mongolia,M49 name,MNG
+aiib,MRT,478,Mauritania,Mauritania,M49 name,MRT
+aiib,MYS,458,Malaysia,Malaysia,M49 name,MYS
+aiib,NLD,528,Netherlands,Netherlands (Kingdom of the),other spelling,NLD
+aiib,NOR,578,Norway,Norway,M49 name,NOR
+aiib,NPL,524,Nepal,Nepal,M49 name,NPL
+aiib,NRU,520,Naoero,Nauru,other spelling,NRU
+aiib,NZL,554,New Zealand,New Zealand,M49 name,NZL
+aiib,OMN,512,Oman,Oman,M49 name,OMN
+aiib,PAK,586,Pakistan,Pakistan,M49 name,PAK
+aiib,PER,604,Peru,Peru,M49 name,PER
+aiib,PHL,608,Philippines,Philippines,M49 name,PHL
+aiib,PNG,598,Papua New Guinea,Papua New Guinea,M49 name,PNG
+aiib,POL,616,Poland,Poland,M49 name,POL
+aiib,PRT,620,Portugal,Portugal,M49 name,PRT
+aiib,QAT,634,Qatar,Qatar,M49 name,QAT
+aiib,ROU,642,Romania,Romania,M49 name,ROU
+aiib,RUS,643,Russia,Russian Federation,other spelling,RUS
+aiib,RWA,646,Rwanda,Rwanda,M49 name,RWA
+aiib,SAU,682,Saudi Arabia,Saudi Arabia,M49 name,SAU
+aiib,SDN,729,Sudan,Sudan,M49 name,SDN
+aiib,SEN,686,Senegal,Senegal,M49 name,SEN
+aiib,SGP,702,Singapore,Singapore,M49 name,SGP
+aiib,SLB,090,Solomon Islands,Solomon Islands,M49 name,SLB
+aiib,SLV,222,El Salvador,El Salvador,M49 name,SLV
+aiib,SRB,688,Serbia,Serbia,M49 name,SRB
+aiib,SWE,752,Sweden,Sweden,M49 name,SWE
+aiib,TGO,768,Togo,Togo,M49 name,TGO
+aiib,THA,764,Thailand,Thailand,M49 name,THA
+aiib,TJK,762,Tajikistan,Tajikistan,M49 name,TJK
+aiib,TLS,626,Timor-Leste,Timor-Leste,M49 name,TLS
+aiib,TON,776,Tonga,Tonga,M49 name,TON
+aiib,TUN,788,Tunisia,Tunisia,M49 name,TUN
+aiib,TUR,792,Türkiye,Türkiye,M49 name,TUR
+aiib,TZA,834,Tanzania,United Republic of Tanzania,other spelling,TZA
+aiib,URY,858,Uruguay,Uruguay,M49 name,URY
+aiib,UZB,860,Uzbekistan,Uzbekistan,M49 name,UZB
+aiib,VNM,704,Viet Nam,Viet Nam,M49 name,VNM
+aiib,VUT,548,Vanuatu,Vanuatu,M49 name,VUT
+aiib,WSM,882,Samoa,Samoa,M49 name,WSM
+aiib,ZAF,710,South Africa,South Africa,M49 name,ZAF
+au,AGO,024,Republic of Angola,Angola,other spelling,AGO
+au,BDI,108,Republic of Burundi,Burundi,other spelling,BDI
+au,BEN,204,Republic of Benin,Benin,other spelling,BEN
+au,BFA,854,Burkina Faso,Burkina Faso,M49 name,BFA
+au,BWA,072,Republic of Botswana,Botswana,other spelling,BWA
+au,CAF,140,Central African Republic,Central African Republic,M49 name,CAF
+au,CIV,384,Republic of Côte d’Ivoire,Côte d’Ivoire,other spelling,CIV
+au,CMR,120,Republic of Cameroon,Cameroon,other spelling,CMR
+au,COD,180,Democratic Republic of Congo,Democratic Republic of the Congo,other spelling,COD
+au,COG,178,Republic of the Congo,Congo,other spelling,COG
+au,COM,174,Union of the Comoros,Comoros,other spelling,COM
+au,CPV,132,Republic of Cabo Verde,Cabo Verde,other spelling,CPV
+au,DJI,262,Republic of Djibouti,Djibouti,other spelling,DJI
+au,DZA,012,People’s Democratic Republic of Algeria,Algeria,other spelling,DZA
+au,EGY,818,Arab Republic of Egypt,Egypt,other spelling,EGY
+au,ERI,232,State of Eritrea,Eritrea,other spelling,ERI
+au,ESH,732,Sahrawi Arab Democratic Republic,Western Sahara,not matched,
+au,ETH,231,Federal Democratic Republic of Ethiopia,Ethiopia,other spelling,ETH
+au,GAB,266,Gabonese Republic,Gabon,other spelling,GAB
+au,GHA,288,Republic of Ghana,Ghana,other spelling,GHA
+au,GIN,324,Republic of Guinea,Guinea,other spelling,GIN
+au,GMB,270,Republic of the Gambia,Gambia,other spelling,GMB
+au,GNB,624,Republic of Guinea-Bissau,Guinea-Bissau,other spelling,GNB
+au,GNQ,226,Republic of Equatorial Guinea,Equatorial Guinea,other spelling,GNQ
+au,KEN,404,Republic of Kenya,Kenya,other spelling,KEN
+au,LBR,430,Republic of Liberia,Liberia,other spelling,LBR
+au,LBY,434,Libya,Libya,M49 name,LBY
+au,LSO,426,Kingdom of Lesotho,Lesotho,other spelling,LSO
+au,MAR,504,Kingdom of Morocco,Morocco,other spelling,MAR
+au,MDG,450,Republic of Madagascar,Madagascar,other spelling,MDG
+au,MLI,466,Republic of Mali,Mali,other spelling,MLI
+au,MOZ,508,Republic of Mozambique,Mozambique,other spelling,MOZ
+au,MRT,478,Islamic Republic of Mauritania,Mauritania,other spelling,MRT
+au,MUS,480,Republic of Mauritius,Mauritius,other spelling,MUS
+au,MWI,454,Republic of Malawi,Malawi,other spelling,MWI
+au,NAM,516,Republic of Namibia,Namibia,other spelling,NAM
+au,NER,562,Republic of Niger,Niger,other spelling,NER
+au,NGA,566,Federal Republic of Nigeria,Nigeria,other spelling,NGA
+au,RWA,646,Republic of Rwanda,Rwanda,other spelling,RWA
+au,SDN,729,Republic of the Sudan,Sudan,other spelling,SDN
+au,SEN,686,Republic of Senegal,Senegal,other spelling,SEN
+au,SLE,694,Republic of Sierra Leone,Sierra Leone,other spelling,SLE
+au,SOM,706,Federal Republic of Somalia,Somalia,other spelling,SOM
+au,SSD,728,Republic of South Sudan,South Sudan,other spelling,SSD
+au,STP,678,Democratic Republic of São Tomé and Príncipe,Sao Tome and Principe,other spelling,STP
+au,SWZ,748,Kingdom of Eswatini,Eswatini,other spelling,SWZ
+au,SYC,690,Republic of Seychelles,Seychelles,other spelling,SYC
+au,TCD,148,Republic of Chad,Chad,other spelling,TCD
+au,TGO,768,Togolese Republic,Togo,other spelling,TGO
+au,TUN,788,Republic of Tunisia,Tunisia,other spelling,TUN
+au,TZA,834,United Republic of Tanzania,United Republic of Tanzania,M49 name,TZA
+au,UGA,800,Republic of Uganda,Uganda,other spelling,UGA
+au,ZAF,710,Republic of South Africa,South Africa,other spelling,ZAF
+au,ZMB,894,Republic of Zambia,Zambia,other spelling,ZMB
+au,ZWE,716,Republic of Zimbabwe,Zimbabwe,other spelling,ZWE
+bis,ABW,533,Aruba,Aruba,M49 name,ABW
+bis,AFG,004,Afghanistan,Afghanistan,M49 name,AFG
+bis,AGO,024,Angola,Angola,M49 name,AGO
+bis,ALB,008,Albania,Albania,M49 name,ALB
+bis,AND,020,Andorra,Andorra,M49 name,AND
+bis,ARE,784,United Arab Emirates,United Arab Emirates,M49 name,ARE
+bis,ARG,032,Argentina,Argentina,M49 name,ARG
+bis,ARM,051,Armenia,Armenia,M49 name,ARM
+bis,ATF,260,French Southern Territories,French Southern Territories,M49 name,ATF
+bis,AUS,036,Australia,Australia,M49 name,AUS
+bis,AUT,040,Austria,Austria,M49 name,AUT
+bis,AZE,031,Azerbaijan,Azerbaijan,M49 name,AZE
+bis,BDI,108,Burundi,Burundi,M49 name,BDI
+bis,BEL,056,Belgium,Belgium,M49 name,BEL
+bis,BEN,204,Benin,Benin,M49 name,BEN
+bis,BES,535,"Bonaire, Sint Eustatius and Saba","Bonaire, Sint Eustatius and Saba",M49 name,BES
+bis,BFA,854,Burkina Faso,Burkina Faso,M49 name,BFA
+bis,BGD,050,Bangladesh,Bangladesh,M49 name,BGD
+bis,BGR,100,Bulgaria,Bulgaria,M49 name,BGR
+bis,BHR,048,Bahrain,Bahrain,M49 name,BHR
+bis,BHS,044,The Bahamas,Bahamas,other spelling,BHS
+bis,BIH,070,Bosnia and Herzegovina,Bosnia and Herzegovina,M49 name,BIH
+bis,BLR,112,Belarus,Belarus,M49 name,BLR
+bis,BLZ,084,Belize,Belize,M49 name,BLZ
+bis,BMU,060,Bermuda,Bermuda,M49 name,BMU
+bis,BOL,068,Bolivia,Bolivia (Plurinational State of),other spelling,BOL
+bis,BRA,076,Brazil,Brazil,M49 name,BRA
+bis,BRB,052,Barbados,Barbados,M49 name,BRB
+bis,BRN,096,Brunei,Brunei Darussalam,other spelling,BRN
+bis,BTN,064,Bhutan,Bhutan,M49 name,BTN
+bis,BWA,072,Botswana,Botswana,M49 name,BWA
+bis,CAF,140,Central African Republic,Central African Republic,M49 name,CAF
+bis,CAN,124,Canada,Canada,M49 name,CAN
+bis,CHE,756,Switzerland,Switzerland,M49 name,CHE
+bis,CHL,152,Chile,Chile,M49 name,CHL
+bis,CHN,156,China,China,M49 name,CHN
+bis,CIV,384,Côte d'Ivoire,Côte d’Ivoire,M49 name,CIV
+bis,CMR,120,Cameroon,Cameroon,M49 name,CMR
+bis,COD,180,Democratic Republic of the Congo,Democratic Republic of the Congo,M49 name,COD
+bis,COG,178,Republic of Congo,Congo,other spelling,COG
+bis,COL,170,Colombia,Colombia,M49 name,COL
+bis,COM,174,Comoros,Comoros,M49 name,COM
+bis,CPV,132,Cabo Verde,Cabo Verde,M49 name,CPV
+bis,CRI,188,Costa Rica,Costa Rica,M49 name,CRI
+bis,CUB,192,Cuba,Cuba,M49 name,CUB
+bis,CUW,531,Curaçao,Curaçao,M49 name,CUW
+bis,CYM,136,Cayman Islands,Cayman Islands,M49 name,CYM
+bis,CYP,196,Cyprus,Cyprus,M49 name,CYP
+bis,CZE,203,Czechia,Czechia,M49 name,CZE
+bis,DEU,276,Germany,Germany,M49 name,DEU
+bis,DJI,262,Djibouti,Djibouti,M49 name,DJI
+bis,DMA,212,Dominica,Dominica,M49 name,DMA
+bis,DNK,208,Denmark,Denmark,M49 name,DNK
+bis,DOM,214,Dominican Republic,Dominican Republic,M49 name,DOM
+bis,DZA,012,Algeria,Algeria,M49 name,DZA
+bis,ECU,218,Ecuador,Ecuador,M49 name,ECU
+bis,EGY,818,Egypt,Egypt,M49 name,EGY
+bis,ERI,232,Eritrea,Eritrea,M49 name,ERI
+bis,ESP,724,Spain,Spain,M49 name,ESP
+bis,EST,233,Estonia,Estonia,M49 name,EST
+bis,ETH,231,Ethiopia,Ethiopia,M49 name,ETH
+bis,FIN,246,Finland,Finland,M49 name,FIN
+bis,FJI,242,Fiji,Fiji,M49 name,FJI
+bis,FLK,238,Falkland Islands,Falkland Islands (Malvinas),other spelling,FLK
+bis,FRA,250,France,France,M49 name,FRA
+bis,FRO,234,Faeroe Islands,Faroe Islands,other spelling,FRO
+bis,FSM,583,Micronesia,Micronesia (Federated States of),other spelling,FSM
+bis,GAB,266,Gabon,Gabon,M49 name,GAB
+bis,GBR,826,United Kingdom,United Kingdom of Great Britain and Northern Ireland,other spelling,GBR
+bis,GEO,268,Georgia,Georgia,M49 name,GEO
+bis,GGY,831,Guernsey,Guernsey,M49 name,GGY
+bis,GHA,288,Ghana,Ghana,M49 name,GHA
+bis,GIB,292,Gibraltar,Gibraltar,M49 name,GIB
+bis,GIN,324,Guinea,Guinea,M49 name,GIN
+bis,GMB,270,The Gambia,Gambia,other spelling,GMB
+bis,GNB,624,Guinea-Bissau,Guinea-Bissau,M49 name,GNB
+bis,GNQ,226,Equatorial Guinea,Equatorial Guinea,M49 name,GNQ
+bis,GRC,300,Greece,Greece,M49 name,GRC
+bis,GRD,308,Grenada,Grenada,M49 name,GRD
+bis,GRL,304,Greenland,Greenland,M49 name,GRL
+bis,GTM,320,Guatemala,Guatemala,M49 name,GTM
+bis,GUY,328,Guyana,Guyana,M49 name,GUY
+bis,HKG,344,Hong Kong SAR,"China, Hong Kong Special Administrative Region",other spelling,HKG
+bis,HND,340,Honduras,Honduras,M49 name,HND
+bis,HRV,191,Croatia,Croatia,M49 name,HRV
+bis,HTI,332,Haiti,Haiti,M49 name,HTI
+bis,HUN,348,Hungary,Hungary,M49 name,HUN
+bis,IDN,360,Indonesia,Indonesia,M49 name,IDN
+bis,IMN,833,Isle of Man,Isle of Man,M49 name,IMN
+bis,IND,356,India,India,M49 name,IND
+bis,IRL,372,Ireland,Ireland,M49 name,IRL
+bis,IRN,364,Iran,Iran (Islamic Republic of),other spelling,IRN
+bis,IRQ,368,Iraq,Iraq,M49 name,IRQ
+bis,ISL,352,Iceland,Iceland,M49 name,ISL
+bis,ISR,376,Israel,Israel,M49 name,ISR
+bis,ITA,380,Italy,Italy,M49 name,ITA
+bis,JAM,388,Jamaica,Jamaica,M49 name,JAM
+bis,JEY,832,Jersey,Jersey,M49 name,JEY
+bis,JOR,400,Jordan,Jordan,M49 name,JOR
+bis,JPN,392,Japan,Japan,M49 name,JPN
+bis,KAZ,398,Kazakhstan,Kazakhstan,M49 name,KAZ
+bis,KEN,404,Kenya,Kenya,M49 name,KEN
+bis,KGZ,417,Kyrgyz Republic,Kyrgyzstan,other spelling,KGZ
+bis,KHM,116,Cambodia,Cambodia,M49 name,KHM
+bis,KIR,296,Kiribati,Kiribati,M49 name,KIR
+bis,KOR,410,Korea,Republic of Korea,other spelling,KOR
+bis,KWT,414,Kuwait,Kuwait,M49 name,KWT
+bis,LAO,418,Laos,Lao People's Democratic Republic,other spelling,LAO
+bis,LBN,422,Lebanon,Lebanon,M49 name,LBN
+bis,LBR,430,Liberia,Liberia,M49 name,LBR
+bis,LBY,434,Libya,Libya,M49 name,LBY
+bis,LCA,662,St Lucia,Saint Lucia,M49 name,LCA
+bis,LIE,438,Liechtenstein,Liechtenstein,M49 name,LIE
+bis,LKA,144,Sri Lanka,Sri Lanka,M49 name,LKA
+bis,LSO,426,Lesotho,Lesotho,M49 name,LSO
+bis,LTU,440,Lithuania,Lithuania,M49 name,LTU
+bis,LUX,442,Luxembourg,Luxembourg,M49 name,LUX
+bis,LVA,428,Latvia,Latvia,M49 name,LVA
+bis,MAC,446,Macao SAR,"China, Macao Special Administrative Region",other spelling,MAC
+bis,MAR,504,Morocco,Morocco,M49 name,MAR
+bis,MCO,492,Monaco,Monaco,M49 name,MCO
+bis,MDA,498,Moldova,Republic of Moldova,other spelling,MDA
+bis,MDG,450,Madagascar,Madagascar,M49 name,MDG
+bis,MDV,462,Maldives,Maldives,M49 name,MDV
+bis,MEX,484,Mexico,Mexico,M49 name,MEX
+bis,MHL,584,Marshall Islands,Marshall Islands,M49 name,MHL
+bis,MKD,807,North Macedonia,North Macedonia,M49 name,MKD
+bis,MLI,466,Mali,Mali,M49 name,MLI
+bis,MLT,470,Malta,Malta,M49 name,MLT
+bis,MMR,104,Myanmar,Myanmar,M49 name,MMR
+bis,MNE,499,Montenegro,Montenegro,M49 name,MNE
+bis,MNG,496,Mongolia,Mongolia,M49 name,MNG
+bis,MOZ,508,Mozambique,Mozambique,M49 name,MOZ
+bis,MRT,478,Mauritania,Mauritania,M49 name,MRT
+bis,MUS,480,Mauritius,Mauritius,M49 name,MUS
+bis,MWI,454,Malawi,Malawi,M49 name,MWI
+bis,MYS,458,Malaysia,Malaysia,M49 name,MYS
+bis,NAM,516,Namibia,Namibia,M49 name,NAM
+bis,NCL,540,New Caledonia,New Caledonia,M49 name,NCL
+bis,NER,562,Niger,Niger,M49 name,NER
+bis,NGA,566,Nigeria,Nigeria,M49 name,NGA
+bis,NIC,558,Nicaragua,Nicaragua,M49 name,NIC
+bis,NLD,528,Netherlands,Netherlands (Kingdom of the),other spelling,NLD
+bis,NOR,578,Norway,Norway,M49 name,NOR
+bis,NPL,524,Nepal,Nepal,M49 name,NPL
+bis,NRU,520,Nauru,Nauru,M49 name,NRU
+bis,NZL,554,New Zealand,New Zealand,M49 name,NZL
+bis,OMN,512,Oman,Oman,M49 name,OMN
+bis,PAK,586,Pakistan,Pakistan,M49 name,PAK
+bis,PAN,591,Panama,Panama,M49 name,PAN
+bis,PER,604,Peru,Peru,M49 name,PER
+bis,PHL,608,Philippines,Philippines,M49 name,PHL
+bis,PLW,585,Palau,Palau,M49 name,PLW
+bis,PNG,598,Papua New Guinea,Papua New Guinea,M49 name,PNG
+bis,POL,616,Poland,Poland,M49 name,POL
+bis,PRK,408,North Korea,Democratic People's Republic of Korea,other spelling,PRK
+bis,PRT,620,Portugal,Portugal,M49 name,PRT
+bis,PRY,600,Paraguay,Paraguay,M49 name,PRY
+bis,PSE,275,Palestinian Territory,State of Palestine,other spelling,PSE
+bis,PYF,258,French Polynesia,French Polynesia,M49 name,PYF
+bis,QAT,634,Qatar,Qatar,M49 name,QAT
+bis,ROU,642,Romania,Romania,M49 name,ROU
+bis,RUS,643,Russia,Russian Federation,other spelling,RUS
+bis,RWA,646,Rwanda,Rwanda,M49 name,RWA
+bis,SAU,682,Saudi Arabia,Saudi Arabia,M49 name,SAU
+bis,SDN,729,Sudan,Sudan,M49 name,SDN
+bis,SEN,686,Senegal,Senegal,M49 name,SEN
+bis,SGP,702,Singapore,Singapore,M49 name,SGP
+bis,SHN,654,"St Helena, Ascension and Tristan da Cunha",Saint Helena,other spelling,SHN
+bis,SLB,090,Solomon Islands,Solomon Islands,M49 name,SLB
+bis,SLE,694,Sierra Leone,Sierra Leone,M49 name,SLE
+bis,SLV,222,El Salvador,El Salvador,M49 name,SLV
+bis,SMR,674,San Marino,San Marino,M49 name,SMR
+bis,SOM,706,Somalia,Somalia,M49 name,SOM
+bis,SRB,688,Serbia,Serbia,M49 name,SRB
+bis,SSD,728,South Sudan,South Sudan,M49 name,SSD
+bis,STP,678,São Tomé and Príncipe,Sao Tome and Principe,M49 name,STP
+bis,SUR,740,Suriname,Suriname,M49 name,SUR
+bis,SVK,703,Slovakia,Slovakia,M49 name,SVK
+bis,SVN,705,Slovenia,Slovenia,M49 name,SVN
+bis,SWE,752,Sweden,Sweden,M49 name,SWE
+bis,SWZ,748,Eswatini,Eswatini,M49 name,SWZ
+bis,SXM,534,Sint Maarten,Sint Maarten (Dutch part),other spelling,SXM
+bis,SYC,690,Seychelles,Seychelles,M49 name,SYC
+bis,SYR,760,Syria,Syrian Arab Republic,other spelling,SYR
+bis,TCA,796,Turks and Caicos Islands,Turks and Caicos Islands,M49 name,TCA
+bis,TCD,148,Chad,Chad,M49 name,TCD
+bis,TGO,768,Togo,Togo,M49 name,TGO
+bis,THA,764,Thailand,Thailand,M49 name,THA
+bis,TJK,762,Tajikistan,Tajikistan,M49 name,TJK
+bis,TKM,795,Turkmenistan,Turkmenistan,M49 name,TKM
+bis,TLS,626,East Timor,Timor-Leste,other spelling,TLS
+bis,TON,776,Tonga,Tonga,M49 name,TON
+bis,TTO,780,Trinidad and Tobago,Trinidad and Tobago,M49 name,TTO
+bis,TUN,788,Tunisia,Tunisia,M49 name,TUN
+bis,TUR,792,Türkiye,Türkiye,M49 name,TUR
+bis,TUV,798,Tuvalu,Tuvalu,M49 name,TUV
+bis,TZA,834,Tanzania,United Republic of Tanzania,other spelling,TZA
+bis,UGA,800,Uganda,Uganda,M49 name,UGA
+bis,UKR,804,Ukraine,Ukraine,M49 name,UKR
+bis,URY,858,Uruguay,Uruguay,M49 name,URY
+bis,USA,840,United States,United States of America,other spelling,USA
+bis,UZB,860,Uzbekistan,Uzbekistan,M49 name,UZB
+bis,VAT,336,Vatican City State,Holy See,other spelling,VAT
+bis,VCT,670,St Vincent and the Grenadines,Saint Vincent and the Grenadines,M49 name,VCT
+bis,VEN,862,Venezuela,Venezuela (Bolivarian Republic of),other spelling,VEN
+bis,VGB,092,British Virgin Islands,British Virgin Islands,M49 name,VGB
+bis,VNM,704,Viet Nam,Viet Nam,M49 name,VNM
+bis,VUT,548,Vanuatu,Vanuatu,M49 name,VUT
+bis,WLF,876,Wallis and Futuna Islands,Wallis and Futuna Islands,M49 name,WLF
+bis,WSM,882,Samoa,Samoa,M49 name,WSM
+bis,YEM,887,Yemen,Yemen,M49 name,YEM
+bis,ZAF,710,South Africa,South Africa,M49 name,ZAF
+bis,ZMB,894,Zambia,Zambia,M49 name,ZMB
+bis,ZWE,716,Zimbabwe,Zimbabwe,M49 name,ZWE
+cdb,AIA,660,Anguilla,Anguilla,M49 name,AIA
+cdb,ATG,028,Antigua and Barbuda,Antigua and Barbuda,M49 name,ATG
+cdb,BHS,044,The Bahamas,Bahamas,other spelling,BHS
+cdb,BLZ,084,Belize,Belize,M49 name,BLZ
+cdb,BRA,076,Brazil,Brazil,M49 name,BRA
+cdb,BRB,052,Barbados,Barbados,M49 name,BRB
+cdb,CAN,124,Canada,Canada,M49 name,CAN
+cdb,CHN,156,China,China,M49 name,CHN
+cdb,COL,170,Colombia,Colombia,M49 name,COL
+cdb,CYM,136,Cayman Islands,Cayman Islands,M49 name,CYM
+cdb,DEU,276,Germany,Germany,M49 name,DEU
+cdb,DMA,212,Dominica,Dominica,M49 name,DMA
+cdb,GBR,826,United Kingdom,United Kingdom of Great Britain and Northern Ireland,other spelling,GBR
+cdb,GRD,308,Grenada,Grenada,M49 name,GRD
+cdb,GUY,328,Guyana,Guyana,M49 name,GUY
+cdb,HTI,332,Haiti,Haiti,M49 name,HTI
+cdb,ITA,380,Italy,Italy,M49 name,ITA
+cdb,JAM,388,Jamaica,Jamaica,M49 name,JAM
+cdb,KNA,659,Saint Kitts and Nevis,Saint Kitts and Nevis,M49 name,KNA
+cdb,LCA,662,Saint Lucia,Saint Lucia,M49 name,LCA
+cdb,MEX,484,Mexico,Mexico,M49 name,MEX
+cdb,MSR,500,Montserrat,Montserrat,M49 name,MSR
+cdb,SUR,740,Suriname,Suriname,M49 name,SUR
+cdb,TCA,796,Turks and Caicos Islands,Turks and Caicos Islands,M49 name,TCA
+cdb,TTO,780,Trinidad and Tobago,Trinidad and Tobago,M49 name,TTO
+cdb,VCT,670,Saint Vincent and the Grenadines,Saint Vincent and the Grenadines,M49 name,VCT
+cdb,VEN,862,Venezuela,Venezuela (Bolivarian Republic of),other spelling,VEN
+cdb,VGB,092,British Virgin Islands,British Virgin Islands,M49 name,VGB
+ebrd,ALB,008,Albania,Albania,M49 name,ALB
+ebrd,ARE,784,United Arab Emirates,United Arab Emirates,M49 name,ARE
+ebrd,ARM,051,Armenia,Armenia,M49 name,ARM
+ebrd,AUS,036,Australia,Australia,M49 name,AUS
+ebrd,AUT,040,Austria,Austria,M49 name,AUT
+ebrd,AZE,031,Azerbaijan,Azerbaijan,M49 name,AZE
+ebrd,BEL,056,Belgium,Belgium,M49 name,BEL
+ebrd,BEN,204,Benin,Benin,M49 name,BEN
+ebrd,BGR,100,Bulgaria,Bulgaria,M49 name,BGR
+ebrd,BIH,070,Bosnia and Herzegovina,Bosnia and Herzegovina,M49 name,BIH
+ebrd,BLR,112,Belarus,Belarus,M49 name,BLR
+ebrd,CAN,124,Canada,Canada,M49 name,CAN
+ebrd,CHE,756,Switzerland,Switzerland,M49 name,CHE
+ebrd,CHN,156,China,China,M49 name,CHN
+ebrd,CIV,384,Cote d’Ivoire,Côte d’Ivoire,M49 name,CIV
+ebrd,CYP,196,Cyprus,Cyprus,M49 name,CYP
+ebrd,CZE,203,Czechia,Czechia,M49 name,CZE
+ebrd,DEU,276,Germany,Germany,M49 name,DEU
+ebrd,DNK,208,Denmark,Denmark,M49 name,DNK
+ebrd,DZA,012,Algeria,Algeria,M49 name,DZA
+ebrd,EGY,818,Egypt,Egypt,M49 name,EGY
+ebrd,ESP,724,Spain,Spain,M49 name,ESP
+ebrd,EST,233,Estonia,Estonia,M49 name,EST
+ebrd,FIN,246,Finland,Finland,M49 name,FIN
+ebrd,FRA,250,France,France,M49 name,FRA
+ebrd,GBR,826,United Kingdom,United Kingdom of Great Britain and Northern Ireland,other spelling,GBR
+ebrd,GEO,268,Georgia,Georgia,M49 name,GEO
+ebrd,GRC,300,Greece,Greece,M49 name,GRC
+ebrd,HRV,191,Croatia,Croatia,M49 name,HRV
+ebrd,HUN,348,Hungary,Hungary,M49 name,HUN
+ebrd,IND,356,India,India,M49 name,IND
+ebrd,IRL,372,Ireland,Ireland,M49 name,IRL
+ebrd,IRQ,368,Iraq,Iraq,M49 name,IRQ
+ebrd,ISL,352,Iceland,Iceland,M49 name,ISL
+ebrd,ISR,376,Israel,Israel,M49 name,ISR
+ebrd,ITA,380,Italy,Italy,M49 name,ITA
+ebrd,JOR,400,Jordan,Jordan,M49 name,JOR
+ebrd,JPN,392,Japan,Japan,M49 name,JPN
+ebrd,KAZ,398,Kazakhstan,Kazakhstan,M49 name,KAZ
+ebrd,KEN,404,Kenya,Kenya,M49 name,KEN
+ebrd,KGZ,417,Kyrgyz Republic,Kyrgyzstan,other spelling,KGZ
+ebrd,KOR,410,"Korea, Republic of",Republic of Korea,other spelling,KOR
+ebrd,LBN,422,Lebanon,Lebanon,M49 name,LBN
+ebrd,LBY,434,Libya,Libya,M49 name,LBY
+ebrd,LIE,438,Liechtenstein,Liechtenstein,M49 name,LIE
+ebrd,LTU,440,Lithuania,Lithuania,M49 name,LTU
+ebrd,LUX,442,Luxembourg,Luxembourg,M49 name,LUX
+ebrd,LVA,428,Latvia,Latvia,M49 name,LVA
+ebrd,MAR,504,Morocco,Morocco,M49 name,MAR
+ebrd,MDA,498,Moldova,Republic of Moldova,other spelling,MDA
+ebrd,MEX,484,Mexico,Mexico,M49 name,MEX
+ebrd,MKD,807,North Macedonia,North Macedonia,M49 name,MKD
+ebrd,MLT,470,Malta,Malta,M49 name,MLT
+ebrd,MNE,499,Montenegro,Montenegro,M49 name,MNE
+ebrd,MNG,496,Mongolia,Mongolia,M49 name,MNG
+ebrd,NGA,566,Nigeria,Nigeria,M49 name,NGA
+ebrd,NLD,528,Netherlands,Netherlands (Kingdom of the),other spelling,NLD
+ebrd,NOR,578,Norway,Norway,M49 name,NOR
+ebrd,NZL,554,New Zealand,New Zealand,M49 name,NZL
+ebrd,POL,616,Poland,Poland,M49 name,POL
+ebrd,PRT,620,Portugal,Portugal,M49 name,PRT
+ebrd,ROU,642,Romania,Romania,M49 name,ROU
+ebrd,RUS,643,Russian Federation,Russian Federation,M49 name,RUS
+ebrd,SEN,686,Senegal,Senegal,M49 name,SEN
+ebrd,SMR,674,San Marino,San Marino,M49 name,SMR
+ebrd,SRB,688,Serbia,Serbia,M49 name,SRB
+ebrd,SVK,703,Slovak Republic,Slovakia,other spelling,SVK
+ebrd,SVN,705,Slovenia,Slovenia,M49 name,SVN
+ebrd,SWE,752,Sweden,Sweden,M49 name,SWE
+ebrd,TJK,762,Tajikistan,Tajikistan,M49 name,TJK
+ebrd,TKM,795,Turkmenistan,Turkmenistan,M49 name,TKM
+ebrd,TUN,788,Tunisia,Tunisia,M49 name,TUN
+ebrd,TUR,792,Türkiye,Türkiye,M49 name,TUR
+ebrd,UKR,804,Ukraine,Ukraine,M49 name,UKR
+ebrd,USA,840,United States of America,United States of America,M49 name,USA
+ebrd,UZB,860,Uzbekistan,Uzbekistan,M49 name,UZB
+ebrd,XKX,,Kosovo,,other spelling,XKX
+eca,AGO,024,Angola,Angola,M49 name,AGO
+eca,BDI,108,Burundi,Burundi,M49 name,BDI
+eca,BWA,072,Botswana,Botswana,M49 name,BWA
+eca,CAF,140,Central African Republic,Central African Republic,M49 name,CAF
+eca,CMR,120,Cameroon,Cameroon,M49 name,CMR
+eca,COD,180,Democratic Republic of Congo,Democratic Republic of the Congo,other spelling,COD
+eca,COG,178,Congo,Congo,M49 name,COG
+eca,COM,174,Comoros,Comoros,M49 name,COM
+eca,DJI,262,Djibouti,Djibouti,M49 name,DJI
+eca,DZA,012,Algeria,Algeria,M49 name,DZA
+eca,EGY,818,Egypt,Egypt,M49 name,EGY
+eca,ERI,232,Eritrea,Eritrea,M49 name,ERI
+eca,ETH,231,Ethiopia,Ethiopia,M49 name,ETH
+eca,GAB,266,Gabon,Gabon,M49 name,GAB
+eca,GNQ,226,Equatorial Guinea,Equatorial Guinea,M49 name,GNQ
+eca,KEN,404,Kenya,Kenya,M49 name,KEN
+eca,LBY,434,Libya,Libya,M49 name,LBY
+eca,LSO,426,Lesotho,Lesotho,M49 name,LSO
+eca,MAR,504,Morocco,Morocco,M49 name,MAR
+eca,MDG,450,Madagascar,Madagascar,M49 name,MDG
+eca,MOZ,508,Mozambique,Mozambique,M49 name,MOZ
+eca,MRT,478,Mauritania,Mauritania,M49 name,MRT
+eca,MUS,480,Mauritius,Mauritius,M49 name,MUS
+eca,MWI,454,Malawi,Malawi,M49 name,MWI
+eca,NAM,516,Namibia,Namibia,M49 name,NAM
+eca,RWA,646,Rwanda,Rwanda,M49 name,RWA
+eca,SDN,729,Sudan,Sudan,M49 name,SDN
+eca,SOM,706,Somalia,Somalia,M49 name,SOM
+eca,SSD,728,South Sudan,South Sudan,M49 name,SSD
+eca,STP,678,Sao Tome and Principe,Sao Tome and Principe,M49 name,STP
+eca,SWZ,748,Swaziland,Eswatini,other spelling,SWZ
+eca,SYC,690,Seychelles,Seychelles,M49 name,SYC
+eca,TCD,148,Chad,Chad,M49 name,TCD
+eca,TUN,788,Tunisia,Tunisia,M49 name,TUN
+eca,TZA,834,Tanzania,United Republic of Tanzania,other spelling,TZA
+eca,UGA,800,Uganda,Uganda,M49 name,UGA
+eca,ZAF,710,South Africa,South Africa,M49 name,ZAF
+eca,ZMB,894,Zambia,Zambia,M49 name,ZMB
+eca,ZWE,716,Zimbabwe,Zimbabwe,M49 name,ZWE
+ece,ALB,008,Albania,Albania,M49 name,ALB
+ece,AND,020,Andorra,Andorra,M49 name,AND
+ece,ARM,051,Armenia,Armenia,M49 name,ARM
+ece,AUT,040,Austria,Austria,M49 name,AUT
+ece,AZE,031,Azerbaijan,Azerbaijan,M49 name,AZE
+ece,BEL,056,Belgium,Belgium,M49 name,BEL
+ece,BGR,100,Bulgaria,Bulgaria,M49 name,BGR
+ece,BIH,070,Bosnia and Herzegovina,Bosnia and Herzegovina,M49 name,BIH
+ece,BLR,112,Belarus,Belarus,M49 name,BLR
+ece,CAN,124,Canada,Canada,M49 name,CAN
+ece,CHE,756,Switzerland,Switzerland,M49 name,CHE
+ece,CYP,196,Cyprus,Cyprus,M49 name,CYP
+ece,CZE,203,Czech Republic,Czechia,other spelling,CZE
+ece,DEU,276,Germany,Germany,M49 name,DEU
+ece,DNK,208,Denmark,Denmark,M49 name,DNK
+ece,ESP,724,Spain,Spain,M49 name,ESP
+ece,EST,233,Estonia,Estonia,M49 name,EST
+ece,FIN,246,Finland,Finland,M49 name,FIN
+ece,FRA,250,France,France,M49 name,FRA
+ece,GBR,826,United Kingdom of Great Britain and Northern Ireland,United Kingdom of Great Britain and Northern Ireland,M49 name,GBR
+ece,GEO,268,Georgia,Georgia,M49 name,GEO
+ece,GRC,300,Greece,Greece,M49 name,GRC
+ece,HRV,191,Croatia,Croatia,M49 name,HRV
+ece,HUN,348,Hungary,Hungary,M49 name,HUN
+ece,IRL,372,Ireland,Ireland,M49 name,IRL
+ece,ISL,352,Iceland,Iceland,M49 name,ISL
+ece,ISR,376,Israel,Israel,M49 name,ISR
+ece,ITA,380,Italy,Italy,M49 name,ITA
+ece,KAZ,398,Kazakhstan,Kazakhstan,M49 name,KAZ
+ece,KGZ,417,Kyrgyzstan,Kyrgyzstan,M49 name,KGZ
+ece,LIE,438,Liechtenstein,Liechtenstein,M49 name,LIE
+ece,LTU,440,Lithuania,Lithuania,M49 name,LTU
+ece,LUX,442,Luxembourg,Luxembourg,M49 name,LUX
+ece,LVA,428,Latvia,Latvia,M49 name,LVA
+ece,MCO,492,Monaco,Monaco,M49 name,MCO
+ece,MDA,498,Republic of Moldova,Republic of Moldova,M49 name,MDA
+ece,MKD,807,North Macedonia,North Macedonia,M49 name,MKD
+ece,MLT,470,Malta,Malta,M49 name,MLT
+ece,MNE,499,Montenegro,Montenegro,M49 name,MNE
+ece,NLD,528,Netherlands,Netherlands (Kingdom of the),other spelling,NLD
+ece,NOR,578,Norway,Norway,M49 name,NOR
+ece,POL,616,Poland,Poland,M49 name,POL
+ece,PRT,620,Portugal,Portugal,M49 name,PRT
+ece,ROU,642,Romania,Romania,M49 name,ROU
+ece,RUS,643,Russian Federation,Russian Federation,M49 name,RUS
+ece,SMR,674,San Marino,San Marino,M49 name,SMR
+ece,SRB,688,Serbia,Serbia,M49 name,SRB
+ece,SVK,703,Slovakia,Slovakia,M49 name,SVK
+ece,SVN,705,Slovenia,Slovenia,M49 name,SVN
+ece,SWE,752,Sweden,Sweden,M49 name,SWE
+ece,TJK,762,Tajikistan,Tajikistan,M49 name,TJK
+ece,TKM,795,Turkmenistan,Turkmenistan,M49 name,TKM
+ece,TUR,792,Türkiye,Türkiye,M49 name,TUR
+ece,UKR,804,Ukraine,Ukraine,M49 name,UKR
+ece,USA,840,United States of America,United States of America,M49 name,USA
+ece,UZB,860,Uzbekistan,Uzbekistan,M49 name,UZB
+eclac,ABW,533,Aruba,Aruba,M49 name,ABW
+eclac,AIA,660,Anguilla,Anguilla,M49 name,AIA
+eclac,ARG,032,Argentina,Argentina,M49 name,ARG
+eclac,ATG,028,Antigua and Barbuda,Antigua and Barbuda,M49 name,ATG
+eclac,BHS,044,Bahamas,Bahamas,M49 name,BHS
+eclac,BLZ,084,Belize,Belize,M49 name,BLZ
+eclac,BMU,060,Bermuda,Bermuda,M49 name,BMU
+eclac,BOL,068,Bolivia (Plurinational State of),Bolivia (Plurinational State of),M49 name,BOL
+eclac,BRA,076,Brazil,Brazil,M49 name,BRA
+eclac,BRB,052,Barbados,Barbados,M49 name,BRB
+eclac,CAN,124,Canada,Canada,M49 name,CAN
+eclac,CHL,152,Chile,Chile,M49 name,CHL
+eclac,COL,170,Colombia,Colombia,M49 name,COL
+eclac,CRI,188,Costa Rica,Costa Rica,M49 name,CRI
+eclac,CUB,192,Cuba,Cuba,M49 name,CUB
+eclac,CUW,531,Curaçao,Curaçao,M49 name,CUW
+eclac,CYM,136,Cayman Islands,Cayman Islands,M49 name,CYM
+eclac,DEU,276,Germany,Germany,M49 name,DEU
+eclac,DMA,212,Dominica,Dominica,M49 name,DMA
+eclac,DOM,214,Dominican Republic,Dominican Republic,M49 name,DOM
+eclac,ECU,218,Ecuador,Ecuador,M49 name,ECU
+eclac,ESP,724,Spain,Spain,M49 name,ESP
+eclac,FRA,250,France,France,M49 name,FRA
+eclac,GBR,826,United Kingdom of Great Britain and Northern Ireland,United Kingdom of Great Britain and Northern Ireland,M49 name,GBR
+eclac,GLP,312,Guadeloupe,Guadeloupe,M49 name,GLP
+eclac,GRD,308,Grenada,Grenada,M49 name,GRD
+eclac,GTM,320,Guatemala,Guatemala,M49 name,GTM
+eclac,GUF,254,French Guiana,French Guiana,M49 name,GUF
+eclac,GUY,328,Guyana,Guyana,M49 name,GUY
+eclac,HND,340,Honduras,Honduras,M49 name,HND
+eclac,HTI,332,Haiti,Haiti,M49 name,HTI
+eclac,ITA,380,Italy,Italy,M49 name,ITA
+eclac,JAM,388,Jamaica,Jamaica,M49 name,JAM
+eclac,JPN,392,Japan,Japan,M49 name,JPN
+eclac,KNA,659,Saint Kitts and Nevis,Saint Kitts and Nevis,M49 name,KNA
+eclac,KOR,410,Republic of Korea,Republic of Korea,M49 name,KOR
+eclac,LCA,662,Saint Lucia,Saint Lucia,M49 name,LCA
+eclac,MEX,484,Mexico,Mexico,M49 name,MEX
+eclac,MSR,500,Montserrat,Montserrat,M49 name,MSR
+eclac,MTQ,474,Martinique,Martinique,M49 name,MTQ
+eclac,NIC,558,Nicaragua,Nicaragua,M49 name,NIC
+eclac,NLD,528,Netherlands,Netherlands (Kingdom of the),other spelling,NLD
+eclac,NOR,578,Norway,Norway,M49 name,NOR
+eclac,PAN,591,Panama,Panama,M49 name,PAN
+eclac,PER,604,Peru,Peru,M49 name,PER
+eclac,PRI,630,Puerto Rico,Puerto Rico,M49 name,PRI
+eclac,PRT,620,Portugal,Portugal,M49 name,PRT
+eclac,PRY,600,Paraguay,Paraguay,M49 name,PRY
+eclac,SLV,222,El Salvador,El Salvador,M49 name,SLV
+eclac,SUR,740,Suriname,Suriname,M49 name,SUR
+eclac,SXM,534,Sint Maarten,Sint Maarten (Dutch part),other spelling,SXM
+eclac,TCA,796,Turks and Caicos Islands,Turks and Caicos Islands,M49 name,TCA
+eclac,TTO,780,Trinidad and Tobago,Trinidad and Tobago,M49 name,TTO
+eclac,TUR,792,Türkiye,Türkiye,M49 name,TUR
+eclac,URY,858,Uruguay,Uruguay,M49 name,URY
+eclac,USA,840,United States of America,United States of America,M49 name,USA
+eclac,VCT,670,Saint Vincent and the Grenadines,Saint Vincent and the Grenadines,M49 name,VCT
+eclac,VEN,862,Venezuela (Bolivarian Republic of),Venezuela (Bolivarian Republic of),M49 name,VEN
+eclac,VGB,092,British Virgin Islands,British Virgin Islands,M49 name,VGB
+eclac,VIR,850,United States Virgin Islands,United States Virgin Islands,M49 name,VIR
+escap,AFG,004,Afghanistan,Afghanistan,M49 name,AFG
+escap,ARM,051,Armenia,Armenia,M49 name,ARM
+escap,ASM,016,American Samoa,American Samoa,M49 name,ASM
+escap,AUS,036,Australia,Australia,M49 name,AUS
+escap,AZE,031,Azerbaijan,Azerbaijan,M49 name,AZE
+escap,BGD,050,Bangladesh,Bangladesh,M49 name,BGD
+escap,BRN,096,Brunei Darussalam,Brunei Darussalam,M49 name,BRN
+escap,BTN,064,Bhutan,Bhutan,M49 name,BTN
+escap,CHN,156,China,China,M49 name,CHN
+escap,COK,184,Cook Islands,Cook Islands,M49 name,COK
+escap,COK,184,Cook Islands (the),Cook Islands,other spelling,COK
+escap,FJI,242,Fiji,Fiji,M49 name,FJI
+escap,FRA,250,France,France,M49 name,FRA
+escap,FSM,583,Micronesia (Federated States of),Micronesia (Federated States of),M49 name,FSM
+escap,GBR,826,United Kingdom of Great Britain and Northern Ireland (the),United Kingdom of Great Britain and Northern Ireland,other spelling,GBR
+escap,GEO,268,Georgia,Georgia,M49 name,GEO
+escap,GUM,316,Guam,Guam,M49 name,GUM
+escap,HKG,344,"Hong Kong, China","China, Hong Kong Special Administrative Region",other spelling,HKG
+escap,IDN,360,Indonesia,Indonesia,M49 name,IDN
+escap,IND,356,India,India,M49 name,IND
+escap,IRN,364,Iran (Islamic Republic of),Iran (Islamic Republic of),M49 name,IRN
+escap,IRN,364,Islamic Republic of Iran,Iran (Islamic Republic of),other spelling,IRN
+escap,JPN,392,Japan,Japan,M49 name,JPN
+escap,KAZ,398,Kazakhstan,Kazakhstan,M49 name,KAZ
+escap,KGZ,417,Kyrgyzstan,Kyrgyzstan,M49 name,KGZ
+escap,KHM,116,Cambodia,Cambodia,M49 name,KHM
+escap,KIR,296,Kiribati,Kiribati,M49 name,KIR
+escap,KOR,410,Republic of Korea,Republic of Korea,M49 name,KOR
+escap,KOR,410,Republic of Korea (the),Republic of Korea,other spelling,KOR
+escap,LAO,418,Lao PDR,Lao People's Democratic Republic,other spelling,LAO
+escap,LAO,418,Lao People's Democratic Republic,Lao People's Democratic Republic,M49 name,LAO
+escap,LKA,144,Sri Lanka,Sri Lanka,M49 name,LKA
+escap,MAC,446,"Macao, China","China, Macao Special Administrative Region",other spelling,MAC
+escap,MDV,462,Maldives,Maldives,M49 name,MDV
+escap,MHL,584,Marshall Islands,Marshall Islands,M49 name,MHL
+escap,MHL,584,Marshall Islands (the),Marshall Islands,other spelling,MHL
+escap,MMR,104,Myanmar,Myanmar,M49 name,MMR
+escap,MNG,496,Mongolia,Mongolia,M49 name,MNG
+escap,MNP,580,Northern Mariana Islands,Northern Mariana Islands,M49 name,MNP
+escap,MNP,580,Northern Mariana Islands (the),Northern Mariana Islands,other spelling,MNP
+escap,MYS,458,Malaysia,Malaysia,M49 name,MYS
+escap,NCL,540,New Caledonia,New Caledonia,M49 name,NCL
+escap,NIU,570,Niue,Niue,M49 name,NIU
+escap,NLD,528,Netherlands (Kingdom of the),Netherlands (Kingdom of the),M49 name,NLD
+escap,NPL,524,Nepal,Nepal,M49 name,NPL
+escap,NRU,520,Naoero,Nauru,other spelling,NRU
+escap,NZL,554,New Zealand,New Zealand,M49 name,NZL
+escap,PAK,586,Pakistan,Pakistan,M49 name,PAK
+escap,PHL,608,Philippines,Philippines,M49 name,PHL
+escap,PHL,608,Philippines (the),Philippines,other spelling,PHL
+escap,PLW,585,Palau,Palau,M49 name,PLW
+escap,PNG,598,Papua New Guinea,Papua New Guinea,M49 name,PNG
+escap,PRK,408,Democratic People's Republic of Korea,Democratic People's Republic of Korea,M49 name,PRK
+escap,PRK,408,Democratic People’s Republic of Korea,Democratic People's Republic of Korea,M49 name,PRK
+escap,PYF,258,French Polynesia,French Polynesia,M49 name,PYF
+escap,RUS,643,Russian Federation,Russian Federation,M49 name,RUS
+escap,RUS,643,Russian Federation (the),Russian Federation,other spelling,RUS
+escap,SGP,702,Singapore,Singapore,M49 name,SGP
+escap,SLB,090,Solomon Islands,Solomon Islands,M49 name,SLB
+escap,THA,764,Thailand,Thailand,M49 name,THA
+escap,TJK,762,Tajikistan,Tajikistan,M49 name,TJK
+escap,TKM,795,Turkmenistan,Turkmenistan,M49 name,TKM
+escap,TLS,626,Timor-Leste,Timor-Leste,M49 name,TLS
+escap,TON,776,Tonga,Tonga,M49 name,TON
+escap,TUR,792,Türkiye,Türkiye,M49 name,TUR
+escap,TUV,798,Tuvalu,Tuvalu,M49 name,TUV
+escap,UZB,860,Uzbekistan,Uzbekistan,M49 name,UZB
+escap,VNM,704,Viet Nam,Viet Nam,M49 name,VNM
+escap,VUT,548,Vanuatu,Vanuatu,M49 name,VUT
+escap,WSM,882,Samoa,Samoa,M49 name,WSM
+escwa,ARE,784,United Arab Emirates,United Arab Emirates,M49 name,ARE
+escwa,BHR,048,Bahrain,Bahrain,M49 name,BHR
+escwa,BHR,048,Kingdom of Bahrain,Bahrain,other spelling,BHR
+escwa,COM,174,Comoros,Comoros,M49 name,COM
+escwa,DJI,262,Djibouti,Djibouti,M49 name,DJI
+escwa,DJI,262,Republic of Djibouti,Djibouti,other spelling,DJI
+escwa,DZA,012,Algeria,Algeria,M49 name,DZA
+escwa,DZA,012,People’s Democratic Republic of Algeria,Algeria,other spelling,DZA
+escwa,EGY,818,Arab Republic of Egypt,Egypt,other spelling,EGY
+escwa,EGY,818,Egypt,Egypt,M49 name,EGY
+escwa,IRQ,368,Iraq,Iraq,M49 name,IRQ
+escwa,IRQ,368,Republic of Iraq,Iraq,other spelling,IRQ
+escwa,JOR,400,Hashemite Kingdom of Jordan,Jordan,other spelling,JOR
+escwa,JOR,400,Jordan,Jordan,M49 name,JOR
+escwa,KWT,414,Kuwait,Kuwait,M49 name,KWT
+escwa,KWT,414,State of Kuwait,Kuwait,other spelling,KWT
+escwa,LBN,422,Lebanese Republic,Lebanon,other spelling,LBN
+escwa,LBN,422,Lebanon,Lebanon,M49 name,LBN
+escwa,LBY,434,Libya,Libya,M49 name,LBY
+escwa,LBY,434,State of Libya,Libya,other spelling,LBY
+escwa,MAR,504,Kingdom of Morocco,Morocco,other spelling,MAR
+escwa,MAR,504,Morocco,Morocco,M49 name,MAR
+escwa,MRT,478,Islamic Republic of Mauritania,Mauritania,other spelling,MRT
+escwa,MRT,478,Mauritania,Mauritania,M49 name,MRT
+escwa,OMN,512,Oman,Oman,M49 name,OMN
+escwa,OMN,512,Sultanate of Oman,Oman,other spelling,OMN
+escwa,PSE,275,State of Palestine,State of Palestine,M49 name,PSE
+escwa,QAT,634,Qatar,Qatar,M49 name,QAT
+escwa,QAT,634,State of Qatar,Qatar,other spelling,QAT
+escwa,SAU,682,Kingdom of Saudi Arabia,Saudi Arabia,other spelling,SAU
+escwa,SAU,682,Saudi Arabia,Saudi Arabia,M49 name,SAU
+escwa,SDN,729,Republic of Sudan,Sudan,other spelling,SDN
+escwa,SDN,729,Sudan,Sudan,M49 name,SDN
+escwa,SOM,706,Federal Republic of Somalia,Somalia,other spelling,SOM
+escwa,SOM,706,Somalia,Somalia,M49 name,SOM
+escwa,SYR,760,Syrian Arab Republic,Syrian Arab Republic,M49 name,SYR
+escwa,TUN,788,Republic of Tunisia,Tunisia,other spelling,TUN
+escwa,TUN,788,Tunisia,Tunisia,M49 name,TUN
+escwa,YEM,887,Republic of Yemen,Yemen,other spelling,YEM
+escwa,YEM,887,Yemen,Yemen,M49 name,YEM
+fao,AFG,004,Afghanistan,Afghanistan,M49 name,AFG
+fao,BDI,108,Burundi,Burundi,M49 name,BDI
+fao,BEN,204,Benin,Benin,M49 name,BEN
+fao,BFA,854,Burkina Faso,Burkina Faso,M49 name,BFA
+fao,CAF,140,Central African Republic,Central African Republic,M49 name,CAF
+fao,CMR,120,Cameroon,Cameroon,M49 name,CMR
+fao,COD,180,Democratic Republic of the Congo,Democratic Republic of the Congo,M49 name,COD
+fao,COG,178,Congo,Congo,M49 name,COG
+fao,COM,174,Comoros,Comoros,M49 name,COM
+fao,ERI,232,Eritrea,Eritrea,M49 name,ERI
+fao,ETH,231,Ethiopia,Ethiopia,M49 name,ETH
+fao,GIN,324,Guinea,Guinea,M49 name,GIN
+fao,GMB,270,Gambia,Gambia,M49 name,GMB
+fao,GNB,624,Guinea-Bissau,Guinea-Bissau,M49 name,GNB
+fao,HTI,332,Haiti,Haiti,M49 name,HTI
+fao,KEN,404,Kenya,Kenya,M49 name,KEN
+fao,KGZ,417,Kyrgyzstan,Kyrgyzstan,M49 name,KGZ
+fao,LBR,430,Liberia,Liberia,M49 name,LBR
+fao,LSO,426,Lesotho,Lesotho,M49 name,LSO
+fao,MDG,450,Madagascar,Madagascar,M49 name,MDG
+fao,MLI,466,Mali,Mali,M49 name,MLI
+fao,MOZ,508,Mozambique,Mozambique,M49 name,MOZ
+fao,MRT,478,Mauritania,Mauritania,M49 name,MRT
+fao,MWI,454,Malawi,Malawi,M49 name,MWI
+fao,NER,562,Niger,Niger,M49 name,NER
+fao,NPL,524,Nepal,Nepal,M49 name,NPL
+fao,PRK,408,Democratic People's Republic of Korea,Democratic People's Republic of Korea,M49 name,PRK
+fao,RWA,646,Rwanda,Rwanda,M49 name,RWA
+fao,SDN,729,Sudan,Sudan,M49 name,SDN
+fao,SEN,686,Senegal,Senegal,M49 name,SEN
+fao,SLE,694,Sierra Leone,Sierra Leone,M49 name,SLE
+fao,SOM,706,Somalia,Somalia,M49 name,SOM
+fao,SSD,728,South Sudan,South Sudan,M49 name,SSD
+fao,SYR,760,Syrian Arab Republic,Syrian Arab Republic,M49 name,SYR
+fao,TCD,148,Chad,Chad,M49 name,TCD
+fao,TGO,768,Togo,Togo,M49 name,TGO
+fao,TJK,762,Tajikistan,Tajikistan,M49 name,TJK
+fao,UGA,800,Uganda,Uganda,M49 name,UGA
+fao,YEM,887,Yemen,Yemen,M49 name,YEM
+gavi,AFG,004,Afghanistan,Afghanistan,M49 name,AFG
+gavi,AGO,024,Angola,Angola,M49 name,AGO
+gavi,BDI,108,Burundi,Burundi,M49 name,BDI
+gavi,BEN,204,Benin,Benin,M49 name,BEN
+gavi,BFA,854,Burkina Faso,Burkina Faso,M49 name,BFA
+gavi,BGD,050,Bangladesh,Bangladesh,M49 name,BGD
+gavi,CAF,140,Central African Republic,Central African Republic,M49 name,CAF
+gavi,CIV,384,Côte d'Ivoire,Côte d’Ivoire,M49 name,CIV
+gavi,CMR,120,Cameroon,Cameroon,M49 name,CMR
+gavi,COD,180,Democratic Republic of the Congo,Democratic Republic of the Congo,M49 name,COD
+gavi,COG,178,Congo,Congo,M49 name,COG
+gavi,COM,174,Comoros,Comoros,M49 name,COM
+gavi,DJI,262,Djibouti,Djibouti,M49 name,DJI
+gavi,ERI,232,Eritrea,Eritrea,M49 name,ERI
+gavi,ETH,231,Ethiopia,Ethiopia,M49 name,ETH
+gavi,GHA,288,Ghana,Ghana,M49 name,GHA
+gavi,GIN,324,Guinea,Guinea,M49 name,GIN
+gavi,GMB,270,Gambia,Gambia,M49 name,GMB
+gavi,GNB,624,Guinea-Bissau,Guinea-Bissau,M49 name,GNB
+gavi,HTI,332,Haiti,Haiti,M49 name,HTI
+gavi,KEN,404,Kenya,Kenya,M49 name,KEN
+gavi,KGZ,417,Kyrgyzstan,Kyrgyzstan,M49 name,KGZ
+gavi,KHM,116,Cambodia,Cambodia,M49 name,KHM
+gavi,LAO,418,Lao People's Democratic Republic,Lao People's Democratic Republic,M49 name,LAO
+gavi,LBR,430,Liberia,Liberia,M49 name,LBR
+gavi,LSO,426,Lesotho,Lesotho,M49 name,LSO
+gavi,MDG,450,Madagascar,Madagascar,M49 name,MDG
+gavi,MLI,466,Mali,Mali,M49 name,MLI
+gavi,MMR,104,Myanmar,Myanmar,M49 name,MMR
+gavi,MOZ,508,Mozambique,Mozambique,M49 name,MOZ
+gavi,MRT,478,Mauritania,Mauritania,M49 name,MRT
+gavi,MWI,454,Malawi,Malawi,M49 name,MWI
+gavi,NER,562,Niger,Niger,M49 name,NER
+gavi,NGA,566,Nigeria,Nigeria,M49 name,NGA
+gavi,NPL,524,Nepal,Nepal,M49 name,NPL
+gavi,PAK,586,Pakistan,Pakistan,M49 name,PAK
+gavi,PNG,598,Papua New Guinea,Papua New Guinea,M49 name,PNG
+gavi,PRK,408,Democratic People's Republic of Korea,Democratic People's Republic of Korea,M49 name,PRK
+gavi,RWA,646,Rwanda,Rwanda,M49 name,RWA
+gavi,SDN,729,Sudan,Sudan,M49 name,SDN
+gavi,SEN,686,Senegal,Senegal,M49 name,SEN
+gavi,SLB,090,Solomon Islands,Solomon Islands,M49 name,SLB
+gavi,SLE,694,Sierra Leone,Sierra Leone,M49 name,SLE
+gavi,SOM,706,Somalia,Somalia,M49 name,SOM
+gavi,SSD,728,South Sudan,South Sudan,M49 name,SSD
+gavi,STP,678,Sao Tome and Principe,Sao Tome and Principe,M49 name,STP
+gavi,SYR,760,Syrian Arab Republic,Syrian Arab Republic,M49 name,SYR
+gavi,TCD,148,Chad,Chad,M49 name,TCD
+gavi,TGO,768,Togo,Togo,M49 name,TGO
+gavi,TJK,762,Tajikistan,Tajikistan,M49 name,TJK
+gavi,TLS,626,Timor-Leste,Timor-Leste,M49 name,TLS
+gavi,TZA,834,UR Tanzania,United Republic of Tanzania,other spelling,TZA
+gavi,UGA,800,Uganda,Uganda,M49 name,UGA
+gavi,YEM,887,Yemen,Yemen,M49 name,YEM
+gavi,ZMB,894,Zambia,Zambia,M49 name,ZMB
+gavi,ZWE,716,Zimbabwe,Zimbabwe,M49 name,ZWE
+gavi_partners,AFG,004,Afghanistan,Afghanistan,M49 name,AFG
+gavi_partners,AGO,024,Angola,Angola,M49 name,AGO
+gavi_partners,ALB,008,Albania,Albania,M49 name,ALB
+gavi_partners,ARM,051,Armenia,Armenia,M49 name,ARM
+gavi_partners,AZE,031,Azerbaijan,Azerbaijan,M49 name,AZE
+gavi_partners,BDI,108,Burundi,Burundi,M49 name,BDI
+gavi_partners,BEN,204,Benin,Benin,M49 name,BEN
+gavi_partners,BFA,854,Burkina Faso,Burkina Faso,M49 name,BFA
+gavi_partners,BGD,050,Bangladesh,Bangladesh,M49 name,BGD
+gavi_partners,BIH,070,Bosnia & Herzegovina,Bosnia and Herzegovina,other spelling,BIH
+gavi_partners,BOL,068,Bolivia,Bolivia (Plurinational State of),other spelling,BOL
+gavi_partners,BTN,064,Bhutan,Bhutan,M49 name,BTN
+gavi_partners,CAF,140,Central African Republic,Central African Republic,M49 name,CAF
+gavi_partners,CHN,156,China,China,M49 name,CHN
+gavi_partners,CIV,384,Côte d’Ivoire,Côte d’Ivoire,M49 name,CIV
+gavi_partners,CMR,120,Cameroon,Cameroon,M49 name,CMR
+gavi_partners,COD,180,"Congo, DR",Democratic Republic of the Congo,other spelling,COD
+gavi_partners,COG,178,Congo,Congo,M49 name,COG
+gavi_partners,COM,174,Comoros,Comoros,M49 name,COM
+gavi_partners,CUB,192,Cuba,Cuba,M49 name,CUB
+gavi_partners,DJI,262,Djibouti,Djibouti,M49 name,DJI
+gavi_partners,ERI,232,Eritrea,Eritrea,M49 name,ERI
+gavi_partners,ETH,231,Ethiopia,Ethiopia,M49 name,ETH
+gavi_partners,GEO,268,Georgia,Georgia,M49 name,GEO
+gavi_partners,GHA,288,Ghana,Ghana,M49 name,GHA
+gavi_partners,GIN,324,Guinea,Guinea,M49 name,GIN
+gavi_partners,GMB,270,Gambia,Gambia,M49 name,GMB
+gavi_partners,GNB,624,Guinea-Bissau,Guinea-Bissau,M49 name,GNB
+gavi_partners,GUY,328,Guyana,Guyana,M49 name,GUY
+gavi_partners,HND,340,Honduras,Honduras,M49 name,HND
+gavi_partners,HTI,332,Haiti,Haiti,M49 name,HTI
+gavi_partners,IDN,360,Indonesia,Indonesia,M49 name,IDN
+gavi_partners,IND,356,India,India,M49 name,IND
+gavi_partners,KEN,404,Kenya,Kenya,M49 name,KEN
+gavi_partners,KGZ,417,Kyrgyzstan,Kyrgyzstan,M49 name,KGZ
+gavi_partners,KHM,116,Cambodia,Cambodia,M49 name,KHM
+gavi_partners,KIR,296,Kiribati,Kiribati,M49 name,KIR
+gavi_partners,LAO,418,Lao PDR,Lao People's Democratic Republic,other spelling,LAO
+gavi_partners,LBR,430,Liberia,Liberia,M49 name,LBR
+gavi_partners,LKA,144,Sri Lanka,Sri Lanka,M49 name,LKA
+gavi_partners,LSO,426,Lesotho,Lesotho,M49 name,LSO
+gavi_partners,MDA,498,Moldova,Republic of Moldova,other spelling,MDA
+gavi_partners,MDG,450,Madagascar,Madagascar,M49 name,MDG
+gavi_partners,MLI,466,Mali,Mali,M49 name,MLI
+gavi_partners,MMR,104,Myanmar,Myanmar,M49 name,MMR
+gavi_partners,MNG,496,Mongolia,Mongolia,M49 name,MNG
+gavi_partners,MOZ,508,Mozambique,Mozambique,M49 name,MOZ
+gavi_partners,MRT,478,Mauritania,Mauritania,M49 name,MRT
+gavi_partners,MWI,454,Malawi,Malawi,M49 name,MWI
+gavi_partners,NER,562,Niger,Niger,M49 name,NER
+gavi_partners,NGA,566,Nigeria,Nigeria,M49 name,NGA
+gavi_partners,NIC,558,Nicaragua,Nicaragua,M49 name,NIC
+gavi_partners,NPL,524,Nepal,Nepal,M49 name,NPL
+gavi_partners,PAK,586,Pakistan,Pakistan,M49 name,PAK
+gavi_partners,PNG,598,Papua New Guinea,Papua New Guinea,M49 name,PNG
+gavi_partners,PRK,408,"Korea, DPR",Democratic People's Republic of Korea,other spelling,PRK
+gavi_partners,RWA,646,Rwanda,Rwanda,M49 name,RWA
+gavi_partners,SDN,729,Sudan,Sudan,M49 name,SDN
+gavi_partners,SEN,686,Senegal,Senegal,M49 name,SEN
+gavi_partners,SLB,090,Solomon Islands,Solomon Islands,M49 name,SLB
+gavi_partners,SLE,694,Sierra Leone,Sierra Leone,M49 name,SLE
+gavi_partners,SOM,706,Somalia,Somalia,M49 name,SOM
+gavi_partners,SSD,728,South Sudan,South Sudan,M49 name,SSD
+gavi_partners,STP,678,São Tomé and Príncipe,Sao Tome and Principe,M49 name,STP
+gavi_partners,TCD,148,Chad,Chad,M49 name,TCD
+gavi_partners,TGO,768,Togo,Togo,M49 name,TGO
+gavi_partners,TJK,762,Tajikistan,Tajikistan,M49 name,TJK
+gavi_partners,TKM,795,Turkmenistan,Turkmenistan,M49 name,TKM
+gavi_partners,TLS,626,Timor Leste,Timor-Leste,M49 name,TLS
+gavi_partners,TZA,834,"Tanzania, UR",United Republic of Tanzania,other spelling,TZA
+gavi_partners,UGA,800,Uganda,Uganda,M49 name,UGA
+gavi_partners,UKR,804,Ukraine,Ukraine,M49 name,UKR
+gavi_partners,UZB,860,Uzbekistan,Uzbekistan,M49 name,UZB
+gavi_partners,VNM,704,Viet Nam,Viet Nam,M49 name,VNM
+gavi_partners,YEM,887,Yemen,Yemen,M49 name,YEM
+gavi_partners,ZMB,894,Zambia,Zambia,M49 name,ZMB
+gavi_partners,ZWE,716,Zimbabwe,Zimbabwe,M49 name,ZWE
+idb,ARG,032,Argentina,Argentina,M49 name,ARG
+idb,AUT,040,Austria,Austria,M49 name,AUT
+idb,BEL,056,Belgium,Belgium,M49 name,BEL
+idb,BHS,044,the Bahamas,Bahamas,other spelling,BHS
+idb,BLZ,084,Belize,Belize,M49 name,BLZ
+idb,BOL,068,Bolivia,Bolivia (Plurinational State of),other spelling,BOL
+idb,BRA,076,Brazil,Brazil,M49 name,BRA
+idb,BRB,052,Barbados,Barbados,M49 name,BRB
+idb,CAN,124,Canada,Canada,M49 name,CAN
+idb,CHE,756,Switzerland,Switzerland,M49 name,CHE
+idb,CHL,152,Chile,Chile,M49 name,CHL
+idb,CHN,156,People's Republic of China,China,other spelling,CHN
+idb,COL,170,Colombia,Colombia,M49 name,COL
+idb,CRI,188,Costa Rica,Costa Rica,M49 name,CRI
+idb,DEU,276,Germany,Germany,M49 name,DEU
+idb,DNK,208,Denmark,Denmark,M49 name,DNK
+idb,DOM,214,the Dominican Republic,Dominican Republic,other spelling,DOM
+idb,ECU,218,Ecuador,Ecuador,M49 name,ECU
+idb,ESP,724,Spain,Spain,M49 name,ESP
+idb,FIN,246,Finland,Finland,M49 name,FIN
+idb,FRA,250,France,France,M49 name,FRA
+idb,GBR,826,the United Kingdom,United Kingdom of Great Britain and Northern Ireland,other spelling,GBR
+idb,GTM,320,Guatemala,Guatemala,M49 name,GTM
+idb,GUY,328,Guyana,Guyana,M49 name,GUY
+idb,HND,340,Honduras,Honduras,M49 name,HND
+idb,HRV,191,Croatia,Croatia,M49 name,HRV
+idb,HTI,332,Haiti,Haiti,M49 name,HTI
+idb,ISR,376,Israel,Israel,M49 name,ISR
+idb,ITA,380,Italy,Italy,M49 name,ITA
+idb,JAM,388,Jamaica,Jamaica,M49 name,JAM
+idb,JPN,392,Japan,Japan,M49 name,JPN
+idb,KOR,410,the Republic of Korea,Republic of Korea,other spelling,KOR
+idb,MEX,484,Mexico,Mexico,M49 name,MEX
+idb,NIC,558,Nicaragua,Nicaragua,M49 name,NIC
+idb,NLD,528,The Netherlands,Netherlands (Kingdom of the),other spelling,NLD
+idb,NOR,578,Norway,Norway,M49 name,NOR
+idb,PAN,591,Panama,Panama,M49 name,PAN
+idb,PER,604,Peru,Peru,M49 name,PER
+idb,PRT,620,Portugal,Portugal,M49 name,PRT
+idb,PRY,600,Paraguay,Paraguay,M49 name,PRY
+idb,SLV,222,El Salvador,El Salvador,M49 name,SLV
+idb,SUR,740,Suriname,Suriname,M49 name,SUR
+idb,SVN,705,Slovenia,Slovenia,M49 name,SVN
+idb,SWE,752,Sweden,Sweden,M49 name,SWE
+idb,TTO,780,Trinidad and Tobago,Trinidad and Tobago,M49 name,TTO
+idb,URY,858,Uruguay,Uruguay,M49 name,URY
+idb,USA,840,the United States,United States of America,other spelling,USA
+idb,VEN,862,Venezuela,Venezuela (Bolivarian Republic of),other spelling,VEN
+isdb,AFG,004,Islamic Republic of Afghanistan,Afghanistan,other spelling,AFG
+isdb,ALB,008,Republic of Albania,Albania,other spelling,ALB
+isdb,ARE,784,United Arab Emirates,United Arab Emirates,M49 name,ARE
+isdb,AZE,031,Republic of Azerbaijan,Azerbaijan,other spelling,AZE
+isdb,BEN,204,Republic of Benin,Benin,other spelling,BEN
+isdb,BFA,854,Burkina Faso,Burkina Faso,M49 name,BFA
+isdb,BGD,050,People's Republic of Bangladesh,Bangladesh,other spelling,BGD
+isdb,BHR,048,Kingdom of Bahrain,Bahrain,other spelling,BHR
+isdb,BRN,096,Brunei Darussalam,Brunei Darussalam,M49 name,BRN
+isdb,CIV,384,Republic of Côte d’Ivoire,Côte d’Ivoire,other spelling,CIV
+isdb,CMR,120,Republic of Cameroon,Cameroon,other spelling,CMR
+isdb,COM,174,Union of Comoros,Comoros,other spelling,COM
+isdb,DJI,262,Republic of Djibouti,Djibouti,other spelling,DJI
+isdb,DZA,012,People's Democratic Republic of Algeria,Algeria,other spelling,DZA
+isdb,EGY,818,Arab Republic of Egypt,Egypt,other spelling,EGY
+isdb,GAB,266,Gabonese Republic,Gabon,other spelling,GAB
+isdb,GIN,324,Republic of Guinea,Guinea,other spelling,GIN
+isdb,GMB,270,Republic of the Gambia,Gambia,other spelling,GMB
+isdb,GNB,624,Republic of Guinea-Bissau,Guinea-Bissau,other spelling,GNB
+isdb,GUY,328,Co-operative Republic of Guyana,Guyana,other spelling,GUY
+isdb,IDN,360,Republic of Indonesia,Indonesia,other spelling,IDN
+isdb,IRN,364,Islamic Republic of Iran,Iran (Islamic Republic of),other spelling,IRN
+isdb,IRQ,368,Republic of Iraq,Iraq,other spelling,IRQ
+isdb,JOR,400,Hashemite Kingdom of Jordan,Jordan,other spelling,JOR
+isdb,KAZ,398,Republic of Kazakhstan,Kazakhstan,other spelling,KAZ
+isdb,KGZ,417,Kyrgyz Republic,Kyrgyzstan,other spelling,KGZ
+isdb,KWT,414,State of Kuwait,Kuwait,other spelling,KWT
+isdb,LBN,422,Republic of Lebanon,Lebanon,other spelling,LBN
+isdb,LBY,434,State of Libya,Libya,other spelling,LBY
+isdb,MAR,504,Kingdom of Morocco,Morocco,other spelling,MAR
+isdb,MDV,462,Republic of Maldives,Maldives,other spelling,MDV
+isdb,MLI,466,Republic of Mali,Mali,other spelling,MLI
+isdb,MOZ,508,Republic of Mozambique,Mozambique,other spelling,MOZ
+isdb,MRT,478,Islamic Republic of Mauritania,Mauritania,other spelling,MRT
+isdb,MYS,458,Malaysia,Malaysia,M49 name,MYS
+isdb,NER,562,Republic of Niger,Niger,other spelling,NER
+isdb,NGA,566,Federal Republic of Nigeria,Nigeria,other spelling,NGA
+isdb,OMN,512,Sultanate of Oman,Oman,other spelling,OMN
+isdb,PAK,586,Islamic Republic of Pakistan,Pakistan,other spelling,PAK
+isdb,PSE,275,State of Palestine,State of Palestine,M49 name,PSE
+isdb,QAT,634,State of Qatar,Qatar,other spelling,QAT
+isdb,SAU,682,Kingdom of Saudi Arabia,Saudi Arabia,other spelling,SAU
+isdb,SDN,729,Republic of Sudan,Sudan,other spelling,SDN
+isdb,SEN,686,Republic of Senegal,Senegal,other spelling,SEN
+isdb,SLE,694,Republic of Sierra Leone,Sierra Leone,other spelling,SLE
+isdb,SOM,706,Federal Republic of Somalia,Somalia,other spelling,SOM
+isdb,SUR,740,Republic of Suriname,Suriname,other spelling,SUR
+isdb,SYR,760,Syrian Arab Republic,Syrian Arab Republic,M49 name,SYR
+isdb,TCD,148,Republic of Chad,Chad,other spelling,TCD
+isdb,TGO,768,Togolese Republic,Togo,other spelling,TGO
+isdb,TJK,762,Republic of Tajikistan,Tajikistan,other spelling,TJK
+isdb,TKM,795,Turkmenistan,Turkmenistan,M49 name,TKM
+isdb,TUN,788,Republic of Tunisia,Tunisia,other spelling,TUN
+isdb,TUR,792,Republic of Türkiye,Türkiye,other spelling,TUR
+isdb,UGA,800,Republic of Uganda,Uganda,other spelling,UGA
+isdb,UZB,860,Republic of Uzbekistan,Uzbekistan,other spelling,UZB
+isdb,YEM,887,Republic of Yemen,Yemen,other spelling,YEM
+ndb,AGO,024,Angola,Angola,M49 name,AGO
+ndb,ARE,784,United Arab Emirates,United Arab Emirates,M49 name,ARE
+ndb,BGD,050,Bangladesh,Bangladesh,M49 name,BGD
+ndb,BLR,112,Belarus,Belarus,M49 name,BLR
+ndb,BRA,076,Brazil,Brazil,M49 name,BRA
+ndb,CHN,156,China,China,M49 name,CHN
+ndb,DZA,012,Algeria,Algeria,M49 name,DZA
+ndb,EGY,818,Egypt,Egypt,M49 name,EGY
+ndb,ETH,231,Ethiopia,Ethiopia,M49 name,ETH
+ndb,IDN,360,Indonesia,Indonesia,M49 name,IDN
+ndb,IND,356,India,India,M49 name,IND
+ndb,RUS,643,Russia,Russian Federation,other spelling,RUS
+ndb,URY,858,Uruguay,Uruguay,M49 name,URY
+ndb,UZB,860,Uzbekistan,Uzbekistan,M49 name,UZB
+ndb,ZAF,710,South Africa,South Africa,M49 name,ZAF
+ndb,ZWE,716,Zimbabwe,Zimbabwe,M49 name,ZWE
+oecd,AFG,004,Afghanistan,Afghanistan,M49 name,AFG
+oecd,AGO,024,Angola,Angola,M49 name,AGO
+oecd,BDI,108,Burundi,Burundi,M49 name,BDI
+oecd,BFA,854,Burkina Faso,Burkina Faso,M49 name,BFA
+oecd,BGD,050,Bangladesh,Bangladesh,M49 name,BGD
+oecd,CAF,140,Central African Republic,Central African Republic,M49 name,CAF
+oecd,CIV,384,Côte d’Ivoire,Côte d’Ivoire,M49 name,CIV
+oecd,CMR,120,Cameroon,Cameroon,M49 name,CMR
+oecd,COD,180,Democratic Republic of the Congo,Democratic Republic of the Congo,M49 name,COD
+oecd,COG,178,Congo,Congo,M49 name,COG
+oecd,COM,174,Comoros,Comoros,M49 name,COM
+oecd,DJI,262,Djibouti,Djibouti,M49 name,DJI
+oecd,ERI,232,Eritrea,Eritrea,M49 name,ERI
+oecd,ETH,231,Ethiopia,Ethiopia,M49 name,ETH
+oecd,GAB,266,Gabon,Gabon,M49 name,GAB
+oecd,GIN,324,Guinea,Guinea,M49 name,GIN
+oecd,GMB,270,Gambia,Gambia,M49 name,GMB
+oecd,GNB,624,Guinea-Bissau,Guinea-Bissau,M49 name,GNB
+oecd,GNQ,226,Equatorial Guinea,Equatorial Guinea,M49 name,GNQ
+oecd,GTM,320,Guatemala,Guatemala,M49 name,GTM
+oecd,HTI,332,Haiti,Haiti,M49 name,HTI
+oecd,IRN,364,Iran,Iran (Islamic Republic of),other spelling,IRN
+oecd,IRQ,368,Iraq,Iraq,M49 name,IRQ
+oecd,KEN,404,Kenya,Kenya,M49 name,KEN
+oecd,KHM,116,Cambodia,Cambodia,M49 name,KHM
+oecd,LAO,418,Lao People’s Democratic Republic,Lao People's Democratic Republic,M49 name,LAO
+oecd,LBN,422,Lebanon,Lebanon,M49 name,LBN
+oecd,LBR,430,Liberia,Liberia,M49 name,LBR
+oecd,LBY,434,Libya,Libya,M49 name,LBY
+oecd,MDG,450,Madagascar,Madagascar,M49 name,MDG
+oecd,MLI,466,Mali,Mali,M49 name,MLI
+oecd,MMR,104,Myanmar,Myanmar,M49 name,MMR
+oecd,MOZ,508,Mozambique,Mozambique,M49 name,MOZ
+oecd,MRT,478,Mauritania,Mauritania,M49 name,MRT
+oecd,MWI,454,Malawi,Malawi,M49 name,MWI
+oecd,NER,562,Niger,Niger,M49 name,NER
+oecd,NGA,566,Nigeria,Nigeria,M49 name,NGA
+oecd,NIC,558,Nicaragua,Nicaragua,M49 name,NIC
+oecd,PAK,586,Pakistan,Pakistan,M49 name,PAK
+oecd,PNG,598,Papua New Guinea,Papua New Guinea,M49 name,PNG
+oecd,PRK,408,Democratic People’s Republic of Korea,Democratic People's Republic of Korea,M49 name,PRK
+oecd,PSE,275,Palestinian Authority or West Bank and Gaza Strip,State of Palestine,other spelling,PSE
+oecd,RWA,646,Rwanda,Rwanda,M49 name,RWA
+oecd,SDN,729,Sudan,Sudan,M49 name,SDN
+oecd,SLB,090,Solomon Islands,Solomon Islands,M49 name,SLB
+oecd,SLE,694,Sierra Leone,Sierra Leone,M49 name,SLE
+oecd,SOM,706,Somalia,Somalia,M49 name,SOM
+oecd,SSD,728,South Sudan,South Sudan,M49 name,SSD
+oecd,SWZ,748,Eswatini,Eswatini,M49 name,SWZ
+oecd,SYR,760,Syrian Arab Republic,Syrian Arab Republic,M49 name,SYR
+oecd,TCD,148,Chad,Chad,M49 name,TCD
+oecd,TGO,768,Togo,Togo,M49 name,TGO
+oecd,TJK,762,Tajikistan,Tajikistan,M49 name,TJK
+oecd,TKM,795,Turkmenistan,Turkmenistan,M49 name,TKM
+oecd,TLS,626,Timor-Leste,Timor-Leste,M49 name,TLS
+oecd,TZA,834,Tanzania,United Republic of Tanzania,other spelling,TZA
+oecd,UGA,800,Uganda,Uganda,M49 name,UGA
+oecd,VEN,862,Venezuela,Venezuela (Bolivarian Republic of),other spelling,VEN
+oecd,YEM,887,Yemen,Yemen,M49 name,YEM
+oecd,ZMB,894,Zambia,Zambia,M49 name,ZMB
+oecd,ZWE,716,Zimbabwe,Zimbabwe,M49 name,ZWE
+uis,ABW,533,Aruba,Aruba,M49 name,ABW
+uis,AFG,004,Afghanistan,Afghanistan,M49 name,AFG
+uis,AGO,024,Angola,Angola,M49 name,AGO
+uis,AIA,660,Anguilla,Anguilla,M49 name,AIA
+uis,ALB,008,Albania,Albania,M49 name,ALB
+uis,AND,020,Andorra,Andorra,M49 name,AND
+uis,ARE,784,United Arab Emirates,United Arab Emirates,M49 name,ARE
+uis,ARG,032,Argentina,Argentina,M49 name,ARG
+uis,ARM,051,Armenia,Armenia,M49 name,ARM
+uis,ATG,028,Antigua and Barbuda,Antigua and Barbuda,M49 name,ATG
+uis,AUS,036,Australia,Australia,M49 name,AUS
+uis,AUT,040,Austria,Austria,M49 name,AUT
+uis,AZE,031,Azerbaijan,Azerbaijan,M49 name,AZE
+uis,BDI,108,Burundi,Burundi,M49 name,BDI
+uis,BEL,056,Belgium,Belgium,M49 name,BEL
+uis,BEN,204,Benin,Benin,M49 name,BEN
+uis,BFA,854,Burkina Faso,Burkina Faso,M49 name,BFA
+uis,BGD,050,Bangladesh,Bangladesh,M49 name,BGD
+uis,BGR,100,Bulgaria,Bulgaria,M49 name,BGR
+uis,BHR,048,Bahrain,Bahrain,M49 name,BHR
+uis,BHS,044,Bahamas,Bahamas,M49 name,BHS
+uis,BIH,070,Bosnia and Herzegovina,Bosnia and Herzegovina,M49 name,BIH
+uis,BLR,112,Belarus,Belarus,M49 name,BLR
+uis,BLZ,084,Belize,Belize,M49 name,BLZ
+uis,BMU,060,Bermuda,Bermuda,M49 name,BMU
+uis,BOL,068,Bolivia (Plurinational State of),Bolivia (Plurinational State of),M49 name,BOL
+uis,BRA,076,Brazil,Brazil,M49 name,BRA
+uis,BRB,052,Barbados,Barbados,M49 name,BRB
+uis,BRN,096,Brunei Darussalam,Brunei Darussalam,M49 name,BRN
+uis,BTN,064,Bhutan,Bhutan,M49 name,BTN
+uis,BWA,072,Botswana,Botswana,M49 name,BWA
+uis,CAF,140,Central African Republic,Central African Republic,M49 name,CAF
+uis,CAN,124,Canada,Canada,M49 name,CAN
+uis,CHE,756,Switzerland,Switzerland,M49 name,CHE
+uis,CHL,152,Chile,Chile,M49 name,CHL
+uis,CHN,156,China,China,M49 name,CHN
+uis,CIV,384,Côte d'Ivoire,Côte d’Ivoire,M49 name,CIV
+uis,CMR,120,Cameroon,Cameroon,M49 name,CMR
+uis,COD,180,Democratic Republic of the Congo,Democratic Republic of the Congo,M49 name,COD
+uis,COG,178,Congo,Congo,M49 name,COG
+uis,COK,184,Cook Islands,Cook Islands,M49 name,COK
+uis,COL,170,Colombia,Colombia,M49 name,COL
+uis,COM,174,Comoros,Comoros,M49 name,COM
+uis,CPV,132,Cabo Verde,Cabo Verde,M49 name,CPV
+uis,CRI,188,Costa Rica,Costa Rica,M49 name,CRI
+uis,CUB,192,Cuba,Cuba,M49 name,CUB
+uis,CUW,531,Curaçao,Curaçao,M49 name,CUW
+uis,CYM,136,Cayman Islands,Cayman Islands,M49 name,CYM
+uis,CYP,196,Cyprus,Cyprus,M49 name,CYP
+uis,CZE,203,Czechia,Czechia,M49 name,CZE
+uis,DEU,276,Germany,Germany,M49 name,DEU
+uis,DJI,262,Djibouti,Djibouti,M49 name,DJI
+uis,DMA,212,Dominica,Dominica,M49 name,DMA
+uis,DNK,208,Denmark,Denmark,M49 name,DNK
+uis,DOM,214,Dominican Republic,Dominican Republic,M49 name,DOM
+uis,DZA,012,Algeria,Algeria,M49 name,DZA
+uis,ECU,218,Ecuador,Ecuador,M49 name,ECU
+uis,EGY,818,Egypt,Egypt,M49 name,EGY
+uis,ERI,232,Eritrea,Eritrea,M49 name,ERI
+uis,ESP,724,Spain,Spain,M49 name,ESP
+uis,EST,233,Estonia,Estonia,M49 name,EST
+uis,ETH,231,Ethiopia,Ethiopia,M49 name,ETH
+uis,FIN,246,Finland,Finland,M49 name,FIN
+uis,FJI,242,Fiji,Fiji,M49 name,FJI
+uis,FRA,250,France,France,M49 name,FRA
+uis,FRO,234,Faeroe Islands,Faroe Islands,other spelling,FRO
+uis,FSM,583,Micronesia (Federated States of),Micronesia (Federated States of),M49 name,FSM
+uis,GAB,266,Gabon,Gabon,M49 name,GAB
+uis,GBR,826,United Kingdom of Great Britain and Northern Ireland,United Kingdom of Great Britain and Northern Ireland,M49 name,GBR
+uis,GEO,268,Georgia,Georgia,M49 name,GEO
+uis,GHA,288,Ghana,Ghana,M49 name,GHA
+uis,GIB,292,Gibraltar,Gibraltar,M49 name,GIB
+uis,GIN,324,Guinea,Guinea,M49 name,GIN
+uis,GMB,270,Gambia,Gambia,M49 name,GMB
+uis,GNB,624,Guinea-Bissau,Guinea-Bissau,M49 name,GNB
+uis,GNQ,226,Equatorial Guinea,Equatorial Guinea,M49 name,GNQ
+uis,GRC,300,Greece,Greece,M49 name,GRC
+uis,GRD,308,Grenada,Grenada,M49 name,GRD
+uis,GRL,304,Greenland,Greenland,M49 name,GRL
+uis,GTM,320,Guatemala,Guatemala,M49 name,GTM
+uis,GUY,328,Guyana,Guyana,M49 name,GUY
+uis,HKG,344,"China, Hong Kong Special Administrative Region","China, Hong Kong Special Administrative Region",M49 name,HKG
+uis,HND,340,Honduras,Honduras,M49 name,HND
+uis,HRV,191,Croatia,Croatia,M49 name,HRV
+uis,HTI,332,Haiti,Haiti,M49 name,HTI
+uis,HUN,348,Hungary,Hungary,M49 name,HUN
+uis,IDN,360,Indonesia,Indonesia,M49 name,IDN
+uis,IND,356,India,India,M49 name,IND
+uis,IRL,372,Ireland,Ireland,M49 name,IRL
+uis,IRN,364,Iran (Islamic Republic of),Iran (Islamic Republic of),M49 name,IRN
+uis,IRQ,368,Iraq,Iraq,M49 name,IRQ
+uis,ISL,352,Iceland,Iceland,M49 name,ISL
+uis,ISR,376,Israel,Israel,M49 name,ISR
+uis,ITA,380,Italy,Italy,M49 name,ITA
+uis,JAM,388,Jamaica,Jamaica,M49 name,JAM
+uis,JOR,400,Jordan,Jordan,M49 name,JOR
+uis,JPN,392,Japan,Japan,M49 name,JPN
+uis,KAZ,398,Kazakhstan,Kazakhstan,M49 name,KAZ
+uis,KEN,404,Kenya,Kenya,M49 name,KEN
+uis,KGZ,417,Kyrgyzstan,Kyrgyzstan,M49 name,KGZ
+uis,KHM,116,Cambodia,Cambodia,M49 name,KHM
+uis,KIR,296,Kiribati,Kiribati,M49 name,KIR
+uis,KNA,659,Saint Kitts and Nevis,Saint Kitts and Nevis,M49 name,KNA
+uis,KOR,410,Republic of Korea,Republic of Korea,M49 name,KOR
+uis,KWT,414,Kuwait,Kuwait,M49 name,KWT
+uis,LAO,418,Lao People's Democratic Republic,Lao People's Democratic Republic,M49 name,LAO
+uis,LBN,422,Lebanon,Lebanon,M49 name,LBN
+uis,LBR,430,Liberia,Liberia,M49 name,LBR
+uis,LBY,434,Libya,Libya,M49 name,LBY
+uis,LCA,662,Saint Lucia,Saint Lucia,M49 name,LCA
+uis,LIE,438,Liechtenstein,Liechtenstein,M49 name,LIE
+uis,LKA,144,Sri Lanka,Sri Lanka,M49 name,LKA
+uis,LSO,426,Lesotho,Lesotho,M49 name,LSO
+uis,LTU,440,Lithuania,Lithuania,M49 name,LTU
+uis,LUX,442,Luxembourg,Luxembourg,M49 name,LUX
+uis,LVA,428,Latvia,Latvia,M49 name,LVA
+uis,MAC,446,"China, Macao Special Administrative Region","China, Macao Special Administrative Region",M49 name,MAC
+uis,MAR,504,Morocco,Morocco,M49 name,MAR
+uis,MCO,492,Monaco,Monaco,M49 name,MCO
+uis,MDA,498,Republic of Moldova,Republic of Moldova,M49 name,MDA
+uis,MDG,450,Madagascar,Madagascar,M49 name,MDG
+uis,MDV,462,Maldives,Maldives,M49 name,MDV
+uis,MEX,484,Mexico,Mexico,M49 name,MEX
+uis,MHL,584,Marshall Islands,Marshall Islands,M49 name,MHL
+uis,MKD,807,North Macedonia,North Macedonia,M49 name,MKD
+uis,MLI,466,Mali,Mali,M49 name,MLI
+uis,MLT,470,Malta,Malta,M49 name,MLT
+uis,MMR,104,Myanmar,Myanmar,M49 name,MMR
+uis,MNE,499,Montenegro,Montenegro,M49 name,MNE
+uis,MNG,496,Mongolia,Mongolia,M49 name,MNG
+uis,MOZ,508,Mozambique,Mozambique,M49 name,MOZ
+uis,MRT,478,Mauritania,Mauritania,M49 name,MRT
+uis,MSR,500,Montserrat,Montserrat,M49 name,MSR
+uis,MUS,480,Mauritius,Mauritius,M49 name,MUS
+uis,MWI,454,Malawi,Malawi,M49 name,MWI
+uis,MYS,458,Malaysia,Malaysia,M49 name,MYS
+uis,NAM,516,Namibia,Namibia,M49 name,NAM
+uis,NER,562,Niger,Niger,M49 name,NER
+uis,NGA,566,Nigeria,Nigeria,M49 name,NGA
+uis,NIC,558,Nicaragua,Nicaragua,M49 name,NIC
+uis,NIU,570,Niue,Niue,M49 name,NIU
+uis,NLD,528,Netherlands (Kingdom of the),Netherlands (Kingdom of the),M49 name,NLD
+uis,NOR,578,Norway,Norway,M49 name,NOR
+uis,NPL,524,Nepal,Nepal,M49 name,NPL
+uis,NRU,520,the Republic of Naoero,Nauru,other spelling,NRU
+uis,NZL,554,New Zealand,New Zealand,M49 name,NZL
+uis,OMN,512,Oman,Oman,M49 name,OMN
+uis,PAK,586,Pakistan,Pakistan,M49 name,PAK
+uis,PAN,591,Panama,Panama,M49 name,PAN
+uis,PER,604,Peru,Peru,M49 name,PER
+uis,PHL,608,Philippines,Philippines,M49 name,PHL
+uis,PLW,585,Palau,Palau,M49 name,PLW
+uis,PNG,598,Papua New Guinea,Papua New Guinea,M49 name,PNG
+uis,POL,616,Poland,Poland,M49 name,POL
+uis,PRI,630,Puerto Rico,Puerto Rico,M49 name,PRI
+uis,PRK,408,Democratic People's Republic of Korea,Democratic People's Republic of Korea,M49 name,PRK
+uis,PRT,620,Portugal,Portugal,M49 name,PRT
+uis,PRY,600,Paraguay,Paraguay,M49 name,PRY
+uis,PSE,275,Palestine,State of Palestine,other spelling,PSE
+uis,QAT,634,Qatar,Qatar,M49 name,QAT
+uis,ROU,642,Romania,Romania,M49 name,ROU
+uis,RUS,643,Russian Federation,Russian Federation,M49 name,RUS
+uis,RWA,646,Rwanda,Rwanda,M49 name,RWA
+uis,SAU,682,Saudi Arabia,Saudi Arabia,M49 name,SAU
+uis,SDN,729,Sudan,Sudan,M49 name,SDN
+uis,SEN,686,Senegal,Senegal,M49 name,SEN
+uis,SGP,702,Singapore,Singapore,M49 name,SGP
+uis,SLB,090,Solomon Islands,Solomon Islands,M49 name,SLB
+uis,SLE,694,Sierra Leone,Sierra Leone,M49 name,SLE
+uis,SLV,222,El Salvador,El Salvador,M49 name,SLV
+uis,SMR,674,San Marino,San Marino,M49 name,SMR
+uis,SOM,706,Somalia,Somalia,M49 name,SOM
+uis,SRB,688,Serbia,Serbia,M49 name,SRB
+uis,SSD,728,South Sudan,South Sudan,M49 name,SSD
+uis,STP,678,Sao Tome and Principe,Sao Tome and Principe,M49 name,STP
+uis,SUR,740,Suriname,Suriname,M49 name,SUR
+uis,SVK,703,Slovakia,Slovakia,M49 name,SVK
+uis,SVN,705,Slovenia,Slovenia,M49 name,SVN
+uis,SWE,752,Sweden,Sweden,M49 name,SWE
+uis,SWZ,748,Eswatini,Eswatini,M49 name,SWZ
+uis,SXM,534,Sint Maarten (Dutch part),Sint Maarten (Dutch part),M49 name,SXM
+uis,SYC,690,Seychelles,Seychelles,M49 name,SYC
+uis,SYR,760,Syrian Arab Republic,Syrian Arab Republic,M49 name,SYR
+uis,TCA,796,Turks and Caicos Islands,Turks and Caicos Islands,M49 name,TCA
+uis,TCD,148,Chad,Chad,M49 name,TCD
+uis,TGO,768,Togo,Togo,M49 name,TGO
+uis,THA,764,Thailand,Thailand,M49 name,THA
+uis,TJK,762,Tajikistan,Tajikistan,M49 name,TJK
+uis,TKL,772,Tokelau,Tokelau,M49 name,TKL
+uis,TKM,795,Turkmenistan,Turkmenistan,M49 name,TKM
+uis,TLS,626,Timor-Leste,Timor-Leste,M49 name,TLS
+uis,TON,776,Tonga,Tonga,M49 name,TON
+uis,TTO,780,Trinidad and Tobago,Trinidad and Tobago,M49 name,TTO
+uis,TUN,788,Tunisia,Tunisia,M49 name,TUN
+uis,TUR,792,Türkiye,Türkiye,M49 name,TUR
+uis,TUV,798,Tuvalu,Tuvalu,M49 name,TUV
+uis,TZA,834,United Republic of Tanzania,United Republic of Tanzania,M49 name,TZA
+uis,UGA,800,Uganda,Uganda,M49 name,UGA
+uis,UKR,804,Ukraine,Ukraine,M49 name,UKR
+uis,URY,858,Uruguay,Uruguay,M49 name,URY
+uis,USA,840,United States of America,United States of America,M49 name,USA
+uis,UZB,860,Uzbekistan,Uzbekistan,M49 name,UZB
+uis,VAT,336,Holy See,Holy See,M49 name,VAT
+uis,VCT,670,Saint Vincent and the Grenadines,Saint Vincent and the Grenadines,M49 name,VCT
+uis,VEN,862,Venezuela (Bolivarian Republic of),Venezuela (Bolivarian Republic of),M49 name,VEN
+uis,VGB,092,British Virgin Islands,British Virgin Islands,M49 name,VGB
+uis,VNM,704,Viet Nam,Viet Nam,M49 name,VNM
+uis,VUT,548,Vanuatu,Vanuatu,M49 name,VUT
+uis,WSM,882,Samoa,Samoa,M49 name,WSM
+uis,XDN,,Sudan (pre-secession),,not matched,
+uis,YEM,887,Yemen,Yemen,M49 name,YEM
+uis,ZAF,710,South Africa,South Africa,M49 name,ZAF
+uis,ZMB,894,Zambia,Zambia,M49 name,ZMB
+uis,ZWE,716,Zimbabwe,Zimbabwe,M49 name,ZWE
+unctad,ABW,533,Aruba,Aruba,M49 name,ABW
+unctad,AFG,004,Afghanistan,Afghanistan,M49 name,AFG
+unctad,AGO,024,Angola,Angola,M49 name,AGO
+unctad,AIA,660,Anguilla,Anguilla,M49 name,AIA
+unctad,ALA,248,Åland Islands,Åland Islands,M49 name,ALA
+unctad,ALB,008,Albania,Albania,M49 name,ALB
+unctad,AND,020,Andorra,Andorra,M49 name,AND
+unctad,ARE,784,United Arab Emirates,United Arab Emirates,M49 name,ARE
+unctad,ARG,032,Argentina,Argentina,M49 name,ARG
+unctad,ARM,051,Armenia,Armenia,M49 name,ARM
+unctad,ASM,016,American Samoa,American Samoa,M49 name,ASM
+unctad,ATA,010,Antarctica,Antarctica,M49 name,ATA
+unctad,ATF,260,French Southern Territories,French Southern Territories,M49 name,ATF
+unctad,ATG,028,Antigua and Barbuda,Antigua and Barbuda,M49 name,ATG
+unctad,AUS,036,Australia,Australia,M49 name,AUS
+unctad,AUT,040,Austria,Austria,M49 name,AUT
+unctad,AZE,031,Azerbaijan,Azerbaijan,M49 name,AZE
+unctad,BDI,108,Burundi,Burundi,M49 name,BDI
+unctad,BEL,056,Belgium,Belgium,M49 name,BEL
+unctad,BEN,204,Benin,Benin,M49 name,BEN
+unctad,BES,535,"Bonaire, Sint Eustatius and Saba","Bonaire, Sint Eustatius and Saba",M49 name,BES
+unctad,BFA,854,Burkina Faso,Burkina Faso,M49 name,BFA
+unctad,BGD,050,Bangladesh,Bangladesh,M49 name,BGD
+unctad,BGR,100,Bulgaria,Bulgaria,M49 name,BGR
+unctad,BHR,048,Bahrain,Bahrain,M49 name,BHR
+unctad,BHS,044,Bahamas,Bahamas,M49 name,BHS
+unctad,BIH,070,Bosnia and Herzegovina,Bosnia and Herzegovina,M49 name,BIH
+unctad,BLM,652,Saint Barthélemy,Saint Barthélemy,M49 name,BLM
+unctad,BLR,112,Belarus,Belarus,M49 name,BLR
+unctad,BLZ,084,Belize,Belize,M49 name,BLZ
+unctad,BMU,060,Bermuda,Bermuda,M49 name,BMU
+unctad,BOL,068,Bolivia (Plurinational State of),Bolivia (Plurinational State of),M49 name,BOL
+unctad,BRA,076,Brazil,Brazil,M49 name,BRA
+unctad,BRB,052,Barbados,Barbados,M49 name,BRB
+unctad,BRN,096,Brunei Darussalam,Brunei Darussalam,M49 name,BRN
+unctad,BTN,064,Bhutan,Bhutan,M49 name,BTN
+unctad,BVT,074,Bouvet Island,Bouvet Island,M49 name,BVT
+unctad,BWA,072,Botswana,Botswana,M49 name,BWA
+unctad,CAF,140,Central African Republic,Central African Republic,M49 name,CAF
+unctad,CAN,124,Canada,Canada,M49 name,CAN
+unctad,CCK,166,Cocos (Keeling) Islands,Cocos (Keeling) Islands,M49 name,CCK
+unctad,CHE,756,Switzerland,Switzerland,M49 name,CHE
+unctad,CHL,152,Chile,Chile,M49 name,CHL
+unctad,CHN,156,China,China,M49 name,CHN
+unctad,CIV,384,Côte d'Ivoire,Côte d’Ivoire,M49 name,CIV
+unctad,CMR,120,Cameroon,Cameroon,M49 name,CMR
+unctad,COD,180,Dem. Rep. of the Congo,Democratic Republic of the Congo,other spelling,COD
+unctad,COG,178,Congo,Congo,M49 name,COG
+unctad,COK,184,Cook Islands,Cook Islands,M49 name,COK
+unctad,COL,170,Colombia,Colombia,M49 name,COL
+unctad,COM,174,Comoros,Comoros,M49 name,COM
+unctad,CPV,132,Cabo Verde,Cabo Verde,M49 name,CPV
+unctad,CRI,188,Costa Rica,Costa Rica,M49 name,CRI
+unctad,CUB,192,Cuba,Cuba,M49 name,CUB
+unctad,CUW,531,Curaçao,Curaçao,M49 name,CUW
+unctad,CXR,162,Christmas Island,Christmas Island,M49 name,CXR
+unctad,CYM,136,Cayman Islands,Cayman Islands,M49 name,CYM
+unctad,CYP,196,Cyprus,Cyprus,M49 name,CYP
+unctad,CZE,203,Czechia,Czechia,M49 name,CZE
+unctad,DEU,276,Germany,Germany,M49 name,DEU
+unctad,DJI,262,Djibouti,Djibouti,M49 name,DJI
+unctad,DMA,212,Dominica,Dominica,M49 name,DMA
+unctad,DNK,208,Denmark,Denmark,M49 name,DNK
+unctad,DOM,214,Dominican Republic,Dominican Republic,M49 name,DOM
+unctad,DZA,012,Algeria,Algeria,M49 name,DZA
+unctad,ECU,218,Ecuador,Ecuador,M49 name,ECU
+unctad,EGY,818,Egypt,Egypt,M49 name,EGY
+unctad,ERI,232,Eritrea,Eritrea,M49 name,ERI
+unctad,ESH,732,Western Sahara,Western Sahara,M49 name,ESH
+unctad,ESP,724,Spain,Spain,M49 name,ESP
+unctad,EST,233,Estonia,Estonia,M49 name,EST
+unctad,ETH,231,Ethiopia,Ethiopia,M49 name,ETH
+unctad,FIN,246,Finland,Finland,M49 name,FIN
+unctad,FJI,242,Fiji,Fiji,M49 name,FJI
+unctad,FLK,238,Falkland Islands (Malvinas),Falkland Islands (Malvinas),M49 name,FLK
+unctad,FRA,250,France,France,M49 name,FRA
+unctad,FRO,234,Faroe Islands,Faroe Islands,M49 name,FRO
+unctad,FSM,583,Micronesia (Federated States of),Micronesia (Federated States of),M49 name,FSM
+unctad,GAB,266,Gabon,Gabon,M49 name,GAB
+unctad,GBR,826,United Kingdom,United Kingdom of Great Britain and Northern Ireland,other spelling,GBR
+unctad,GEO,268,Georgia,Georgia,M49 name,GEO
+unctad,GGY,831,Guernsey,Guernsey,M49 name,GGY
+unctad,GHA,288,Ghana,Ghana,M49 name,GHA
+unctad,GIB,292,Gibraltar,Gibraltar,M49 name,GIB
+unctad,GIN,324,Guinea,Guinea,M49 name,GIN
+unctad,GLP,312,Guadeloupe,Guadeloupe,M49 name,GLP
+unctad,GMB,270,Gambia,Gambia,M49 name,GMB
+unctad,GNB,624,Guinea-Bissau,Guinea-Bissau,M49 name,GNB
+unctad,GNQ,226,Equatorial Guinea,Equatorial Guinea,M49 name,GNQ
+unctad,GRC,300,Greece,Greece,M49 name,GRC
+unctad,GRD,308,Grenada,Grenada,M49 name,GRD
+unctad,GRL,304,Greenland,Greenland,M49 name,GRL
+unctad,GTM,320,Guatemala,Guatemala,M49 name,GTM
+unctad,GUF,254,French Guiana,French Guiana,M49 name,GUF
+unctad,GUM,316,Guam,Guam,M49 name,GUM
+unctad,GUY,328,Guyana,Guyana,M49 name,GUY
+unctad,HKG,344,"China, Hong Kong SAR","China, Hong Kong Special Administrative Region",other spelling,HKG
+unctad,HMD,334,Heard Island and McDonald Islands,Heard Island and McDonald Islands,M49 name,HMD
+unctad,HND,340,Honduras,Honduras,M49 name,HND
+unctad,HRV,191,Croatia,Croatia,M49 name,HRV
+unctad,HTI,332,Haiti,Haiti,M49 name,HTI
+unctad,HUN,348,Hungary,Hungary,M49 name,HUN
+unctad,IDN,360,Indonesia,Indonesia,M49 name,IDN
+unctad,IMN,833,Isle of Man,Isle of Man,M49 name,IMN
+unctad,IND,356,India,India,M49 name,IND
+unctad,IOT,086,British Indian Ocean Territory,British Indian Ocean Territory,M49 name,IOT
+unctad,IRL,372,Ireland,Ireland,M49 name,IRL
+unctad,IRN,364,Iran (Islamic Republic of),Iran (Islamic Republic of),M49 name,IRN
+unctad,IRQ,368,Iraq,Iraq,M49 name,IRQ
+unctad,ISL,352,Iceland,Iceland,M49 name,ISL
+unctad,ISR,376,Israel,Israel,M49 name,ISR
+unctad,ITA,380,Italy,Italy,M49 name,ITA
+unctad,JAM,388,Jamaica,Jamaica,M49 name,JAM
+unctad,JEY,832,Jersey,Jersey,M49 name,JEY
+unctad,JOR,400,Jordan,Jordan,M49 name,JOR
+unctad,JPN,392,Japan,Japan,M49 name,JPN
+unctad,KAZ,398,Kazakhstan,Kazakhstan,M49 name,KAZ
+unctad,KEN,404,Kenya,Kenya,M49 name,KEN
+unctad,KGZ,417,Kyrgyzstan,Kyrgyzstan,M49 name,KGZ
+unctad,KHM,116,Cambodia,Cambodia,M49 name,KHM
+unctad,KIR,296,Kiribati,Kiribati,M49 name,KIR
+unctad,KNA,659,Saint Kitts and Nevis,Saint Kitts and Nevis,M49 name,KNA
+unctad,KOR,410,Republic of Korea,Republic of Korea,M49 name,KOR
+unctad,KWT,414,Kuwait,Kuwait,M49 name,KWT
+unctad,LAO,418,Lao People's Dem. Rep.,Lao People's Democratic Republic,other spelling,LAO
+unctad,LBN,422,Lebanon,Lebanon,M49 name,LBN
+unctad,LBR,430,Liberia,Liberia,M49 name,LBR
+unctad,LBY,434,Libya,Libya,M49 name,LBY
+unctad,LCA,662,Saint Lucia,Saint Lucia,M49 name,LCA
+unctad,LIE,438,Liechtenstein,Liechtenstein,M49 name,LIE
+unctad,LKA,144,Sri Lanka,Sri Lanka,M49 name,LKA
+unctad,LSO,426,Lesotho,Lesotho,M49 name,LSO
+unctad,LTU,440,Lithuania,Lithuania,M49 name,LTU
+unctad,LUX,442,Luxembourg,Luxembourg,M49 name,LUX
+unctad,LVA,428,Latvia,Latvia,M49 name,LVA
+unctad,MAC,446,"China, Macao SAR","China, Macao Special Administrative Region",other spelling,MAC
+unctad,MAF,663,Saint Martin (French part),Saint Martin (French Part),M49 name,MAF
+unctad,MAR,504,Morocco,Morocco,M49 name,MAR
+unctad,MCO,492,Monaco,Monaco,M49 name,MCO
+unctad,MDA,498,Republic of Moldova,Republic of Moldova,M49 name,MDA
+unctad,MDG,450,Madagascar,Madagascar,M49 name,MDG
+unctad,MDV,462,Maldives,Maldives,M49 name,MDV
+unctad,MEX,484,Mexico,Mexico,M49 name,MEX
+unctad,MHL,584,Marshall Islands,Marshall Islands,M49 name,MHL
+unctad,MKD,807,North Macedonia,North Macedonia,M49 name,MKD
+unctad,MLI,466,Mali,Mali,M49 name,MLI
+unctad,MLT,470,Malta,Malta,M49 name,MLT
+unctad,MMR,104,Myanmar,Myanmar,M49 name,MMR
+unctad,MNE,499,Montenegro,Montenegro,M49 name,MNE
+unctad,MNG,496,Mongolia,Mongolia,M49 name,MNG
+unctad,MNP,580,Northern Mariana Islands,Northern Mariana Islands,M49 name,MNP
+unctad,MOZ,508,Mozambique,Mozambique,M49 name,MOZ
+unctad,MRT,478,Mauritania,Mauritania,M49 name,MRT
+unctad,MSR,500,Montserrat,Montserrat,M49 name,MSR
+unctad,MTQ,474,Martinique,Martinique,M49 name,MTQ
+unctad,MUS,480,Mauritius,Mauritius,M49 name,MUS
+unctad,MWI,454,Malawi,Malawi,M49 name,MWI
+unctad,MYS,458,Malaysia,Malaysia,M49 name,MYS
+unctad,MYT,175,Mayotte,Mayotte,M49 name,MYT
+unctad,NAM,516,Namibia,Namibia,M49 name,NAM
+unctad,NCL,540,New Caledonia,New Caledonia,M49 name,NCL
+unctad,NER,562,Niger,Niger,M49 name,NER
+unctad,NFK,574,Norfolk Island,Norfolk Island,M49 name,NFK
+unctad,NGA,566,Nigeria,Nigeria,M49 name,NGA
+unctad,NIC,558,Nicaragua,Nicaragua,M49 name,NIC
+unctad,NIU,570,Niue,Niue,M49 name,NIU
+unctad,NLD,528,Netherlands (Kingdom of the),Netherlands (Kingdom of the),M49 name,NLD
+unctad,NOR,578,Norway,Norway,M49 name,NOR
+unctad,NPL,524,Nepal,Nepal,M49 name,NPL
+unctad,NRU,520,Nauru,Nauru,M49 name,NRU
+unctad,NZL,554,New Zealand,New Zealand,M49 name,NZL
+unctad,OMN,512,Oman,Oman,M49 name,OMN
+unctad,PAK,586,Pakistan,Pakistan,M49 name,PAK
+unctad,PAN,591,Panama,Panama,M49 name,PAN
+unctad,PCN,612,Pitcairn,Pitcairn,M49 name,PCN
+unctad,PER,604,Peru,Peru,M49 name,PER
+unctad,PHL,608,Philippines,Philippines,M49 name,PHL
+unctad,PLW,585,Palau,Palau,M49 name,PLW
+unctad,PNG,598,Papua New Guinea,Papua New Guinea,M49 name,PNG
+unctad,POL,616,Poland,Poland,M49 name,POL
+unctad,PRI,630,Puerto Rico,Puerto Rico,M49 name,PRI
+unctad,PRK,408,Dem. People's Rep. of Korea,Democratic People's Republic of Korea,other spelling,PRK
+unctad,PRT,620,Portugal,Portugal,M49 name,PRT
+unctad,PRY,600,Paraguay,Paraguay,M49 name,PRY
+unctad,PSE,275,State of Palestine,State of Palestine,M49 name,PSE
+unctad,PYF,258,French Polynesia,French Polynesia,M49 name,PYF
+unctad,QAT,634,Qatar,Qatar,M49 name,QAT
+unctad,REU,638,Réunion,Réunion,M49 name,REU
+unctad,ROU,642,Romania,Romania,M49 name,ROU
+unctad,RUS,643,Russian Federation,Russian Federation,M49 name,RUS
+unctad,RWA,646,Rwanda,Rwanda,M49 name,RWA
+unctad,SAU,682,Saudi Arabia,Saudi Arabia,M49 name,SAU
+unctad,SDN,729,Sudan,Sudan,M49 name,SDN
+unctad,SEN,686,Senegal,Senegal,M49 name,SEN
+unctad,SGP,702,Singapore,Singapore,M49 name,SGP
+unctad,SGS,239,South Georgia and the South Sandwich Islands,South Georgia and the South Sandwich Islands,M49 name,SGS
+unctad,SHN,654,Saint Helena,Saint Helena,M49 name,SHN
+unctad,SJM,744,Svalbard and Jan Mayen Islands,Svalbard and Jan Mayen Islands,M49 name,SJM
+unctad,SLB,090,Solomon Islands,Solomon Islands,M49 name,SLB
+unctad,SLE,694,Sierra Leone,Sierra Leone,M49 name,SLE
+unctad,SLV,222,El Salvador,El Salvador,M49 name,SLV
+unctad,SMR,674,San Marino,San Marino,M49 name,SMR
+unctad,SOM,706,Somalia,Somalia,M49 name,SOM
+unctad,SPM,666,Saint Pierre and Miquelon,Saint Pierre and Miquelon,M49 name,SPM
+unctad,SRB,688,Serbia,Serbia,M49 name,SRB
+unctad,SSD,728,South Sudan,South Sudan,M49 name,SSD
+unctad,STP,678,Sao Tome and Principe,Sao Tome and Principe,M49 name,STP
+unctad,SUR,740,Suriname,Suriname,M49 name,SUR
+unctad,SVK,703,Slovakia,Slovakia,M49 name,SVK
+unctad,SVN,705,Slovenia,Slovenia,M49 name,SVN
+unctad,SWE,752,Sweden,Sweden,M49 name,SWE
+unctad,SWZ,748,Eswatini,Eswatini,M49 name,SWZ
+unctad,SXM,534,Sint Maarten (Dutch part),Sint Maarten (Dutch part),M49 name,SXM
+unctad,SYC,690,Seychelles,Seychelles,M49 name,SYC
+unctad,SYR,760,Syrian Arab Republic,Syrian Arab Republic,M49 name,SYR
+unctad,TCA,796,Turks and Caicos Islands,Turks and Caicos Islands,M49 name,TCA
+unctad,TCD,148,Chad,Chad,M49 name,TCD
+unctad,TGO,768,Togo,Togo,M49 name,TGO
+unctad,THA,764,Thailand,Thailand,M49 name,THA
+unctad,TJK,762,Tajikistan,Tajikistan,M49 name,TJK
+unctad,TKL,772,Tokelau,Tokelau,M49 name,TKL
+unctad,TKM,795,Turkmenistan,Turkmenistan,M49 name,TKM
+unctad,TLS,626,Timor-Leste,Timor-Leste,M49 name,TLS
+unctad,TON,776,Tonga,Tonga,M49 name,TON
+unctad,TTO,780,Trinidad and Tobago,Trinidad and Tobago,M49 name,TTO
+unctad,TUN,788,Tunisia,Tunisia,M49 name,TUN
+unctad,TUR,792,Türkiye,Türkiye,M49 name,TUR
+unctad,TUV,798,Tuvalu,Tuvalu,M49 name,TUV
+unctad,TZA,834,United Republic of Tanzania,United Republic of Tanzania,M49 name,TZA
+unctad,UGA,800,Uganda,Uganda,M49 name,UGA
+unctad,UKR,804,Ukraine,Ukraine,M49 name,UKR
+unctad,UMI,581,United States Minor Outlying Islands,United States Minor Outlying Islands,M49 name,UMI
+unctad,URY,858,Uruguay,Uruguay,M49 name,URY
+unctad,USA,840,United States of America,United States of America,M49 name,USA
+unctad,UZB,860,Uzbekistan,Uzbekistan,M49 name,UZB
+unctad,VAT,336,Holy See,Holy See,M49 name,VAT
+unctad,VCT,670,Saint Vincent and the Grenadines,Saint Vincent and the Grenadines,M49 name,VCT
+unctad,VEN,862,Venezuela (Bolivarian Rep. of),Venezuela (Bolivarian Republic of),other spelling,VEN
+unctad,VGB,092,British Virgin Islands,British Virgin Islands,M49 name,VGB
+unctad,VIR,850,United States Virgin Islands,United States Virgin Islands,M49 name,VIR
+unctad,VNM,704,Viet Nam,Viet Nam,M49 name,VNM
+unctad,VUT,548,Vanuatu,Vanuatu,M49 name,VUT
+unctad,WLF,876,Wallis and Futuna Islands,Wallis and Futuna Islands,M49 name,WLF
+unctad,WSM,882,Samoa,Samoa,M49 name,WSM
+unctad,YEM,887,Yemen,Yemen,M49 name,YEM
+unctad,ZAF,710,South Africa,South Africa,M49 name,ZAF
+unctad,ZMB,894,Zambia,Zambia,M49 name,ZMB
+unctad,ZWE,716,Zimbabwe,Zimbabwe,M49 name,ZWE
+unfpa,ABW,533,Aruba,Aruba,M49 name,ABW
+unfpa,AFG,004,Afghanistan,Afghanistan,M49 name,AFG
+unfpa,AGO,024,Angola,Angola,M49 name,AGO
+unfpa,AIA,660,Anguilla,Anguilla,M49 name,AIA
+unfpa,ALB,008,Albania,Albania,M49 name,ALB
+unfpa,ARG,032,Argentina,Argentina,M49 name,ARG
+unfpa,ARM,051,Armenia,Armenia,M49 name,ARM
+unfpa,ATG,028,Antigua and Barbuda,Antigua and Barbuda,M49 name,ATG
+unfpa,BDI,108,Burundi,Burundi,M49 name,BDI
+unfpa,BEN,204,Benin,Benin,M49 name,BEN
+unfpa,BFA,854,Burkina Faso,Burkina Faso,M49 name,BFA
+unfpa,BGD,050,Bangladesh,Bangladesh,M49 name,BGD
+unfpa,BHS,044,Bahamas,Bahamas,M49 name,BHS
+unfpa,BIH,070,Bosnia and Herzegovina,Bosnia and Herzegovina,M49 name,BIH
+unfpa,BLR,112,Belarus,Belarus,M49 name,BLR
+unfpa,BLZ,084,Belize,Belize,M49 name,BLZ
+unfpa,BMU,060,Bermuda,Bermuda,M49 name,BMU
+unfpa,BOL,068,Bolivia (Plurinational State of),Bolivia (Plurinational State of),M49 name,BOL
+unfpa,BRA,076,Brazil,Brazil,M49 name,BRA
+unfpa,BRB,052,Barbados,Barbados,M49 name,BRB
+unfpa,BTN,064,Bhutan,Bhutan,M49 name,BTN
+unfpa,BWA,072,Botswana,Botswana,M49 name,BWA
+unfpa,CAF,140,Central African Republic,Central African Republic,M49 name,CAF
+unfpa,CHN,156,China,China,M49 name,CHN
+unfpa,CIV,384,Cote d'Ivoire,Côte d’Ivoire,M49 name,CIV
+unfpa,CMR,120,Cameroon,Cameroon,M49 name,CMR
+unfpa,COD,180,Democratic Republic of the Congo,Democratic Republic of the Congo,M49 name,COD
+unfpa,COG,178,Republic of the Congo,Congo,other spelling,COG
+unfpa,COK,184,Cook Islands,Cook Islands,M49 name,COK
+unfpa,COL,170,Colombia,Colombia,M49 name,COL
+unfpa,COM,174,Comoros,Comoros,M49 name,COM
+unfpa,CPV,132,Cabo Verde,Cabo Verde,M49 name,CPV
+unfpa,CRI,188,Costa Rica,Costa Rica,M49 name,CRI
+unfpa,CUB,192,Cuba,Cuba,M49 name,CUB
+unfpa,CUW,531,Curacao,Curaçao,M49 name,CUW
+unfpa,CYM,136,Cayman Islands,Cayman Islands,M49 name,CYM
+unfpa,DJI,262,Djibouti,Djibouti,M49 name,DJI
+unfpa,DMA,212,Dominica,Dominica,M49 name,DMA
+unfpa,DOM,214,Dominican Republic,Dominican Republic,M49 name,DOM
+unfpa,DZA,012,Algeria,Algeria,M49 name,DZA
+unfpa,ECU,218,Ecuador,Ecuador,M49 name,ECU
+unfpa,EGY,818,Egypt,Egypt,M49 name,EGY
+unfpa,ERI,232,Eritrea,Eritrea,M49 name,ERI
+unfpa,ETH,231,Ethiopia,Ethiopia,M49 name,ETH
+unfpa,FJI,242,Fiji,Fiji,M49 name,FJI
+unfpa,FSM,583,Federated States of Micronesia,Micronesia (Federated States of),other spelling,FSM
+unfpa,GAB,266,Gabon,Gabon,M49 name,GAB
+unfpa,GEO,268,Georgia,Georgia,M49 name,GEO
+unfpa,GHA,288,Ghana,Ghana,M49 name,GHA
+unfpa,GIN,324,Guinea,Guinea,M49 name,GIN
+unfpa,GMB,270,Gambia,Gambia,M49 name,GMB
+unfpa,GNB,624,Guinea-Bissau,Guinea-Bissau,M49 name,GNB
+unfpa,GNQ,226,Equatorial Guinea,Equatorial Guinea,M49 name,GNQ
+unfpa,GRD,308,Grenada,Grenada,M49 name,GRD
+unfpa,GTM,320,Guatemala,Guatemala,M49 name,GTM
+unfpa,GUY,328,Guyana,Guyana,M49 name,GUY
+unfpa,HND,340,Honduras,Honduras,M49 name,HND
+unfpa,HTI,332,Haiti,Haiti,M49 name,HTI
+unfpa,IDN,360,Indonesia,Indonesia,M49 name,IDN
+unfpa,IND,356,India,India,M49 name,IND
+unfpa,IRN,364,Iran (Islamic Republic of),Iran (Islamic Republic of),M49 name,IRN
+unfpa,IRQ,368,Iraq,Iraq,M49 name,IRQ
+unfpa,JAM,388,Jamaica,Jamaica,M49 name,JAM
+unfpa,JOR,400,Jordan,Jordan,M49 name,JOR
+unfpa,JPN,392,Japan,Japan,M49 name,JPN
+unfpa,KAZ,398,Kazakhstan,Kazakhstan,M49 name,KAZ
+unfpa,KEN,404,Kenya,Kenya,M49 name,KEN
+unfpa,KGZ,417,Kyrgyzstan,Kyrgyzstan,M49 name,KGZ
+unfpa,KHM,116,Cambodia,Cambodia,M49 name,KHM
+unfpa,KIR,296,Kiribati,Kiribati,M49 name,KIR
+unfpa,KNA,659,St. Kitts and Nevis,Saint Kitts and Nevis,M49 name,KNA
+unfpa,LAO,418,Lao People's Democratic Republic,Lao People's Democratic Republic,M49 name,LAO
+unfpa,LBN,422,Lebanon,Lebanon,M49 name,LBN
+unfpa,LBR,430,Liberia,Liberia,M49 name,LBR
+unfpa,LBY,434,Libya,Libya,M49 name,LBY
+unfpa,LCA,662,St. Lucia,Saint Lucia,M49 name,LCA
+unfpa,LKA,144,Sri Lanka,Sri Lanka,M49 name,LKA
+unfpa,LSO,426,Lesotho,Lesotho,M49 name,LSO
+unfpa,MAR,504,Morocco,Morocco,M49 name,MAR
+unfpa,MDA,498,Republic of Moldova,Republic of Moldova,M49 name,MDA
+unfpa,MDG,450,Madagascar,Madagascar,M49 name,MDG
+unfpa,MDV,462,Maldives,Maldives,M49 name,MDV
+unfpa,MEX,484,Mexico,Mexico,M49 name,MEX
+unfpa,MHL,584,Marshall Islands,Marshall Islands,M49 name,MHL
+unfpa,MKD,807,North Macedonia,North Macedonia,M49 name,MKD
+unfpa,MLI,466,Mali,Mali,M49 name,MLI
+unfpa,MMR,104,Myanmar,Myanmar,M49 name,MMR
+unfpa,MNG,496,Mongolia,Mongolia,M49 name,MNG
+unfpa,MOZ,508,Mozambique,Mozambique,M49 name,MOZ
+unfpa,MRT,478,Mauritania,Mauritania,M49 name,MRT
+unfpa,MSR,500,Montserrat,Montserrat,M49 name,MSR
+unfpa,MWI,454,Malawi,Malawi,M49 name,MWI
+unfpa,MYS,458,Malaysia,Malaysia,M49 name,MYS
+unfpa,NAM,516,Namibia,Namibia,M49 name,NAM
+unfpa,NER,562,Niger,Niger,M49 name,NER
+unfpa,NGA,566,Nigeria,Nigeria,M49 name,NGA
+unfpa,NIC,558,Nicaragua,Nicaragua,M49 name,NIC
+unfpa,NIU,570,Niue,Niue,M49 name,NIU
+unfpa,NPL,524,Nepal,Nepal,M49 name,NPL
+unfpa,NRU,520,Nauru,Nauru,M49 name,NRU
+unfpa,PAK,586,Pakistan,Pakistan,M49 name,PAK
+unfpa,PAN,591,Panama,Panama,M49 name,PAN
+unfpa,PER,604,Peru,Peru,M49 name,PER
+unfpa,PHL,608,Philippines,Philippines,M49 name,PHL
+unfpa,PLW,585,Palau,Palau,M49 name,PLW
+unfpa,PNG,598,Papua New Guinea,Papua New Guinea,M49 name,PNG
+unfpa,PRK,408,Democratic People's Republic of Korea,Democratic People's Republic of Korea,M49 name,PRK
+unfpa,PRY,600,Paraguay,Paraguay,M49 name,PRY
+unfpa,PSE,275,State of Palestine,State of Palestine,M49 name,PSE
+unfpa,RWA,646,Rwanda,Rwanda,M49 name,RWA
+unfpa,SDN,729,Sudan,Sudan,M49 name,SDN
+unfpa,SEN,686,Senegal,Senegal,M49 name,SEN
+unfpa,SLB,090,Solomon Islands,Solomon Islands,M49 name,SLB
+unfpa,SLE,694,Sierra Leone,Sierra Leone,M49 name,SLE
+unfpa,SLV,222,El Salvador,El Salvador,M49 name,SLV
+unfpa,SOM,706,Somalia,Somalia,M49 name,SOM
+unfpa,SRB,688,Serbia,Serbia,M49 name,SRB
+unfpa,SSD,728,South Sudan,South Sudan,M49 name,SSD
+unfpa,STP,678,Sao Tome and Principe,Sao Tome and Principe,M49 name,STP
+unfpa,SUR,740,Suriname,Suriname,M49 name,SUR
+unfpa,SWZ,748,Eswatini,Eswatini,M49 name,SWZ
+unfpa,SXM,534,Sint Maarten,Sint Maarten (Dutch part),other spelling,SXM
+unfpa,SYC,690,Seychelles,Seychelles,M49 name,SYC
+unfpa,SYR,760,Syrian Arab Republic,Syrian Arab Republic,M49 name,SYR
+unfpa,TCA,796,Turks and Caicos Islands,Turks and Caicos Islands,M49 name,TCA
+unfpa,TCD,148,Chad,Chad,M49 name,TCD
+unfpa,TGO,768,Togo,Togo,M49 name,TGO
+unfpa,THA,764,Thailand,Thailand,M49 name,THA
+unfpa,TJK,762,Tajikistan,Tajikistan,M49 name,TJK
+unfpa,TKL,772,Tokelau Islands,Tokelau,other spelling,TKL
+unfpa,TKM,795,Turkmenistan,Turkmenistan,M49 name,TKM
+unfpa,TLS,626,Timor-Leste,Timor-Leste,M49 name,TLS
+unfpa,TON,776,Tonga,Tonga,M49 name,TON
+unfpa,TTO,780,Trinidad and Tobago,Trinidad and Tobago,M49 name,TTO
+unfpa,TUN,788,Tunisia,Tunisia,M49 name,TUN
+unfpa,TUR,792,Türkiye,Türkiye,M49 name,TUR
+unfpa,TUV,798,Tuvalu,Tuvalu,M49 name,TUV
+unfpa,TZA,834,United Republic of Tanzania,United Republic of Tanzania,M49 name,TZA
+unfpa,UGA,800,Uganda,Uganda,M49 name,UGA
+unfpa,UKR,804,Ukraine,Ukraine,M49 name,UKR
+unfpa,URY,858,Uruguay,Uruguay,M49 name,URY
+unfpa,UZB,860,Uzbekistan,Uzbekistan,M49 name,UZB
+unfpa,VCT,670,St. Vincent and the Grenadines,Saint Vincent and the Grenadines,M49 name,VCT
+unfpa,VEN,862,Venezuela (Bolivarian Republic of),Venezuela (Bolivarian Republic of),M49 name,VEN
+unfpa,VGB,092,British Virgin Islands,British Virgin Islands,M49 name,VGB
+unfpa,VNM,704,Viet Nam,Viet Nam,M49 name,VNM
+unfpa,VUT,548,Vanuatu,Vanuatu,M49 name,VUT
+unfpa,WSM,882,Samoa,Samoa,M49 name,WSM
+unfpa,XKX,,Kosovo (UNSCR 1244),,other spelling,XKX
+unfpa,YEM,887,Yemen,Yemen,M49 name,YEM
+unfpa,ZAF,710,South Africa,South Africa,M49 name,ZAF
+unfpa,ZMB,894,Zambia,Zambia,M49 name,ZMB
+unfpa,ZWE,716,Zimbabwe,Zimbabwe,M49 name,ZWE
+unicef,AFG,004,Afghanistan,Afghanistan,M49 name,AFG
+unicef,AGO,024,Angola,Angola,M49 name,AGO
+unicef,AIA,660,Anguilla,Anguilla,M49 name,AIA
+unicef,ALB,008,Albania,Albania,M49 name,ALB
+unicef,AND,020,Andorra,Andorra,M49 name,AND
+unicef,ARE,784,United Arab Emirates,United Arab Emirates,M49 name,ARE
+unicef,ARG,032,Argentina,Argentina,M49 name,ARG
+unicef,ARM,051,Armenia,Armenia,M49 name,ARM
+unicef,ATG,028,Antigua and Barbuda,Antigua and Barbuda,M49 name,ATG
+unicef,AUS,036,Australia,Australia,M49 name,AUS
+unicef,AUT,040,Austria,Austria,M49 name,AUT
+unicef,AZE,031,Azerbaijan,Azerbaijan,M49 name,AZE
+unicef,BDI,108,Burundi,Burundi,M49 name,BDI
+unicef,BEL,056,Belgium,Belgium,M49 name,BEL
+unicef,BEN,204,Benin,Benin,M49 name,BEN
+unicef,BFA,854,Burkina Faso,Burkina Faso,M49 name,BFA
+unicef,BGD,050,Bangladesh,Bangladesh,M49 name,BGD
+unicef,BGR,100,Bulgaria,Bulgaria,M49 name,BGR
+unicef,BHR,048,Bahrain,Bahrain,M49 name,BHR
+unicef,BHS,044,Bahamas,Bahamas,M49 name,BHS
+unicef,BIH,070,Bosnia and Herzegovina,Bosnia and Herzegovina,M49 name,BIH
+unicef,BLR,112,Belarus,Belarus,M49 name,BLR
+unicef,BLZ,084,Belize,Belize,M49 name,BLZ
+unicef,BOL,068,Bolivia (Plurinational State of),Bolivia (Plurinational State of),M49 name,BOL
+unicef,BRA,076,Brazil,Brazil,M49 name,BRA
+unicef,BRB,052,Barbados,Barbados,M49 name,BRB
+unicef,BRN,096,Brunei Darussalam,Brunei Darussalam,M49 name,BRN
+unicef,BTN,064,Bhutan,Bhutan,M49 name,BTN
+unicef,BWA,072,Botswana,Botswana,M49 name,BWA
+unicef,CAF,140,Central African Republic,Central African Republic,M49 name,CAF
+unicef,CAN,124,Canada,Canada,M49 name,CAN
+unicef,CHE,756,Switzerland,Switzerland,M49 name,CHE
+unicef,CHL,152,Chile,Chile,M49 name,CHL
+unicef,CHN,156,China,China,M49 name,CHN
+unicef,CIV,384,Côte d'Ivoire,Côte d’Ivoire,M49 name,CIV
+unicef,CMR,120,Cameroon,Cameroon,M49 name,CMR
+unicef,COD,180,Democratic Republic of the Congo,Democratic Republic of the Congo,M49 name,COD
+unicef,COG,178,Congo,Congo,M49 name,COG
+unicef,COK,184,Cook Islands,Cook Islands,M49 name,COK
+unicef,COL,170,Colombia,Colombia,M49 name,COL
+unicef,COM,174,Comoros,Comoros,M49 name,COM
+unicef,CPV,132,Cabo Verde,Cabo Verde,M49 name,CPV
+unicef,CRI,188,Costa Rica,Costa Rica,M49 name,CRI
+unicef,CUB,192,Cuba,Cuba,M49 name,CUB
+unicef,CYP,196,Cyprus,Cyprus,M49 name,CYP
+unicef,CZE,203,Czechia,Czechia,M49 name,CZE
+unicef,DEU,276,Germany,Germany,M49 name,DEU
+unicef,DJI,262,Djibouti,Djibouti,M49 name,DJI
+unicef,DMA,212,Dominica,Dominica,M49 name,DMA
+unicef,DNK,208,Denmark,Denmark,M49 name,DNK
+unicef,DOM,214,Dominican Republic,Dominican Republic,M49 name,DOM
+unicef,DZA,012,Algeria,Algeria,M49 name,DZA
+unicef,ECU,218,Ecuador,Ecuador,M49 name,ECU
+unicef,EGY,818,Egypt,Egypt,M49 name,EGY
+unicef,ERI,232,Eritrea,Eritrea,M49 name,ERI
+unicef,ESP,724,Spain,Spain,M49 name,ESP
+unicef,EST,233,Estonia,Estonia,M49 name,EST
+unicef,ETH,231,Ethiopia,Ethiopia,M49 name,ETH
+unicef,FIN,246,Finland,Finland,M49 name,FIN
+unicef,FJI,242,Fiji,Fiji,M49 name,FJI
+unicef,FRA,250,France,France,M49 name,FRA
+unicef,FSM,583,Micronesia (Federated States of),Micronesia (Federated States of),M49 name,FSM
+unicef,GAB,266,Gabon,Gabon,M49 name,GAB
+unicef,GBR,826,United Kingdom,United Kingdom of Great Britain and Northern Ireland,other spelling,GBR
+unicef,GEO,268,Georgia,Georgia,M49 name,GEO
+unicef,GHA,288,Ghana,Ghana,M49 name,GHA
+unicef,GIN,324,Guinea,Guinea,M49 name,GIN
+unicef,GMB,270,Gambia,Gambia,M49 name,GMB
+unicef,GNB,624,Guinea-Bissau,Guinea-Bissau,M49 name,GNB
+unicef,GNQ,226,Equatorial Guinea,Equatorial Guinea,M49 name,GNQ
+unicef,GRC,300,Greece,Greece,M49 name,GRC
+unicef,GRD,308,Grenada,Grenada,M49 name,GRD
+unicef,GTM,320,Guatemala,Guatemala,M49 name,GTM
+unicef,GUY,328,Guyana,Guyana,M49 name,GUY
+unicef,HND,340,Honduras,Honduras,M49 name,HND
+unicef,HRV,191,Croatia,Croatia,M49 name,HRV
+unicef,HTI,332,Haiti,Haiti,M49 name,HTI
+unicef,HUN,348,Hungary,Hungary,M49 name,HUN
+unicef,IDN,360,Indonesia,Indonesia,M49 name,IDN
+unicef,IND,356,India,India,M49 name,IND
+unicef,IRL,372,Ireland,Ireland,M49 name,IRL
+unicef,IRN,364,Iran (Islamic Republic of),Iran (Islamic Republic of),M49 name,IRN
+unicef,IRQ,368,Iraq,Iraq,M49 name,IRQ
+unicef,ISL,352,Iceland,Iceland,M49 name,ISL
+unicef,ISR,376,Israel,Israel,M49 name,ISR
+unicef,ITA,380,Italy,Italy,M49 name,ITA
+unicef,JAM,388,Jamaica,Jamaica,M49 name,JAM
+unicef,JOR,400,Jordan,Jordan,M49 name,JOR
+unicef,JPN,392,Japan,Japan,M49 name,JPN
+unicef,KAZ,398,Kazakhstan,Kazakhstan,M49 name,KAZ
+unicef,KEN,404,Kenya,Kenya,M49 name,KEN
+unicef,KGZ,417,Kyrgyzstan,Kyrgyzstan,M49 name,KGZ
+unicef,KHM,116,Cambodia,Cambodia,M49 name,KHM
+unicef,KIR,296,Kiribati,Kiribati,M49 name,KIR
+unicef,KNA,659,Saint Kitts and Nevis,Saint Kitts and Nevis,M49 name,KNA
+unicef,KOR,410,Republic of Korea,Republic of Korea,M49 name,KOR
+unicef,KWT,414,Kuwait,Kuwait,M49 name,KWT
+unicef,LAO,418,Lao People's Democratic Republic,Lao People's Democratic Republic,M49 name,LAO
+unicef,LBN,422,Lebanon,Lebanon,M49 name,LBN
+unicef,LBR,430,Liberia,Liberia,M49 name,LBR
+unicef,LBY,434,Libya,Libya,M49 name,LBY
+unicef,LCA,662,Saint Lucia,Saint Lucia,M49 name,LCA
+unicef,LIE,438,Liechtenstein,Liechtenstein,M49 name,LIE
+unicef,LKA,144,Sri Lanka,Sri Lanka,M49 name,LKA
+unicef,LSO,426,Lesotho,Lesotho,M49 name,LSO
+unicef,LTU,440,Lithuania,Lithuania,M49 name,LTU
+unicef,LUX,442,Luxembourg,Luxembourg,M49 name,LUX
+unicef,LVA,428,Latvia,Latvia,M49 name,LVA
+unicef,MAR,504,Morocco,Morocco,M49 name,MAR
+unicef,MCO,492,Monaco,Monaco,M49 name,MCO
+unicef,MDA,498,Republic of Moldova,Republic of Moldova,M49 name,MDA
+unicef,MDG,450,Madagascar,Madagascar,M49 name,MDG
+unicef,MDV,462,Maldives,Maldives,M49 name,MDV
+unicef,MEX,484,Mexico,Mexico,M49 name,MEX
+unicef,MHL,584,Marshall Islands,Marshall Islands,M49 name,MHL
+unicef,MKD,807,North Macedonia,North Macedonia,M49 name,MKD
+unicef,MLI,466,Mali,Mali,M49 name,MLI
+unicef,MLT,470,Malta,Malta,M49 name,MLT
+unicef,MMR,104,Myanmar,Myanmar,M49 name,MMR
+unicef,MNE,499,Montenegro,Montenegro,M49 name,MNE
+unicef,MNG,496,Mongolia,Mongolia,M49 name,MNG
+unicef,MOZ,508,Mozambique,Mozambique,M49 name,MOZ
+unicef,MRT,478,Mauritania,Mauritania,M49 name,MRT
+unicef,MSR,500,Montserrat,Montserrat,M49 name,MSR
+unicef,MUS,480,Mauritius,Mauritius,M49 name,MUS
+unicef,MWI,454,Malawi,Malawi,M49 name,MWI
+unicef,MYS,458,Malaysia,Malaysia,M49 name,MYS
+unicef,NAM,516,Namibia,Namibia,M49 name,NAM
+unicef,NER,562,Niger,Niger,M49 name,NER
+unicef,NGA,566,Nigeria,Nigeria,M49 name,NGA
+unicef,NIC,558,Nicaragua,Nicaragua,M49 name,NIC
+unicef,NIU,570,Niue,Niue,M49 name,NIU
+unicef,NLD,528,Netherlands (Kingdom of the),Netherlands (Kingdom of the),M49 name,NLD
+unicef,NOR,578,Norway,Norway,M49 name,NOR
+unicef,NPL,524,Nepal,Nepal,M49 name,NPL
+unicef,NRU,520,Nauru,Nauru,M49 name,NRU
+unicef,NZL,554,New Zealand,New Zealand,M49 name,NZL
+unicef,OMN,512,Oman,Oman,M49 name,OMN
+unicef,PAK,586,Pakistan,Pakistan,M49 name,PAK
+unicef,PAN,591,Panama,Panama,M49 name,PAN
+unicef,PER,604,Peru,Peru,M49 name,PER
+unicef,PHL,608,Philippines,Philippines,M49 name,PHL
+unicef,PLW,585,Palau,Palau,M49 name,PLW
+unicef,PNG,598,Papua New Guinea,Papua New Guinea,M49 name,PNG
+unicef,POL,616,Poland,Poland,M49 name,POL
+unicef,PRK,408,Democratic People's Republic of Korea,Democratic People's Republic of Korea,M49 name,PRK
+unicef,PRT,620,Portugal,Portugal,M49 name,PRT
+unicef,PRY,600,Paraguay,Paraguay,M49 name,PRY
+unicef,PSE,275,State of Palestine,State of Palestine,M49 name,PSE
+unicef,QAT,634,Qatar,Qatar,M49 name,QAT
+unicef,ROU,642,Romania,Romania,M49 name,ROU
+unicef,RUS,643,Russian Federation,Russian Federation,M49 name,RUS
+unicef,RWA,646,Rwanda,Rwanda,M49 name,RWA
+unicef,SAU,682,Saudi Arabia,Saudi Arabia,M49 name,SAU
+unicef,SDN,729,Sudan,Sudan,M49 name,SDN
+unicef,SEN,686,Senegal,Senegal,M49 name,SEN
+unicef,SGP,702,Singapore,Singapore,M49 name,SGP
+unicef,SLB,090,Solomon Islands,Solomon Islands,M49 name,SLB
+unicef,SLE,694,Sierra Leone,Sierra Leone,M49 name,SLE
+unicef,SLV,222,El Salvador,El Salvador,M49 name,SLV
+unicef,SMR,674,San Marino,San Marino,M49 name,SMR
+unicef,SOM,706,Somalia,Somalia,M49 name,SOM
+unicef,SRB,688,Serbia,Serbia,M49 name,SRB
+unicef,SSD,728,South Sudan,South Sudan,M49 name,SSD
+unicef,STP,678,Sao Tome and Principe,Sao Tome and Principe,M49 name,STP
+unicef,SUR,740,Suriname,Suriname,M49 name,SUR
+unicef,SVK,703,Slovakia,Slovakia,M49 name,SVK
+unicef,SVN,705,Slovenia,Slovenia,M49 name,SVN
+unicef,SWE,752,Sweden,Sweden,M49 name,SWE
+unicef,SWZ,748,Eswatini,Eswatini,M49 name,SWZ
+unicef,SYC,690,Seychelles,Seychelles,M49 name,SYC
+unicef,SYR,760,Syrian Arab Republic,Syrian Arab Republic,M49 name,SYR
+unicef,TCA,796,Turks and Caicos Islands,Turks and Caicos Islands,M49 name,TCA
+unicef,TCD,148,Chad,Chad,M49 name,TCD
+unicef,TGO,768,Togo,Togo,M49 name,TGO
+unicef,THA,764,Thailand,Thailand,M49 name,THA
+unicef,TJK,762,Tajikistan,Tajikistan,M49 name,TJK
+unicef,TKL,772,Tokelau,Tokelau,M49 name,TKL
+unicef,TKM,795,Turkmenistan,Turkmenistan,M49 name,TKM
+unicef,TLS,626,Timor-Leste,Timor-Leste,M49 name,TLS
+unicef,TON,776,Tonga,Tonga,M49 name,TON
+unicef,TTO,780,Trinidad and Tobago,Trinidad and Tobago,M49 name,TTO
+unicef,TUN,788,Tunisia,Tunisia,M49 name,TUN
+unicef,TUR,792,Türkiye,Türkiye,M49 name,TUR
+unicef,TUV,798,Tuvalu,Tuvalu,M49 name,TUV
+unicef,TZA,834,United Republic of Tanzania,United Republic of Tanzania,M49 name,TZA
+unicef,UGA,800,Uganda,Uganda,M49 name,UGA
+unicef,UKR,804,Ukraine,Ukraine,M49 name,UKR
+unicef,URY,858,Uruguay,Uruguay,M49 name,URY
+unicef,USA,840,United States,United States of America,other spelling,USA
+unicef,UZB,860,Uzbekistan,Uzbekistan,M49 name,UZB
+unicef,VAT,336,Holy See,Holy See,M49 name,VAT
+unicef,VCT,670,Saint Vincent and the Grenadines,Saint Vincent and the Grenadines,M49 name,VCT
+unicef,VEN,862,Venezuela (Bolivarian Republic of),Venezuela (Bolivarian Republic of),M49 name,VEN
+unicef,VGB,092,British Virgin Islands,British Virgin Islands,M49 name,VGB
+unicef,VNM,704,Viet Nam,Viet Nam,M49 name,VNM
+unicef,VUT,548,Vanuatu,Vanuatu,M49 name,VUT
+unicef,WSM,882,Samoa,Samoa,M49 name,WSM
+unicef,XKX,,Kosovo (UNSCR 1244),,other spelling,XKX
+unicef,YEM,887,Yemen,Yemen,M49 name,YEM
+unicef,ZAF,710,South Africa,South Africa,M49 name,ZAF
+unicef,ZMB,894,Zambia,Zambia,M49 name,ZMB
+unicef,ZWE,716,Zimbabwe,Zimbabwe,M49 name,ZWE
+unsd,ABW,533,Aruba,Aruba,M49 name,ABW
+unsd,AFG,004,Afghanistan,Afghanistan,M49 name,AFG
+unsd,AGO,024,Angola,Angola,M49 name,AGO
+unsd,AIA,660,Anguilla,Anguilla,M49 name,AIA
+unsd,ALA,248,Åland Islands,Åland Islands,M49 name,ALA
+unsd,ALB,008,Albania,Albania,M49 name,ALB
+unsd,AND,020,Andorra,Andorra,M49 name,AND
+unsd,ARE,784,United Arab Emirates,United Arab Emirates,M49 name,ARE
+unsd,ARG,032,Argentina,Argentina,M49 name,ARG
+unsd,ARM,051,Armenia,Armenia,M49 name,ARM
+unsd,ASM,016,American Samoa,American Samoa,M49 name,ASM
+unsd,ATF,260,French Southern Territories,French Southern Territories,M49 name,ATF
+unsd,ATG,028,Antigua and Barbuda,Antigua and Barbuda,M49 name,ATG
+unsd,AUS,036,Australia,Australia,M49 name,AUS
+unsd,AUT,040,Austria,Austria,M49 name,AUT
+unsd,AZE,031,Azerbaijan,Azerbaijan,M49 name,AZE
+unsd,BDI,108,Burundi,Burundi,M49 name,BDI
+unsd,BEL,056,Belgium,Belgium,M49 name,BEL
+unsd,BEN,204,Benin,Benin,M49 name,BEN
+unsd,BES,535,"Bonaire, Sint Eustatius and Saba","Bonaire, Sint Eustatius and Saba",M49 name,BES
+unsd,BFA,854,Burkina Faso,Burkina Faso,M49 name,BFA
+unsd,BGD,050,Bangladesh,Bangladesh,M49 name,BGD
+unsd,BGR,100,Bulgaria,Bulgaria,M49 name,BGR
+unsd,BHR,048,Bahrain,Bahrain,M49 name,BHR
+unsd,BHS,044,Bahamas,Bahamas,M49 name,BHS
+unsd,BIH,070,Bosnia and Herzegovina,Bosnia and Herzegovina,M49 name,BIH
+unsd,BLM,652,Saint Barthélemy,Saint Barthélemy,M49 name,BLM
+unsd,BLR,112,Belarus,Belarus,M49 name,BLR
+unsd,BLZ,084,Belize,Belize,M49 name,BLZ
+unsd,BMU,060,Bermuda,Bermuda,M49 name,BMU
+unsd,BOL,068,Bolivia (Plurinational State of),Bolivia (Plurinational State of),M49 name,BOL
+unsd,BRA,076,Brazil,Brazil,M49 name,BRA
+unsd,BRB,052,Barbados,Barbados,M49 name,BRB
+unsd,BRN,096,Brunei Darussalam,Brunei Darussalam,M49 name,BRN
+unsd,BTN,064,Bhutan,Bhutan,M49 name,BTN
+unsd,BVT,074,Bouvet Island,Bouvet Island,M49 name,BVT
+unsd,BWA,072,Botswana,Botswana,M49 name,BWA
+unsd,CAF,140,Central African Republic,Central African Republic,M49 name,CAF
+unsd,CAN,124,Canada,Canada,M49 name,CAN
+unsd,CCK,166,Cocos (Keeling) Islands,Cocos (Keeling) Islands,M49 name,CCK
+unsd,CHE,756,Switzerland,Switzerland,M49 name,CHE
+unsd,CHL,152,Chile,Chile,M49 name,CHL
+unsd,CHN,156,China,China,M49 name,CHN
+unsd,CIV,384,Côte d’Ivoire,Côte d’Ivoire,M49 name,CIV
+unsd,CMR,120,Cameroon,Cameroon,M49 name,CMR
+unsd,COD,180,Democratic Republic of the Congo,Democratic Republic of the Congo,M49 name,COD
+unsd,COG,178,Congo,Congo,M49 name,COG
+unsd,COK,184,Cook Islands,Cook Islands,M49 name,COK
+unsd,COL,170,Colombia,Colombia,M49 name,COL
+unsd,COM,174,Comoros,Comoros,M49 name,COM
+unsd,CPV,132,Cabo Verde,Cabo Verde,M49 name,CPV
+unsd,CRI,188,Costa Rica,Costa Rica,M49 name,CRI
+unsd,CUB,192,Cuba,Cuba,M49 name,CUB
+unsd,CUW,531,Curaçao,Curaçao,M49 name,CUW
+unsd,CXR,162,Christmas Island,Christmas Island,M49 name,CXR
+unsd,CYM,136,Cayman Islands,Cayman Islands,M49 name,CYM
+unsd,CYP,196,Cyprus,Cyprus,M49 name,CYP
+unsd,CZE,203,Czechia,Czechia,M49 name,CZE
+unsd,DEU,276,Germany,Germany,M49 name,DEU
+unsd,DJI,262,Djibouti,Djibouti,M49 name,DJI
+unsd,DMA,212,Dominica,Dominica,M49 name,DMA
+unsd,DNK,208,Denmark,Denmark,M49 name,DNK
+unsd,DOM,214,Dominican Republic,Dominican Republic,M49 name,DOM
+unsd,DZA,012,Algeria,Algeria,M49 name,DZA
+unsd,ECU,218,Ecuador,Ecuador,M49 name,ECU
+unsd,EGY,818,Egypt,Egypt,M49 name,EGY
+unsd,ERI,232,Eritrea,Eritrea,M49 name,ERI
+unsd,ESH,732,Western Sahara,Western Sahara,M49 name,ESH
+unsd,ESP,724,Spain,Spain,M49 name,ESP
+unsd,EST,233,Estonia,Estonia,M49 name,EST
+unsd,ETH,231,Ethiopia,Ethiopia,M49 name,ETH
+unsd,FIN,246,Finland,Finland,M49 name,FIN
+unsd,FJI,242,Fiji,Fiji,M49 name,FJI
+unsd,FLK,238,Falkland Islands (Malvinas),Falkland Islands (Malvinas),M49 name,FLK
+unsd,FRA,250,France,France,M49 name,FRA
+unsd,FRO,234,Faroe Islands,Faroe Islands,M49 name,FRO
+unsd,FSM,583,Micronesia (Federated States of),Micronesia (Federated States of),M49 name,FSM
+unsd,GAB,266,Gabon,Gabon,M49 name,GAB
+unsd,GBR,826,United Kingdom of Great Britain and Northern Ireland,United Kingdom of Great Britain and Northern Ireland,M49 name,GBR
+unsd,GEO,268,Georgia,Georgia,M49 name,GEO
+unsd,GGY,831,Guernsey,Guernsey,M49 name,GGY
+unsd,GHA,288,Ghana,Ghana,M49 name,GHA
+unsd,GIB,292,Gibraltar,Gibraltar,M49 name,GIB
+unsd,GIN,324,Guinea,Guinea,M49 name,GIN
+unsd,GLP,312,Guadeloupe,Guadeloupe,M49 name,GLP
+unsd,GMB,270,Gambia,Gambia,M49 name,GMB
+unsd,GNB,624,Guinea-Bissau,Guinea-Bissau,M49 name,GNB
+unsd,GNQ,226,Equatorial Guinea,Equatorial Guinea,M49 name,GNQ
+unsd,GRC,300,Greece,Greece,M49 name,GRC
+unsd,GRD,308,Grenada,Grenada,M49 name,GRD
+unsd,GRL,304,Greenland,Greenland,M49 name,GRL
+unsd,GTM,320,Guatemala,Guatemala,M49 name,GTM
+unsd,GUF,254,French Guiana,French Guiana,M49 name,GUF
+unsd,GUM,316,Guam,Guam,M49 name,GUM
+unsd,GUY,328,Guyana,Guyana,M49 name,GUY
+unsd,HKG,344,"China, Hong Kong Special Administrative Region","China, Hong Kong Special Administrative Region",M49 name,HKG
+unsd,HMD,334,Heard Island and McDonald Islands,Heard Island and McDonald Islands,M49 name,HMD
+unsd,HND,340,Honduras,Honduras,M49 name,HND
+unsd,HRV,191,Croatia,Croatia,M49 name,HRV
+unsd,HTI,332,Haiti,Haiti,M49 name,HTI
+unsd,HUN,348,Hungary,Hungary,M49 name,HUN
+unsd,IDN,360,Indonesia,Indonesia,M49 name,IDN
+unsd,IMN,833,Isle of Man,Isle of Man,M49 name,IMN
+unsd,IND,356,India,India,M49 name,IND
+unsd,IOT,086,British Indian Ocean Territory,British Indian Ocean Territory,M49 name,IOT
+unsd,IRL,372,Ireland,Ireland,M49 name,IRL
+unsd,IRN,364,Iran (Islamic Republic of),Iran (Islamic Republic of),M49 name,IRN
+unsd,IRQ,368,Iraq,Iraq,M49 name,IRQ
+unsd,ISL,352,Iceland,Iceland,M49 name,ISL
+unsd,ISR,376,Israel,Israel,M49 name,ISR
+unsd,ITA,380,Italy,Italy,M49 name,ITA
+unsd,JAM,388,Jamaica,Jamaica,M49 name,JAM
+unsd,JEY,832,Jersey,Jersey,M49 name,JEY
+unsd,JOR,400,Jordan,Jordan,M49 name,JOR
+unsd,JPN,392,Japan,Japan,M49 name,JPN
+unsd,KAZ,398,Kazakhstan,Kazakhstan,M49 name,KAZ
+unsd,KEN,404,Kenya,Kenya,M49 name,KEN
+unsd,KGZ,417,Kyrgyzstan,Kyrgyzstan,M49 name,KGZ
+unsd,KHM,116,Cambodia,Cambodia,M49 name,KHM
+unsd,KIR,296,Kiribati,Kiribati,M49 name,KIR
+unsd,KNA,659,Saint Kitts and Nevis,Saint Kitts and Nevis,M49 name,KNA
+unsd,KOR,410,Republic of Korea,Republic of Korea,M49 name,KOR
+unsd,KWT,414,Kuwait,Kuwait,M49 name,KWT
+unsd,LAO,418,Lao People's Democratic Republic,Lao People's Democratic Republic,M49 name,LAO
+unsd,LBN,422,Lebanon,Lebanon,M49 name,LBN
+unsd,LBR,430,Liberia,Liberia,M49 name,LBR
+unsd,LBY,434,Libya,Libya,M49 name,LBY
+unsd,LCA,662,Saint Lucia,Saint Lucia,M49 name,LCA
+unsd,LIE,438,Liechtenstein,Liechtenstein,M49 name,LIE
+unsd,LKA,144,Sri Lanka,Sri Lanka,M49 name,LKA
+unsd,LSO,426,Lesotho,Lesotho,M49 name,LSO
+unsd,LTU,440,Lithuania,Lithuania,M49 name,LTU
+unsd,LUX,442,Luxembourg,Luxembourg,M49 name,LUX
+unsd,LVA,428,Latvia,Latvia,M49 name,LVA
+unsd,MAC,446,"China, Macao Special Administrative Region","China, Macao Special Administrative Region",M49 name,MAC
+unsd,MAF,663,Saint Martin (French Part),Saint Martin (French Part),M49 name,MAF
+unsd,MAR,504,Morocco,Morocco,M49 name,MAR
+unsd,MCO,492,Monaco,Monaco,M49 name,MCO
+unsd,MDA,498,Republic of Moldova,Republic of Moldova,M49 name,MDA
+unsd,MDG,450,Madagascar,Madagascar,M49 name,MDG
+unsd,MDV,462,Maldives,Maldives,M49 name,MDV
+unsd,MEX,484,Mexico,Mexico,M49 name,MEX
+unsd,MHL,584,Marshall Islands,Marshall Islands,M49 name,MHL
+unsd,MKD,807,North Macedonia,North Macedonia,M49 name,MKD
+unsd,MLI,466,Mali,Mali,M49 name,MLI
+unsd,MLT,470,Malta,Malta,M49 name,MLT
+unsd,MMR,104,Myanmar,Myanmar,M49 name,MMR
+unsd,MNE,499,Montenegro,Montenegro,M49 name,MNE
+unsd,MNG,496,Mongolia,Mongolia,M49 name,MNG
+unsd,MNP,580,Northern Mariana Islands,Northern Mariana Islands,M49 name,MNP
+unsd,MOZ,508,Mozambique,Mozambique,M49 name,MOZ
+unsd,MRT,478,Mauritania,Mauritania,M49 name,MRT
+unsd,MSR,500,Montserrat,Montserrat,M49 name,MSR
+unsd,MTQ,474,Martinique,Martinique,M49 name,MTQ
+unsd,MUS,480,Mauritius,Mauritius,M49 name,MUS
+unsd,MWI,454,Malawi,Malawi,M49 name,MWI
+unsd,MYS,458,Malaysia,Malaysia,M49 name,MYS
+unsd,MYT,175,Mayotte,Mayotte,M49 name,MYT
+unsd,NAM,516,Namibia,Namibia,M49 name,NAM
+unsd,NCL,540,New Caledonia,New Caledonia,M49 name,NCL
+unsd,NER,562,Niger,Niger,M49 name,NER
+unsd,NFK,574,Norfolk Island,Norfolk Island,M49 name,NFK
+unsd,NGA,566,Nigeria,Nigeria,M49 name,NGA
+unsd,NIC,558,Nicaragua,Nicaragua,M49 name,NIC
+unsd,NIU,570,Niue,Niue,M49 name,NIU
+unsd,NLD,528,Netherlands (Kingdom of the),Netherlands (Kingdom of the),M49 name,NLD
+unsd,NOR,578,Norway,Norway,M49 name,NOR
+unsd,NPL,524,Nepal,Nepal,M49 name,NPL
+unsd,NRU,520,Nauru,Nauru,M49 name,NRU
+unsd,NZL,554,New Zealand,New Zealand,M49 name,NZL
+unsd,OMN,512,Oman,Oman,M49 name,OMN
+unsd,PAK,586,Pakistan,Pakistan,M49 name,PAK
+unsd,PAN,591,Panama,Panama,M49 name,PAN
+unsd,PCN,612,Pitcairn,Pitcairn,M49 name,PCN
+unsd,PER,604,Peru,Peru,M49 name,PER
+unsd,PHL,608,Philippines,Philippines,M49 name,PHL
+unsd,PLW,585,Palau,Palau,M49 name,PLW
+unsd,PNG,598,Papua New Guinea,Papua New Guinea,M49 name,PNG
+unsd,POL,616,Poland,Poland,M49 name,POL
+unsd,PRI,630,Puerto Rico,Puerto Rico,M49 name,PRI
+unsd,PRK,408,Democratic People's Republic of Korea,Democratic People's Republic of Korea,M49 name,PRK
+unsd,PRT,620,Portugal,Portugal,M49 name,PRT
+unsd,PRY,600,Paraguay,Paraguay,M49 name,PRY
+unsd,PSE,275,State of Palestine,State of Palestine,M49 name,PSE
+unsd,PYF,258,French Polynesia,French Polynesia,M49 name,PYF
+unsd,QAT,634,Qatar,Qatar,M49 name,QAT
+unsd,REU,638,Réunion,Réunion,M49 name,REU
+unsd,ROU,642,Romania,Romania,M49 name,ROU
+unsd,RUS,643,Russian Federation,Russian Federation,M49 name,RUS
+unsd,RWA,646,Rwanda,Rwanda,M49 name,RWA
+unsd,SAU,682,Saudi Arabia,Saudi Arabia,M49 name,SAU
+unsd,SDN,729,Sudan,Sudan,M49 name,SDN
+unsd,SEN,686,Senegal,Senegal,M49 name,SEN
+unsd,SGP,702,Singapore,Singapore,M49 name,SGP
+unsd,SGS,239,South Georgia and the South Sandwich Islands,South Georgia and the South Sandwich Islands,M49 name,SGS
+unsd,SHN,654,Saint Helena,Saint Helena,M49 name,SHN
+unsd,SJM,744,Svalbard and Jan Mayen Islands,Svalbard and Jan Mayen Islands,M49 name,SJM
+unsd,SLB,090,Solomon Islands,Solomon Islands,M49 name,SLB
+unsd,SLE,694,Sierra Leone,Sierra Leone,M49 name,SLE
+unsd,SLV,222,El Salvador,El Salvador,M49 name,SLV
+unsd,SMR,674,San Marino,San Marino,M49 name,SMR
+unsd,SOM,706,Somalia,Somalia,M49 name,SOM
+unsd,SPM,666,Saint Pierre and Miquelon,Saint Pierre and Miquelon,M49 name,SPM
+unsd,SRB,688,Serbia,Serbia,M49 name,SRB
+unsd,SSD,728,South Sudan,South Sudan,M49 name,SSD
+unsd,STP,678,Sao Tome and Principe,Sao Tome and Principe,M49 name,STP
+unsd,SUR,740,Suriname,Suriname,M49 name,SUR
+unsd,SVK,703,Slovakia,Slovakia,M49 name,SVK
+unsd,SVN,705,Slovenia,Slovenia,M49 name,SVN
+unsd,SWE,752,Sweden,Sweden,M49 name,SWE
+unsd,SWZ,748,Eswatini,Eswatini,M49 name,SWZ
+unsd,SXM,534,Sint Maarten (Dutch part),Sint Maarten (Dutch part),M49 name,SXM
+unsd,SYC,690,Seychelles,Seychelles,M49 name,SYC
+unsd,SYR,760,Syrian Arab Republic,Syrian Arab Republic,M49 name,SYR
+unsd,TCA,796,Turks and Caicos Islands,Turks and Caicos Islands,M49 name,TCA
+unsd,TCD,148,Chad,Chad,M49 name,TCD
+unsd,TGO,768,Togo,Togo,M49 name,TGO
+unsd,THA,764,Thailand,Thailand,M49 name,THA
+unsd,TJK,762,Tajikistan,Tajikistan,M49 name,TJK
+unsd,TKL,772,Tokelau,Tokelau,M49 name,TKL
+unsd,TKM,795,Turkmenistan,Turkmenistan,M49 name,TKM
+unsd,TLS,626,Timor-Leste,Timor-Leste,M49 name,TLS
+unsd,TON,776,Tonga,Tonga,M49 name,TON
+unsd,TTO,780,Trinidad and Tobago,Trinidad and Tobago,M49 name,TTO
+unsd,TUN,788,Tunisia,Tunisia,M49 name,TUN
+unsd,TUR,792,Türkiye,Türkiye,M49 name,TUR
+unsd,TUV,798,Tuvalu,Tuvalu,M49 name,TUV
+unsd,TZA,834,United Republic of Tanzania,United Republic of Tanzania,M49 name,TZA
+unsd,UGA,800,Uganda,Uganda,M49 name,UGA
+unsd,UKR,804,Ukraine,Ukraine,M49 name,UKR
+unsd,UMI,581,United States Minor Outlying Islands,United States Minor Outlying Islands,M49 name,UMI
+unsd,URY,858,Uruguay,Uruguay,M49 name,URY
+unsd,USA,840,United States of America,United States of America,M49 name,USA
+unsd,UZB,860,Uzbekistan,Uzbekistan,M49 name,UZB
+unsd,VAT,336,Holy See,Holy See,M49 name,VAT
+unsd,VCT,670,Saint Vincent and the Grenadines,Saint Vincent and the Grenadines,M49 name,VCT
+unsd,VEN,862,Venezuela (Bolivarian Republic of),Venezuela (Bolivarian Republic of),M49 name,VEN
+unsd,VGB,092,British Virgin Islands,British Virgin Islands,M49 name,VGB
+unsd,VIR,850,United States Virgin Islands,United States Virgin Islands,M49 name,VIR
+unsd,VNM,704,Viet Nam,Viet Nam,M49 name,VNM
+unsd,VUT,548,Vanuatu,Vanuatu,M49 name,VUT
+unsd,WLF,876,Wallis and Futuna Islands,Wallis and Futuna Islands,M49 name,WLF
+unsd,WSM,882,Samoa,Samoa,M49 name,WSM
+unsd,YEM,887,Yemen,Yemen,M49 name,YEM
+unsd,ZAF,710,South Africa,South Africa,M49 name,ZAF
+unsd,ZMB,894,Zambia,Zambia,M49 name,ZMB
+unsd,ZWE,716,Zimbabwe,Zimbabwe,M49 name,ZWE
+vas_priority,AFG,004,Afghanistan,Afghanistan,M49 name,AFG
+vas_priority,AGO,024,Angola,Angola,M49 name,AGO
+vas_priority,BDI,108,Burundi,Burundi,M49 name,BDI
+vas_priority,BEN,204,Benin,Benin,M49 name,BEN
+vas_priority,BFA,854,Burkina Faso,Burkina Faso,M49 name,BFA
+vas_priority,BGD,050,Bangladesh,Bangladesh,M49 name,BGD
+vas_priority,BOL,068,Bolivia,Bolivia (Plurinational State of),other spelling,BOL
+vas_priority,BWA,072,Botswana,Botswana,M49 name,BWA
+vas_priority,CAF,140,Central African Republic,Central African Republic,M49 name,CAF
+vas_priority,CIV,384,Cote d'Ivoire,Côte d’Ivoire,M49 name,CIV
+vas_priority,CMR,120,Cameroon,Cameroon,M49 name,CMR
+vas_priority,COD,180,Congo DR,Democratic Republic of the Congo,other spelling,COD
+vas_priority,COG,178,Congo,Congo,M49 name,COG
+vas_priority,COM,174,Comoros,Comoros,M49 name,COM
+vas_priority,DJI,262,Djibouti,Djibouti,M49 name,DJI
+vas_priority,ERI,232,Eritrea,Eritrea,M49 name,ERI
+vas_priority,ETH,231,Ethiopia,Ethiopia,M49 name,ETH
+vas_priority,GAB,266,Gabon,Gabon,M49 name,GAB
+vas_priority,GHA,288,Ghana,Ghana,M49 name,GHA
+vas_priority,GIN,324,Guinea,Guinea,M49 name,GIN
+vas_priority,GMB,270,Gambia,Gambia,M49 name,GMB
+vas_priority,GNB,624,Guinea-Bissau,Guinea-Bissau,M49 name,GNB
+vas_priority,GNQ,226,Equatorial Guinea,Equatorial Guinea,M49 name,GNQ
+vas_priority,HTI,332,Haiti,Haiti,M49 name,HTI
+vas_priority,IND,356,India,India,M49 name,IND
+vas_priority,KEN,404,Kenya,Kenya,M49 name,KEN
+vas_priority,KHM,116,Cambodia,Cambodia,M49 name,KHM
+vas_priority,KIR,296,Kiribati,Kiribati,M49 name,KIR
+vas_priority,LAO,418,Lao PDR,Lao People's Democratic Republic,other spelling,LAO
+vas_priority,LBR,430,Liberia,Liberia,M49 name,LBR
+vas_priority,LSO,426,Lesotho,Lesotho,M49 name,LSO
+vas_priority,MDG,450,Madagascar,Madagascar,M49 name,MDG
+vas_priority,MLI,466,Mali,Mali,M49 name,MLI
+vas_priority,MMR,104,Myanmar,Myanmar,M49 name,MMR
+vas_priority,MOZ,508,Mozambique,Mozambique,M49 name,MOZ
+vas_priority,MRT,478,Mauritania,Mauritania,M49 name,MRT
+vas_priority,MWI,454,Malawi,Malawi,M49 name,MWI
+vas_priority,NAM,516,Namibia,Namibia,M49 name,NAM
+vas_priority,NER,562,Niger,Niger,M49 name,NER
+vas_priority,NGA,566,Nigeria,Nigeria,M49 name,NGA
+vas_priority,NPL,524,Nepal,Nepal,M49 name,NPL
+vas_priority,PAK,586,Pakistan,Pakistan,M49 name,PAK
+vas_priority,PHL,608,Philippines,Philippines,M49 name,PHL
+vas_priority,PNG,598,Papua New Guinea,Papua New Guinea,M49 name,PNG
+vas_priority,PRK,408,Democratic People's Republic of Korea,Democratic People's Republic of Korea,M49 name,PRK
+vas_priority,RWA,646,Rwanda,Rwanda,M49 name,RWA
+vas_priority,SDN,729,Sudan,Sudan,M49 name,SDN
+vas_priority,SEN,686,Senegal,Senegal,M49 name,SEN
+vas_priority,SLE,694,Sierra Leone,Sierra Leone,M49 name,SLE
+vas_priority,SOM,706,Somalia,Somalia,M49 name,SOM
+vas_priority,SSD,728,South Sudan,South Sudan,M49 name,SSD
+vas_priority,STP,678,Sao Tome and Principe,Sao Tome and Principe,M49 name,STP
+vas_priority,SWZ,748,Eswatini,Eswatini,M49 name,SWZ
+vas_priority,TCD,148,Chad,Chad,M49 name,TCD
+vas_priority,TGO,768,Togo,Togo,M49 name,TGO
+vas_priority,TJK,762,Tajikistan,Tajikistan,M49 name,TJK
+vas_priority,TKM,795,Turkmenistan,Turkmenistan,M49 name,TKM
+vas_priority,TLS,626,Timor-Leste,Timor-Leste,M49 name,TLS
+vas_priority,TZA,834,Tanzania,United Republic of Tanzania,other spelling,TZA
+vas_priority,UGA,800,Uganda,Uganda,M49 name,UGA
+vas_priority,YEM,887,Yemen,Yemen,M49 name,YEM
+vas_priority,ZAF,710,South Africa,South Africa,M49 name,ZAF
+vas_priority,ZMB,894,Zambia,Zambia,M49 name,ZMB
+vas_priority,ZWE,716,Zimbabwe,Zimbabwe,M49 name,ZWE
+wbg,AFG,004,Afghanistan,Afghanistan,M49 name,AFG
+wbg,AGO,024,Angola,Angola,M49 name,AGO
+wbg,ALB,008,Albania,Albania,M49 name,ALB
+wbg,ARE,784,United Arab Emirates,United Arab Emirates,M49 name,ARE
+wbg,ARG,032,Argentina,Argentina,M49 name,ARG
+wbg,ARM,051,Armenia,Armenia,M49 name,ARM
+wbg,ATG,028,Antigua and Barbuda,Antigua and Barbuda,M49 name,ATG
+wbg,AUS,036,Australia,Australia,M49 name,AUS
+wbg,AUT,040,Austria,Austria,M49 name,AUT
+wbg,AZE,031,Azerbaijan,Azerbaijan,M49 name,AZE
+wbg,BDI,108,Burundi,Burundi,M49 name,BDI
+wbg,BEL,056,Belgium,Belgium,M49 name,BEL
+wbg,BEN,204,Benin,Benin,M49 name,BEN
+wbg,BFA,854,Burkina Faso,Burkina Faso,M49 name,BFA
+wbg,BGD,050,Bangladesh,Bangladesh,M49 name,BGD
+wbg,BGR,100,Bulgaria,Bulgaria,M49 name,BGR
+wbg,BHR,048,Bahrain,Bahrain,M49 name,BHR
+wbg,BHS,044,"Bahamas , The",Bahamas,other spelling,BHS
+wbg,BHS,044,"Bahamas, The",Bahamas,other spelling,BHS
+wbg,BIH,070,Bosnia and Herzegovina,Bosnia and Herzegovina,M49 name,BIH
+wbg,BLR,112,Belarus,Belarus,M49 name,BLR
+wbg,BLZ,084,Belize,Belize,M49 name,BLZ
+wbg,BOL,068,Bolivia,Bolivia (Plurinational State of),other spelling,BOL
+wbg,BRA,076,Brazil,Brazil,M49 name,BRA
+wbg,BRB,052,Barbados,Barbados,M49 name,BRB
+wbg,BRN,096,Brunei Darussalam,Brunei Darussalam,M49 name,BRN
+wbg,BTN,064,Bhutan,Bhutan,M49 name,BTN
+wbg,BWA,072,Botswana,Botswana,M49 name,BWA
+wbg,CAF,140,Central African Republic,Central African Republic,M49 name,CAF
+wbg,CAN,124,Canada,Canada,M49 name,CAN
+wbg,CHE,756,Switzerland,Switzerland,M49 name,CHE
+wbg,CHL,152,Chile,Chile,M49 name,CHL
+wbg,CHN,156,China,China,M49 name,CHN
+wbg,CIV,384,Cote d'Ivoire,Côte d’Ivoire,M49 name,CIV
+wbg,CMR,120,Cameroon,Cameroon,M49 name,CMR
+wbg,COD,180,"Congo, Democratic Republic of",Democratic Republic of the Congo,other spelling,COD
+wbg,COG,178,"Congo, Republic of",Congo,other spelling,COG
+wbg,COL,170,Colombia,Colombia,M49 name,COL
+wbg,COM,174,Comoros,Comoros,M49 name,COM
+wbg,CPV,132,Cabo Verde,Cabo Verde,M49 name,CPV
+wbg,CRI,188,Costa Rica,Costa Rica,M49 name,CRI
+wbg,CYP,196,Cyprus,Cyprus,M49 name,CYP
+wbg,CZE,203,Czechia,Czechia,M49 name,CZE
+wbg,DEU,276,Germany,Germany,M49 name,DEU
+wbg,DJI,262,Djibouti,Djibouti,M49 name,DJI
+wbg,DMA,212,Dominica,Dominica,M49 name,DMA
+wbg,DNK,208,Denmark,Denmark,M49 name,DNK
+wbg,DOM,214,Dominican Republic,Dominican Republic,M49 name,DOM
+wbg,DZA,012,Algeria,Algeria,M49 name,DZA
+wbg,ECU,218,Ecuador,Ecuador,M49 name,ECU
+wbg,EGY,818,"Egypt, Arab Republic of",Egypt,other spelling,EGY
+wbg,ERI,232,Eritrea,Eritrea,M49 name,ERI
+wbg,ESP,724,Spain,Spain,M49 name,ESP
+wbg,EST,233,Estonia,Estonia,M49 name,EST
+wbg,ETH,231,Ethiopia,Ethiopia,M49 name,ETH
+wbg,FIN,246,Finland,Finland,M49 name,FIN
+wbg,FJI,242,Fiji,Fiji,M49 name,FJI
+wbg,FRA,250,France,France,M49 name,FRA
+wbg,FSM,583,"Micronesia, Federated States of",Micronesia (Federated States of),M49 name,FSM
+wbg,GAB,266,Gabon,Gabon,M49 name,GAB
+wbg,GBR,826,United Kingdom,United Kingdom of Great Britain and Northern Ireland,other spelling,GBR
+wbg,GEO,268,Georgia,Georgia,M49 name,GEO
+wbg,GHA,288,Ghana,Ghana,M49 name,GHA
+wbg,GIN,324,Guinea,Guinea,M49 name,GIN
+wbg,GMB,270,"Gambia , The",Gambia,other spelling,GMB
+wbg,GMB,270,"Gambia, The",Gambia,other spelling,GMB
+wbg,GNB,624,Guinea - Bissau,Guinea-Bissau,M49 name,GNB
+wbg,GNB,624,Guinea-Bissau,Guinea-Bissau,M49 name,GNB
+wbg,GNQ,226,Equatorial Guinea,Equatorial Guinea,M49 name,GNQ
+wbg,GRC,300,Greece,Greece,M49 name,GRC
+wbg,GRD,308,Grenada,Grenada,M49 name,GRD
+wbg,GTM,320,Guatemala,Guatemala,M49 name,GTM
+wbg,GUY,328,Guyana,Guyana,M49 name,GUY
+wbg,HND,340,Honduras,Honduras,M49 name,HND
+wbg,HRV,191,Croatia,Croatia,M49 name,HRV
+wbg,HTI,332,Haiti,Haiti,M49 name,HTI
+wbg,HUN,348,Hungary,Hungary,M49 name,HUN
+wbg,IDN,360,Indonesia,Indonesia,M49 name,IDN
+wbg,IND,356,India,India,M49 name,IND
+wbg,IRL,372,Ireland,Ireland,M49 name,IRL
+wbg,IRN,364,"Iran, Islamic Republic of",Iran (Islamic Republic of),M49 name,IRN
+wbg,IRQ,368,Iraq,Iraq,M49 name,IRQ
+wbg,ISL,352,Iceland,Iceland,M49 name,ISL
+wbg,ISR,376,Israel,Israel,M49 name,ISR
+wbg,ITA,380,Italy,Italy,M49 name,ITA
+wbg,JAM,388,Jamaica,Jamaica,M49 name,JAM
+wbg,JOR,400,Jordan,Jordan,M49 name,JOR
+wbg,JPN,392,Japan,Japan,M49 name,JPN
+wbg,KAZ,398,Kazakhstan,Kazakhstan,M49 name,KAZ
+wbg,KEN,404,K enya,Kenya,M49 name,KEN
+wbg,KEN,404,Kenya,Kenya,M49 name,KEN
+wbg,KGZ,417,Kyrgyz Republic,Kyrgyzstan,other spelling,KGZ
+wbg,KHM,116,Cambodia,Cambodia,M49 name,KHM
+wbg,KIR,296,Kiribati,Kiribati,M49 name,KIR
+wbg,KNA,659,St. Kitts and Nevis,Saint Kitts and Nevis,M49 name,KNA
+wbg,KOR,410,"Korea, Republic of",Republic of Korea,other spelling,KOR
+wbg,KWT,414,Kuwait,Kuwait,M49 name,KWT
+wbg,LAO,418,Lao People's Democratic Republic,Lao People's Democratic Republic,M49 name,LAO
+wbg,LBN,422,Lebanon,Lebanon,M49 name,LBN
+wbg,LBR,430,Liberia,Liberia,M49 name,LBR
+wbg,LBY,434,Libya,Libya,M49 name,LBY
+wbg,LCA,662,St. Lucia,Saint Lucia,M49 name,LCA
+wbg,LKA,144,Sri Lanka,Sri Lanka,M49 name,LKA
+wbg,LSO,426,Lesotho,Lesotho,M49 name,LSO
+wbg,LTU,440,Lithuania,Lithuania,M49 name,LTU
+wbg,LUX,442,Luxembourg,Luxembourg,M49 name,LUX
+wbg,LVA,428,Latvia,Latvia,M49 name,LVA
+wbg,MAR,504,Morocco,Morocco,M49 name,MAR
+wbg,MDA,498,Moldova,Republic of Moldova,other spelling,MDA
+wbg,MDG,450,Madagascar,Madagascar,M49 name,MDG
+wbg,MDV,462,Maldives,Maldives,M49 name,MDV
+wbg,MEX,484,Mexico,Mexico,M49 name,MEX
+wbg,MHL,584,Marshall Islands,Marshall Islands,M49 name,MHL
+wbg,MKD,807,North Macedonia,North Macedonia,M49 name,MKD
+wbg,MLI,466,Mali,Mali,M49 name,MLI
+wbg,MLT,470,Malta,Malta,M49 name,MLT
+wbg,MMR,104,Myanmar,Myanmar,M49 name,MMR
+wbg,MNE,499,Montenegro,Montenegro,M49 name,MNE
+wbg,MNG,496,Mongolia,Mongolia,M49 name,MNG
+wbg,MOZ,508,Mozambique,Mozambique,M49 name,MOZ
+wbg,MRT,478,Mauritania,Mauritania,M49 name,MRT
+wbg,MUS,480,Mauritius,Mauritius,M49 name,MUS
+wbg,MWI,454,Malawi,Malawi,M49 name,MWI
+wbg,MYS,458,Malaysia,Malaysia,M49 name,MYS
+wbg,NAM,516,Namibia,Namibia,M49 name,NAM
+wbg,NER,562,Niger,Niger,M49 name,NER
+wbg,NGA,566,Nigeria,Nigeria,M49 name,NGA
+wbg,NIC,558,Nicaragua,Nicaragua,M49 name,NIC
+wbg,NLD,528,Netherlands,Netherlands (Kingdom of the),other spelling,NLD
+wbg,NOR,578,Norway,Norway,M49 name,NOR
+wbg,NPL,524,Nepal,Nepal,M49 name,NPL
+wbg,NRU,520,Naoero,Nauru,other spelling,NRU
+wbg,NZL,554,New Zealand,New Zealand,M49 name,NZL
+wbg,OMN,512,Oman,Oman,M49 name,OMN
+wbg,PAK,586,Pakistan,Pakistan,M49 name,PAK
+wbg,PAN,591,Panama,Panama,M49 name,PAN
+wbg,PER,604,Peru,Peru,M49 name,PER
+wbg,PHL,608,Philippines,Philippines,M49 name,PHL
+wbg,PLW,585,Palau,Palau,M49 name,PLW
+wbg,PNG,598,Papua New Guinea,Papua New Guinea,M49 name,PNG
+wbg,POL,616,Poland,Poland,M49 name,POL
+wbg,PRT,620,Portugal,Portugal,M49 name,PRT
+wbg,PRY,600,Paraguay,Paraguay,M49 name,PRY
+wbg,QAT,634,Qatar,Qatar,M49 name,QAT
+wbg,ROU,642,Romania,Romania,M49 name,ROU
+wbg,RUS,643,Russian Federation,Russian Federation,M49 name,RUS
+wbg,RWA,646,Rwanda,Rwanda,M49 name,RWA
+wbg,SAU,682,Saudi Arabia,Saudi Arabia,M49 name,SAU
+wbg,SDN,729,Sudan,Sudan,M49 name,SDN
+wbg,SEN,686,Senegal,Senegal,M49 name,SEN
+wbg,SGP,702,Singapore,Singapore,M49 name,SGP
+wbg,SLB,090,Solomon Islands,Solomon Islands,M49 name,SLB
+wbg,SLE,694,Sierra Leone,Sierra Leone,M49 name,SLE
+wbg,SLV,222,El Salvador,El Salvador,M49 name,SLV
+wbg,SMR,674,San Marino,San Marino,M49 name,SMR
+wbg,SOM,706,"Somalia , Federal Republic of",Somalia,other spelling,SOM
+wbg,SRB,688,Serbia,Serbia,M49 name,SRB
+wbg,SSD,728,South Sudan,South Sudan,M49 name,SSD
+wbg,STP,678,Sao Tome and Principe,Sao Tome and Principe,M49 name,STP
+wbg,SUR,740,Suriname,Suriname,M49 name,SUR
+wbg,SVK,703,Slovak Republic,Slovakia,other spelling,SVK
+wbg,SVN,705,Slovenia,Slovenia,M49 name,SVN
+wbg,SWE,752,Sweden,Sweden,M49 name,SWE
+wbg,SWZ,748,Eswatini,Eswatini,M49 name,SWZ
+wbg,SYC,690,Seychelles,Seychelles,M49 name,SYC
+wbg,SYR,760,Syrian Arab Republic,Syrian Arab Republic,M49 name,SYR
+wbg,TCD,148,Chad,Chad,M49 name,TCD
+wbg,TGO,768,Togo,Togo,M49 name,TGO
+wbg,THA,764,Thailand,Thailand,M49 name,THA
+wbg,TJK,762,Tajikistan,Tajikistan,M49 name,TJK
+wbg,TKM,795,Turkmenistan,Turkmenistan,M49 name,TKM
+wbg,TLS,626,Timor-Leste,Timor-Leste,M49 name,TLS
+wbg,TON,776,Tonga,Tonga,M49 name,TON
+wbg,TTO,780,Trinidad and Tobago,Trinidad and Tobago,M49 name,TTO
+wbg,TUN,788,Tunisia,Tunisia,M49 name,TUN
+wbg,TUR,792,Türkiye,Türkiye,M49 name,TUR
+wbg,TUV,798,Tuvalu,Tuvalu,M49 name,TUV
+wbg,TZA,834,Tanzania,United Republic of Tanzania,other spelling,TZA
+wbg,UGA,800,Uganda,Uganda,M49 name,UGA
+wbg,UKR,804,Ukraine,Ukraine,M49 name,UKR
+wbg,URY,858,Uruguay,Uruguay,M49 name,URY
+wbg,USA,840,United States,United States of America,other spelling,USA
+wbg,UZB,860,Uzbekistan,Uzbekistan,M49 name,UZB
+wbg,VCT,670,St. Vincent and the Grenadines,Saint Vincent and the Grenadines,M49 name,VCT
+wbg,VEN,862,"Venezuela, Republica Bolivariana de",Venezuela (Bolivarian Republic of),other spelling,VEN
+wbg,VNM,704,Viet Nam,Viet Nam,M49 name,VNM
+wbg,VUT,548,Vanuatu,Vanuatu,M49 name,VUT
+wbg,WSM,882,Samoa,Samoa,M49 name,WSM
+wbg,XKX,,Kosovo,,other spelling,XKX
+wbg,YEM,887,"Yemen, Republic of",Yemen,other spelling,YEM
+wbg,ZAF,710,South Africa,South Africa,M49 name,ZAF
+wbg,ZMB,894,Zambia,Zambia,M49 name,ZMB
+wbg,ZWE,716,Zimbabwe,Zimbabwe,M49 name,ZWE
+who,ABW,533,Aruba,Aruba,M49 name,ABW
+who,AFG,004,Afghanistan,Afghanistan,M49 name,AFG
+who,AGO,024,Angola,Angola,M49 name,AGO
+who,AIA,660,Anguilla,Anguilla,M49 name,AIA
+who,ALB,008,Albania,Albania,M49 name,ALB
+who,AND,020,Andorra,Andorra,M49 name,AND
+who,ARE,784,United Arab Emirates,United Arab Emirates,M49 name,ARE
+who,ARG,032,Argentina,Argentina,M49 name,ARG
+who,ARM,051,Armenia,Armenia,M49 name,ARM
+who,ASM,016,American Samoa,American Samoa,M49 name,ASM
+who,ATG,028,Antigua and Barbuda,Antigua and Barbuda,M49 name,ATG
+who,AUS,036,Australia,Australia,M49 name,AUS
+who,AUT,040,Austria,Austria,M49 name,AUT
+who,AZE,031,Azerbaijan,Azerbaijan,M49 name,AZE
+who,BDI,108,Burundi,Burundi,M49 name,BDI
+who,BEL,056,Belgium,Belgium,M49 name,BEL
+who,BEN,204,Benin,Benin,M49 name,BEN
+who,BES,535,"Bonaire, Sint Eustatius and Saba","Bonaire, Sint Eustatius and Saba",M49 name,BES
+who,BFA,854,Burkina Faso,Burkina Faso,M49 name,BFA
+who,BGD,050,Bangladesh,Bangladesh,M49 name,BGD
+who,BGR,100,Bulgaria,Bulgaria,M49 name,BGR
+who,BHR,048,Bahrain,Bahrain,M49 name,BHR
+who,BHS,044,Bahamas,Bahamas,M49 name,BHS
+who,BIH,070,Bosnia and Herzegovina,Bosnia and Herzegovina,M49 name,BIH
+who,BLM,652,Saint Barthélemy,Saint Barthélemy,M49 name,BLM
+who,BLR,112,Belarus,Belarus,M49 name,BLR
+who,BLZ,084,Belize,Belize,M49 name,BLZ
+who,BMU,060,Bermuda,Bermuda,M49 name,BMU
+who,BOL,068,Bolivia (Plurinational State of),Bolivia (Plurinational State of),M49 name,BOL
+who,BRA,076,Brazil,Brazil,M49 name,BRA
+who,BRB,052,Barbados,Barbados,M49 name,BRB
+who,BRN,096,Brunei Darussalam,Brunei Darussalam,M49 name,BRN
+who,BTN,064,Bhutan,Bhutan,M49 name,BTN
+who,BWA,072,Botswana,Botswana,M49 name,BWA
+who,CAF,140,Central African Republic,Central African Republic,M49 name,CAF
+who,CAN,124,Canada,Canada,M49 name,CAN
+who,CCK,166,Cocos (Keeling) Islands,Cocos (Keeling) Islands,M49 name,CCK
+who,CHE,756,Switzerland,Switzerland,M49 name,CHE
+who,CHL,152,Chile,Chile,M49 name,CHL
+who,CHN,156,China,China,M49 name,CHN
+who,CIV,384,Côte d’Ivoire,Côte d’Ivoire,M49 name,CIV
+who,CMR,120,Cameroon,Cameroon,M49 name,CMR
+who,COD,180,Democratic Republic of the Congo,Democratic Republic of the Congo,M49 name,COD
+who,COG,178,Congo,Congo,M49 name,COG
+who,COK,184,Cook Islands,Cook Islands,M49 name,COK
+who,COL,170,Colombia,Colombia,M49 name,COL
+who,COM,174,Comoros,Comoros,M49 name,COM
+who,CPV,132,Cabo Verde,Cabo Verde,M49 name,CPV
+who,CRI,188,Costa Rica,Costa Rica,M49 name,CRI
+who,CUB,192,Cuba,Cuba,M49 name,CUB
+who,CUW,531,Curaçao,Curaçao,M49 name,CUW
+who,CXR,162,Christmas Island,Christmas Island,M49 name,CXR
+who,CYM,136,Cayman Islands,Cayman Islands,M49 name,CYM
+who,CYP,196,Cyprus,Cyprus,M49 name,CYP
+who,CZE,203,Czechia,Czechia,M49 name,CZE
+who,DEU,276,Germany,Germany,M49 name,DEU
+who,DJI,262,Djibouti,Djibouti,M49 name,DJI
+who,DMA,212,Dominica,Dominica,M49 name,DMA
+who,DNK,208,Denmark,Denmark,M49 name,DNK
+who,DOM,214,Dominican Republic,Dominican Republic,M49 name,DOM
+who,DZA,012,Algeria,Algeria,M49 name,DZA
+who,ECU,218,Ecuador,Ecuador,M49 name,ECU
+who,EGY,818,Egypt,Egypt,M49 name,EGY
+who,ERI,232,Eritrea,Eritrea,M49 name,ERI
+who,ESH,732,Western Sahara,Western Sahara,M49 name,ESH
+who,ESP,724,Spain,Spain,M49 name,ESP
+who,EST,233,Estonia,Estonia,M49 name,EST
+who,ETH,231,Ethiopia,Ethiopia,M49 name,ETH
+who,FIN,246,Finland,Finland,M49 name,FIN
+who,FJI,242,Fiji,Fiji,M49 name,FJI
+who,FLK,238,Falkland Islands (Malvinas),Falkland Islands (Malvinas),M49 name,FLK
+who,FRA,250,France,France,M49 name,FRA
+who,FRO,234,Faroe Islands,Faroe Islands,M49 name,FRO
+who,FSM,583,Micronesia (Federated States of),Micronesia (Federated States of),M49 name,FSM
+who,GAB,266,Gabon,Gabon,M49 name,GAB
+who,GBR,826,United Kingdom of Great Britain and Northern Ireland,United Kingdom of Great Britain and Northern Ireland,M49 name,GBR
+who,GEO,268,Georgia,Georgia,M49 name,GEO
+who,GGY,831,Guernsey,Guernsey,M49 name,GGY
+who,GHA,288,Ghana,Ghana,M49 name,GHA
+who,GIB,292,Gibraltar,Gibraltar,M49 name,GIB
+who,GIN,324,Guinea,Guinea,M49 name,GIN
+who,GLP,312,Guadeloupe,Guadeloupe,M49 name,GLP
+who,GMB,270,Gambia,Gambia,M49 name,GMB
+who,GNB,624,Guinea-Bissau,Guinea-Bissau,M49 name,GNB
+who,GNQ,226,Equatorial Guinea,Equatorial Guinea,M49 name,GNQ
+who,GRC,300,Greece,Greece,M49 name,GRC
+who,GRD,308,Grenada,Grenada,M49 name,GRD
+who,GRL,304,Greenland,Greenland,M49 name,GRL
+who,GTM,320,Guatemala,Guatemala,M49 name,GTM
+who,GUF,254,French Guiana,French Guiana,M49 name,GUF
+who,GUM,316,Guam,Guam,M49 name,GUM
+who,GUY,328,Guyana,Guyana,M49 name,GUY
+who,HND,340,Honduras,Honduras,M49 name,HND
+who,HRV,191,Croatia,Croatia,M49 name,HRV
+who,HTI,332,Haiti,Haiti,M49 name,HTI
+who,HUN,348,Hungary,Hungary,M49 name,HUN
+who,IDN,360,Indonesia,Indonesia,M49 name,IDN
+who,IMN,833,Isle of Man,Isle of Man,M49 name,IMN
+who,IND,356,India,India,M49 name,IND
+who,IRL,372,Ireland,Ireland,M49 name,IRL
+who,IRN,364,Iran (Islamic Republic of),Iran (Islamic Republic of),M49 name,IRN
+who,IRQ,368,Iraq,Iraq,M49 name,IRQ
+who,ISL,352,Iceland,Iceland,M49 name,ISL
+who,ISR,376,Israel,Israel,M49 name,ISR
+who,ITA,380,Italy,Italy,M49 name,ITA
+who,JAM,388,Jamaica,Jamaica,M49 name,JAM
+who,JEY,832,Jersey,Jersey,M49 name,JEY
+who,JOR,400,Jordan,Jordan,M49 name,JOR
+who,JPN,392,Japan,Japan,M49 name,JPN
+who,KAZ,398,Kazakhstan,Kazakhstan,M49 name,KAZ
+who,KEN,404,Kenya,Kenya,M49 name,KEN
+who,KGZ,417,Kyrgyzstan,Kyrgyzstan,M49 name,KGZ
+who,KHM,116,Cambodia,Cambodia,M49 name,KHM
+who,KIR,296,Kiribati,Kiribati,M49 name,KIR
+who,KNA,659,Saint Kitts and Nevis,Saint Kitts and Nevis,M49 name,KNA
+who,KOR,410,Republic of Korea,Republic of Korea,M49 name,KOR
+who,KWT,414,Kuwait,Kuwait,M49 name,KWT
+who,LAO,418,Lao People's Democratic Republic,Lao People's Democratic Republic,M49 name,LAO
+who,LBN,422,Lebanon,Lebanon,M49 name,LBN
+who,LBR,430,Liberia,Liberia,M49 name,LBR
+who,LBY,434,Libya,Libya,M49 name,LBY
+who,LCA,662,Saint Lucia,Saint Lucia,M49 name,LCA
+who,LIE,438,Liechtenstein,Liechtenstein,M49 name,LIE
+who,LKA,144,Sri Lanka,Sri Lanka,M49 name,LKA
+who,LSO,426,Lesotho,Lesotho,M49 name,LSO
+who,LTU,440,Lithuania,Lithuania,M49 name,LTU
+who,LUX,442,Luxembourg,Luxembourg,M49 name,LUX
+who,LVA,428,Latvia,Latvia,M49 name,LVA
+who,MAF,663,Saint Martin (French part),Saint Martin (French Part),M49 name,MAF
+who,MAR,504,Morocco,Morocco,M49 name,MAR
+who,MCO,492,Monaco,Monaco,M49 name,MCO
+who,MDA,498,Republic of Moldova,Republic of Moldova,M49 name,MDA
+who,MDG,450,Madagascar,Madagascar,M49 name,MDG
+who,MDV,462,Maldives,Maldives,M49 name,MDV
+who,MEX,484,Mexico,Mexico,M49 name,MEX
+who,MHL,584,Marshall Islands,Marshall Islands,M49 name,MHL
+who,MKD,807,North Macedonia,North Macedonia,M49 name,MKD
+who,MLI,466,Mali,Mali,M49 name,MLI
+who,MLT,470,Malta,Malta,M49 name,MLT
+who,MMR,104,Myanmar,Myanmar,M49 name,MMR
+who,MNE,499,Montenegro,Montenegro,M49 name,MNE
+who,MNG,496,Mongolia,Mongolia,M49 name,MNG
+who,MNP,580,Northern Mariana Islands,Northern Mariana Islands,M49 name,MNP
+who,MOZ,508,Mozambique,Mozambique,M49 name,MOZ
+who,MRT,478,Mauritania,Mauritania,M49 name,MRT
+who,MSR,500,Montserrat,Montserrat,M49 name,MSR
+who,MTQ,474,Martinique,Martinique,M49 name,MTQ
+who,MUS,480,Mauritius,Mauritius,M49 name,MUS
+who,MWI,454,Malawi,Malawi,M49 name,MWI
+who,MYS,458,Malaysia,Malaysia,M49 name,MYS
+who,MYT,175,Mayotte,Mayotte,M49 name,MYT
+who,NAM,516,Namibia,Namibia,M49 name,NAM
+who,NCL,540,New Caledonia,New Caledonia,M49 name,NCL
+who,NER,562,Niger,Niger,M49 name,NER
+who,NFK,574,Norfolk Island,Norfolk Island,M49 name,NFK
+who,NGA,566,Nigeria,Nigeria,M49 name,NGA
+who,NIC,558,Nicaragua,Nicaragua,M49 name,NIC
+who,NIU,570,Niue,Niue,M49 name,NIU
+who,NLD,528,Netherlands (Kingdom of the),Netherlands (Kingdom of the),M49 name,NLD
+who,NOR,578,Norway,Norway,M49 name,NOR
+who,NPL,524,Nepal,Nepal,M49 name,NPL
+who,NRU,520,Naoero,Nauru,other spelling,NRU
+who,NZL,554,New Zealand,New Zealand,M49 name,NZL
+who,OMN,512,Oman,Oman,M49 name,OMN
+who,PAK,586,Pakistan,Pakistan,M49 name,PAK
+who,PAN,591,Panama,Panama,M49 name,PAN
+who,PCN,612,Pitcairn,Pitcairn,M49 name,PCN
+who,PER,604,Peru,Peru,M49 name,PER
+who,PHL,608,Philippines,Philippines,M49 name,PHL
+who,PLW,585,Palau,Palau,M49 name,PLW
+who,PNG,598,Papua New Guinea,Papua New Guinea,M49 name,PNG
+who,POL,616,Poland,Poland,M49 name,POL
+who,PRI,630,Puerto Rico,Puerto Rico,M49 name,PRI
+who,PRK,408,Democratic People's Republic of Korea,Democratic People's Republic of Korea,M49 name,PRK
+who,PRT,620,Portugal,Portugal,M49 name,PRT
+who,PRY,600,Paraguay,Paraguay,M49 name,PRY
+who,PSE,275,"occupied Palestinian territory, including east Jerusalem",State of Palestine,other spelling,PSE
+who,PYF,258,French Polynesia,French Polynesia,M49 name,PYF
+who,QAT,634,Qatar,Qatar,M49 name,QAT
+who,REU,638,Réunion,Réunion,M49 name,REU
+who,ROU,642,Romania,Romania,M49 name,ROU
+who,RUS,643,Russian Federation,Russian Federation,M49 name,RUS
+who,RWA,646,Rwanda,Rwanda,M49 name,RWA
+who,SAU,682,Saudi Arabia,Saudi Arabia,M49 name,SAU
+who,SDN,729,Sudan,Sudan,M49 name,SDN
+who,SEN,686,Senegal,Senegal,M49 name,SEN
+who,SGP,702,Singapore,Singapore,M49 name,SGP
+who,SHN,654,Saint Helena,Saint Helena,M49 name,SHN
+who,SJM,744,Svalbard and Jan Mayen,Svalbard and Jan Mayen Islands,other spelling,SJM
+who,SLB,090,Solomon Islands,Solomon Islands,M49 name,SLB
+who,SLE,694,Sierra Leone,Sierra Leone,M49 name,SLE
+who,SLV,222,El Salvador,El Salvador,M49 name,SLV
+who,SMR,674,San Marino,San Marino,M49 name,SMR
+who,SOM,706,Somalia,Somalia,M49 name,SOM
+who,SPM,666,Saint Pierre and Miquelon,Saint Pierre and Miquelon,M49 name,SPM
+who,SRB,688,Serbia,Serbia,M49 name,SRB
+who,SSD,728,South Sudan,South Sudan,M49 name,SSD
+who,STP,678,Sao Tome and Principe,Sao Tome and Principe,M49 name,STP
+who,SUR,740,Suriname,Suriname,M49 name,SUR
+who,SVK,703,Slovakia,Slovakia,M49 name,SVK
+who,SVN,705,Slovenia,Slovenia,M49 name,SVN
+who,SWE,752,Sweden,Sweden,M49 name,SWE
+who,SWZ,748,Eswatini,Eswatini,M49 name,SWZ
+who,SXM,534,Sint Maarten (Dutch part),Sint Maarten (Dutch part),M49 name,SXM
+who,SYC,690,Seychelles,Seychelles,M49 name,SYC
+who,SYR,760,Syrian Arab Republic,Syrian Arab Republic,M49 name,SYR
+who,TCA,796,Turks and Caicos Islands,Turks and Caicos Islands,M49 name,TCA
+who,TCD,148,Chad,Chad,M49 name,TCD
+who,TGO,768,Togo,Togo,M49 name,TGO
+who,THA,764,Thailand,Thailand,M49 name,THA
+who,TJK,762,Tajikistan,Tajikistan,M49 name,TJK
+who,TKL,772,Tokelau,Tokelau,M49 name,TKL
+who,TKM,795,Turkmenistan,Turkmenistan,M49 name,TKM
+who,TLS,626,Timor-Leste,Timor-Leste,M49 name,TLS
+who,TON,776,Tonga,Tonga,M49 name,TON
+who,TTO,780,Trinidad and Tobago,Trinidad and Tobago,M49 name,TTO
+who,TUN,788,Tunisia,Tunisia,M49 name,TUN
+who,TUR,792,Türkiye,Türkiye,M49 name,TUR
+who,TUV,798,Tuvalu,Tuvalu,M49 name,TUV
+who,TZA,834,United Republic of Tanzania,United Republic of Tanzania,M49 name,TZA
+who,UGA,800,Uganda,Uganda,M49 name,UGA
+who,UKR,804,Ukraine,Ukraine,M49 name,UKR
+who,URY,858,Uruguay,Uruguay,M49 name,URY
+who,USA,840,United States of America,United States of America,M49 name,USA
+who,UZB,860,Uzbekistan,Uzbekistan,M49 name,UZB
+who,VAT,336,Holy See,Holy See,M49 name,VAT
+who,VCT,670,Saint Vincent and the Grenadines,Saint Vincent and the Grenadines,M49 name,VCT
+who,VEN,862,Venezuela (Bolivarian Republic of),Venezuela (Bolivarian Republic of),M49 name,VEN
+who,VGB,092,British Virgin Islands,British Virgin Islands,M49 name,VGB
+who,VIR,850,United States Virgin Islands,United States Virgin Islands,M49 name,VIR
+who,VNM,704,Viet Nam,Viet Nam,M49 name,VNM
+who,VUT,548,Vanuatu,Vanuatu,M49 name,VUT
+who,WLF,876,Wallis and Futuna,Wallis and Futuna Islands,other spelling,WLF
+who,WSM,882,Samoa,Samoa,M49 name,WSM
+who,YEM,887,Yemen,Yemen,M49 name,YEM
+who,ZAF,710,South Africa,South Africa,M49 name,ZAF
+who,ZMB,894,Zambia,Zambia,M49 name,ZMB
+who,ZWE,716,Zimbabwe,Zimbabwe,M49 name,ZWE
+who_associates,FRO,234,Faroe Islands,Faroe Islands,M49 name,FRO
+who_associates,PRI,630,Puerto Rico,Puerto Rico,M49 name,PRI
+who_associates,TKL,772,Tokelau,Tokelau,M49 name,TKL
+who_members,AFG,004,Afghanistan,Afghanistan,M49 name,AFG
+who_members,AGO,024,Angola,Angola,M49 name,AGO
+who_members,ALB,008,Albania,Albania,M49 name,ALB
+who_members,AND,020,Andorra,Andorra,M49 name,AND
+who_members,ARE,784,United Arab Emirates,United Arab Emirates,M49 name,ARE
+who_members,ARG,032,Argentina,Argentina,M49 name,ARG
+who_members,ARM,051,Armenia,Armenia,M49 name,ARM
+who_members,ATG,028,Antigua and Barbuda,Antigua and Barbuda,M49 name,ATG
+who_members,AUS,036,Australia,Australia,M49 name,AUS
+who_members,AUT,040,Austria,Austria,M49 name,AUT
+who_members,AZE,031,Azerbaijan,Azerbaijan,M49 name,AZE
+who_members,BDI,108,Burundi,Burundi,M49 name,BDI
+who_members,BEL,056,Belgium,Belgium,M49 name,BEL
+who_members,BEN,204,Benin,Benin,M49 name,BEN
+who_members,BFA,854,Burkina Faso,Burkina Faso,M49 name,BFA
+who_members,BGD,050,Bangladesh,Bangladesh,M49 name,BGD
+who_members,BGR,100,Bulgaria,Bulgaria,M49 name,BGR
+who_members,BHR,048,Bahrain,Bahrain,M49 name,BHR
+who_members,BHS,044,Bahamas,Bahamas,M49 name,BHS
+who_members,BIH,070,Bosnia and Herzegovina,Bosnia and Herzegovina,M49 name,BIH
+who_members,BLR,112,Belarus,Belarus,M49 name,BLR
+who_members,BLZ,084,Belize,Belize,M49 name,BLZ
+who_members,BOL,068,Bolivia (Plurinational State of),Bolivia (Plurinational State of),M49 name,BOL
+who_members,BRA,076,Brazil,Brazil,M49 name,BRA
+who_members,BRB,052,Barbados,Barbados,M49 name,BRB
+who_members,BRN,096,Brunei Darussalam,Brunei Darussalam,M49 name,BRN
+who_members,BTN,064,Bhutan,Bhutan,M49 name,BTN
+who_members,BWA,072,Botswana,Botswana,M49 name,BWA
+who_members,CAF,140,Central African Republic,Central African Republic,M49 name,CAF
+who_members,CAN,124,Canada,Canada,M49 name,CAN
+who_members,CHE,756,Switzerland,Switzerland,M49 name,CHE
+who_members,CHL,152,Chile,Chile,M49 name,CHL
+who_members,CHN,156,China,China,M49 name,CHN
+who_members,CIV,384,Côte d’Ivoire,Côte d’Ivoire,M49 name,CIV
+who_members,CMR,120,Cameroon,Cameroon,M49 name,CMR
+who_members,COD,180,Democratic Republic of the Congo,Democratic Republic of the Congo,M49 name,COD
+who_members,COG,178,Congo,Congo,M49 name,COG
+who_members,COK,184,Cook Islands,Cook Islands,M49 name,COK
+who_members,COL,170,Colombia,Colombia,M49 name,COL
+who_members,COM,174,Comoros,Comoros,M49 name,COM
+who_members,CPV,132,Cabo Verde,Cabo Verde,M49 name,CPV
+who_members,CRI,188,Costa Rica,Costa Rica,M49 name,CRI
+who_members,CUB,192,Cuba,Cuba,M49 name,CUB
+who_members,CYP,196,Cyprus,Cyprus,M49 name,CYP
+who_members,CZE,203,Czechia,Czechia,M49 name,CZE
+who_members,DEU,276,Germany,Germany,M49 name,DEU
+who_members,DJI,262,Djibouti,Djibouti,M49 name,DJI
+who_members,DMA,212,Dominica,Dominica,M49 name,DMA
+who_members,DNK,208,Denmark,Denmark,M49 name,DNK
+who_members,DOM,214,Dominican Republic,Dominican Republic,M49 name,DOM
+who_members,DZA,012,Algeria,Algeria,M49 name,DZA
+who_members,ECU,218,Ecuador,Ecuador,M49 name,ECU
+who_members,EGY,818,Egypt,Egypt,M49 name,EGY
+who_members,ERI,232,Eritrea,Eritrea,M49 name,ERI
+who_members,ESP,724,Spain,Spain,M49 name,ESP
+who_members,EST,233,Estonia,Estonia,M49 name,EST
+who_members,ETH,231,Ethiopia,Ethiopia,M49 name,ETH
+who_members,FIN,246,Finland,Finland,M49 name,FIN
+who_members,FJI,242,Fiji,Fiji,M49 name,FJI
+who_members,FRA,250,France,France,M49 name,FRA
+who_members,FSM,583,Micronesia (Federated States of),Micronesia (Federated States of),M49 name,FSM
+who_members,GAB,266,Gabon,Gabon,M49 name,GAB
+who_members,GBR,826,United Kingdom of Great Britain and Northern Ireland,United Kingdom of Great Britain and Northern Ireland,M49 name,GBR
+who_members,GEO,268,Georgia,Georgia,M49 name,GEO
+who_members,GHA,288,Ghana,Ghana,M49 name,GHA
+who_members,GIN,324,Guinea,Guinea,M49 name,GIN
+who_members,GMB,270,Gambia,Gambia,M49 name,GMB
+who_members,GNB,624,Guinea-Bissau,Guinea-Bissau,M49 name,GNB
+who_members,GNQ,226,Equatorial Guinea,Equatorial Guinea,M49 name,GNQ
+who_members,GRC,300,Greece,Greece,M49 name,GRC
+who_members,GRD,308,Grenada,Grenada,M49 name,GRD
+who_members,GTM,320,Guatemala,Guatemala,M49 name,GTM
+who_members,GUY,328,Guyana,Guyana,M49 name,GUY
+who_members,HND,340,Honduras,Honduras,M49 name,HND
+who_members,HRV,191,Croatia,Croatia,M49 name,HRV
+who_members,HTI,332,Haiti,Haiti,M49 name,HTI
+who_members,HUN,348,Hungary,Hungary,M49 name,HUN
+who_members,IDN,360,Indonesia,Indonesia,M49 name,IDN
+who_members,IND,356,India,India,M49 name,IND
+who_members,IRL,372,Ireland,Ireland,M49 name,IRL
+who_members,IRN,364,Iran (Islamic Republic of),Iran (Islamic Republic of),M49 name,IRN
+who_members,IRQ,368,Iraq,Iraq,M49 name,IRQ
+who_members,ISL,352,Iceland,Iceland,M49 name,ISL
+who_members,ISR,376,Israel,Israel,M49 name,ISR
+who_members,ITA,380,Italy,Italy,M49 name,ITA
+who_members,JAM,388,Jamaica,Jamaica,M49 name,JAM
+who_members,JOR,400,Jordan,Jordan,M49 name,JOR
+who_members,JPN,392,Japan,Japan,M49 name,JPN
+who_members,KAZ,398,Kazakhstan,Kazakhstan,M49 name,KAZ
+who_members,KEN,404,Kenya,Kenya,M49 name,KEN
+who_members,KGZ,417,Kyrgyzstan,Kyrgyzstan,M49 name,KGZ
+who_members,KHM,116,Cambodia,Cambodia,M49 name,KHM
+who_members,KIR,296,Kiribati,Kiribati,M49 name,KIR
+who_members,KNA,659,Saint Kitts and Nevis,Saint Kitts and Nevis,M49 name,KNA
+who_members,KOR,410,Republic of Korea,Republic of Korea,M49 name,KOR
+who_members,KWT,414,Kuwait,Kuwait,M49 name,KWT
+who_members,LAO,418,Lao People's Democratic Republic,Lao People's Democratic Republic,M49 name,LAO
+who_members,LBN,422,Lebanon,Lebanon,M49 name,LBN
+who_members,LBR,430,Liberia,Liberia,M49 name,LBR
+who_members,LBY,434,Libya,Libya,M49 name,LBY
+who_members,LCA,662,Saint Lucia,Saint Lucia,M49 name,LCA
+who_members,LKA,144,Sri Lanka,Sri Lanka,M49 name,LKA
+who_members,LSO,426,Lesotho,Lesotho,M49 name,LSO
+who_members,LTU,440,Lithuania,Lithuania,M49 name,LTU
+who_members,LUX,442,Luxembourg,Luxembourg,M49 name,LUX
+who_members,LVA,428,Latvia,Latvia,M49 name,LVA
+who_members,MAR,504,Morocco,Morocco,M49 name,MAR
+who_members,MCO,492,Monaco,Monaco,M49 name,MCO
+who_members,MDA,498,Republic of Moldova,Republic of Moldova,M49 name,MDA
+who_members,MDG,450,Madagascar,Madagascar,M49 name,MDG
+who_members,MDV,462,Maldives,Maldives,M49 name,MDV
+who_members,MEX,484,Mexico,Mexico,M49 name,MEX
+who_members,MHL,584,Marshall Islands,Marshall Islands,M49 name,MHL
+who_members,MKD,807,North Macedonia,North Macedonia,M49 name,MKD
+who_members,MLI,466,Mali,Mali,M49 name,MLI
+who_members,MLT,470,Malta,Malta,M49 name,MLT
+who_members,MMR,104,Myanmar,Myanmar,M49 name,MMR
+who_members,MNE,499,Montenegro,Montenegro,M49 name,MNE
+who_members,MNG,496,Mongolia,Mongolia,M49 name,MNG
+who_members,MOZ,508,Mozambique,Mozambique,M49 name,MOZ
+who_members,MRT,478,Mauritania,Mauritania,M49 name,MRT
+who_members,MUS,480,Mauritius,Mauritius,M49 name,MUS
+who_members,MWI,454,Malawi,Malawi,M49 name,MWI
+who_members,MYS,458,Malaysia,Malaysia,M49 name,MYS
+who_members,NAM,516,Namibia,Namibia,M49 name,NAM
+who_members,NER,562,Niger,Niger,M49 name,NER
+who_members,NGA,566,Nigeria,Nigeria,M49 name,NGA
+who_members,NIC,558,Nicaragua,Nicaragua,M49 name,NIC
+who_members,NIU,570,Niue,Niue,M49 name,NIU
+who_members,NLD,528,Netherlands (Kingdom of the),Netherlands (Kingdom of the),M49 name,NLD
+who_members,NOR,578,Norway,Norway,M49 name,NOR
+who_members,NPL,524,Nepal,Nepal,M49 name,NPL
+who_members,NRU,520,Naoero,Nauru,other spelling,NRU
+who_members,NZL,554,New Zealand,New Zealand,M49 name,NZL
+who_members,OMN,512,Oman,Oman,M49 name,OMN
+who_members,PAK,586,Pakistan,Pakistan,M49 name,PAK
+who_members,PAN,591,Panama,Panama,M49 name,PAN
+who_members,PER,604,Peru,Peru,M49 name,PER
+who_members,PHL,608,Philippines,Philippines,M49 name,PHL
+who_members,PLW,585,Palau,Palau,M49 name,PLW
+who_members,PNG,598,Papua New Guinea,Papua New Guinea,M49 name,PNG
+who_members,POL,616,Poland,Poland,M49 name,POL
+who_members,PRK,408,Democratic People's Republic of Korea,Democratic People's Republic of Korea,M49 name,PRK
+who_members,PRT,620,Portugal,Portugal,M49 name,PRT
+who_members,PRY,600,Paraguay,Paraguay,M49 name,PRY
+who_members,QAT,634,Qatar,Qatar,M49 name,QAT
+who_members,ROU,642,Romania,Romania,M49 name,ROU
+who_members,RUS,643,Russian Federation,Russian Federation,M49 name,RUS
+who_members,RWA,646,Rwanda,Rwanda,M49 name,RWA
+who_members,SAU,682,Saudi Arabia,Saudi Arabia,M49 name,SAU
+who_members,SDN,729,Sudan,Sudan,M49 name,SDN
+who_members,SEN,686,Senegal,Senegal,M49 name,SEN
+who_members,SGP,702,Singapore,Singapore,M49 name,SGP
+who_members,SLB,090,Solomon Islands,Solomon Islands,M49 name,SLB
+who_members,SLE,694,Sierra Leone,Sierra Leone,M49 name,SLE
+who_members,SLV,222,El Salvador,El Salvador,M49 name,SLV
+who_members,SMR,674,San Marino,San Marino,M49 name,SMR
+who_members,SOM,706,Somalia,Somalia,M49 name,SOM
+who_members,SRB,688,Serbia,Serbia,M49 name,SRB
+who_members,SSD,728,South Sudan,South Sudan,M49 name,SSD
+who_members,STP,678,Sao Tome and Principe,Sao Tome and Principe,M49 name,STP
+who_members,SUR,740,Suriname,Suriname,M49 name,SUR
+who_members,SVK,703,Slovakia,Slovakia,M49 name,SVK
+who_members,SVN,705,Slovenia,Slovenia,M49 name,SVN
+who_members,SWE,752,Sweden,Sweden,M49 name,SWE
+who_members,SWZ,748,Eswatini,Eswatini,M49 name,SWZ
+who_members,SYC,690,Seychelles,Seychelles,M49 name,SYC
+who_members,SYR,760,Syrian Arab Republic,Syrian Arab Republic,M49 name,SYR
+who_members,TCD,148,Chad,Chad,M49 name,TCD
+who_members,TGO,768,Togo,Togo,M49 name,TGO
+who_members,THA,764,Thailand,Thailand,M49 name,THA
+who_members,TJK,762,Tajikistan,Tajikistan,M49 name,TJK
+who_members,TKM,795,Turkmenistan,Turkmenistan,M49 name,TKM
+who_members,TLS,626,Timor-Leste,Timor-Leste,M49 name,TLS
+who_members,TON,776,Tonga,Tonga,M49 name,TON
+who_members,TTO,780,Trinidad and Tobago,Trinidad and Tobago,M49 name,TTO
+who_members,TUN,788,Tunisia,Tunisia,M49 name,TUN
+who_members,TUR,792,Türkiye,Türkiye,M49 name,TUR
+who_members,TUV,798,Tuvalu,Tuvalu,M49 name,TUV
+who_members,TZA,834,United Republic of Tanzania,United Republic of Tanzania,M49 name,TZA
+who_members,UGA,800,Uganda,Uganda,M49 name,UGA
+who_members,UKR,804,Ukraine,Ukraine,M49 name,UKR
+who_members,URY,858,Uruguay,Uruguay,M49 name,URY
+who_members,USA,840,United States of America,United States of America,M49 name,USA
+who_members,UZB,860,Uzbekistan,Uzbekistan,M49 name,UZB
+who_members,VCT,670,Saint Vincent and the Grenadines,Saint Vincent and the Grenadines,M49 name,VCT
+who_members,VEN,862,Venezuela (Bolivarian Republic of),Venezuela (Bolivarian Republic of),M49 name,VEN
+who_members,VNM,704,Viet Nam,Viet Nam,M49 name,VNM
+who_members,VUT,548,Vanuatu,Vanuatu,M49 name,VUT
+who_members,WSM,882,Samoa,Samoa,M49 name,WSM
+who_members,YEM,887,Yemen,Yemen,M49 name,YEM
+who_members,ZAF,710,South Africa,South Africa,M49 name,ZAF
+who_members,ZMB,894,Zambia,Zambia,M49 name,ZMB
+who_members,ZWE,716,Zimbabwe,Zimbabwe,M49 name,ZWE
+wmr,AFG,004,Afghanistan,Afghanistan,M49 name,AFG
+wmr,AGO,024,Angola,Angola,M49 name,AGO
+wmr,BDI,108,Burundi,Burundi,M49 name,BDI
+wmr,BEN,204,Benin,Benin,M49 name,BEN
+wmr,BFA,854,Burkina Faso,Burkina Faso,M49 name,BFA
+wmr,BGD,050,Bangladesh,Bangladesh,M49 name,BGD
+wmr,BOL,068,Bolivia (Plurinational State of),Bolivia (Plurinational State of),M49 name,BOL
+wmr,BRA,076,Brazil,Brazil,M49 name,BRA
+wmr,BWA,072,Botswana,Botswana,M49 name,BWA
+wmr,CAF,140,Central African Republic,Central African Republic,M49 name,CAF
+wmr,CIV,384,Côte d’Ivoire,Côte d’Ivoire,M49 name,CIV
+wmr,CMR,120,Cameroon,Cameroon,M49 name,CMR
+wmr,COD,180,Democratic Republic of the Congo,Democratic Republic of the Congo,M49 name,COD
+wmr,COG,178,Congo,Congo,M49 name,COG
+wmr,COL,170,Colombia,Colombia,M49 name,COL
+wmr,COM,174,Comoros,Comoros,M49 name,COM
+wmr,CRI,188,Costa Rica,Costa Rica,M49 name,CRI
+wmr,DJI,262,Djibouti,Djibouti,M49 name,DJI
+wmr,DOM,214,Dominican Republic,Dominican Republic,M49 name,DOM
+wmr,ECU,218,Ecuador,Ecuador,M49 name,ECU
+wmr,ERI,232,Eritrea,Eritrea,M49 name,ERI
+wmr,ETH,231,Ethiopia,Ethiopia,M49 name,ETH
+wmr,GAB,266,Gabon,Gabon,M49 name,GAB
+wmr,GHA,288,Ghana,Ghana,M49 name,GHA
+wmr,GIN,324,Guinea,Guinea,M49 name,GIN
+wmr,GMB,270,Gambia,Gambia,M49 name,GMB
+wmr,GNB,624,Guinea-Bissau,Guinea-Bissau,M49 name,GNB
+wmr,GNQ,226,Equatorial Guinea,Equatorial Guinea,M49 name,GNQ
+wmr,GTM,320,Guatemala,Guatemala,M49 name,GTM
+wmr,GUF,254,French Guiana,French Guiana,M49 name,GUF
+wmr,GUY,328,Guyana,Guyana,M49 name,GUY
+wmr,HND,340,Honduras,Honduras,M49 name,HND
+wmr,HTI,332,Haiti,Haiti,M49 name,HTI
+wmr,IDN,360,Indonesia,Indonesia,M49 name,IDN
+wmr,IND,356,India,India,M49 name,IND
+wmr,IRN,364,Iran (Islamic Republic of),Iran (Islamic Republic of),M49 name,IRN
+wmr,KEN,404,Kenya,Kenya,M49 name,KEN
+wmr,KHM,116,Cambodia,Cambodia,M49 name,KHM
+wmr,KOR,410,Republic of Korea,Republic of Korea,M49 name,KOR
+wmr,LAO,418,Lao People’s Democratic Republic,Lao People's Democratic Republic,M49 name,LAO
+wmr,LBR,430,Liberia,Liberia,M49 name,LBR
+wmr,MDG,450,Madagascar,Madagascar,M49 name,MDG
+wmr,MEX,484,Mexico,Mexico,M49 name,MEX
+wmr,MLI,466,Mali,Mali,M49 name,MLI
+wmr,MMR,104,Myanmar,Myanmar,M49 name,MMR
+wmr,MOZ,508,Mozambique,Mozambique,M49 name,MOZ
+wmr,MRT,478,Mauritania,Mauritania,M49 name,MRT
+wmr,MWI,454,Malawi,Malawi,M49 name,MWI
+wmr,NAM,516,Namibia,Namibia,M49 name,NAM
+wmr,NER,562,Niger,Niger,M49 name,NER
+wmr,NGA,566,Nigeria,Nigeria,M49 name,NGA
+wmr,NIC,558,Nicaragua,Nicaragua,M49 name,NIC
+wmr,NPL,524,Nepal,Nepal,M49 name,NPL
+wmr,PAK,586,Pakistan,Pakistan,M49 name,PAK
+wmr,PAN,591,Panama,Panama,M49 name,PAN
+wmr,PER,604,Peru,Peru,M49 name,PER
+wmr,PHL,608,Philippines,Philippines,M49 name,PHL
+wmr,PNG,598,Papua New Guinea,Papua New Guinea,M49 name,PNG
+wmr,PRK,408,Democratic People’s Republic of Korea,Democratic People's Republic of Korea,M49 name,PRK
+wmr,RWA,646,Rwanda,Rwanda,M49 name,RWA
+wmr,SDN,729,Sudan,Sudan,M49 name,SDN
+wmr,SEN,686,Senegal,Senegal,M49 name,SEN
+wmr,SLB,090,Solomon Islands,Solomon Islands,M49 name,SLB
+wmr,SLE,694,Sierra Leone,Sierra Leone,M49 name,SLE
+wmr,SOM,706,Somalia,Somalia,M49 name,SOM
+wmr,SSD,728,South Sudan,South Sudan,M49 name,SSD
+wmr,STP,678,Sao Tome and Principe,Sao Tome and Principe,M49 name,STP
+wmr,SWZ,748,Eswatini,Eswatini,M49 name,SWZ
+wmr,TCD,148,Chad,Chad,M49 name,TCD
+wmr,TGO,768,Togo,Togo,M49 name,TGO
+wmr,THA,764,Thailand,Thailand,M49 name,THA
+wmr,TZA,834,United Republic of Tanzania,United Republic of Tanzania,M49 name,TZA
+wmr,UGA,800,Uganda,Uganda,M49 name,UGA
+wmr,VEN,862,Venezuela (Bolivarian Republic of),Venezuela (Bolivarian Republic of),M49 name,VEN
+wmr,VNM,704,Viet Nam,Viet Nam,M49 name,VNM
+wmr,VUT,548,Vanuatu,Vanuatu,M49 name,VUT
+wmr,YEM,887,Yemen,Yemen,M49 name,YEM
+wmr,ZAF,710,South Africa,South Africa,M49 name,ZAF
+wmr,ZMB,894,Zambia,Zambia,M49 name,ZMB
+wmr,ZWE,716,Zimbabwe,Zimbabwe,M49 name,ZWE
+world_bank,ABW,533,Aruba,Aruba,M49 name,ABW
+world_bank,AFG,004,Afghanistan,Afghanistan,M49 name,AFG
+world_bank,AGO,024,Angola,Angola,M49 name,AGO
+world_bank,ALB,008,Albania,Albania,M49 name,ALB
+world_bank,AND,020,Andorra,Andorra,M49 name,AND
+world_bank,ARE,784,United Arab Emirates,United Arab Emirates,M49 name,ARE
+world_bank,ARG,032,Argentina,Argentina,M49 name,ARG
+world_bank,ARM,051,Armenia,Armenia,M49 name,ARM
+world_bank,ASM,016,American Samoa,American Samoa,M49 name,ASM
+world_bank,ATG,028,Antigua and Barbuda,Antigua and Barbuda,M49 name,ATG
+world_bank,AUS,036,Australia,Australia,M49 name,AUS
+world_bank,AUT,040,Austria,Austria,M49 name,AUT
+world_bank,AZE,031,Azerbaijan,Azerbaijan,M49 name,AZE
+world_bank,BDI,108,Burundi,Burundi,M49 name,BDI
+world_bank,BEL,056,Belgium,Belgium,M49 name,BEL
+world_bank,BEN,204,Benin,Benin,M49 name,BEN
+world_bank,BFA,854,Burkina Faso,Burkina Faso,M49 name,BFA
+world_bank,BGD,050,Bangladesh,Bangladesh,M49 name,BGD
+world_bank,BGR,100,Bulgaria,Bulgaria,M49 name,BGR
+world_bank,BHR,048,Bahrain,Bahrain,M49 name,BHR
+world_bank,BHS,044,"Bahamas, The",Bahamas,other spelling,BHS
+world_bank,BIH,070,Bosnia and Herzegovina,Bosnia and Herzegovina,M49 name,BIH
+world_bank,BLR,112,Belarus,Belarus,M49 name,BLR
+world_bank,BLZ,084,Belize,Belize,M49 name,BLZ
+world_bank,BMU,060,Bermuda,Bermuda,M49 name,BMU
+world_bank,BOL,068,Bolivia,Bolivia (Plurinational State of),other spelling,BOL
+world_bank,BRA,076,Brazil,Brazil,M49 name,BRA
+world_bank,BRB,052,Barbados,Barbados,M49 name,BRB
+world_bank,BRN,096,Brunei Darussalam,Brunei Darussalam,M49 name,BRN
+world_bank,BTN,064,Bhutan,Bhutan,M49 name,BTN
+world_bank,BWA,072,Botswana,Botswana,M49 name,BWA
+world_bank,CAF,140,Central African Republic,Central African Republic,M49 name,CAF
+world_bank,CAN,124,Canada,Canada,M49 name,CAN
+world_bank,CHE,756,Switzerland,Switzerland,M49 name,CHE
+world_bank,CHI,,Channel Islands,,not matched,
+world_bank,CHL,152,Chile,Chile,M49 name,CHL
+world_bank,CHN,156,China,China,M49 name,CHN
+world_bank,CIV,384,Cote d'Ivoire,Côte d’Ivoire,M49 name,CIV
+world_bank,CMR,120,Cameroon,Cameroon,M49 name,CMR
+world_bank,COD,180,"Congo, Dem. Rep.",Democratic Republic of the Congo,other spelling,COD
+world_bank,COG,178,"Congo, Rep.",Congo,other spelling,COG
+world_bank,COL,170,Colombia,Colombia,M49 name,COL
+world_bank,COM,174,Comoros,Comoros,M49 name,COM
+world_bank,CPV,132,Cabo Verde,Cabo Verde,M49 name,CPV
+world_bank,CRI,188,Costa Rica,Costa Rica,M49 name,CRI
+world_bank,CUB,192,Cuba,Cuba,M49 name,CUB
+world_bank,CUW,531,Curacao,Curaçao,M49 name,CUW
+world_bank,CYM,136,Cayman Islands,Cayman Islands,M49 name,CYM
+world_bank,CYP,196,Cyprus,Cyprus,M49 name,CYP
+world_bank,CZE,203,Czechia,Czechia,M49 name,CZE
+world_bank,DEU,276,Germany,Germany,M49 name,DEU
+world_bank,DJI,262,Djibouti,Djibouti,M49 name,DJI
+world_bank,DMA,212,Dominica,Dominica,M49 name,DMA
+world_bank,DNK,208,Denmark,Denmark,M49 name,DNK
+world_bank,DOM,214,Dominican Republic,Dominican Republic,M49 name,DOM
+world_bank,DZA,012,Algeria,Algeria,M49 name,DZA
+world_bank,ECU,218,Ecuador,Ecuador,M49 name,ECU
+world_bank,EGY,818,"Egypt, Arab Rep.",Egypt,other spelling,EGY
+world_bank,ERI,232,Eritrea,Eritrea,M49 name,ERI
+world_bank,ESP,724,Spain,Spain,M49 name,ESP
+world_bank,EST,233,Estonia,Estonia,M49 name,EST
+world_bank,ETH,231,Ethiopia,Ethiopia,M49 name,ETH
+world_bank,FIN,246,Finland,Finland,M49 name,FIN
+world_bank,FJI,242,Fiji,Fiji,M49 name,FJI
+world_bank,FRA,250,France,France,M49 name,FRA
+world_bank,FRO,234,Faroe Islands,Faroe Islands,M49 name,FRO
+world_bank,FSM,583,"Micronesia, Fed. Sts.",Micronesia (Federated States of),other spelling,FSM
+world_bank,GAB,266,Gabon,Gabon,M49 name,GAB
+world_bank,GBR,826,United Kingdom,United Kingdom of Great Britain and Northern Ireland,other spelling,GBR
+world_bank,GEO,268,Georgia,Georgia,M49 name,GEO
+world_bank,GHA,288,Ghana,Ghana,M49 name,GHA
+world_bank,GIB,292,Gibraltar,Gibraltar,M49 name,GIB
+world_bank,GIN,324,Guinea,Guinea,M49 name,GIN
+world_bank,GMB,270,"Gambia, The",Gambia,other spelling,GMB
+world_bank,GNB,624,Guinea-Bissau,Guinea-Bissau,M49 name,GNB
+world_bank,GNQ,226,Equatorial Guinea,Equatorial Guinea,M49 name,GNQ
+world_bank,GRC,300,Greece,Greece,M49 name,GRC
+world_bank,GRD,308,Grenada,Grenada,M49 name,GRD
+world_bank,GRL,304,Greenland,Greenland,M49 name,GRL
+world_bank,GTM,320,Guatemala,Guatemala,M49 name,GTM
+world_bank,GUM,316,Guam,Guam,M49 name,GUM
+world_bank,GUY,328,Guyana,Guyana,M49 name,GUY
+world_bank,HKG,344,"Hong Kong SAR, China","China, Hong Kong Special Administrative Region",other spelling,HKG
+world_bank,HND,340,Honduras,Honduras,M49 name,HND
+world_bank,HRV,191,Croatia,Croatia,M49 name,HRV
+world_bank,HTI,332,Haiti,Haiti,M49 name,HTI
+world_bank,HUN,348,Hungary,Hungary,M49 name,HUN
+world_bank,IDN,360,Indonesia,Indonesia,M49 name,IDN
+world_bank,IMN,833,Isle of Man,Isle of Man,M49 name,IMN
+world_bank,IND,356,India,India,M49 name,IND
+world_bank,IRL,372,Ireland,Ireland,M49 name,IRL
+world_bank,IRN,364,"Iran, Islamic Rep.",Iran (Islamic Republic of),other spelling,IRN
+world_bank,IRQ,368,Iraq,Iraq,M49 name,IRQ
+world_bank,ISL,352,Iceland,Iceland,M49 name,ISL
+world_bank,ISR,376,Israel,Israel,M49 name,ISR
+world_bank,ITA,380,Italy,Italy,M49 name,ITA
+world_bank,JAM,388,Jamaica,Jamaica,M49 name,JAM
+world_bank,JOR,400,Jordan,Jordan,M49 name,JOR
+world_bank,JPN,392,Japan,Japan,M49 name,JPN
+world_bank,KAZ,398,Kazakhstan,Kazakhstan,M49 name,KAZ
+world_bank,KEN,404,Kenya,Kenya,M49 name,KEN
+world_bank,KGZ,417,Kyrgyz Republic,Kyrgyzstan,other spelling,KGZ
+world_bank,KHM,116,Cambodia,Cambodia,M49 name,KHM
+world_bank,KIR,296,Kiribati,Kiribati,M49 name,KIR
+world_bank,KNA,659,St. Kitts and Nevis,Saint Kitts and Nevis,M49 name,KNA
+world_bank,KOR,410,"Korea, Rep.",Republic of Korea,other spelling,KOR
+world_bank,KWT,414,Kuwait,Kuwait,M49 name,KWT
+world_bank,LAO,418,Lao PDR,Lao People's Democratic Republic,other spelling,LAO
+world_bank,LBN,422,Lebanon,Lebanon,M49 name,LBN
+world_bank,LBR,430,Liberia,Liberia,M49 name,LBR
+world_bank,LBY,434,Libya,Libya,M49 name,LBY
+world_bank,LCA,662,St. Lucia,Saint Lucia,M49 name,LCA
+world_bank,LIE,438,Liechtenstein,Liechtenstein,M49 name,LIE
+world_bank,LKA,144,Sri Lanka,Sri Lanka,M49 name,LKA
+world_bank,LSO,426,Lesotho,Lesotho,M49 name,LSO
+world_bank,LTU,440,Lithuania,Lithuania,M49 name,LTU
+world_bank,LUX,442,Luxembourg,Luxembourg,M49 name,LUX
+world_bank,LVA,428,Latvia,Latvia,M49 name,LVA
+world_bank,MAC,446,"Macao SAR, China","China, Macao Special Administrative Region",other spelling,MAC
+world_bank,MAF,663,St. Martin (French part),Saint Martin (French Part),M49 name,MAF
+world_bank,MAR,504,Morocco,Morocco,M49 name,MAR
+world_bank,MCO,492,Monaco,Monaco,M49 name,MCO
+world_bank,MDA,498,Moldova,Republic of Moldova,other spelling,MDA
+world_bank,MDG,450,Madagascar,Madagascar,M49 name,MDG
+world_bank,MDV,462,Maldives,Maldives,M49 name,MDV
+world_bank,MEX,484,Mexico,Mexico,M49 name,MEX
+world_bank,MHL,584,Marshall Islands,Marshall Islands,M49 name,MHL
+world_bank,MKD,807,North Macedonia,North Macedonia,M49 name,MKD
+world_bank,MLI,466,Mali,Mali,M49 name,MLI
+world_bank,MLT,470,Malta,Malta,M49 name,MLT
+world_bank,MMR,104,Myanmar,Myanmar,M49 name,MMR
+world_bank,MNE,499,Montenegro,Montenegro,M49 name,MNE
+world_bank,MNG,496,Mongolia,Mongolia,M49 name,MNG
+world_bank,MNP,580,Northern Mariana Islands,Northern Mariana Islands,M49 name,MNP
+world_bank,MOZ,508,Mozambique,Mozambique,M49 name,MOZ
+world_bank,MRT,478,Mauritania,Mauritania,M49 name,MRT
+world_bank,MUS,480,Mauritius,Mauritius,M49 name,MUS
+world_bank,MWI,454,Malawi,Malawi,M49 name,MWI
+world_bank,MYS,458,Malaysia,Malaysia,M49 name,MYS
+world_bank,NAM,516,Namibia,Namibia,M49 name,NAM
+world_bank,NCL,540,New Caledonia,New Caledonia,M49 name,NCL
+world_bank,NER,562,Niger,Niger,M49 name,NER
+world_bank,NGA,566,Nigeria,Nigeria,M49 name,NGA
+world_bank,NIC,558,Nicaragua,Nicaragua,M49 name,NIC
+world_bank,NLD,528,Netherlands,Netherlands (Kingdom of the),other spelling,NLD
+world_bank,NOR,578,Norway,Norway,M49 name,NOR
+world_bank,NPL,524,Nepal,Nepal,M49 name,NPL
+world_bank,NRU,520,Naoero,Nauru,other spelling,NRU
+world_bank,NZL,554,New Zealand,New Zealand,M49 name,NZL
+world_bank,OMN,512,Oman,Oman,M49 name,OMN
+world_bank,PAK,586,Pakistan,Pakistan,M49 name,PAK
+world_bank,PAN,591,Panama,Panama,M49 name,PAN
+world_bank,PER,604,Peru,Peru,M49 name,PER
+world_bank,PHL,608,Philippines,Philippines,M49 name,PHL
+world_bank,PLW,585,Palau,Palau,M49 name,PLW
+world_bank,PNG,598,Papua New Guinea,Papua New Guinea,M49 name,PNG
+world_bank,POL,616,Poland,Poland,M49 name,POL
+world_bank,PRI,630,Puerto Rico (US),Puerto Rico,other spelling,PRI
+world_bank,PRK,408,"Korea, Dem. People's Rep.",Democratic People's Republic of Korea,other spelling,PRK
+world_bank,PRT,620,Portugal,Portugal,M49 name,PRT
+world_bank,PRY,600,Paraguay,Paraguay,M49 name,PRY
+world_bank,PSE,275,West Bank and Gaza,State of Palestine,other spelling,PSE
+world_bank,PYF,258,French Polynesia,French Polynesia,M49 name,PYF
+world_bank,QAT,634,Qatar,Qatar,M49 name,QAT
+world_bank,ROU,642,Romania,Romania,M49 name,ROU
+world_bank,RUS,643,Russian Federation,Russian Federation,M49 name,RUS
+world_bank,RWA,646,Rwanda,Rwanda,M49 name,RWA
+world_bank,SAU,682,Saudi Arabia,Saudi Arabia,M49 name,SAU
+world_bank,SDN,729,Sudan,Sudan,M49 name,SDN
+world_bank,SEN,686,Senegal,Senegal,M49 name,SEN
+world_bank,SGP,702,Singapore,Singapore,M49 name,SGP
+world_bank,SLB,090,Solomon Islands,Solomon Islands,M49 name,SLB
+world_bank,SLE,694,Sierra Leone,Sierra Leone,M49 name,SLE
+world_bank,SLV,222,El Salvador,El Salvador,M49 name,SLV
+world_bank,SMR,674,San Marino,San Marino,M49 name,SMR
+world_bank,SOM,706,"Somalia, Fed. Rep.",Somalia,other spelling,SOM
+world_bank,SRB,688,Serbia,Serbia,M49 name,SRB
+world_bank,SSD,728,South Sudan,South Sudan,M49 name,SSD
+world_bank,STP,678,Sao Tome and Principe,Sao Tome and Principe,M49 name,STP
+world_bank,SUR,740,Suriname,Suriname,M49 name,SUR
+world_bank,SVK,703,Slovak Republic,Slovakia,other spelling,SVK
+world_bank,SVN,705,Slovenia,Slovenia,M49 name,SVN
+world_bank,SWE,752,Sweden,Sweden,M49 name,SWE
+world_bank,SWZ,748,Eswatini,Eswatini,M49 name,SWZ
+world_bank,SXM,534,Sint Maarten (Dutch part),Sint Maarten (Dutch part),M49 name,SXM
+world_bank,SYC,690,Seychelles,Seychelles,M49 name,SYC
+world_bank,SYR,760,Syrian Arab Republic,Syrian Arab Republic,M49 name,SYR
+world_bank,TCA,796,Turks and Caicos Islands,Turks and Caicos Islands,M49 name,TCA
+world_bank,TCD,148,Chad,Chad,M49 name,TCD
+world_bank,TGO,768,Togo,Togo,M49 name,TGO
+world_bank,THA,764,Thailand,Thailand,M49 name,THA
+world_bank,TJK,762,Tajikistan,Tajikistan,M49 name,TJK
+world_bank,TKM,795,Turkmenistan,Turkmenistan,M49 name,TKM
+world_bank,TLS,626,Timor-Leste,Timor-Leste,M49 name,TLS
+world_bank,TON,776,Tonga,Tonga,M49 name,TON
+world_bank,TTO,780,Trinidad and Tobago,Trinidad and Tobago,M49 name,TTO
+world_bank,TUN,788,Tunisia,Tunisia,M49 name,TUN
+world_bank,TUR,792,Turkiye,Türkiye,M49 name,TUR
+world_bank,TUV,798,Tuvalu,Tuvalu,M49 name,TUV
+world_bank,TZA,834,Tanzania,United Republic of Tanzania,other spelling,TZA
+world_bank,UGA,800,Uganda,Uganda,M49 name,UGA
+world_bank,UKR,804,Ukraine,Ukraine,M49 name,UKR
+world_bank,URY,858,Uruguay,Uruguay,M49 name,URY
+world_bank,USA,840,United States,United States of America,other spelling,USA
+world_bank,UZB,860,Uzbekistan,Uzbekistan,M49 name,UZB
+world_bank,VCT,670,St. Vincent and the Grenadines,Saint Vincent and the Grenadines,M49 name,VCT
+world_bank,VEN,862,"Venezuela, RB",Venezuela (Bolivarian Republic of),other spelling,VEN
+world_bank,VGB,092,British Virgin Islands,British Virgin Islands,M49 name,VGB
+world_bank,VIR,850,Virgin Islands (U.S.),United States Virgin Islands,other spelling,VIR
+world_bank,VNM,704,Viet Nam,Viet Nam,M49 name,VNM
+world_bank,VUT,548,Vanuatu,Vanuatu,M49 name,VUT
+world_bank,WSM,882,Samoa,Samoa,M49 name,WSM
+world_bank,XKX,,Kosovo,,other spelling,XKX
+world_bank,YEM,887,"Yemen, Rep.",Yemen,other spelling,YEM
+world_bank,ZAF,710,South Africa,South Africa,M49 name,ZAF
+world_bank,ZMB,894,Zambia,Zambia,M49 name,ZMB
+world_bank,ZWE,716,Zimbabwe,Zimbabwe,M49 name,ZWE
