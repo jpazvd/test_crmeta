@@ -59,8 +59,18 @@ jobs:
         with:
           python-version: "3.12"
 
+      # The documentation checks are left out here and run in the next step,
+      # which only warns: documentation that lags sources.toml must never stop
+      # the data being refreshed.
       - name: Offline tests
+        env:
+          SKIP_DOC_CHECKS: "1"
         run: python -m unittest discover -s tests
+
+      - name: Documentation matches sources.toml (warns only)
+        run: |
+          python -m pipeline sources-doc --check \
+            || echo "::warning::docs/SOURCES.md or a fact sheet in docs/sources/ is not what sources.toml gives: run python -m pipeline sources-doc"
 
       - name: Published data is intact
         run: python -m pipeline check
