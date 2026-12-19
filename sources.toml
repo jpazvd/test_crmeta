@@ -5,10 +5,22 @@
 #   country_id   what the agency identifies a country by: ISO3, ISO2, M49, or
 #                its name (matched to ISO3 by the pipeline, or coded by hand in
 #                a hand-kept list). Shown in the run summary.
-#   read_from    how the pipeline reads the source: an API (and its format),
-#                a file, a web page (HTML), or a list kept by hand in this
-#                repository as static/<name>.csv with its notes in
-#                static/<name>.md. Shown in the run summary.
+#   read_from    how the pipeline reads the source, one of the values of
+#                READ_FROM in pipeline/run.py. Each value is one of four ways
+#                of contact: API; HTML (a web page); static (a list kept by
+#                hand in this repository as static/<name>.csv, with its notes
+#                in static/<name>.md, and not contacted during the run); or
+#                other (a file the agency publishes for download). Prefer the
+#                API whenever the agency has one.
+#   url          the main address. Keys ending in _url are further addresses
+#                the source reads; m49_url is the UN M49 country list, read to
+#                match countries to their ISO codes. For a list kept by hand,
+#                url is the page it was copied from.
+#
+# The run summary shows the way of contact for every source, and
+# docs/SOURCES.md lists every source with every address. That page is written
+# from this file: after a change here, run `python -m pipeline sources-doc`
+# and commit the page (the offline tests fail until it matches).
 #
 # A source that fails any check is HELD: its published file is left as it is,
 # the hold is recorded in alerts.json, and an issue is opened. To retire a

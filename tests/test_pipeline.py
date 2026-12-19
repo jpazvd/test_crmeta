@@ -16,8 +16,8 @@ from unittest import mock
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 
-from pipeline import (alerts, http, name_check, names, run as run_module,  # noqa: E402
-                      sqlite_build, store, validate)
+from pipeline import (alerts, cli, http, name_check, names, run as run_module,  # noqa: E402
+                      sources_doc, sqlite_build, store, validate)
 from pipeline.http import FetchError  # noqa: E402
 from pipeline.schema import COLUMNS, Partial, sort_rows  # noqa: E402
 from pipeline.sources import (au, bis, fao, m49, oecd, static, uis, unctad, unicef, unsd,  # noqa: E402
@@ -413,11 +413,46 @@ class MoreParsers(unittest.TestCase):
                     self.assertTrue((ROOT / kept).is_file())
                     self.assertTrue((ROOT / kept).with_suffix(".md").is_file())
 
-    def test_a_hand_kept_list_names_its_files_in_the_summary(self):
-        self.assertEqual(run_module._read_from({"read_from": "list kept by hand",
-                                                "file": "static/adb.csv"}),
-                         "list kept by hand: `static/adb.csv`, `static/adb.md`")
-        self.assertEqual(run_module._read_from({"read_from": "web page (HTML)"}), "web page (HTML)")
+    def test_every_way_of_reading_is_one_of_the_four_ways_of_contact(self):
+        self.assertEqual(list(run_module.CONTACT), ["API", "HTML", "static", "other"])
+        self.assertEqual({way for way, _ in run_module.READ_FROM.values()},
+                         set(run_module.CONTACT))
+        for value, (way, _) in run_module.READ_FROM.items():
+            with self.subTest(value=value):
+                # The value in sources.toml says the way itself, in its own words.
+                self.assertTrue(value.startswith({"API": "API", "HTML": "web page",
+                                                  "static": "list kept by hand",
+                                                  "other": "file"}[way]))
+
+    def test_contact_gives_the_way_the_format_and_every_address_main_first(self):
+        found = run_module.contact({"read_from": "web page (HTML)", "url": "https://a.example/",
+                                    "non_borrowing_url": "https://a.example/nb",
+                                    "m49_url": "https://m49.example/", "min_rows": 5})
+        self.assertEqual((found.by, found.format, found.file), ("HTML", "web page", ""))
+        self.assertEqual(list(found.addresses.items()),
+                         [("url", "https://a.example/"), ("m49_url", "https://m49.example/"),
+                          ("non_borrowing_url", "https://a.example/nb")])
+
+    def test_a_hand_kept_list_names_its_file_and_its_notes(self):
+        found = run_module.contact({"read_from": "list kept by hand", "file": "static/adb.csv",
+                                    "url": "https://www.adb.org/about"})
+        self.assertEqual((found.by, found.file, found.notes),
+                         ("static", "static/adb.csv", "static/adb.md"))
+        self.assertEqual(run_module.contact_address(found),
+                         "`static/adb.csv`, `static/adb.md`; copied from "
+                         "[www.adb.org](https://www.adb.org/about)")
+
+    def test_a_source_that_does_not_say_how_it_is_read_is_shown_so(self):
+        self.assertEqual(run_module.contact({}).by, run_module.NOT_STATED)
+        self.assertEqual(run_module.contact({"read_from": "carrier pigeon"}).by,
+                         run_module.NOT_STATED)
+
+    def test_an_address_the_run_fills_in_is_not_a_link(self):
+        self.assertEqual(run_module.address("https://h.example/wmr{edition}.xlsx"),
+                         "h.example (the full address is filled in by the run)")
+        self.assertEqual(run_module.address("https://h.example/a?b=1"),
+                         "[h.example](https://h.example/a?b=1)")
+
 
     def test_a_world_bank_group_with_no_members_is_refused(self):
         with self.assertRaises(ValueError):
@@ -505,6 +540,54 @@ class MoreParsers(unittest.TestCase):
 
         with self.assertRaises(FetchError):
             uis.fetch(config, get=outage, today=day)
+
+
+class SourcesPage(unittest.TestCase):
+    """docs/SOURCES.md is written from sources.toml and never edited by hand."""
+
+    def setUp(self):
+        self.config = run_module.load_config(ROOT / "sources.toml")
+
+    def test_the_page_is_what_sources_toml_gives(self):
+        # If this fails: python -m pipeline sources-doc, then commit docs/SOURCES.md.
+        self.assertEqual((ROOT / sources_doc.PAGE).read_text(encoding="utf-8"),
+                         sources_doc.page(self.config))
+
+    def test_each_source_is_under_its_own_way_with_every_address(self):
+        text = sources_doc.page(self.config)
+        sections = {}
+        for part in text.split("\n## ")[1:]:
+            heading, _, body = part.partition("\n")
+            sections[heading] = body
+        self.assertEqual([h for h in sections if h in run_module.CONTACT],
+                         [w for w in run_module.CONTACT
+                          if any(run_module.contact(s).by == w for s in self.config.values())])
+        for source, settings in self.config.items():
+            with self.subTest(source=source):
+                found = run_module.contact(settings)
+                rows = [line for heading, body in sections.items() for line in body.splitlines()
+                        if line.startswith(f"| {source} |")]
+                self.assertEqual(len(rows), 1)
+                self.assertIn(f"| {source} |", sections[found.by])
+                for url in found.addresses.values():
+                    self.assertIn(url, rows[0])
+                for kept in (found.file, found.notes):
+                    if kept:
+                        self.assertIn(f"](../{kept})", rows[0])
+                        self.assertTrue((ROOT / kept).is_file())
+
+    def test_the_command_writes_the_page_and_its_check_finds_a_stale_one(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            page = Path(tmp) / "SOURCES.md"
+            args = ["sources-doc", "--config", str(ROOT / "sources.toml"), "--page", str(page)]
+            with mock.patch("sys.stdout", io.StringIO()):
+                self.assertEqual(cli.main(args + ["--check"]), 1)      # no page yet
+                self.assertEqual(cli.main(args), 0)
+                self.assertEqual(cli.main(args + ["--check"]), 0)
+                page.write_text(page.read_text(encoding="utf-8") + "edited by hand\n",
+                                encoding="utf-8")
+                self.assertEqual(cli.main(args + ["--check"]), 1)
+            self.assertEqual(page.read_text(encoding="utf-8").count("edited by hand"), 1)
 
 
 class Retries(unittest.TestCase):
@@ -852,7 +935,7 @@ class Runs(unittest.TestCase):
         report = self.go(returning(WHO))
         who_row = self.summary_row(report, "who")
         self.assertEqual((who_row["agency's country id"], who_row["countries with a group"],
-                          who_row["missing fields"], who_row["read from"]), ("M49", "4", "none", "API (JSON)"))
+                          who_row["missing fields"], who_row["contacted by"]), ("M49", "4", "none", "API"))
         self.assertEqual(self.summary_row(report, "world_bank")["agency's country id"], "ISO3")
 
     def test_a_blank_country_name_is_published_and_counted(self):
@@ -890,15 +973,15 @@ class Runs(unittest.TestCase):
 
     def test_the_summary_counts_each_agency_and_the_whole_table(self):
         report = self.go(returning(WHO))
-        columns = ("sources", "rows published", "groups", "unique country codes",
+        columns = ("sources", "contacted by", "rows published", "groups", "unique country codes",
                    "countries with a group", "missing fields")
         table = self.agency_table(report)
         self.assertEqual(list(table), ["WHO", "WORLD_BANK", "**all agencies**"])
         self.assertEqual({agency: tuple(row[c] for c in columns) for agency, row in table.items()},
-                         {"WHO": ("who", "4", "3", "4", "4", "none"),
-                          "WORLD_BANK": ("world_bank", "11", "9", "3", "3", "none"),
+                         {"WHO": ("who", "API", "4", "3", "4", "4", "none"),
+                          "WORLD_BANK": ("world_bank", "API", "11", "9", "3", "3", "none"),
                           # BRA, CHE and NAM are in both: four countries, not seven.
-                          "**all agencies**": ("2 sources", "15", "12", "4", "4", "none")})
+                          "**all agencies**": ("2 sources", "API 2", "15", "12", "4", "4", "none")})
         saved = json.loads(json.dumps(report.to_dict()))          # as report.json has it
         self.assertEqual([a["agency"] for a in saved["agencies"]], ["WHO", "WORLD_BANK"])
         self.assertEqual(saved["total"]["sources"], ["who", "world_bank"])
@@ -918,6 +1001,71 @@ class Runs(unittest.TestCase):
                           row["unique country codes"], row["countries with a group"]),
                          ("who, who_members", "8", "4", "4", "4"))
         self.assertEqual(table["**all agencies**"]["sources"], "3 sources")
+
+    def test_an_agency_names_each_way_its_sources_are_contacted_in_the_order_of_the_legend(self):
+        config = {"wmr": {"read_from": "file (Excel)"}, "who": {"read_from": "API (JSON)"},
+                  "who_members": {"read_from": "API (JSON)"}, "aa": {}}
+        self.assertEqual(list(run_module._ways(config, ["wmr", "who", "who_members", "aa"]).items()),
+                         [("API", 2), ("other", 1), (run_module.NOT_STATED, 1)])
+        agency = run_module._agency("WHO", {"who", "wmr"}, WHO, config)
+        report = run_module.Report(date="2026-01-01", agencies=[agency],
+                                   total=run_module._agency("all agencies", {"who", "wmr", "aa"},
+                                                            WHO, config))
+        table = self.agency_table(report)
+        self.assertEqual(table["WHO"]["contacted by"], "API, other")
+        self.assertEqual(table["**all agencies**"]["contacted by"], "API 1, other 1, not stated 1")
+
+    def test_the_summary_says_how_each_source_is_contacted(self):
+        contact = run_module.contact
+        outcomes = [
+            run_module.Outcome("adb", "unchanged", agency="ADB", contact=contact(
+                {"read_from": "list kept by hand", "file": "static/adb.csv",
+                 "url": "https://www.adb.org/about"})),
+            run_module.Outcome("wmr", "held", agency="WHO", contact=contact(
+                {"read_from": "file (Excel)", "url": "https://h.example/wmr{edition}.xlsx",
+                 "m49_url": "https://unstats.un.org/m49"})),
+            run_module.Outcome("who", "unchanged", agency="WHO", contact=contact(
+                {"read_from": "API (JSON)", "url": "https://xmart.example/REF",
+                 "countries_url": "https://xmart.example/C", "m49_url": "https://u.example/"})),
+            run_module.Outcome("ebrd", "unchanged", agency="EBRD", contact=contact(
+                {"read_from": "web page (HTML)", "url": "https://www.ebrd.com/s.html"})),
+        ]
+        report = run_module.Report(date="2026-01-01", outcomes=outcomes, files_changed=True,
+                                   new_holds=["wmr"],
+                                   agencies=[run_module._agency("WHO", {"who"}, WHO)])
+        text = run_module.summary(report)
+        self.assertIn("4 sources: API 1, HTML 1, static 1, other 1.", text)
+        for way in run_module.CONTACT:
+            self.assertIn(f"- **{way}**: {run_module.CONTACT[way]}", text)
+        table = self.section_table(report, "### How each source is contacted")
+        self.assertEqual(list(table), ["who", "ebrd", "adb", "wmr"])        # in the legend's order
+        self.assertEqual({s: (r["agency"], r["contacted by"], r["format"], r["address"])
+                          for s, r in table.items()},
+                         {"who": ("WHO", "API", "JSON",
+                                  "[xmart.example](https://xmart.example/REF) and 2 more"),
+                          "ebrd": ("EBRD", "HTML", "web page",
+                                   "[www.ebrd.com](https://www.ebrd.com/s.html)"),
+                          "adb": ("ADB", "static", "CSV file in this repository",
+                                  "`static/adb.csv`, `static/adb.md`; copied from "
+                                  "[www.adb.org](https://www.adb.org/about)"),
+                          "wmr": ("WHO", "other", "Excel file",
+                                  "h.example (the full address is filled in by the run) "
+                                  "and 1 more")})
+        per_source = {s: self.summary_row(report, s)["contacted by"] for s in table}
+        self.assertEqual(per_source, {"who": "API", "ebrd": "HTML", "adb": "static", "wmr": "other"})
+        # It comes after the holds and before the table by agency.
+        lines = text.splitlines()
+        held = next(i for i, line in enumerate(lines) if line.startswith("**Held: wmr.**"))
+        self.assertLess(held, lines.index("### How each source is contacted"))
+        self.assertLess(lines.index("### How each source is contacted"), lines.index("### By agency"))
+
+    def test_a_source_with_no_way_stated_is_counted_apart(self):
+        outcomes = [run_module.Outcome("x", "new", contact=run_module.contact({})),
+                    run_module.Outcome("y", "new", contact=run_module.contact(
+                        {"read_from": "API (JSON)", "url": "https://y.example/"}))]
+        text = run_module.summary(run_module.Report(date="2026-01-01", outcomes=outcomes))
+        self.assertIn("2 sources: API 1, HTML 0, static 0, other 0, not stated 1.", text)
+        self.assertIn("| x |  | not stated |  | none given |", text)
 
     def test_an_agency_shows_a_country_listed_without_a_group_code(self):
         # The checks refuse such a row before it is published, as above.
