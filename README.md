@@ -79,8 +79,9 @@ byte-identical files and no commit. The history of the `data` branch is
 therefore the history of real changes, and each one is a readable diff.
 
 **A source that does not answer is held, not removed.** If a source errors,
-does not answer within its time budget (300 seconds, retries included, unless
-`budget_seconds` in `sources.toml` says otherwise), returns nothing, or
+does not answer within its time budget (480 seconds, retries included, unless
+`budget_seconds` in `sources.toml` says otherwise; each URL is tried up to five
+times), returns nothing, or
 returns something that fails a check, then:
 
 1. the memberships it last published stay published (only the codes

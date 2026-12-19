@@ -9,6 +9,19 @@ import urllib.request
 
 USER_AGENT = "country-groupings-prototype/0.1"
 
+#: Tries per URL, seconds an attempt may wait for the server, and the pause
+#: after a failed attempt (PAUSE, then twice PAUSE, and so on). A URL that fails
+#: every attempt takes worst_case_seconds(): 5 x 60 + 10 + 20 + 30 + 40 = 400.
+ATTEMPTS = 5
+TIMEOUT = 60
+PAUSE = 10.0
+
+
+def worst_case_seconds(timeout: float = TIMEOUT, attempts: int = ATTEMPTS,
+                       pause: float = PAUSE) -> float:
+    """How long one URL can take when every attempt fails by timing out."""
+    return attempts * timeout + pause * sum(range(1, attempts))
+
 
 class FetchError(RuntimeError):
     """The source could not be read."""
@@ -18,7 +31,7 @@ class NotFound(FetchError):
     """The address answered 404: nothing is published there."""
 
 
-def get(url: str, timeout: int = 60, attempts: int = 3, pause: float = 10.0,
+def get(url: str, timeout: float = TIMEOUT, attempts: int = ATTEMPTS, pause: float = PAUSE,
         headers: dict | None = None) -> bytes:
     """The body of `url`.
 
