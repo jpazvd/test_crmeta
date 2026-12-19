@@ -119,6 +119,22 @@ class Outcome:
 
 
 @dataclass
+class Agency:
+    """One agency's rows in the published table, across all of its sources.
+
+    Counted once over the agency's rows, not added up from its sources: a
+    country in two of an agency's sources is one country code.
+    """
+    agency: str
+    sources: list[str]
+    rows: int
+    groups: int
+    countries: int
+    countries_with_group: int
+    missing: dict[str, int] = field(default_factory=dict)
+
+
+@dataclass
 class Report:
     date: str
     outcomes: list[Outcome] = field(default_factory=list)
@@ -127,6 +143,9 @@ class Report:
     recovered: list[str] = field(default_factory=list)
     data_changed: bool = False       # any source file written
     files_changed: bool = False      # anything under data/ written
+    #: The published table by agency, and the whole table ("all agencies").
+    agencies: list[Agency] = field(default_factory=list)
+    total: Agency | None = None
 
     @property
     def exit_code(self) -> int:
@@ -206,15 +225,25 @@ def _missing(rows: list[dict], fields) -> dict[str, int]:
     return {label: n for label, n in counts.items() if n}
 
 
+def _counts(rows: list[dict]) -> tuple[int, int, int, dict[str, int]]:
+    """Groups, distinct country codes, those with a group code, and blank fields."""
+    groups = len({(r.get("aggregate_type_id"), r.get("native_aggregate_code")) for r in rows})
+    coded = [r for r in rows if not _blank(r.get("country_iso3"))]
+    countries = len({r["country_iso3"] for r in coded})
+    with_group = len({r["country_iso3"] for r in coded
+                      if not _blank(r.get("native_aggregate_code"))})
+    return groups, countries, with_group, _missing(rows, FIELDS)
+
+
 def _count(outcome: Outcome, rows: list[dict]) -> None:
     """What the run summary says about the rows published for a source."""
-    outcome.groups = len({(r.get("aggregate_type_id"), r.get("native_aggregate_code"))
-                          for r in rows})
-    coded = [r for r in rows if not _blank(r.get("country_iso3"))]
-    outcome.countries = len({r["country_iso3"] for r in coded})
-    outcome.countries_with_group = len({r["country_iso3"] for r in coded
-                                        if not _blank(r.get("native_aggregate_code"))})
-    outcome.missing = _missing(rows, FIELDS)
+    outcome.groups, outcome.countries, outcome.countries_with_group, outcome.missing = \
+        _counts(rows)
+
+
+def _agency(name: str, sources: set[str], rows: list[dict]) -> Agency:
+    groups, countries, with_group, missing = _counts(rows)
+    return Agency(name, sorted(sources), len(rows), groups, countries, with_group, missing)
 
 
 def _keep_held_parts(answer: list[dict], previous: list[dict] | None) -> tuple[list[dict], dict]:
@@ -364,10 +393,22 @@ def run(config: dict, data_dir: Path, fetchers: dict, today: str,
         _timed(log, outcome, started)
 
     # The combined table is always rebuilt from the committed per-source
-    # files, so a held source contributes the rows it last published.
-    combined = []
+    # files, so a held source contributes the rows it last published. The
+    # summary's table by agency is counted on the same rows.
+    combined, published = [], set()
+    by_agency: dict[str, tuple[set[str], list[dict]]] = {}
     for path in sorted(sources_dir.glob("*.csv")):
-        combined.extend(store.read(path) or [])
+        rows = store.read(path) or []
+        combined.extend(rows)
+        if rows:
+            published.add(path.stem)
+        for row in rows:
+            sources, agency_rows = by_agency.setdefault(row.get("source_agency") or "", (set(), []))
+            sources.add(path.stem)
+            agency_rows.append(row)
+    report.agencies = [_agency(name, sources, rows)
+                       for name, (sources, rows) in sorted(by_agency.items())]
+    report.total = _agency("all agencies", published, combined)
     wrote |= store.write_if_changed(data_dir / COMBINED, store.dumps(combined))
     wrote |= store.write_if_changed(data_dir / ALERTS, store.dumps_json(alerts))
     wrote |= store.write_if_changed(data_dir / PROVENANCE, store.dumps_json(provenance))
@@ -441,6 +482,20 @@ def summary(report: Report) -> str:
         lines += ["", f"Recovered: {', '.join(report.recovered)}."]
     if not report.files_changed:
         lines += ["", "Nothing changed, so nothing is committed."]
+    if report.agencies:
+        lines += ["", "### By agency", "",
+                  "Counted on the published table, once over all of an agency's sources: a country "
+                  "in two of them is one country code.", "",
+                  "| agency | sources | rows published | groups | unique country codes "
+                  "| countries with a group | missing fields |",
+                  "| --- | --- | ---: | ---: | ---: | ---: | --- |"]
+        for a in report.agencies + ([report.total] if report.total else []):
+            name, sources = a.agency, ", ".join(a.sources)
+            if a is report.total:
+                name, sources = f"**{a.agency}**", f"{len(a.sources)} sources"
+            missing = "; ".join(f"{label}: {n}" for label, n in a.missing.items()) or "none"
+            lines.append(f"| {name} | {sources} | {a.rows} | {a.groups} | {a.countries} "
+                         f"| {a.countries_with_group} | {missing} |")
     return "\n".join(lines) + "\n"
 
 
