@@ -17,10 +17,29 @@
 #                match countries to their ISO codes. For a list kept by hand,
 #                url is the page it was copied from.
 #
+# Each source also has an [<source>.about] table, its record for people and
+# for programs that reuse the table. Every field is required (a test checks):
+#
+#   name          the agency's official name
+#   title         what the grouping is, in a few words
+#   groupings     the classifications and groups the table carries
+#   page          the agency's own page for the list, for people
+#   licence       the licence or terms the agency states for reuse
+#   terms         the address of the agency's terms of use
+#   update_cycle  how often the agency revises the list, as it says
+#   citation      a citation of the agency's list
+#   checked       the date these were last checked against the agency
+#
+# A field not yet checked against the agency says "not yet checked". The run
+# publishes these records, with how each source is read and what is
+# published for it, as catalogue.json and catalogue.csv on the data branch.
+#
 # The run summary shows the way of contact for every source, and
-# docs/SOURCES.md lists every source with every address. That page is written
-# from this file: after a change here, run `python -m pipeline sources-doc`
-# and commit the page (the offline tests fail until it matches).
+# docs/SOURCES.md lists every source with every address. Each source also has
+# a fact sheet, docs/sources/<source>.md, whose "At a glance" block is written
+# from this file. After a change here, run `python -m pipeline sources-doc`
+# and commit what it writes (the offline tests fail until the two match, and a
+# new source's sheet must be written by hand).
 #
 # A source that fails any check is HELD: its published file is left as it is,
 # the hold is recorded in alerts.json, and an issue is opened. To retire a
@@ -39,6 +58,22 @@ url = "https://au.int/en/member_states/countryprofiles2"
 min_rows = 50
 max_shrink = 0.05
 
+[au.about]
+name = "African Union"
+title = "Member States by geographic region"
+groupings = "the five African Union regions"
+page = "https://au.int/en/member_states/countryprofiles2"
+licence = """\
+  no licence named; the Legal Notice asks written permission to reproduce the \
+  site's content, except as its Terms and Conditions of Use provide (those terms \
+  are not yet checked)"""
+terms = "https://au.int/en/legal_notice"
+update_cycle = "not stated by the agency"
+citation = """\
+  African Union (2026). [AU Member States, by geographic region]. \
+  https://au.int/en/member_states/countryprofiles2."""
+checked = 2026-12-19
+
 [bis]
 agency = "BIS"
 country_id = "ISO2"
@@ -51,6 +86,24 @@ max_unmapped = 60
 min_rows = 300
 max_shrink = 0.05
 
+[bis.about]
+name = "Bank for International Settlements"
+title = "country groups of its international banking statistics"
+groupings = """\
+  advanced economies, emerging market and developing economies, offshore centres, \
+  and their regional sub-groups"""
+page = "https://www.bis.org/statistics/about_banking_stats.htm"
+licence = """\
+  no licence named; use is unrestricted on conditions, chiefly that the BIS is \
+  cited as the source and that a commercial product adds no charge for them"""
+terms = "https://data.bis.org/help/legal"
+update_cycle = "not yet checked"
+citation = """\
+  Bank for International Settlements (2026). IBFS_COUNTRY hierarchical codelist \
+  (WS_BS_CTPY_COUNTRY_HIERARCHY_COUNTRY), version 1.0, BIS SDMX API. \
+  https://stats.bis.org/api/v2/structure/hierarchicalcodelist/BIS/WS_BS_CTPY_COUNTRY_HIERARCHY_COUNTRY/+."""
+checked = 2026-12-19
+
 [fao]
 agency = "FAO"
 country_id = "ISO3, else name"
@@ -61,6 +114,24 @@ url = "https://www.fao.org/countryprofiles/lifdc/en/"
 m49_url = "https://unstats.un.org/UNSDWebsiteAPI/Home/get-m49"
 min_rows = 25
 max_shrink = 0.25
+
+[fao.about]
+name = "Food and Agriculture Organization of the United Nations"
+title = "Low-Income Food-Deficit Countries"
+groupings = "Low-Income Food-Deficit Countries, as a membership indicator"
+page = "https://www.fao.org/countryprofiles/lifdc/en/"
+licence = """\
+  no single licence named for the site; content may be copied for non-commercial \
+  use with acknowledgement of FAO as the source and copyright holder; commercial \
+  use, translation and adaptation need FAO's permission"""
+terms = "https://www.fao.org/contact-us/terms/en/"
+update_cycle = """\
+  not stated by the agency; the current list is dated February 2026, and a country \
+  leaves it only after three years of improvement"""
+citation = """\
+  © FAO 2026. Low-Income Food-Deficit Countries (LIFDCs) - List updated February \
+  2026. https://www.fao.org/countryprofiles/lifdc/en/."""
+checked = 2026-12-19
 
 # Gavi, the Vaccine Alliance: the countries eligible for its support, by
 # phase. A web page, not an API. See pipeline/sources/gavi.py.
@@ -73,6 +144,25 @@ url = "https://www.gavi.org/partner-countries/programmatic-policies/eligibility-
 m49_url = "https://unstats.un.org/UNSDWebsiteAPI/Home/get-m49"
 min_rows = 40
 max_shrink = 0.2
+
+[gavi.about]
+name = "Gavi, the Vaccine Alliance"
+title = "eligibility for Gavi support, by phase"
+groupings = """\
+  countries eligible for Gavi support, by phase: initial self-financing, \
+  preparatory transition, accelerated transition"""
+page = "https://www.gavi.org/partner-countries/programmatic-policies/eligibility-policy"
+licence = """\
+  CC BY 4.0 for \"Gavi country data\" (whether this list counts as such is not yet \
+  checked); other content with acknowledgement of Gavi, for non-commercial use"""
+terms = "https://www.gavi.org/terms-use"
+update_cycle = """\
+  the income threshold is adjusted for inflation every year, and eligibility uses \
+  the World Bank data published each July"""
+citation = """\
+  Gavi, the Vaccine Alliance. Eligibility policy. 2026 (last updated 1 July 2026). \
+  https://www.gavi.org/partner-countries/programmatic-policies/eligibility-policy."""
+checked = 2026-12-19
 
 # Gavi's partner countries, by region: a card per country on its
 # partner-countries page. A separate source from [gavi], so one page changing
@@ -87,6 +177,19 @@ m49_url = "https://unstats.un.org/UNSDWebsiteAPI/Home/get-m49"
 min_rows = 60
 max_shrink = 0.1
 
+[gavi_partners.about]
+name = "Gavi, the Vaccine Alliance"
+title = "partner countries, by region"
+groupings = "Gavi's partner countries (eligible now or formerly), by region"
+page = "https://www.gavi.org/programmes-impact/country-hub"
+licence = "CC BY 4.0 (\"Gavi country data\", which the terms link to the country hub)"
+terms = "https://www.gavi.org/terms-use"
+update_cycle = "not stated by the agency"
+citation = """\
+  Gavi, the Vaccine Alliance. Country hub. 2026 (last updated 4 November 2026). \
+  https://www.gavi.org/programmes-impact/country-hub."""
+checked = 2026-12-19
+
 # The UN M49 country list. A reference, not a grouping: it is queried once per
 # run and stamps every row of every source with the country's M49 code. It is
 # held like a source if the query fails.
@@ -98,6 +201,21 @@ enabled = true
 url = "https://unstats.un.org/UNSDWebsiteAPI/Home/get-m49"
 min_rows = 200
 
+[m49.about]
+name = "United Nations Statistics Division"
+title = "standard country or area codes, M49"
+groupings = """\
+  the UN M49 list of countries and areas, with their M49, ISO alpha-3 and ISO \
+  alpha-2 codes: a reference used to stamp every row, not a grouping"""
+page = "https://unstats.un.org/unsd/methodology/m49/"
+licence = "not yet checked: the site does not answer a program"
+terms = "not yet checked"
+update_cycle = "not yet checked"
+citation = """\
+  United Nations Statistics Division (2026). Standard Country or Area Codes for \
+  Statistical Use (M49). https://unstats.un.org/unsd/methodology/m49/."""
+checked = 2026-12-19
+
 [oecd]
 agency = "OECD"
 country_id = "ISO3"
@@ -107,6 +225,23 @@ url = "https://sdmx.oecd.org/dcd-public/rest/hierarchicalcodelist/OECD.DCD.FSD/H
 names_url = "https://sdmx.oecd.org/dcd-public/rest/codelist/OECD.DCD.FSD/CL_AREA_ORG/latest"
 min_rows = 30
 max_shrink = 0.25
+
+[oecd.about]
+name = "Organisation for Economic Co-operation and Development"
+title = "fragile contexts"
+groupings = """\
+  fragile contexts (contexts in high and extreme fragility), as a membership \
+  indicator"""
+page = """\
+  https://sdmx.oecd.org/dcd-public/rest/hierarchicalcodelist/OECD.DCD.FSD/HCL_DACRECIPIENTS/latest/"""
+licence = "not yet checked: the site does not answer a program"
+terms = "not yet checked"
+update_cycle = "not yet checked: the site does not answer a program"
+citation = """\
+  OECD (2026). HCL_DACRECIPIENTS: Hierarchy codelist for DAC Recipients concept, \
+  version 1.7, node FSCAC, Contexts in high and extreme fragility. OECD SDMX API. \
+  https://sdmx.oecd.org/dcd-public/rest/hierarchicalcodelist/OECD.DCD.FSD/HCL_DACRECIPIENTS/latest/."""
+checked = 2026-12-19
 
 [uis]
 agency = "UNESCO_UIS"
@@ -119,6 +254,23 @@ versions_url = "https://api.uis.unesco.org/api/public/versions"
 min_rows = 350
 max_shrink = 0.05
 
+[uis.about]
+name = "UNESCO Institute for Statistics"
+title = "UIS regions and UNESCO's SIDS list"
+groupings = "UIS regions, and UNESCO's list of small island developing States"
+page = "https://www.uis.unesco.org/en/data"
+licence = """\
+  not yet checked: UNESCO's terms of use did not answer a program, and the UIS \
+  pages read state no licence"""
+terms = "not yet checked"
+update_cycle = """\
+  data releases in February, September and November; how often the regions and the \
+  SIDS list change is not yet checked"""
+citation = """\
+  UNESCO Institute for Statistics (2026). Bulk data download, SCN-SDG.zip: region \
+  table. https://download.uis.unesco.org/bdds/."""
+checked = 2026-12-19
+
 [unctad]
 agency = "UNCTAD"
 country_id = "M49"
@@ -130,6 +282,24 @@ m49_url = "https://unstats.un.org/UNSDWebsiteAPI/Home/get-m49"
 max_unmapped = 60
 min_rows = 2500
 max_shrink = 0.05
+
+[unctad.about]
+name = "United Nations Conference on Trade and Development"
+title = "groups of economies in UNCTADstat"
+groupings = """\
+  developing and developed economies by region, LDCs, LLDCs, SIDS, and the \
+  membership of the OECD, G20, G-77, European Union, BRICS, MERCOSUR and others"""
+page = "https://unctadstat.unctad.org/EN/Classifications.html"
+licence = """\
+  CC BY 3.0 IGO: data and metadata may be copied and distributed if the source is \
+  credited"""
+terms = "https://unctadstat.unctad.org/EN/About.html"
+update_cycle = "once a year (\"UNCTAD Data Hub Classification is updated once a year\")"
+citation = """\
+  United Nations Trade and Development (UNCTAD) (2026). UNCTAD Data Hub: \
+  Classifications, file Dim_Countries_Hierarchy_UnctadStat_All_Flat.csv. \
+  https://unctadstat.unctad.org/EN/Classifications.html."""
+checked = 2026-12-19
 
 [unfpa]
 agency = "UNFPA"
@@ -144,6 +314,22 @@ rows = 153
 min_rows = 153
 max_shrink = 0.05
 
+[unfpa.about]
+name = "United Nations Population Fund"
+title = "the six UNFPA regions"
+groupings = "the six UNFPA regions"
+page = "https://www.unfpa.org/worldwide"
+licence = """\
+  no licence named; extracts may be reproduced for research or private study with \
+  acknowledgement of UNFPA; other use needs its written authorization"""
+terms = "https://www.unfpa.org/terms-use"
+update_cycle = "not yet checked"
+citation = """\
+  United Nations Population Fund (2026). Where we work: the pages of the six UNFPA \
+  regional offices and of the Pacific and Caribbean sub-regional offices, listed \
+  in static/unfpa.md. Overview: https://www.unfpa.org/worldwide."""
+checked = 2026-12-19
+
 [unicef]
 agency = "UNICEF"
 country_id = "ISO3"
@@ -153,6 +339,26 @@ url = "https://sdmx.data.unicef.org/sdmx/v2/data/dataflow/UNICEF/UNICEF_REGIONS_
 names_url = "https://sdmx.data.unicef.org/ws/public/sdmxapi/rest/codelist/UNICEF/CL_COUNTRY/latest/"
 min_rows = 400
 max_shrink = 0.05
+
+[unicef.about]
+name = "United Nations Children's Fund"
+title = "regional classifications"
+groupings = "UNICEF reporting regions, programme regions and two Strategic Plan groups"
+page = "https://data.unicef.org/regionalclassifications/"
+licence = """\
+  no licence named; UNICEF reserves all copyrights on its web pages, gives them \
+  for personal and educational use, and asks written permission to reproduce more \
+  than a de minimis portion (whether this covers data.unicef.org and the data \
+  warehouse is not yet checked)"""
+terms = "https://www.unicef.org/legal"
+update_cycle = """\
+  not yet checked: data.unicef.org does not answer a program; the dataflow dates \
+  each membership by reference year"""
+citation = """\
+  UNICEF. UNICEF Regions classification (SDMX dataflow \
+  UNICEF_REGIONS_CLASSIFICATION, version 1.0). UNICEF data warehouse; 2026. \
+  https://sdmx.data.unicef.org/sdmx/v2/data/dataflow/UNICEF/UNICEF_REGIONS_CLASSIFICATION/1.0/?format=sdmx-csv-1.0.0."""
+checked = 2026-12-19
 
 [unsd]
 agency = "UNSD"
@@ -166,6 +372,23 @@ m49_url = "https://unstats.un.org/UNSDWebsiteAPI/Home/get-m49"
 max_unmapped = 40
 min_rows = 1500
 max_shrink = 0.05
+
+[unsd.about]
+name = "United Nations Statistics Division"
+title = "SDG, M49 and MDG regions, LDC, LLDC and SIDS"
+groupings = """\
+  SDG regions, continental (M49) regions, the older MDG regions, LDC, LLDC, SIDS \
+  and their sub-groups"""
+page = "https://unstats.un.org/sdgs/indicators/regional-groups/"
+licence = "not yet checked: the site does not answer a program"
+terms = "not yet checked"
+update_cycle = "not yet checked"
+citation = """\
+  United Nations Statistics Division (2026). SDG Global Database: geographic area \
+  tree (GeoArea/Tree). https://unstats.un.org/sdgs/UNSDGAPIV5/v1/sdg/GeoArea/Tree. \
+  For the SDG regions: Regional groupings used in the SDG report and database, \
+  https://unstats.un.org/sdgs/indicators/regional-groups/."""
+checked = 2026-12-19
 
 # ---------------------------------------------------------------------------
 # Development banks. None has an API; each publishes its members on a public
@@ -187,6 +410,21 @@ rows = 69
 min_rows = 69
 max_shrink = 0.05
 
+[adb.about]
+name = "Asian Development Bank"
+title = "regional and nonregional members"
+groupings = "regional and nonregional members"
+page = "https://www.adb.org/who-we-are/about#members"
+licence = "not yet checked: the site does not answer a program"
+terms = "not yet checked"
+update_cycle = "not yet checked: the site does not answer a program"
+citation = """\
+  Asian Development Bank. About ADB: Members. \
+  https://www.adb.org/who-we-are/about#members. Internet Archive copy of 26 \
+  November 2026: \
+  https://web.archive.org/web/20261126004349/https://www.adb.org/who-we-are/about."""
+checked = 2026-12-19
+
 [afdb]
 agency = "AFDB"
 country_id = "name, coded by hand"
@@ -199,6 +437,23 @@ rows = 81
 min_rows = 81
 max_shrink = 0.05
 
+[afdb.about]
+name = "African Development Bank"
+title = "regional and non-regional member countries"
+groupings = "regional and non-regional member countries"
+page = "https://www.afdb.org/en/about-us/corporate-information/members"
+licence = "not yet checked: the site does not answer a program"
+terms = "not yet checked"
+update_cycle = """\
+  not yet checked: the site does not answer a program; the page carries a \"Last \
+  updated\" date (30 June 2026 in the copy used)"""
+citation = """\
+  African Development Bank. Member countries. Last updated 30 June 2026. \
+  https://www.afdb.org/en/about-us/corporate-information/members. Internet Archive \
+  copy of 4 November 2026: \
+  https://web.archive.org/web/20261104045400/https://www.afdb.org/en/about-us/corporate-information/members."""
+checked = 2026-12-19
+
 [aiib]
 agency = "AIIB"
 country_id = "name"
@@ -209,6 +464,23 @@ url = "https://www.aiib.org/en/about-aiib/governance/members-of-bank/.content/vo
 m49_url = "https://unstats.un.org/UNSDWebsiteAPI/Home/get-m49"
 min_rows = 90
 max_shrink = 0.05
+
+[aiib.about]
+name = "Asian Infrastructure Investment Bank"
+title = "regional, non-regional and prospective members"
+groupings = "regional, non-regional and prospective members"
+page = "https://www.aiib.org/en/about-aiib/governance/members-of-bank/index.html"
+licence = """\
+  CC BY-NC-ND 3.0 IGO: personal and non-commercial use with attribution to the \
+  AIIB; derivative works and commercial use need its written consent"""
+terms = "https://www.aiib.org/en/general/copyright/index.html"
+update_cycle = """\
+  not stated by the agency; the data file behind the page carries its own date (3 \
+  December 2026 when read)"""
+citation = """\
+  Asian Infrastructure Investment Bank. Members of the Bank. As of 3 December \
+  2026. https://www.aiib.org/en/about-aiib/governance/members-of-bank/index.html."""
+checked = 2026-12-19
 
 [cdb]
 agency = "CDB"
@@ -221,6 +493,23 @@ m49_url = "https://unstats.un.org/UNSDWebsiteAPI/Home/get-m49"
 min_rows = 24
 max_shrink = 0.1
 
+[cdb.about]
+name = "Caribbean Development Bank"
+title = "borrowing and non-borrowing members"
+groupings = "borrowing and non-borrowing members"
+page = "https://www.caribank.org/countries-and-members/borrowing-members"
+licence = "no licence named, and no condition on reuse or attribution stated"
+terms = "https://www.caribank.org/legal"
+update_cycle = """\
+  not stated by the agency; the bank \"periodically adds, changes, improves, or \
+  updates\" its site without notice"""
+citation = """\
+  Caribbean Development Bank. Borrowing members; Non-borrowing members (two web \
+  pages, undated). \
+  https://www.caribank.org/countries-and-members/borrowing-members; \
+  https://www.caribank.org/countries-and-members/non-borrowing-members."""
+checked = 2026-12-19
+
 [ebrd]
 agency = "EBRD"
 country_id = "name"
@@ -230,6 +519,22 @@ url = "https://www.ebrd.com/home/who-we-are/our-organisation/shareholders.html"
 m49_url = "https://unstats.un.org/UNSDWebsiteAPI/Home/get-m49"
 min_rows = 70
 max_shrink = 0.05
+
+[ebrd.about]
+name = "European Bank for Reconstruction and Development"
+title = "shareholders"
+groupings = "shareholders"
+page = "https://www.ebrd.com/home/who-we-are/our-organisation/shareholders.html"
+licence = """\
+  no licence named; personal, non-commercial use, without any right to resell, \
+  redistribute or create derivative works"""
+terms = "https://www.ebrd.com/home/terms-and-conditions.html"
+update_cycle = "not stated by the agency"
+citation = """\
+  European Bank for Reconstruction and Development. Shareholders and Board of \
+  Governors (web page, undated). \
+  https://www.ebrd.com/home/who-we-are/our-organisation/shareholders.html."""
+checked = 2026-12-19
 
 [idb]
 agency = "IDB"
@@ -242,6 +547,22 @@ m49_url = "https://unstats.un.org/UNSDWebsiteAPI/Home/get-m49"
 min_rows = 44
 max_shrink = 0.05
 
+[idb.about]
+name = "Inter-American Development Bank"
+title = "borrowing and non-borrowing member countries"
+groupings = "borrowing and non-borrowing member countries"
+page = """\
+  https://www.iadb.org/en/who-we-are/how-we-are-organized/borrowing-member-countries"""
+licence = "not yet checked: the site does not answer a program"
+terms = "not yet checked"
+update_cycle = "not yet checked: the site does not answer a program"
+citation = """\
+  Inter-American Development Bank. Borrowing member countries; Non-borrowing \
+  member countries (two web pages). \
+  https://www.iadb.org/en/who-we-are/how-we-are-organized/borrowing-member-countries; \
+  https://www.iadb.org/en/who-we-are/how-we-are-organized/non-borrowing-member-countries."""
+checked = 2026-12-19
+
 [isdb]
 agency = "ISDB"
 country_id = "name"
@@ -251,6 +572,23 @@ url = "https://www.isdb.org/isdb-member-countries"
 m49_url = "https://unstats.un.org/UNSDWebsiteAPI/Home/get-m49"
 min_rows = 52
 max_shrink = 0.05
+
+[isdb.about]
+name = "Islamic Development Bank"
+title = "member countries"
+groupings = "member countries"
+page = "https://www.isdb.org/isdb-member-countries"
+licence = """\
+  no licence named; personal, non-commercial use; a limited extract may be \
+  reproduced without permission if the IsDB is cited as the source"""
+terms = "https://www.isdb.org/terms-conditions"
+update_cycle = """\
+  not stated by the agency; the bank \"periodically adds, changes, improves, or \
+  updates\" its site without notice"""
+citation = """\
+  Islamic Development Bank. Member countries (web page, undated). \
+  https://www.isdb.org/isdb-member-countries."""
+checked = 2026-12-19
 
 [ndb]
 agency = "NDB"
@@ -262,6 +600,21 @@ m49_url = "https://unstats.un.org/UNSDWebsiteAPI/Home/get-m49"
 min_rows = 8
 max_shrink = 0.3
 
+[ndb.about]
+name = "New Development Bank"
+title = "founding, new and prospective members"
+groupings = "founding, new and prospective members"
+page = "https://www.ndb.int/about-ndb/members/"
+licence = """\
+  not yet checked: the members page links no terms of use; its footer reads \"All \
+  Rights Reserved\""""
+terms = "not yet checked"
+update_cycle = "not stated by the agency"
+citation = """\
+  New Development Bank. Members (web page, undated). \
+  https://www.ndb.int/about-ndb/members/."""
+checked = 2026-12-19
+
 [wbg]
 agency = "WORLD_BANK"
 country_id = "name"
@@ -272,6 +625,23 @@ url = "https://www.worldbank.org/en/about/leadership/members"
 m49_url = "https://unstats.un.org/UNSDWebsiteAPI/Home/get-m49"
 min_rows = 850
 max_shrink = 0.02
+
+[wbg.about]
+name = "World Bank Group"
+title = "member countries of its five institutions"
+groupings = "member countries of IBRD, IDA, IFC, MIGA and ICSID"
+page = "https://www.worldbank.org/en/about/leadership/members"
+licence = """\
+  no licence named; non-commercial use with attribution to the World Bank Group; \
+  derivative works and commercial use need its written consent"""
+terms = "https://www.worldbank.org/en/about/legal/terms-of-use-for-datasets"
+update_cycle = """\
+  not stated by the agency; the page dates each institution's list (\"Last \
+  Updated\")"""
+citation = """\
+  World Bank Group (2026). Member Countries. \
+  https://www.worldbank.org/en/about/leadership/members."""
+checked = 2026-12-19
 
 [vas_priority]
 agency = "UNICEF"
@@ -286,6 +656,25 @@ rows = 64
 min_rows = 64
 max_shrink = 0.05
 
+[vas_priority.about]
+name = "United Nations Children's Fund"
+title = "vitamin A supplementation priority countries"
+groupings = "vitamin A supplementation priority countries, as a membership indicator"
+page = "https://data.unicef.org/topic/nutrition/vitamin-a-deficiency/"
+licence = """\
+  no licence named; UNICEF reserves all copyrights on its web pages, gives them \
+  for personal and educational use, and asks written permission to reproduce more \
+  than a de minimis portion (whether this covers data.unicef.org and the data \
+  warehouse is not yet checked)"""
+terms = "https://www.unicef.org/legal"
+update_cycle = "not yet checked: the site does not answer a program"
+citation = """\
+  UNICEF. Vitamin A supplementation coverage and priority country lists \
+  (workbook), sheet \"current PC list 2000-present\". data.unicef.org. \
+  https://data.unicef.org/wp-content/uploads/2019/02/Vitamin-A-supplementation-2000-2023-with-priority-country-lists.xlsx \
+  (Internet Archive copy of 4 May 2026)."""
+checked = 2026-12-19
+
 # WHO's six regions: its reference data API (xMart REFMART), the WHO_REGION
 # groups of the current-groups table, with ISO codes and names from the
 # country table. See pipeline/sources/who.py.
@@ -298,6 +687,25 @@ url = "https://xmart-api-public.who.int/REFMART/REF_GROUPS_CURRENT"
 countries_url = "https://xmart-api-public.who.int/REFMART/REF_COUNTRY"
 min_rows = 180
 max_shrink = 0.05
+
+[who.about]
+name = "World Health Organization"
+title = "WHO regions"
+groupings = """\
+  the six WHO regions, coded AFR, AMR, EUR, EMR, SEAR and WPR, with every country, \
+  territory and area WHO places in one"""
+page = "https://www.who.int/about/who-we-are/regional-offices"
+licence = """\
+  no licence named; WHO's terms for its datasets allow use with attribution to \
+  WHO, need WHO's written authorization for any alteration, and exclude use \
+  promoting a commercial enterprise (whether they cover xMart REFMART is not yet \
+  checked)"""
+terms = "https://www.who.int/about/policies/publishing/data-policy/terms-and-conditions"
+update_cycle = "not stated by the agency"
+citation = """\
+  WHO, WHO regions (reference data, table REF_GROUPS_CURRENT, groups of type \
+  WHO_REGION), 2026. https://xmart-api-public.who.int/REFMART/REF_GROUPS_CURRENT."""
+checked = 2026-12-19
 
 # WHO's World malaria report, Annex 3A: the malaria-endemic countries and
 # areas. A spreadsheet at a fixed address; {edition} is the report's year,
@@ -312,6 +720,26 @@ m49_url = "https://unstats.un.org/UNSDWebsiteAPI/Home/get-m49"
 min_rows = 60
 max_shrink = 0.15
 
+[wmr.about]
+name = "World Health Organization"
+title = "malaria-endemic countries and areas, World malaria report Annex 3A"
+groupings = "malaria-endemic countries and areas, as a membership indicator"
+page = """\
+  https://www.who.int/teams/global-malaria-programme/reports/world-malaria-report-2026"""
+licence = """\
+  not yet checked for this report; WHO publications are generally under CC \
+  BY-NC-SA 3.0 IGO"""
+terms = "https://www.who.int/about/policies/publishing/copyright"
+update_cycle = """\
+  not stated by the agency on the report page; the code expects a new edition each \
+  December"""
+citation = """\
+  World malaria report 2026: ten years of progress and challenges towards the \
+  targets of the global technical strategy. World Health Organization; 2026. Annex \
+  3A, Malaria endemic countries and areas. \
+  https://www.who.int/teams/global-malaria-programme/reports/world-malaria-report-2026."""
+checked = 2026-12-19
+
 # WHO's Member States and Associate Members: its reference data API (xMart
 # REFMART), which gives every country, territory and area WHO lists a legal
 # status in WHO. Member States are status M, Associate Members status A. See
@@ -325,6 +753,23 @@ url = "https://xmart-api-public.who.int/REFMART/REF_COUNTRY"
 min_rows = 190
 max_shrink = 0.02
 
+[who_members.about]
+name = "World Health Organization"
+title = "WHO Member States"
+groupings = "WHO Member States, as a membership indicator"
+page = "https://www.who.int/countries"
+licence = """\
+  no licence named; WHO's terms for its datasets allow use with attribution to \
+  WHO, need WHO's written authorization for any alteration, and exclude use \
+  promoting a commercial enterprise (whether they cover xMart REFMART is not yet \
+  checked)"""
+terms = "https://www.who.int/about/policies/publishing/data-policy/terms-and-conditions"
+update_cycle = "when a State joins or leaves WHO; how often is not stated"
+citation = """\
+  WHO, WHO Member States (reference data, table REF_COUNTRY, legal status M), \
+  2026. https://xmart-api-public.who.int/REFMART/REF_COUNTRY."""
+checked = 2026-12-19
+
 # Associate Members are few (three in December 2026), so any loss holds the
 # source; a real change goes through `accept`.
 [who_associates]
@@ -335,6 +780,25 @@ enabled = true
 url = "https://xmart-api-public.who.int/REFMART/REF_COUNTRY"
 min_rows = 1
 max_shrink = 0.05
+
+[who_associates.about]
+name = "World Health Organization"
+title = "WHO Associate Members"
+groupings = "WHO's Associate Members, as a membership indicator"
+page = "https://www.who.int/countries"
+licence = """\
+  no licence named; WHO's terms for its datasets allow use with attribution to \
+  WHO, need WHO's written authorization for any alteration, and exclude use \
+  promoting a commercial enterprise (whether they cover xMart REFMART is not yet \
+  checked)"""
+terms = "https://www.who.int/about/policies/publishing/data-policy/terms-and-conditions"
+update_cycle = """\
+  when the World Health Assembly admits an Associate Member, or one becomes a \
+  Member State; how often is not stated"""
+citation = """\
+  WHO, WHO Associate Members (reference data, table REF_COUNTRY, legal status A), \
+  2026. https://xmart-api-public.who.int/REFMART/REF_COUNTRY."""
+checked = 2026-12-19
 
 [world_bank]
 agency = "WORLD_BANK"
@@ -362,6 +826,30 @@ max_shrink = 0.05
 # being too slow.
 budget_seconds = 720
 
+[world_bank.about]
+name = "World Bank"
+title = "country classifications and analytical groups"
+groupings = """\
+  region, income level, lending status (IBRD, Blend, IDA), administrative region, \
+  and analytical groups as membership indicators: FCV situations, HIPC, small \
+  states, OECD members, European Union, euro area, Arab World, \
+  demographic-dividend groups and others"""
+page = """\
+  https://datahelpdesk.worldbank.org/knowledgebase/articles/906519-world-bank-country-and-lending-groups"""
+licence = """\
+  CC BY 4.0, the default licence for datasets the World Bank produces (whether the \
+  Data Catalog gives the classifications that licence is not yet checked)"""
+terms = "https://datacatalog.worldbank.org/public-licenses"
+update_cycle = """\
+  income groups are assigned on 1 July each year and stay fixed for the fiscal \
+  year; lending categories can change at any time; analytical groups not yet \
+  checked"""
+citation = """\
+  World Bank (2026). World Bank Country and Lending Groups, fiscal year 2027. \
+  https://datahelpdesk.worldbank.org/knowledgebase/articles/906519-world-bank-country-and-lending-groups. \
+  Read through the World Bank API, https://api.worldbank.org/v2/country."""
+checked = 2026-12-19
+
 # ---------------------------------------------------------------------------
 # The five UN regional commissions: their members and the subregions each
 # publishes. Kept by hand, one file per commission; each static/<id>.md says
@@ -379,6 +867,24 @@ rows = 39
 min_rows = 39
 max_shrink = 0.05
 
+[eca.about]
+name = "Economic Commission for Africa"
+title = "subregions of its subregional offices"
+groupings = """\
+  the subregions of ECA's subregional offices: Central, Eastern, North and \
+  Southern Africa (West Africa's list was not found)"""
+page = "https://www.uneca.org/our-work/subregional-offices"
+licence = """\
+  no licence named; the United Nations website terms allow personal, \
+  non-commercial use, with no right to redistribute or create derivative works"""
+terms = "https://www.uneca.org/about-us/terms-use"
+update_cycle = "not yet checked"
+citation = """\
+  Economic Commission for Africa (2026). Subregional offices. \
+  https://www.uneca.org/our-work/subregional-offices, and the office pages listed \
+  in static/eca.md."""
+checked = 2026-12-19
+
 [ece]
 agency = "ECE"
 country_id = "name, coded by hand"
@@ -389,6 +895,20 @@ url = "https://unece.org/member-states"
 rows = 56
 min_rows = 56
 max_shrink = 0.05
+
+[ece.about]
+name = "Economic Commission for Europe"
+title = "member States"
+groupings = "member States"
+page = "https://unece.org/member-states"
+licence = "not yet checked: the site does not answer a program"
+terms = "not yet checked"
+update_cycle = "not yet checked: the site does not answer a program"
+citation = """\
+  Economic Commission for Europe. Member States. https://unece.org/member-states. \
+  Internet Archive copy of 1 October 2025: \
+  https://web.archive.org/web/20251001215609/https://unece.org/member-states."""
+checked = 2026-12-19
 
 [eclac]
 agency = "ECLAC"
@@ -401,6 +921,22 @@ rows = 60
 min_rows = 60
 max_shrink = 0.05
 
+[eclac.about]
+name = "Economic Commission for Latin America and the Caribbean"
+title = "member States and associate members"
+groupings = "member States and associate members"
+page = "https://www.cepal.org/en/about/member-states-and-associate-members"
+licence = "not yet checked: the site does not answer a program"
+terms = "not yet checked"
+update_cycle = "not yet checked: the site does not answer a program"
+citation = """\
+  Economic Commission for Latin America and the Caribbean. Member States and \
+  associate members. \
+  https://www.cepal.org/en/about/member-states-and-associate-members. Internet \
+  Archive copy of 6 October 2026: \
+  https://web.archive.org/web/20261006175046/https://www.cepal.org/en/about/member-states-and-associate-members."""
+checked = 2026-12-19
+
 [escap]
 agency = "ESCAP"
 country_id = "name, coded by hand"
@@ -412,6 +948,22 @@ rows = 119
 min_rows = 119
 max_shrink = 0.05
 
+[escap.about]
+name = "Economic and Social Commission for Asia and the Pacific"
+title = "members, associate members and subregions"
+groupings = """\
+  members and associate members, and the five subregions of ESCAP's subregional \
+  offices"""
+page = "https://www.unescap.org/about/member-states"
+licence = "not yet checked: the pages read link no terms of use"
+terms = "not yet checked"
+update_cycle = "not yet checked"
+citation = """\
+  Economic and Social Commission for Asia and the Pacific (2026). [ESCAP members \
+  and associate members]. https://www.unescap.org/about/member-states, and the \
+  five subregional office pages listed in static/escap.md."""
+checked = 2026-12-19
+
 [escwa]
 agency = "ESCWA"
 country_id = "name, coded by hand"
@@ -422,3 +974,25 @@ url = "https://www.unescwa.org/about/member-states"
 rows = 68
 min_rows = 68
 max_shrink = 0.05
+
+[escwa.about]
+name = "Economic and Social Commission for Western Asia"
+title = "member States and Arab subregions"
+groupings = """\
+  member States, and the Arab region and subregions of the Arab Sustainable \
+  Development Report 2024"""
+page = "https://www.unescwa.org/about/member-states"
+licence = "not yet checked: the site does not answer a program"
+terms = "not yet checked"
+update_cycle = """\
+  not yet checked: the site does not answer a program; the subregions are those of \
+  the Arab Sustainable Development Report 2024"""
+citation = """\
+  Economic and Social Commission for Western Asia. Our Member States. \
+  https://www.unescwa.org/about/member-states (Internet Archive copy of 14 May \
+  2026: \
+  https://web.archive.org/web/20260514033704/https://unescwa.org/about/member-states). \
+  Economic and Social Commission for Western Asia (2024). Arab Sustainable \
+  Development Report 2024, Note to the reader. \
+  https://asdr-2024.unescwa.org/reports/NOTE%20TO%20THE%20READER.pdf."""
+checked = 2026-12-19

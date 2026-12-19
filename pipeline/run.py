@@ -502,6 +502,11 @@ def run(config: dict, data_dir: Path, fetchers: dict, today: str,
     wrote |= store.write_if_changed(data_dir / COMBINED, store.dumps(combined))
     wrote |= store.write_if_changed(data_dir / ALERTS, store.dumps_json(alerts))
     wrote |= store.write_if_changed(data_dir / PROVENANCE, store.dumps_json(provenance))
+    # The catalogue imports this module, so it is imported here, at the end.
+    from . import catalogue
+    m49_rows = store.read(data_dir / REFERENCE_DIR / f"{M49}.csv") or []
+    for name, data in catalogue.files(config, {**by_source, M49: m49_rows}, provenance).items():
+        wrote |= store.write_if_changed(data_dir / name, data)
     report.files_changed = wrote
     return report
 

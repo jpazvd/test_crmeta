@@ -4,6 +4,7 @@ Run from the repository root:  python -m unittest discover -s tests
 """
 import io
 import json
+import os
 import sqlite3
 import sys
 import tempfile
@@ -16,14 +17,19 @@ from unittest import mock
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 
-from pipeline import (alerts, cli, http, name_check, names, run as run_module,  # noqa: E402
-                      sources_doc, sqlite_build, store, validate)
+from pipeline import (alerts, catalogue, cli, fact_sheets, http, name_check,  # noqa: E402
+                      names, run as run_module, sources_doc, sqlite_build, store, validate)
 from pipeline.http import FetchError  # noqa: E402
 from pipeline.schema import COLUMNS, Partial, sort_rows  # noqa: E402
 from pipeline.sources import (au, bis, fao, m49, oecd, static, uis, unctad, unicef, unsd,  # noqa: E402
                               who, world_bank)
 
 FIXTURES = ROOT / "tests" / "fixtures"
+
+#: The daily workflow sets this: there documentation that lags sources.toml
+#: warns, in a step of its own, instead of stopping the data refresh.
+SKIP_DOC_CHECKS = unittest.skipIf(os.environ.get("SKIP_DOC_CHECKS"),
+                                  "the daily run checks the documentation in a step that warns")
 WB = world_bank.parse((FIXTURES / "world_bank.json").read_bytes())
 WHO = who.parse_regions(json.loads((FIXTURES / "who_groups.json").read_bytes())["value"],
                         json.loads((FIXTURES / "who_countries.json").read_bytes())["value"])
@@ -548,6 +554,7 @@ class SourcesPage(unittest.TestCase):
     def setUp(self):
         self.config = run_module.load_config(ROOT / "sources.toml")
 
+    @SKIP_DOC_CHECKS
     def test_the_page_is_what_sources_toml_gives(self):
         # If this fails: python -m pipeline sources-doc, then commit docs/SOURCES.md.
         self.assertEqual((ROOT / sources_doc.PAGE).read_text(encoding="utf-8"),
@@ -565,10 +572,11 @@ class SourcesPage(unittest.TestCase):
         for source, settings in self.config.items():
             with self.subTest(source=source):
                 found = run_module.contact(settings)
+                cell = f"| [{source}](sources/{source}.md) |"
                 rows = [line for heading, body in sections.items() for line in body.splitlines()
-                        if line.startswith(f"| {source} |")]
+                        if line.startswith(cell)]
                 self.assertEqual(len(rows), 1)
-                self.assertIn(f"| {source} |", sections[found.by])
+                self.assertIn(cell, sections[found.by])
                 for url in found.addresses.values():
                     self.assertIn(url, rows[0])
                 for kept in (found.file, found.notes):
@@ -578,16 +586,187 @@ class SourcesPage(unittest.TestCase):
 
     def test_the_command_writes_the_page_and_its_check_finds_a_stale_one(self):
         with tempfile.TemporaryDirectory() as tmp:
-            page = Path(tmp) / "SOURCES.md"
-            args = ["sources-doc", "--config", str(ROOT / "sources.toml"), "--page", str(page)]
+            root = Path(tmp)
+            config = root / "sources.toml"
+            config.write_text('[x]\nagency = "X"\nenabled = true\nread_from = "API (JSON)"\n'
+                              'country_id = "ISO3"\nurl = "https://x.example/"\nmin_rows = 5\n'
+                              '[x.about]\nname = "Agency X"\ntitle = "its groups"\n'
+                              'groupings = "two groups"\npage = "https://x.example/groups"\n'
+                              'licence = "CC BY 4.0"\nterms = "https://x.example/terms"\n'
+                              'update_cycle = "yearly"\ncitation = "Agency X (2026)."\n'
+                              'checked = 2026-12-19\n', encoding="utf-8")
+            readme = root / "README.md"
+            readme.write_text("# r\n\n<!-- sources table: begin -->\nold\n"
+                              "<!-- sources table: end -->\n", encoding="utf-8")
+            page, sheet = root / "docs" / "SOURCES.md", root / "docs" / "sources" / "x.md"
+            args = ["sources-doc", "--config", str(config), "--page", str(page), "--root", tmp]
+            check = lambda: cli.main(args + ["--check"])
             with mock.patch("sys.stdout", io.StringIO()):
-                self.assertEqual(cli.main(args + ["--check"]), 1)      # no page yet
+                self.assertEqual(check(), 1)                       # no page, no sheet yet
                 self.assertEqual(cli.main(args), 0)
-                self.assertEqual(cli.main(args + ["--check"]), 0)
+                self.assertEqual(check(), 1)                       # the sheet is not written
+                sheet.write_text(sheet.read_text(encoding="utf-8").replace(
+                    fact_sheets.PLACEHOLDER, "Written."), encoding="utf-8")
+                self.assertEqual(check(), 0)
                 page.write_text(page.read_text(encoding="utf-8") + "edited by hand\n",
                                 encoding="utf-8")
-                self.assertEqual(cli.main(args + ["--check"]), 1)
-            self.assertEqual(page.read_text(encoding="utf-8").count("edited by hand"), 1)
+                self.assertEqual(check(), 1)
+                self.assertEqual(cli.main(args), 0)
+                stale = sheet.read_text(encoding="utf-8").replace("at least 5 rows",
+                                                                  "at least 9 rows")
+                sheet.write_text(stale, encoding="utf-8")
+                self.assertEqual(check(), 1)                       # its facts were edited
+                self.assertEqual(cli.main(args), 0)
+                self.assertEqual(check(), 0)
+                config.write_text(config.read_text(encoding="utf-8").replace(
+                    'citation = "Agency X (2026)."\n', ""), encoding="utf-8")
+                with mock.patch("sys.stdout", io.StringIO()) as out:
+                    self.assertEqual(check(), 1)                   # an about field is missing
+                self.assertIn("sources.toml: x: about.citation is missing", out.getvalue())
+            self.assertNotIn("edited by hand", page.read_text(encoding="utf-8"))
+            written = sheet.read_text(encoding="utf-8")
+            self.assertIn("at least 5 rows", written)
+            self.assertIn("Written.", written)                     # the hand text stays
+            self.assertTrue(written.startswith("# Agency X: its groups (`x`)\n"))
+            self.assertIn("| citation | Agency X (2026). |", written)
+            self.assertIn("| Agency X | [x](docs/sources/x.md) | API (JSON) | two groups |",
+                          readme.read_text(encoding="utf-8"))
+
+    @SKIP_DOC_CHECKS
+    def test_the_readme_table_of_sources_is_what_sources_toml_gives(self):
+        # If this fails: python -m pipeline sources-doc, then commit README.md.
+        readme = (ROOT / sources_doc.README).read_text(encoding="utf-8")
+        self.assertEqual(fact_sheets.block(readme, sources_doc.README_TABLE),
+                         sources_doc.readme_table(self.config))
+
+    def test_the_readme_table_has_every_source_but_the_m49_list_once(self):
+        table = sources_doc.readme_table(self.config)
+        for source in self.config:
+            with self.subTest(source=source):
+                self.assertEqual(table.count(f"[{source}](docs/sources/{source}.md)"),
+                                 0 if source == run_module.M49 else 1)
+
+    def test_the_page_links_each_source_to_its_fact_sheet(self):
+        text = sources_doc.page(self.config)
+        for source in self.config:
+            with self.subTest(source=source):
+                self.assertIn(f"| [{source}](sources/{source}.md) |", text)
+
+
+class FactSheets(unittest.TestCase):
+    """docs/sources/<source>.md: one sheet per source, its facts written from sources.toml."""
+
+    STATIC = {"agency": "ADB", "enabled": True, "read_from": "list kept by hand",
+              "country_id": "name, coded by hand", "file": "static/adb.csv", "rows": 69,
+              "min_rows": 69, "url": "https://www.adb.org/about"}
+
+    @SKIP_DOC_CHECKS
+    def test_every_source_has_a_written_sheet_whose_facts_are_current(self):
+        # If this fails: python -m pipeline sources-doc, then write what it lists.
+        self.assertEqual(fact_sheets.problems(run_module.load_config(ROOT / "sources.toml"),
+                                              ROOT), [])
+
+    def test_a_new_sheet_has_every_section_both_blocks_and_placeholders(self):
+        text = fact_sheets.new_sheet("adb", self.STATIC, ROOT)
+        self.assertEqual(fact_sheets.headings(text), [h for h, _ in fact_sheets.SECTIONS])
+        self.assertEqual(fact_sheets.block(text, fact_sheets.FACTS),
+                         fact_sheets.facts("adb", self.STATIC, ROOT))
+        self.assertIsNotNone(fact_sheets.block(text, fact_sheets.SNAPSHOT))
+        # The opening paragraph, seven sections, and the note after the snapshot; the
+        # terms and citation come from the about record.
+        self.assertEqual(text.count(fact_sheets.PLACEHOLDER), 9)
+        self.assertIsNotNone(fact_sheets.block(text, fact_sheets.ABOUT_BLOCK))
+
+    def test_the_facts_name_the_way_the_files_the_code_and_every_check(self):
+        text = fact_sheets.facts("adb", self.STATIC, ROOT)
+        for expected in ("| contacted by | static: CSV file in this repository",
+                         "| copied from | <https://www.adb.org/about> |",
+                         "[`static/adb.csv`](../../static/adb.csv)",
+                         "[`static/adb.md`](../../static/adb.md)",
+                         "| read by | `pipeline/sources/static.py`, function `fetch` |",
+                         "exactly 69 rows, the number its table states; at least 69 rows",
+                         "| read daily | yes |"):
+            self.assertIn(expected, text)
+        # A file in this repository is read at once: no time budget is named.
+        self.assertNotIn("seconds", text)
+        api = fact_sheets.facts("x", {"agency": "X", "read_from": "API (JSON)",
+                                      "url": "https://a.example/"}, ROOT)
+        self.assertIn("within 600 seconds, retries included (the default) |", api)
+        self.assertIn("no more than 5% of its published rows lost", api)
+        # The M49 list is held only when it comes back short or late.
+        m49 = fact_sheets.facts("m49", {"agency": "UNSD", "read_from": "API (JSON)",
+                                        "url": "https://a.example/", "min_rows": 200}, ROOT)
+        self.assertIn("| checks | at least 200 rows; an answer within 600 seconds", m49)
+        self.assertNotIn("lost in one run", m49)
+        wb = fact_sheets.facts("world_bank", {"agency": "WORLD_BANK", "read_from": "API (JSON)",
+                                              "url": "https://a.example/", "groups": ["A", "B"],
+                                              "groups_url": "https://a.example/{code}",
+                                              "budget_seconds": 720, "max_unmapped": 7}, ROOT)
+        for expected in ("| groups queried | 2, listed as `groups` in `sources.toml` |",
+                         "`groups_url`: `https://a.example/{code}` (the run fills in",
+                         "at least 1 row;",
+                         "within 720 seconds, retries included |",
+                         "no more than 7 entries",
+                         "| tested in | `tests/test_pipeline.py` |",
+                         "| read daily | no: `enabled = false` |"):
+            self.assertIn(expected, wb)
+
+    def test_a_refresh_keeps_the_hand_text_and_rewrites_only_the_facts(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            config = {"adb": self.STATIC}
+            path = fact_sheets.sheet_path(root, "adb")
+            path.parent.mkdir(parents=True)
+            text = fact_sheets.new_sheet("adb", self.STATIC, root).replace(
+                fact_sheets.PLACEHOLDER, "By hand.")
+            path.write_text(text.replace("exactly 69 rows", "exactly 70 rows"), encoding="utf-8")
+            self.assertEqual(fact_sheets.problems(config, root),
+                             ["docs/sources/adb.md: its facts are not what sources.toml gives"])
+            fixed = fact_sheets.sheets(config, root)[path]
+            self.assertEqual(fixed, text)
+            (root / "docs" / "sources" / "gone.md").write_text("old", encoding="utf-8")
+            path.write_text(fixed.replace("## History", "## Story"), encoding="utf-8")
+            found = fact_sheets.problems(config, root)
+            self.assertEqual(len(found), 2)
+            self.assertIn("docs/sources/adb.md: its sections are not, in order:", found[0])
+            self.assertEqual(found[1], "docs/sources/gone.md: no such source in sources.toml")
+
+    def test_the_about_record_writes_the_title_and_its_block(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            settings = dict(self.STATIC, about=dict(Catalogue.ABOUT))
+            path = fact_sheets.sheet_path(root, "adb")
+            path.parent.mkdir(parents=True)
+            text = fact_sheets.sheet("adb", settings, root).replace(fact_sheets.PLACEHOLDER,
+                                                                    "By hand.")
+            path.write_text(text, encoding="utf-8")
+            self.assertEqual(fact_sheets.problems({"adb": settings}, root), [])
+            self.assertTrue(text.startswith("# World Health Organization: WHO regions (`adb`)\n"))
+            self.assertIn("| licence or terms for reuse | CC BY-NC-SA 3.0 IGO |", text)
+            changed = dict(settings, about=dict(Catalogue.ABOUT, licence="CC BY 4.0",
+                                                title="Regions"))
+            self.assertEqual(fact_sheets.problems({"adb": changed}, root), [
+                "docs/sources/adb.md: its about block is not what sources.toml gives",
+                "docs/sources/adb.md: its title is not what the about record gives"])
+            fixed = fact_sheets.sheets({"adb": changed}, root)[path]
+            self.assertTrue(fixed.startswith("# World Health Organization: Regions (`adb`)\n"))
+            self.assertIn("| licence or terms for reuse | CC BY 4.0 |", fixed)
+            self.assertNotIn("CC BY-NC-SA", fixed)
+            self.assertEqual(fixed.count("By hand."), text.count("By hand."))
+
+    def test_the_snapshot_counts_each_classification_and_group(self):
+        text = fact_sheets.snapshot("who", WHO, {"last_changed": "2026-12-18"})
+        self.assertIn("4 rows: 3 groups in 1 classification, covering 4 countries and areas. "
+                      "The rows last changed on 2026-12-18.", text)
+        self.assertIn("| `WHO_REG_GLOBAL` | WHO regions | 3 | 4 | 4 |", text)
+        self.assertIn("| `WHO_REG_GLOBAL` | `AFR` | Africa | 2 |", text)
+        self.assertIn("Every group:", text)
+        self.assertNotIn("<details>", text)
+        many = [dict(WHO[0], native_aggregate_code=f"G{i}", native_aggregate_name=f"G {i}")
+                for i in range(13)]
+        self.assertIn("<details><summary>Every group (13)</summary>",
+                      fact_sheets.snapshot("who", many, {}))
+        self.assertIn("1 group in", fact_sheets.snapshot("who", WHO[:1], {}))
 
 
 class Retries(unittest.TestCase):
@@ -1342,7 +1521,7 @@ class Runs(unittest.TestCase):
         self.assertTrue(lines[-1].startswith("world_bank: changed in "), lines)
         self.assertTrue(lines[-1].endswith("; held: WB_LENDING"), lines)
 
-    def test_a_new_address_with_the_same_rows_updates_only_the_provenance_url(self):
+    def test_a_new_address_with_the_same_rows_updates_only_where_addresses_are_kept(self):
         self.go(returning(WHO))
         before = self.snapshot()
         config = dict(CONFIG, who=dict(CONFIG["who"], url="who-api://"))
@@ -1352,7 +1531,9 @@ class Runs(unittest.TestCase):
         self.assertFalse(report.data_changed)
         self.assertTrue(report.files_changed)
         after = self.snapshot()
-        self.assertEqual({k for k in after if after[k] != before[k]}, {"provenance.json"})
+        # provenance.json and the catalogue keep each source's address; nothing else changes.
+        self.assertEqual({k for k in after if after[k] != before[k]},
+                         {"provenance.json", "catalogue.json", "catalogue.csv"})
         old = json.loads(before["provenance.json"])["who"]
         new = json.loads(after["provenance.json"])["who"]
         self.assertEqual(new, dict(old, url="who-api://"))
@@ -1410,6 +1591,115 @@ class Runs(unittest.TestCase):
         finally:
             connection.close()
         self.assertEqual((count, in_db, sources), (len(WHO) + len(WB),) * 2 + (2,))
+
+
+class Catalogue(unittest.TestCase):
+    """catalogue.json, catalogue.csv and catalogue_classifications.csv on the data branch."""
+
+    ABOUT = {"name": "World Health Organization", "title": "WHO regions",
+             "groupings": "the six WHO regions", "page": "https://www.who.int/about",
+             "licence": "CC BY-NC-SA 3.0 IGO", "terms": "https://www.who.int/terms",
+             "update_cycle": catalogue.NOT_CHECKED, "citation": "WHO, \"Regions\",\n2026.",
+             "checked": __import__("datetime").date(2026, 12, 19)}
+
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.data = Path(self.tmp.name) / "data"
+
+    def tearDown(self):
+        self.tmp.cleanup()
+
+    def go(self, config):
+        fetchers = {"who": returning(WHO), "world_bank": returning(WB)}
+        return run_module.run(config, self.data, fetchers, "2026-01-01")
+
+    def test_the_run_writes_every_source_in_three_files(self):
+        self.go(dict(CONFIG, who=dict(CONFIG["who"], about=self.ABOUT)))
+        whole = json.loads((self.data / "catalogue.json").read_text(encoding="utf-8"))
+        self.assertEqual(whole["schema_version"], 1)
+        self.assertEqual([e["source"] for e in whole["sources"]], ["planned", "who", "world_bank"])
+        who_entry = whole["sources"][1]
+        self.assertEqual((who_entry["name"], who_entry["checked"], who_entry["contacted_by"],
+                          who_entry["rows"], who_entry["last_changed"], who_entry["read_daily"]),
+                         ("World Health Organization", "2026-12-19", "API", 4, "2026-01-01", True))
+        self.assertEqual(who_entry["classifications"],
+                         [{"aggregate_type_id": "WHO_REG_GLOBAL", "aggregate_type": "WHO regions",
+                           "groups": 3, "countries": 4}])
+        self.assertEqual(whole["sources"][0]["read_daily"], False)
+        rows = store.read(self.data / "catalogue.csv")
+        self.assertEqual(tuple(rows[0]), catalogue.CSV_COLUMNS)
+        row = next(r for r in rows if r["source"] == "who")
+        self.assertEqual((row["read_daily"], row["rows"], row["url"], row["classifications"],
+                          row["citation"]), ("yes", "4", "who://", "1", 'WHO, "Regions", 2026.'))
+        kinds = store.read(self.data / "catalogue_classifications.csv")
+        self.assertEqual(tuple(kinds[0]), catalogue.CLASSIFICATION_COLUMNS)
+        self.assertEqual({(k["source"], k["aggregate_type_id"]) for k in kinds} >=
+                         {("who", "WHO_REG_GLOBAL"), ("world_bank", "WB_INCOME")}, True)
+
+    def test_the_m49_list_is_in_the_catalogue_with_its_rows(self):
+        config = dict(CONFIG, m49={"agency": "UNSD", "enabled": True, "url": "m49://",
+                                   "min_rows": 2})
+        fetchers = {"m49": lambda s: m49.parse(M49), "who": returning(WHO),
+                    "world_bank": returning(WB)}
+        run_module.run(config, self.data, fetchers, "2026-01-01")
+        whole = json.loads((self.data / "catalogue.json").read_text(encoding="utf-8"))
+        entry = next(e for e in whole["sources"] if e["source"] == "m49")
+        self.assertEqual((entry["rows"], entry["published_file"], entry["classifications"]),
+                         (3, "reference/m49.csv", []))
+
+    def test_the_csv_gives_the_main_address_once(self):
+        settings = dict(CONFIG["who"], about=self.ABOUT, names_url="https://n.example/")
+        row = catalogue._row(catalogue.entry("who", settings, WHO, {}))
+        self.assertEqual((row["url"], row["other_addresses"]),
+                         ("who://", "names_url: https://n.example/"))
+
+    def test_no_value_breaks_a_line_of_the_csv(self):
+        self.go(dict(CONFIG, who=dict(CONFIG["who"], about=self.ABOUT)))
+        raw = (self.data / "catalogue.csv").read_bytes()
+        self.assertEqual(raw.count(b"\n"), 4)               # the header and three sources
+        self.assertNotIn(b"\r", raw)
+
+    def test_the_files_a_client_reads_keep_their_columns(self):
+        # A client in R, Stata or Python relies on these. Add a field, never rename or
+        # remove one, and raise SCHEMA_VERSION when you add one.
+        self.assertEqual(catalogue.SCHEMA_VERSION, 1)
+        self.assertEqual(catalogue.CSV_COLUMNS, (
+            "source", "source_agency", "name", "title", "groupings", "page", "licence", "terms",
+            "update_cycle", "citation", "checked", "read_daily", "contacted_by", "format", "url",
+            "other_addresses", "hand_kept_file", "country_id", "fact_sheet", "published_file",
+            "rows", "last_changed", "classifications"))
+        self.assertEqual(catalogue.CLASSIFICATION_COLUMNS,
+                         ("source", "aggregate_type_id", "aggregate_type", "groups", "countries"))
+        entry = catalogue.entry("who", dict(CONFIG["who"], about=self.ABOUT), WHO, {})
+        self.assertEqual(sorted(entry), sorted([
+            "source", "source_agency", *catalogue.ABOUT, "read_daily", "contacted_by", "format",
+            "addresses", "hand_kept_file", "country_id", "fact_sheet", "published_file", "rows",
+            "last_changed", "classifications"]))
+
+    def test_a_second_run_leaves_the_catalogue_as_it_was(self):
+        config = dict(CONFIG, who=dict(CONFIG["who"], about=self.ABOUT))
+        self.go(config)
+        first = {n: (self.data / n).read_bytes() for n in
+                 ("catalogue.json", "catalogue.csv", "catalogue_classifications.csv")}
+        self.go(config)
+        self.assertEqual({n: (self.data / n).read_bytes() for n in first}, first)
+
+    def test_the_about_check_finds_each_kind_of_mistake(self):
+        good = dict(self.ABOUT)
+        self.assertEqual(catalogue.problems({"who": {"about": good}}), [])
+        self.assertEqual(catalogue.problems({"who": {}}), ["who: has no `about` table"])
+        bad = dict(good, page="http://who.int", terms="soon", checked="19 Dec", extra="x")
+        del bad["citation"]
+        self.assertEqual(catalogue.problems({"who": {"about": bad}}), [
+            "who: about.citation is missing",
+            "who: about.extra is not a field of the about record",
+            "who: about.page is not an https address",
+            'who: about.terms is neither an https address nor "not yet checked"',
+            "who: about.checked is not a date (write it as 2026-12-19)"])
+
+    @SKIP_DOC_CHECKS
+    def test_every_source_in_sources_toml_has_a_complete_about_record(self):
+        self.assertEqual(catalogue.problems(run_module.load_config(ROOT / "sources.toml")), [])
 
 
 class Issues(unittest.TestCase):
