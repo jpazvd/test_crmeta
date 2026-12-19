@@ -159,33 +159,43 @@ all. The way of contact comes from `read_from` in `sources.toml`;
 `docs/SOURCES.md` is written from that file by `python -m pipeline
 sources-doc`, and the offline tests fail if the two disagree.
 
-| source | contacted by | groupings |
-| --- | --- | --- |
-| World Bank | API (JSON) | region, income level, lending status (IBRD, Blend, IDA), administrative region, and 31 analytical groups as membership indicators: FCV situations, HIPC, small states, OECD members, European Union, euro area, Arab World, demographic-dividend groups and others |
-| WHO | API (JSON; reference data, xMart REFMART) | the six WHO regions, coded AFR, AMR, EUR, EMR, SEAR and WPR, with every country, territory and area WHO places in one |
-| WHO | API (JSON; reference data, xMart REFMART) | the 194 WHO Member States and the three Associate Members (Faroe Islands, Puerto Rico, Tokelau), each as a membership indicator (the regions also cover territories that are neither) |
-| WHO World malaria report | other (Excel file: Annex 3A of the latest edition) | malaria-endemic countries and areas, as a membership indicator |
-| Gavi, the Vaccine Alliance | HTML (two web pages) | countries eligible for Gavi support, by phase: initial self-financing, preparatory transition, accelerated transition; and Gavi's partner countries (eligible now or formerly), by region |
-| UNFPA | static (list kept by hand) | the six UNFPA regions |
-| UNICEF (nutrition) | static (list kept by hand) | vitamin A supplementation priority countries, as a membership indicator |
-| UN regional commissions (ECA, ECE, ECLAC, ESCAP, ESCWA) | static (lists kept by hand) | members and associate members of ECE, ECLAC, ESCAP and ESCWA; the subregions ECA, ESCAP and ESCWA publish |
-| UN Statistics Division | API (JSON) | SDG regions, continental (M49) regions, the older MDG regions, LDC, LLDC, SIDS and their sub-groups |
-| UNICEF | API (SDMX, as CSV; data warehouse) | reporting regions, programme regions, two Strategic Plan groups |
-| OECD | API (SDMX, as XML) | fragile contexts |
-| UNESCO Institute for Statistics | other (zip of CSV files, the bulk download) | UIS regions, UNESCO's SIDS list |
-| BIS | API (SDMX, as JSON) | advanced economies, emerging market and developing economies, offshore centres, and their regional sub-groups |
-| UNCTAD | other (CSV file) | developing and developed economies by region, LDCs, LLDCs, SIDS, and the membership of the OECD, G20, G-77, European Union, BRICS, MERCOSUR and others (78 groups) |
-| African Union | HTML | the five African Union regions |
-| World Bank Group | HTML | member countries of IBRD, IDA, IFC, MIGA and ICSID |
-| Inter-American Development Bank | HTML (two web pages) | borrowing and non-borrowing member countries |
-| EBRD | HTML | shareholders |
-| Asian Infrastructure Investment Bank | other (JavaScript data file behind its members page) | regional, non-regional and prospective members |
-| Islamic Development Bank | HTML | member countries |
-| Caribbean Development Bank | HTML (two web pages) | borrowing and non-borrowing members |
-| New Development Bank | HTML | founding, new and prospective members |
-| Asian Development Bank | static (list kept by hand) | regional and nonregional members |
-| African Development Bank | static (list kept by hand) | regional and non-regional member countries |
-| FAO | HTML | Low-Income Food-Deficit Countries |
+<!-- sources table: begin -->
+_Written from the `about` records in [`sources.toml`](sources.toml) by `python -m pipeline sources-doc`; do not edit between the markers._
+
+| agency | source | contacted by | groupings |
+| --- | --- | --- | --- |
+| African Development Bank | [afdb](docs/sources/afdb.md) | static (kept by hand) | regional and non-regional member countries |
+| African Union | [au](docs/sources/au.md) | HTML | the five African Union regions |
+| Asian Development Bank | [adb](docs/sources/adb.md) | static (kept by hand) | regional and nonregional members |
+| Asian Infrastructure Investment Bank | [aiib](docs/sources/aiib.md) | other (JavaScript data file behind a web page) | regional, non-regional and prospective members |
+| Bank for International Settlements | [bis](docs/sources/bis.md) | API (SDMX, as JSON) | advanced economies, emerging market and developing economies, offshore centres, and their regional sub-groups |
+| Caribbean Development Bank | [cdb](docs/sources/cdb.md) | HTML | borrowing and non-borrowing members |
+| Economic and Social Commission for Asia and the Pacific | [escap](docs/sources/escap.md) | static (kept by hand) | members and associate members, and the five subregions of ESCAP's subregional offices |
+| Economic and Social Commission for Western Asia | [escwa](docs/sources/escwa.md) | static (kept by hand) | member States, and the Arab region and subregions of the Arab Sustainable Development Report 2024 |
+| Economic Commission for Africa | [eca](docs/sources/eca.md) | static (kept by hand) | the subregions of ECA's subregional offices: Central, Eastern, North and Southern Africa (West Africa's list was not found) |
+| Economic Commission for Europe | [ece](docs/sources/ece.md) | static (kept by hand) | member States |
+| Economic Commission for Latin America and the Caribbean | [eclac](docs/sources/eclac.md) | static (kept by hand) | member States and associate members |
+| European Bank for Reconstruction and Development | [ebrd](docs/sources/ebrd.md) | HTML | shareholders |
+| Food and Agriculture Organization of the United Nations | [fao](docs/sources/fao.md) | HTML | Low-Income Food-Deficit Countries, as a membership indicator |
+| Gavi, the Vaccine Alliance | [gavi](docs/sources/gavi.md) | HTML | countries eligible for Gavi support, by phase: initial self-financing, preparatory transition, accelerated transition |
+| Gavi, the Vaccine Alliance | [gavi_partners](docs/sources/gavi_partners.md) | HTML | Gavi's partner countries (eligible now or formerly), by region |
+| Inter-American Development Bank | [idb](docs/sources/idb.md) | HTML | borrowing and non-borrowing member countries |
+| Islamic Development Bank | [isdb](docs/sources/isdb.md) | HTML | member countries |
+| New Development Bank | [ndb](docs/sources/ndb.md) | HTML | founding, new and prospective members |
+| Organisation for Economic Co-operation and Development | [oecd](docs/sources/oecd.md) | API (SDMX, as XML) | fragile contexts (contexts in high and extreme fragility), as a membership indicator |
+| UNESCO Institute for Statistics | [uis](docs/sources/uis.md) | other (zip of CSV files) | UIS regions, and UNESCO's list of small island developing States |
+| United Nations Children's Fund | [unicef](docs/sources/unicef.md) | API (SDMX, as CSV) | UNICEF reporting regions, programme regions and two Strategic Plan groups |
+| United Nations Children's Fund | [vas_priority](docs/sources/vas_priority.md) | static (kept by hand) | vitamin A supplementation priority countries, as a membership indicator |
+| United Nations Conference on Trade and Development | [unctad](docs/sources/unctad.md) | other (CSV file) | developing and developed economies by region, LDCs, LLDCs, SIDS, and the membership of the OECD, G20, G-77, European Union, BRICS, MERCOSUR and others |
+| United Nations Population Fund | [unfpa](docs/sources/unfpa.md) | static (kept by hand) | the six UNFPA regions |
+| United Nations Statistics Division | [unsd](docs/sources/unsd.md) | API (JSON) | SDG regions, continental (M49) regions, the older MDG regions, LDC, LLDC, SIDS and their sub-groups |
+| World Bank | [world_bank](docs/sources/world_bank.md) | API (JSON) | region, income level, lending status (IBRD, Blend, IDA), administrative region, and analytical groups as membership indicators: FCV situations, HIPC, small states, OECD members, European Union, euro area, Arab World, demographic-dividend groups and others |
+| World Bank Group | [wbg](docs/sources/wbg.md) | HTML | member countries of IBRD, IDA, IFC, MIGA and ICSID |
+| World Health Organization | [who](docs/sources/who.md) | API (JSON) | the six WHO regions, coded AFR, AMR, EUR, EMR, SEAR and WPR, with every country, territory and area WHO places in one |
+| World Health Organization | [who_associates](docs/sources/who_associates.md) | API (JSON) | WHO's Associate Members, as a membership indicator |
+| World Health Organization | [who_members](docs/sources/who_members.md) | API (JSON) | WHO Member States, as a membership indicator |
+| World Health Organization | [wmr](docs/sources/wmr.md) | other (Excel file) | malaria-endemic countries and areas, as a membership indicator |
+<!-- sources table: end -->
 
 One more query runs every day: the **UN M49 country list**. It is not a
 grouping. It stamps every row of every source with the country's M49 code,

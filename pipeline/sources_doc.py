@@ -1,10 +1,10 @@
-"""docs/SOURCES.md: how every source is contacted, written from sources.toml.
+"""docs/SOURCES.md and the README's table of sources, written from sources.toml.
 
-    python -m pipeline sources-doc            write the page
-    python -m pipeline sources-doc --check    exit 1 if the page is not what sources.toml gives
+    python -m pipeline sources-doc            write them (and the fact sheets' blocks)
+    python -m pipeline sources-doc --check    exit 1 if one is not what sources.toml gives
 
-The page is never edited by hand, so it cannot drift from the file the run
-reads: the offline tests compare the two.
+Neither is edited by hand, so neither can drift from the file the run reads:
+the offline tests compare them.
 """
 from __future__ import annotations
 
@@ -12,6 +12,29 @@ from .run import CONTACT, M49, NOT_STATED, contact, ways_count
 
 #: Where the page is kept, from the repository root.
 PAGE = "docs/SOURCES.md"
+#: The README, and the name of its block that lists the sources.
+README = "README.md"
+README_TABLE = "sources table"
+
+
+def _way(c) -> str:
+    """How a source is contacted, in a few words, for the README."""
+    return {"API": f"API ({c.format})", "HTML": "HTML", "static": "static (kept by hand)",
+            "other": f"other ({c.format})"}.get(c.by, c.by)
+
+
+def readme_table(config: dict) -> str:
+    """The README's table of sources: one row per source, by agency, from `about`."""
+    from .catalogue import about
+    rows = sorted(((about(settings)["name"] or settings.get("agency", ""), source, settings)
+                   for source, settings in config.items() if source != M49),
+                  key=lambda r: (r[0].lower(), r[1]))
+    lines = ["_Written from the `about` records in [`sources.toml`](sources.toml) by "
+             "`python -m pipeline sources-doc`; do not edit between the markers._", "",
+             "| agency | source | contacted by | groupings |", "| --- | --- | --- | --- |"]
+    lines += [f"| {name} | [{source}](docs/sources/{source}.md) | {_way(contact(settings))} "
+              f"| {about(settings)['groupings'] or 'not given'} |" for name, source, settings in rows]
+    return "\n".join(lines)
 
 
 def _address(url: str) -> str:
@@ -25,7 +48,9 @@ def _addresses(addresses: dict[str, str]) -> str:
 
 
 def _name(source: str, settings: dict) -> str:
-    return source if settings.get("enabled") else f"{source} (not enabled)"
+    """The source, linked to its fact sheet."""
+    name = f"[{source}](sources/{source}.md)"
+    return name if settings.get("enabled") else f"{name} (not enabled)"
 
 
 def page(config: dict) -> str:
@@ -48,7 +73,9 @@ def page(config: dict) -> str:
         + f". By way of contact: {ways_count(ways)}. Every address is public and needs no key.",
         "",
         "The summary of each daily run has a shorter version of this table, for the sources "
-        "that run read, with each source's main address (`url`) only.",
+        "that run read, with each source's main address (`url`) only. Each source's name "
+        "links to its fact sheet, in [`sources/`](sources/): what the agency publishes, what "
+        "this table carries, how it is read and checked, and how to check it by hand.",
         "",
         "## The four ways",
         "",

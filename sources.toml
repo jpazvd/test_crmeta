@@ -35,9 +35,11 @@
 # published for it, as catalogue.json and catalogue.csv on the data branch.
 #
 # The run summary shows the way of contact for every source, and
-# docs/SOURCES.md lists every source with every address. That page is written
-# from this file: after a change here, run `python -m pipeline sources-doc`
-# and commit the page (the offline tests fail until it matches).
+# docs/SOURCES.md lists every source with every address. Each source also has
+# a fact sheet, docs/sources/<source>.md, whose "At a glance" block is written
+# from this file. After a change here, run `python -m pipeline sources-doc`
+# and commit what it writes (the offline tests fail until the two match, and a
+# new source's sheet must be written by hand).
 #
 # A source that fails any check is HELD: its published file is left as it is,
 # the hold is recorded in alerts.json, and an issue is opened. To retire a

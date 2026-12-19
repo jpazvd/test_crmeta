@@ -17,8 +17,8 @@ from unittest import mock
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 
-from pipeline import (alerts, catalogue, cli, http, name_check, names,  # noqa: E402
-                      run as run_module, sources_doc, sqlite_build, store, validate)
+from pipeline import (alerts, catalogue, cli, fact_sheets, http, name_check,  # noqa: E402
+                      names, run as run_module, sources_doc, sqlite_build, store, validate)
 from pipeline.http import FetchError  # noqa: E402
 from pipeline.schema import COLUMNS, Partial, sort_rows  # noqa: E402
 from pipeline.sources import (au, bis, fao, m49, oecd, static, uis, unctad, unicef, unsd,  # noqa: E402
@@ -554,6 +554,7 @@ class SourcesPage(unittest.TestCase):
     def setUp(self):
         self.config = run_module.load_config(ROOT / "sources.toml")
 
+    @SKIP_DOC_CHECKS
     def test_the_page_is_what_sources_toml_gives(self):
         # If this fails: python -m pipeline sources-doc, then commit docs/SOURCES.md.
         self.assertEqual((ROOT / sources_doc.PAGE).read_text(encoding="utf-8"),
@@ -571,10 +572,11 @@ class SourcesPage(unittest.TestCase):
         for source, settings in self.config.items():
             with self.subTest(source=source):
                 found = run_module.contact(settings)
+                cell = f"| [{source}](sources/{source}.md) |"
                 rows = [line for heading, body in sections.items() for line in body.splitlines()
-                        if line.startswith(f"| {source} |")]
+                        if line.startswith(cell)]
                 self.assertEqual(len(rows), 1)
-                self.assertIn(f"| {source} |", sections[found.by])
+                self.assertIn(cell, sections[found.by])
                 for url in found.addresses.values():
                     self.assertIn(url, rows[0])
                 for kept in (found.file, found.notes):
@@ -584,16 +586,187 @@ class SourcesPage(unittest.TestCase):
 
     def test_the_command_writes_the_page_and_its_check_finds_a_stale_one(self):
         with tempfile.TemporaryDirectory() as tmp:
-            page = Path(tmp) / "SOURCES.md"
-            args = ["sources-doc", "--config", str(ROOT / "sources.toml"), "--page", str(page)]
+            root = Path(tmp)
+            config = root / "sources.toml"
+            config.write_text('[x]\nagency = "X"\nenabled = true\nread_from = "API (JSON)"\n'
+                              'country_id = "ISO3"\nurl = "https://x.example/"\nmin_rows = 5\n'
+                              '[x.about]\nname = "Agency X"\ntitle = "its groups"\n'
+                              'groupings = "two groups"\npage = "https://x.example/groups"\n'
+                              'licence = "CC BY 4.0"\nterms = "https://x.example/terms"\n'
+                              'update_cycle = "yearly"\ncitation = "Agency X (2026)."\n'
+                              'checked = 2026-12-19\n', encoding="utf-8")
+            readme = root / "README.md"
+            readme.write_text("# r\n\n<!-- sources table: begin -->\nold\n"
+                              "<!-- sources table: end -->\n", encoding="utf-8")
+            page, sheet = root / "docs" / "SOURCES.md", root / "docs" / "sources" / "x.md"
+            args = ["sources-doc", "--config", str(config), "--page", str(page), "--root", tmp]
+            check = lambda: cli.main(args + ["--check"])
             with mock.patch("sys.stdout", io.StringIO()):
-                self.assertEqual(cli.main(args + ["--check"]), 1)      # no page yet
+                self.assertEqual(check(), 1)                       # no page, no sheet yet
                 self.assertEqual(cli.main(args), 0)
-                self.assertEqual(cli.main(args + ["--check"]), 0)
+                self.assertEqual(check(), 1)                       # the sheet is not written
+                sheet.write_text(sheet.read_text(encoding="utf-8").replace(
+                    fact_sheets.PLACEHOLDER, "Written."), encoding="utf-8")
+                self.assertEqual(check(), 0)
                 page.write_text(page.read_text(encoding="utf-8") + "edited by hand\n",
                                 encoding="utf-8")
-                self.assertEqual(cli.main(args + ["--check"]), 1)
-            self.assertEqual(page.read_text(encoding="utf-8").count("edited by hand"), 1)
+                self.assertEqual(check(), 1)
+                self.assertEqual(cli.main(args), 0)
+                stale = sheet.read_text(encoding="utf-8").replace("at least 5 rows",
+                                                                  "at least 9 rows")
+                sheet.write_text(stale, encoding="utf-8")
+                self.assertEqual(check(), 1)                       # its facts were edited
+                self.assertEqual(cli.main(args), 0)
+                self.assertEqual(check(), 0)
+                config.write_text(config.read_text(encoding="utf-8").replace(
+                    'citation = "Agency X (2026)."\n', ""), encoding="utf-8")
+                with mock.patch("sys.stdout", io.StringIO()) as out:
+                    self.assertEqual(check(), 1)                   # an about field is missing
+                self.assertIn("sources.toml: x: about.citation is missing", out.getvalue())
+            self.assertNotIn("edited by hand", page.read_text(encoding="utf-8"))
+            written = sheet.read_text(encoding="utf-8")
+            self.assertIn("at least 5 rows", written)
+            self.assertIn("Written.", written)                     # the hand text stays
+            self.assertTrue(written.startswith("# Agency X: its groups (`x`)\n"))
+            self.assertIn("| citation | Agency X (2026). |", written)
+            self.assertIn("| Agency X | [x](docs/sources/x.md) | API (JSON) | two groups |",
+                          readme.read_text(encoding="utf-8"))
+
+    @SKIP_DOC_CHECKS
+    def test_the_readme_table_of_sources_is_what_sources_toml_gives(self):
+        # If this fails: python -m pipeline sources-doc, then commit README.md.
+        readme = (ROOT / sources_doc.README).read_text(encoding="utf-8")
+        self.assertEqual(fact_sheets.block(readme, sources_doc.README_TABLE),
+                         sources_doc.readme_table(self.config))
+
+    def test_the_readme_table_has_every_source_but_the_m49_list_once(self):
+        table = sources_doc.readme_table(self.config)
+        for source in self.config:
+            with self.subTest(source=source):
+                self.assertEqual(table.count(f"[{source}](docs/sources/{source}.md)"),
+                                 0 if source == run_module.M49 else 1)
+
+    def test_the_page_links_each_source_to_its_fact_sheet(self):
+        text = sources_doc.page(self.config)
+        for source in self.config:
+            with self.subTest(source=source):
+                self.assertIn(f"| [{source}](sources/{source}.md) |", text)
+
+
+class FactSheets(unittest.TestCase):
+    """docs/sources/<source>.md: one sheet per source, its facts written from sources.toml."""
+
+    STATIC = {"agency": "ADB", "enabled": True, "read_from": "list kept by hand",
+              "country_id": "name, coded by hand", "file": "static/adb.csv", "rows": 69,
+              "min_rows": 69, "url": "https://www.adb.org/about"}
+
+    @SKIP_DOC_CHECKS
+    def test_every_source_has_a_written_sheet_whose_facts_are_current(self):
+        # If this fails: python -m pipeline sources-doc, then write what it lists.
+        self.assertEqual(fact_sheets.problems(run_module.load_config(ROOT / "sources.toml"),
+                                              ROOT), [])
+
+    def test_a_new_sheet_has_every_section_both_blocks_and_placeholders(self):
+        text = fact_sheets.new_sheet("adb", self.STATIC, ROOT)
+        self.assertEqual(fact_sheets.headings(text), [h for h, _ in fact_sheets.SECTIONS])
+        self.assertEqual(fact_sheets.block(text, fact_sheets.FACTS),
+                         fact_sheets.facts("adb", self.STATIC, ROOT))
+        self.assertIsNotNone(fact_sheets.block(text, fact_sheets.SNAPSHOT))
+        # The opening paragraph, seven sections, and the note after the snapshot; the
+        # terms and citation come from the about record.
+        self.assertEqual(text.count(fact_sheets.PLACEHOLDER), 9)
+        self.assertIsNotNone(fact_sheets.block(text, fact_sheets.ABOUT_BLOCK))
+
+    def test_the_facts_name_the_way_the_files_the_code_and_every_check(self):
+        text = fact_sheets.facts("adb", self.STATIC, ROOT)
+        for expected in ("| contacted by | static: CSV file in this repository",
+                         "| copied from | <https://www.adb.org/about> |",
+                         "[`static/adb.csv`](../../static/adb.csv)",
+                         "[`static/adb.md`](../../static/adb.md)",
+                         "| read by | `pipeline/sources/static.py`, function `fetch` |",
+                         "exactly 69 rows, the number its table states; at least 69 rows",
+                         "| read daily | yes |"):
+            self.assertIn(expected, text)
+        # A file in this repository is read at once: no time budget is named.
+        self.assertNotIn("seconds", text)
+        api = fact_sheets.facts("x", {"agency": "X", "read_from": "API (JSON)",
+                                      "url": "https://a.example/"}, ROOT)
+        self.assertIn("within 600 seconds, retries included (the default) |", api)
+        self.assertIn("no more than 5% of its published rows lost", api)
+        # The M49 list is held only when it comes back short or late.
+        m49 = fact_sheets.facts("m49", {"agency": "UNSD", "read_from": "API (JSON)",
+                                        "url": "https://a.example/", "min_rows": 200}, ROOT)
+        self.assertIn("| checks | at least 200 rows; an answer within 600 seconds", m49)
+        self.assertNotIn("lost in one run", m49)
+        wb = fact_sheets.facts("world_bank", {"agency": "WORLD_BANK", "read_from": "API (JSON)",
+                                              "url": "https://a.example/", "groups": ["A", "B"],
+                                              "groups_url": "https://a.example/{code}",
+                                              "budget_seconds": 720, "max_unmapped": 7}, ROOT)
+        for expected in ("| groups queried | 2, listed as `groups` in `sources.toml` |",
+                         "`groups_url`: `https://a.example/{code}` (the run fills in",
+                         "at least 1 row;",
+                         "within 720 seconds, retries included |",
+                         "no more than 7 entries",
+                         "| tested in | `tests/test_pipeline.py` |",
+                         "| read daily | no: `enabled = false` |"):
+            self.assertIn(expected, wb)
+
+    def test_a_refresh_keeps_the_hand_text_and_rewrites_only_the_facts(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            config = {"adb": self.STATIC}
+            path = fact_sheets.sheet_path(root, "adb")
+            path.parent.mkdir(parents=True)
+            text = fact_sheets.new_sheet("adb", self.STATIC, root).replace(
+                fact_sheets.PLACEHOLDER, "By hand.")
+            path.write_text(text.replace("exactly 69 rows", "exactly 70 rows"), encoding="utf-8")
+            self.assertEqual(fact_sheets.problems(config, root),
+                             ["docs/sources/adb.md: its facts are not what sources.toml gives"])
+            fixed = fact_sheets.sheets(config, root)[path]
+            self.assertEqual(fixed, text)
+            (root / "docs" / "sources" / "gone.md").write_text("old", encoding="utf-8")
+            path.write_text(fixed.replace("## History", "## Story"), encoding="utf-8")
+            found = fact_sheets.problems(config, root)
+            self.assertEqual(len(found), 2)
+            self.assertIn("docs/sources/adb.md: its sections are not, in order:", found[0])
+            self.assertEqual(found[1], "docs/sources/gone.md: no such source in sources.toml")
+
+    def test_the_about_record_writes_the_title_and_its_block(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            settings = dict(self.STATIC, about=dict(Catalogue.ABOUT))
+            path = fact_sheets.sheet_path(root, "adb")
+            path.parent.mkdir(parents=True)
+            text = fact_sheets.sheet("adb", settings, root).replace(fact_sheets.PLACEHOLDER,
+                                                                    "By hand.")
+            path.write_text(text, encoding="utf-8")
+            self.assertEqual(fact_sheets.problems({"adb": settings}, root), [])
+            self.assertTrue(text.startswith("# World Health Organization: WHO regions (`adb`)\n"))
+            self.assertIn("| licence or terms for reuse | CC BY-NC-SA 3.0 IGO |", text)
+            changed = dict(settings, about=dict(Catalogue.ABOUT, licence="CC BY 4.0",
+                                                title="Regions"))
+            self.assertEqual(fact_sheets.problems({"adb": changed}, root), [
+                "docs/sources/adb.md: its about block is not what sources.toml gives",
+                "docs/sources/adb.md: its title is not what the about record gives"])
+            fixed = fact_sheets.sheets({"adb": changed}, root)[path]
+            self.assertTrue(fixed.startswith("# World Health Organization: Regions (`adb`)\n"))
+            self.assertIn("| licence or terms for reuse | CC BY 4.0 |", fixed)
+            self.assertNotIn("CC BY-NC-SA", fixed)
+            self.assertEqual(fixed.count("By hand."), text.count("By hand."))
+
+    def test_the_snapshot_counts_each_classification_and_group(self):
+        text = fact_sheets.snapshot("who", WHO, {"last_changed": "2026-12-18"})
+        self.assertIn("4 rows: 3 groups in 1 classification, covering 4 countries and areas. "
+                      "The rows last changed on 2026-12-18.", text)
+        self.assertIn("| `WHO_REG_GLOBAL` | WHO regions | 3 | 4 | 4 |", text)
+        self.assertIn("| `WHO_REG_GLOBAL` | `AFR` | Africa | 2 |", text)
+        self.assertIn("Every group:", text)
+        self.assertNotIn("<details>", text)
+        many = [dict(WHO[0], native_aggregate_code=f"G{i}", native_aggregate_name=f"G {i}")
+                for i in range(13)]
+        self.assertIn("<details><summary>Every group (13)</summary>",
+                      fact_sheets.snapshot("who", many, {}))
+        self.assertIn("1 group in", fact_sheets.snapshot("who", WHO[:1], {}))
 
 
 class Retries(unittest.TestCase):
