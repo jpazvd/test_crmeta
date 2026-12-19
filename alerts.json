@@ -1,1 +1,16 @@
-{}
+{
+  "ebrd": {
+    "published_rows": 77,
+    "reasons": [
+      "fetch failed: FetchError: https://www.ebrd.com/home/who-we-are/our-organisation/shareholders.html failed after 3 attempts (RemoteDisconnected: Remote end closed connection without response)"
+    ],
+    "since": "2026-12-19"
+  },
+  "wmr": {
+    "published_rows": 80,
+    "reasons": [
+      "fetch failed: BadZipFile: File is not a zip file"
+    ],
+    "since": "2026-12-19"
+  }
+}
