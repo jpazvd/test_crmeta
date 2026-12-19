@@ -5,6 +5,10 @@
 #   country_id   what the agency identifies a country by: ISO3, ISO2, M49, or
 #                its name (matched to ISO3 by the pipeline, or coded by hand in
 #                a hand-kept list). Shown in the run summary.
+#   read_from    how the pipeline reads the source: an API (and its format),
+#                a file, a web page (HTML), or a list kept by hand in this
+#                repository as static/<name>.csv with its notes in
+#                static/<name>.md. Shown in the run summary.
 #
 # A source that fails any check is HELD: its published file is left as it is,
 # the hold is recorded in alerts.json, and an issue is opened. To retire a
@@ -16,6 +20,7 @@
 [au]
 agency = "AU"
 country_id = "name"
+read_from = "web page (HTML)"
 enabled = true
 # A web page, not an API: the African Union publishes its regions only here.
 url = "https://au.int/en/member_states/countryprofiles2"
@@ -25,6 +30,7 @@ max_shrink = 0.05
 [bis]
 agency = "BIS"
 country_id = "ISO2"
+read_from = "API (SDMX, JSON)"
 enabled = true
 url = "https://stats.bis.org/api/v2/structure/hierarchicalcodelist/BIS/WS_BS_CTPY_COUNTRY_HIERARCHY_COUNTRY/+"
 labels_url = "https://stats.bis.org/api/v2/structure/codelist/BIS/CL_BIS_IF_REF_AREA/+?detail=full"
@@ -36,6 +42,7 @@ max_shrink = 0.05
 [fao]
 agency = "FAO"
 country_id = "ISO3, else name"
+read_from = "web page (HTML)"
 enabled = true
 # A web page, not an API: FAO's statistics API does not answer a program.
 url = "https://www.fao.org/countryprofiles/lifdc/en/"
@@ -48,6 +55,7 @@ max_shrink = 0.25
 [gavi]
 agency = "GAVI"
 country_id = "name"
+read_from = "web page (HTML)"
 enabled = true
 url = "https://www.gavi.org/partner-countries/programmatic-policies/eligibility-policy"
 m49_url = "https://unstats.un.org/UNSDWebsiteAPI/Home/get-m49"
@@ -60,6 +68,7 @@ max_shrink = 0.2
 [gavi_partners]
 agency = "GAVI"
 country_id = "name"
+read_from = "web page (HTML)"
 enabled = true
 url = "https://www.gavi.org/programmes-impact/country-hub"
 m49_url = "https://unstats.un.org/UNSDWebsiteAPI/Home/get-m49"
@@ -72,6 +81,7 @@ max_shrink = 0.1
 [m49]
 agency = "UNSD"
 country_id = "M49"
+read_from = "API (JSON)"
 enabled = true
 url = "https://unstats.un.org/UNSDWebsiteAPI/Home/get-m49"
 min_rows = 200
@@ -79,6 +89,7 @@ min_rows = 200
 [oecd]
 agency = "OECD"
 country_id = "ISO3"
+read_from = "API (SDMX, XML)"
 enabled = true
 url = "https://sdmx.oecd.org/dcd-public/rest/hierarchicalcodelist/OECD.DCD.FSD/HCL_DACRECIPIENTS/latest/"
 names_url = "https://sdmx.oecd.org/dcd-public/rest/codelist/OECD.DCD.FSD/CL_AREA_ORG/latest"
@@ -88,6 +99,7 @@ max_shrink = 0.25
 [uis]
 agency = "UNESCO_UIS"
 country_id = "ISO3"
+read_from = "file (zip of CSV)"
 enabled = true
 # {month} is the release folder, found at run time. See pipeline/sources/uis.py.
 url = "https://download.uis.unesco.org/bdds/{month}/SCN-SDG.zip"
@@ -98,6 +110,7 @@ max_shrink = 0.05
 [unctad]
 agency = "UNCTAD"
 country_id = "M49"
+read_from = "file (CSV)"
 enabled = true
 # A file at a fixed address, not an API.
 url = "https://unctadstat.unctad.org/EN/Classifications/Dim_Countries_Hierarchy_UnctadStat_All_Flat.csv"
@@ -109,6 +122,7 @@ max_shrink = 0.05
 [unfpa]
 agency = "UNFPA"
 country_id = "name, coded by hand"
+read_from = "list kept by hand"
 enabled = true
 # Kept by hand: the file is the source. The pages it was read from are listed
 # in static/unfpa.md.
@@ -121,6 +135,7 @@ max_shrink = 0.05
 [unicef]
 agency = "UNICEF"
 country_id = "ISO3"
+read_from = "API (SDMX, CSV)"
 enabled = true
 url = "https://sdmx.data.unicef.org/sdmx/v2/data/dataflow/UNICEF/UNICEF_REGIONS_CLASSIFICATION/1.0/?format=sdmx-csv-1.0.0"
 names_url = "https://sdmx.data.unicef.org/ws/public/sdmxapi/rest/codelist/UNICEF/CL_COUNTRY/latest/"
@@ -130,6 +145,7 @@ max_shrink = 0.05
 [unsd]
 agency = "UNSD"
 country_id = "M49"
+read_from = "API (JSON)"
 enabled = true
 url = "https://unstats.un.org/sdgs/UNSDGAPIV5/v1/sdg/GeoArea/Tree"
 m49_url = "https://unstats.un.org/UNSDWebsiteAPI/Home/get-m49"
@@ -150,6 +166,7 @@ max_shrink = 0.05
 [adb]
 agency = "ADB"
 country_id = "name, coded by hand"
+read_from = "list kept by hand"
 enabled = true
 # Kept by hand: the file is the source. `url` is where it was read from.
 file = "static/adb.csv"
@@ -161,6 +178,7 @@ max_shrink = 0.05
 [afdb]
 agency = "AFDB"
 country_id = "name, coded by hand"
+read_from = "list kept by hand"
 enabled = true
 # Kept by hand: the file is the source. `url` is where it was read from.
 file = "static/afdb.csv"
@@ -172,6 +190,7 @@ max_shrink = 0.05
 [aiib]
 agency = "AIIB"
 country_id = "name"
+read_from = "file (JavaScript)"
 enabled = true
 # The data file behind the members page.
 url = "https://www.aiib.org/en/about-aiib/governance/members-of-bank/.content/voting-power.js"
@@ -182,6 +201,7 @@ max_shrink = 0.05
 [cdb]
 agency = "CDB"
 country_id = "name"
+read_from = "web page (HTML)"
 enabled = true
 url = "https://www.caribank.org/countries-and-members/borrowing-members"
 non_borrowing_url = "https://www.caribank.org/countries-and-members/non-borrowing-members"
@@ -192,6 +212,7 @@ max_shrink = 0.1
 [ebrd]
 agency = "EBRD"
 country_id = "name"
+read_from = "web page (HTML)"
 enabled = true
 url = "https://www.ebrd.com/home/who-we-are/our-organisation/shareholders.html"
 m49_url = "https://unstats.un.org/UNSDWebsiteAPI/Home/get-m49"
@@ -201,6 +222,7 @@ max_shrink = 0.05
 [idb]
 agency = "IDB"
 country_id = "name"
+read_from = "web page (HTML)"
 enabled = true
 url = "https://www.iadb.org/en/who-we-are/how-we-are-organized/borrowing-member-countries"
 non_borrowing_url = "https://www.iadb.org/en/who-we-are/how-we-are-organized/non-borrowing-member-countries"
@@ -211,6 +233,7 @@ max_shrink = 0.05
 [isdb]
 agency = "ISDB"
 country_id = "name"
+read_from = "web page (HTML)"
 enabled = true
 url = "https://www.isdb.org/isdb-member-countries"
 m49_url = "https://unstats.un.org/UNSDWebsiteAPI/Home/get-m49"
@@ -220,6 +243,7 @@ max_shrink = 0.05
 [ndb]
 agency = "NDB"
 country_id = "name"
+read_from = "web page (HTML)"
 enabled = true
 url = "https://www.ndb.int/about-ndb/members/"
 m49_url = "https://unstats.un.org/UNSDWebsiteAPI/Home/get-m49"
@@ -229,6 +253,7 @@ max_shrink = 0.3
 [wbg]
 agency = "WORLD_BANK"
 country_id = "name"
+read_from = "web page (HTML)"
 enabled = true
 # Membership of the five World Bank Group institutions: IBRD, IDA, IFC, MIGA, ICSID.
 url = "https://www.worldbank.org/en/about/leadership/members"
@@ -239,6 +264,7 @@ max_shrink = 0.02
 [vas_priority]
 agency = "UNICEF"
 country_id = "name, coded by hand"
+read_from = "list kept by hand"
 enabled = true
 # Kept by hand: the file is the source. `url` is where it was read from; see
 # static/vas_priority.md.
@@ -254,6 +280,7 @@ max_shrink = 0.05
 [who]
 agency = "WHO"
 country_id = "M49"
+read_from = "API (JSON)"
 enabled = true
 url = "https://xmart-api-public.who.int/REFMART/REF_GROUPS_CURRENT"
 countries_url = "https://xmart-api-public.who.int/REFMART/REF_COUNTRY"
@@ -266,6 +293,7 @@ max_shrink = 0.05
 [wmr]
 agency = "WHO"
 country_id = "name"
+read_from = "file (Excel)"
 enabled = true
 url = "https://worldhealthorg.shinyapps.io/world-malaria-report-data-explorer/database/annexes/wmr{edition}_annex_3a.xlsx"
 m49_url = "https://unstats.un.org/UNSDWebsiteAPI/Home/get-m49"
@@ -279,6 +307,7 @@ max_shrink = 0.15
 [who_members]
 agency = "WHO"
 country_id = "ISO3"
+read_from = "API (JSON)"
 enabled = true
 url = "https://xmart-api-public.who.int/REFMART/REF_COUNTRY"
 min_rows = 190
@@ -289,6 +318,7 @@ max_shrink = 0.02
 [who_associates]
 agency = "WHO"
 country_id = "ISO3"
+read_from = "API (JSON)"
 enabled = true
 url = "https://xmart-api-public.who.int/REFMART/REF_COUNTRY"
 min_rows = 1
@@ -297,6 +327,7 @@ max_shrink = 0.05
 [world_bank]
 agency = "WORLD_BANK"
 country_id = "ISO3"
+read_from = "API (JSON)"
 enabled = true
 url = "https://api.worldbank.org/v2/country?format=json&per_page=1000"
 # Analytical groups read besides the four classifications, by the API's own
@@ -323,6 +354,7 @@ max_shrink = 0.05
 [eca]
 agency = "ECA"
 country_id = "name, coded by hand"
+read_from = "list kept by hand"
 enabled = true
 file = "static/eca.csv"
 url = "https://www.uneca.org/our-work/subregional-offices"
@@ -333,6 +365,7 @@ max_shrink = 0.05
 [ece]
 agency = "ECE"
 country_id = "name, coded by hand"
+read_from = "list kept by hand"
 enabled = true
 file = "static/ece.csv"
 url = "https://unece.org/member-states"
@@ -343,6 +376,7 @@ max_shrink = 0.05
 [eclac]
 agency = "ECLAC"
 country_id = "name, coded by hand"
+read_from = "list kept by hand"
 enabled = true
 file = "static/eclac.csv"
 url = "https://www.cepal.org/en/about/member-states-and-associate-members"
@@ -353,6 +387,7 @@ max_shrink = 0.05
 [escap]
 agency = "ESCAP"
 country_id = "name, coded by hand"
+read_from = "list kept by hand"
 enabled = true
 file = "static/escap.csv"
 url = "https://www.unescap.org/about/member-states"
@@ -363,6 +398,7 @@ max_shrink = 0.05
 [escwa]
 agency = "ESCWA"
 country_id = "name, coded by hand"
+read_from = "list kept by hand"
 enabled = true
 file = "static/escwa.csv"
 url = "https://www.unescwa.org/about/member-states"
