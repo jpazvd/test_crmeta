@@ -9,18 +9,24 @@ import urllib.request
 
 USER_AGENT = "country-groupings-prototype/0.1"
 
-#: Tries per URL, seconds an attempt may wait for the server, and the pause
-#: after a failed attempt (PAUSE, then twice PAUSE, and so on). A URL that fails
-#: every attempt takes worst_case_seconds(): 5 x 60 + 10 + 20 + 30 + 40 = 400.
+#: Tries per URL, seconds an attempt may wait for the server, and the first
+#: pause after a failed attempt. Each pause doubles the one before (15, 30, 60,
+#: 120): a blip gets a quick retry, a longer outage a long wait. A URL that
+#: fails every attempt takes worst_case_seconds(): 5 x 60 + 225 = 525.
 ATTEMPTS = 5
 TIMEOUT = 60
-PAUSE = 10.0
+PAUSE = 15.0
+
+
+def pause_before(attempt: int, pause: float = PAUSE) -> float:
+    """The pause after failed attempt number `attempt` (1, 2, ...)."""
+    return pause * 2 ** (attempt - 1)
 
 
 def worst_case_seconds(timeout: float = TIMEOUT, attempts: int = ATTEMPTS,
                        pause: float = PAUSE) -> float:
     """How long one URL can take when every attempt fails by timing out."""
-    return attempts * timeout + pause * sum(range(1, attempts))
+    return attempts * timeout + sum(pause_before(a, pause) for a in range(1, attempts))
 
 
 class FetchError(RuntimeError):
@@ -57,7 +63,7 @@ def get(url: str, timeout: float = TIMEOUT, attempts: int = ATTEMPTS, pause: flo
         except (urllib.error.URLError, TimeoutError, ConnectionError) as exc:
             last = f"{type(exc).__name__}: {getattr(exc, 'reason', exc)}"
         if attempt < attempts:
-            time.sleep(pause * attempt)
+            time.sleep(pause_before(attempt, pause))
     raise FetchError(f"{url} failed after {attempts} attempts ({last})")
 
 

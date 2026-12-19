@@ -81,10 +81,9 @@ byte-identical files and no commit. The history of the `data` branch is
 therefore the history of real changes, and each one is a readable diff.
 
 **A source that does not answer is held, not removed.** If a source errors,
-does not answer within its time budget (480 seconds, retries included, unless
-`budget_seconds` in `sources.toml` says otherwise; each URL is tried up to five
-times), returns nothing, or
-returns something that fails a check, then:
+does not answer within its time budget (600 seconds, retries included, unless
+`budget_seconds` in `sources.toml` says otherwise), returns nothing, or returns
+something that fails a check, then:
 
 1. the memberships it last published stay published (only the codes
    stamped from the M49 list are refreshed);
@@ -94,6 +93,13 @@ returns something that fails a check, then:
 The hold stays quiet after the first day. When the source passes its checks
 again, the entry is removed and the issue closes by itself. No answer is an
 alert about the source. It is never read as "these groupings no longer exist".
+
+**Each address is tried up to five times** when it times out, drops the
+connection, or answers 429 or a 5xx error, with a pause before each new try
+that doubles the one before: 15, 30, 60, then 120 seconds. An address that
+never answers so takes at most 525 seconds (five waits of 60 seconds and the
+pauses), which every time budget allows for. Any other error, such as a 404,
+is not tried again.
 
 **One classification can be held while the rest of its source updates.** The
 World Bank's analytical groups are read one query each. A group that fails

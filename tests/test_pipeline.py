@@ -612,11 +612,11 @@ class Retries(unittest.TestCase):
                 result = exc
         return result, calls, pauses
 
-    def test_a_timeout_is_tried_five_times_with_growing_pauses(self):
+    def test_a_timeout_is_tried_five_times_with_doubling_pauses(self):
         result, calls, pauses = self.go([TimeoutError("The read operation timed out")] * 5)
         self.assertIsInstance(result, FetchError)
         self.assertIn("failed after 5 attempts (TimeoutError", str(result))
-        self.assertEqual((calls, pauses), ([60] * 5, [10, 20, 30, 40]))
+        self.assertEqual((calls, pauses), ([60] * 5, [15, 30, 60, 120]))
 
     def test_an_answer_on_the_last_attempt_is_used(self):
         server_error = urllib.error.HTTPError("u", 503, "Service Unavailable", {}, None)
@@ -632,8 +632,8 @@ class Retries(unittest.TestCase):
                 self.assertEqual(len(calls), 1)
 
     def test_every_budget_outlasts_one_url_that_fails_every_attempt(self):
-        # 5 x 60 seconds of waiting, and 10 + 20 + 30 + 40 of pauses.
-        self.assertEqual(http.worst_case_seconds(), 400)
+        # 5 x 60 seconds of waiting, and 15 + 30 + 60 + 120 of pauses.
+        self.assertEqual(http.worst_case_seconds(), 525)
         self.assertGreater(run_module.DEFAULT_BUDGET, http.worst_case_seconds())
         config = run_module.load_config(ROOT / "sources.toml")
         for source, settings in config.items():
