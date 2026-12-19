@@ -1,0 +1,77 @@
+source,aggregate_type_id,aggregate_type,groups,countries
+adb,ADB_MEMBERS,Asian Development Bank members,2,69
+afdb,AFDB_MEMBERS,African Development Bank member countries,2,81
+aiib,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,3,107
+au,AU_AFRICA,African Union Regions,5,55
+bis,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),14,215
+cdb,CDB_MEMBERS,Caribbean Development Bank members,2,28
+ebrd,EBRD_MEMBERS,EBRD shareholders,1,77
+eca,ECA_SUBREGIONS,ECA subregions (subregional offices),4,39
+ece,ECE_MEMBERS,UNECE member States,1,56
+eclac,ECLAC_MEMBERS,ECLAC member States and associate members,2,60
+escap,ESCAP_MEMBERS,ESCAP members and associate members,2,61
+escap,ESCAP_SUBREGIONS,ESCAP subregions (subregional offices),5,58
+escwa,ESCWA_ASDR_SUBREGIONS,Arab region and subregions of the Arab Sustainable Development Report 2024,5,22
+escwa,ESCWA_MEMBERS,ESCWA member States,1,21
+fao,FAO_LIFDC,Low Income Food Deficit Countries (LIFDCs),1,39
+gavi,GAVI_ELIGIBILITY,Gavi eligibility and transition phase,3,56
+gavi_partners,GAVI_PARTNER_COUNTRIES,"Gavi partner countries, by region",6,77
+idb,IDB_MEMBERS,IDB member countries,2,48
+isdb,ISDB_MEMBERS,Islamic Development Bank member countries,1,57
+ndb,NDB_MEMBERS,New Development Bank members,3,16
+oecd,OECD_FRAGILEANY,OECD Fragile Contexts,1,61
+uis,unesco_uis_region,UIS,9,214
+uis,unesco_uis_sids,UNESCO,1,47
+unctad,UNCTAD_GROUP,"UNCTADstat economic, regional and membership groups",78,248
+unfpa,UNFPA_REGIONS,UNFPA regions,6,153
+unicef,UNICEF_PROG_REG_GLOBAL,Programme Region,7,158
+unicef,UNICEF_REP_REG_GLOBAL,Reporting Region,11,203
+unicef,UNICEF_SP_HIGHBURDEN,UNICEF SP High burden,1,19
+unicef,UNICEF_SP_HUMANITARIAN,UNICEF SP Humanitarian,1,34
+unsd,UNSD_LDC,Least Developed Countries (LDC),5,43
+unsd,UNSD_LLDC,Land Locked Developing Countries (LLDC),5,32
+unsd,UNSD_M49_REGION,World (total) by continental regions,29,247
+unsd,UNSD_MDG_REGION,World (total) by MDG regions,15,247
+unsd,UNSD_SDG_REGION,World (total) by SDG regions,30,247
+unsd,UNSD_SIDS,Small Island Developing States (SIDS),5,53
+vas_priority,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,1,64
+wbg,WBG_MEMBERS,World Bank Group member countries,5,189
+who,WHO_REG_GLOBAL,WHO regions,6,238
+who_associates,WHO_ASSOCIATE_MEMBERS,WHO Associate Members,1,3
+who_members,WHO_MEMBERS,WHO Member States,1,194
+wmr,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,1,80
+world_bank,WB_ADMIN_REGION,Administrative Region,6,131
+world_bank,WB_AFE,Africa Eastern and Southern,1,26
+world_bank,WB_AFR,Africa,1,54
+world_bank,WB_AFW,Africa Western and Central,1,22
+world_bank,WB_ARB,Arab World,1,22
+world_bank,WB_CAA,Sub-Saharan Africa (IFC classification),1,49
+world_bank,WB_CEA,East Asia and the Pacific (IFC classification),1,33
+world_bank,WB_CEB,Central Europe and the Baltics,1,11
+world_bank,WB_CEU,Europe and Central Asia (IFC classification),1,31
+world_bank,WB_CLA,Latin America and the Caribbean (IFC classification),1,39
+world_bank,WB_CME,Middle East and North Africa (IFC classification),1,20
+world_bank,WB_CSA,South Asia (IFC classification),1,6
+world_bank,WB_CSS,Caribbean small states,1,12
+world_bank,WB_EAR,Early-demographic dividend,1,62
+world_bank,WB_EMU,Euro area,1,21
+world_bank,WB_EUU,European Union,1,27
+world_bank,WB_FCV,"Fragility, Conflict, and Violence (FCV) situations",1,24
+world_bank,WB_HPC,Heavily indebted poor countries (HIPC),1,39
+world_bank,WB_INCOME,Income Level,4,217
+world_bank,WB_LDC,Least developed countries: UN classification,1,44
+world_bank,WB_LENDING,Lending Type,4,217
+world_bank,WB_LTE,Late-demographic dividend,1,54
+world_bank,WB_MDE,Middle East (developing only),1,8
+world_bank,WB_NAF,North Africa,1,5
+world_bank,WB_NRS,Non-resource rich Sub-Saharan Africa countries,1,27
+world_bank,WB_OED,OECD members,1,38
+world_bank,WB_OSS,Other small states,1,17
+world_bank,WB_PRE,Pre-demographic dividend,1,37
+world_bank,WB_PSS,Pacific island small states,1,11
+world_bank,WB_PST,Post-demographic dividend,1,38
+world_bank,WB_REG_GLOBAL,Region,7,217
+world_bank,WB_RRS,Resource rich Sub-Saharan Africa countries,1,11
+world_bank,WB_SST,Small states,1,40
+world_bank,WB_SXZ,Sub-Saharan Africa excluding South Africa,1,47
+world_bank,WB_XZN,Sub-Saharan Africa excluding South Africa and Nigeria,1,46
