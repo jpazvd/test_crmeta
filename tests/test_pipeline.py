@@ -623,6 +623,12 @@ class SourcesPage(unittest.TestCase):
                 with mock.patch("sys.stdout", io.StringIO()) as out:
                     self.assertEqual(check(), 1)                   # an about field is missing
                 self.assertIn("sources.toml: x: about.citation is missing", out.getvalue())
+                config.write_text(config.read_text(encoding="utf-8").replace(
+                    "min_rows = 5\n", 'min_rows = 5\nseveral_groups = "T"\n'), encoding="utf-8")
+                with mock.patch("sys.stdout", io.StringIO()) as out:
+                    self.assertEqual(check(), 1)                   # a codebook declaration is malformed
+                self.assertIn("sources.toml: x: several_groups is not a list of classification ids",
+                              out.getvalue())
             self.assertNotIn("edited by hand", page.read_text(encoding="utf-8"))
             written = sheet.read_text(encoding="utf-8")
             self.assertIn("at least 5 rows", written)

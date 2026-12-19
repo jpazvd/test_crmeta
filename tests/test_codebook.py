@@ -160,6 +160,18 @@ class File(unittest.TestCase):
 
 
 class Declarations(unittest.TestCase):
+    def test_the_declarations_in_sources_toml_are_well_formed_and_serve_every_group(self):
+        config = run_module.load_config(ROOT / "sources.toml")
+        self.assertEqual(codebook.problems(config), [])
+        self.assertEqual(config["unsd"]["several_groups"],
+                         ["UNSD_LDC", "UNSD_LLDC", "UNSD_M49_REGION", "UNSD_MDG_REGION",
+                          "UNSD_SDG_REGION", "UNSD_SIDS"])
+        for source, settings in config.items():
+            for type_id, table in settings.get("codes", {}).items():
+                for c in table.values():          # each declared code makes a column that fits
+                    self.assertLessEqual(len(f"{settings.get('columns', {}).get(type_id, type_id)}"
+                                             f"_{c}"), codebook.MAX_NAME, (source, c))
+
     def test_malformed_declarations_are_named(self):
         config = {"x": {"several_groups": "T", "codes": {"T": {"A": "a", "B": "NA"}},
                         "columns": {"T": "1T", "U": "U" * 33}},
