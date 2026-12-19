@@ -25,7 +25,7 @@ _Written from [`sources.toml`](../../sources.toml) and the code by `python -m pi
 | published as | `sources/world_bank.csv` on the `data` branch, and its rows in `country_groupings.csv` |
 | read by | `pipeline/sources/world_bank.py`, function `fetch` |
 | tested in | `tests/test_pipeline.py` |
-| checks | at least 1,500 rows; no more than 5% of its published rows lost in one run, unless a person accepts the loss; an answer within 720 seconds, retries included |
+| checks | at least 1,500 rows; no more than 5% of its published rows lost in one run, unless a person accepts the loss; each country in one group of each classification; for every group, a code and a column name of at most 32 characters in the codebook; an answer within 720 seconds, retries included |
 | read daily | yes |
 <!-- facts: end -->
 
