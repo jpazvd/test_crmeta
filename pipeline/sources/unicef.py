@@ -2,9 +2,12 @@
 
 Queried directly from UNICEF's data warehouse. One public SDMX dataflow,
 UNICEF_REGIONS_CLASSIFICATION, lists every membership as a row: the
-classification, the group, the country. It gives codes only, so country
-names come from a second query, the warehouse's own country codelist; they
-are optional, and without them the rows still stand.
+classification, the group, the country. It gives codes only, so names
+come from a second query, the warehouse's own country codelist, which also
+names the groups. The country names are optional, but the group names are
+not: a group name is a required column, so if that query fails every row
+lacks one and the source is held (unlike the OECD, which falls back to its
+own name for the group).
 """
 from __future__ import annotations
 
@@ -63,5 +66,7 @@ def fetch(config: dict, get=http.get) -> list[dict]:
         try:
             names = sdmx.names(get(config["names_url"]))
         except Exception:
-            names = {}                # names are a courtesy, as for the OECD
+            # Without the codelist the group names are empty too, so the
+            # checks fail and the source is held: see the module docstring.
+            names = {}
     return parse(get(config["url"]), names)
