@@ -16,8 +16,8 @@ from unittest import mock
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 
-from pipeline import (alerts, http, name_check, names, run as run_module,  # noqa: E402
-                      sqlite_build, store, validate)
+from pipeline import (alerts, cli, http, name_check, names, run as run_module,  # noqa: E402
+                      sources_doc, sqlite_build, store, validate)
 from pipeline.http import FetchError  # noqa: E402
 from pipeline.schema import COLUMNS, Partial, sort_rows  # noqa: E402
 from pipeline.sources import (au, bis, fao, m49, oecd, static, uis, unctad, unicef, unsd,  # noqa: E402
@@ -540,6 +540,54 @@ class MoreParsers(unittest.TestCase):
 
         with self.assertRaises(FetchError):
             uis.fetch(config, get=outage, today=day)
+
+
+class SourcesPage(unittest.TestCase):
+    """docs/SOURCES.md is written from sources.toml and never edited by hand."""
+
+    def setUp(self):
+        self.config = run_module.load_config(ROOT / "sources.toml")
+
+    def test_the_page_is_what_sources_toml_gives(self):
+        # If this fails: python -m pipeline sources-doc, then commit docs/SOURCES.md.
+        self.assertEqual((ROOT / sources_doc.PAGE).read_text(encoding="utf-8"),
+                         sources_doc.page(self.config))
+
+    def test_each_source_is_under_its_own_way_with_every_address(self):
+        text = sources_doc.page(self.config)
+        sections = {}
+        for part in text.split("\n## ")[1:]:
+            heading, _, body = part.partition("\n")
+            sections[heading] = body
+        self.assertEqual([h for h in sections if h in run_module.CONTACT],
+                         [w for w in run_module.CONTACT
+                          if any(run_module.contact(s).by == w for s in self.config.values())])
+        for source, settings in self.config.items():
+            with self.subTest(source=source):
+                found = run_module.contact(settings)
+                rows = [line for heading, body in sections.items() for line in body.splitlines()
+                        if line.startswith(f"| {source} |")]
+                self.assertEqual(len(rows), 1)
+                self.assertIn(f"| {source} |", sections[found.by])
+                for url in found.addresses.values():
+                    self.assertIn(url, rows[0])
+                for kept in (found.file, found.notes):
+                    if kept:
+                        self.assertIn(f"](../{kept})", rows[0])
+                        self.assertTrue((ROOT / kept).is_file())
+
+    def test_the_command_writes_the_page_and_its_check_finds_a_stale_one(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            page = Path(tmp) / "SOURCES.md"
+            args = ["sources-doc", "--config", str(ROOT / "sources.toml"), "--page", str(page)]
+            with mock.patch("sys.stdout", io.StringIO()):
+                self.assertEqual(cli.main(args + ["--check"]), 1)      # no page yet
+                self.assertEqual(cli.main(args), 0)
+                self.assertEqual(cli.main(args + ["--check"]), 0)
+                page.write_text(page.read_text(encoding="utf-8") + "edited by hand\n",
+                                encoding="utf-8")
+                self.assertEqual(cli.main(args + ["--check"]), 1)
+            self.assertEqual(page.read_text(encoding="utf-8").count("edited by hand"), 1)
 
 
 class Retries(unittest.TestCase):
