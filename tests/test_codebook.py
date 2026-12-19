@@ -193,5 +193,61 @@ class Declarations(unittest.TestCase):
         self.assertEqual((problems, columns(found)), ([], [("A", "T", "A")]))
 
 
+class Runs(unittest.TestCase):
+    """The run writes codebook.csv and holds a source the codebook cannot serve."""
+
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.data = Path(self.tmp.name) / "data"
+        self.answer = [row("T", "Low income", "AFG"), row("T", "High income", "CHE")]
+        self.config = {"x": {"agency": "X", "enabled": True, "url": "x://", "min_rows": 1,
+                             "max_shrink": 0.5}}
+
+    def tearDown(self):
+        self.tmp.cleanup()
+
+    def go(self):
+        fetchers = {"x": lambda settings: [dict(r) for r in self.answer]}
+        return run_module.run(self.config, self.data, fetchers, "2026-01-01")
+
+    def test_the_run_writes_the_codebook_and_holds_a_source_it_cannot_serve(self):
+        report = self.go()
+        self.assertEqual((report.exit_code, report.codebook), (0, []))
+        book = store.read(self.data / codebook.CODEBOOK)
+        self.assertEqual(tuple(book[0]), codebook.COLUMNS)
+        self.assertEqual([(e["column"], e["value"]) for e in book],
+                         [("T", "HIGH_INCOME"), ("T", "LOW_INCOME")])
+        published = (self.data / "sources" / "x.csv").read_bytes()
+
+        self.answer.append(row("T", "Low income", "CHE"))       # CHE now in two groups
+        report = self.go()
+        self.assertEqual((report.exit_code, report.new_holds), (run_module.EXIT_NEW_HOLD, ["x"]))
+        reasons = store.read_json(self.data / "alerts.json", {})["x"]["reasons"]
+        self.assertEqual(reasons, ["codebook: T: 1 country is in more than one group, e.g. CHE "
+                                   "in High income, Low income; if the agency means it, add T "
+                                   "to several_groups"])
+        self.assertEqual((self.data / "sources" / "x.csv").read_bytes(), published)
+        self.assertEqual(store.read(self.data / codebook.CODEBOOK), book)
+
+        self.config["x"]["several_groups"] = ["T"]             # a person declares it
+        report = self.go()
+        self.assertEqual((report.exit_code, report.recovered), (0, ["x"]))
+        self.assertEqual([(e["column"], e["value"]) for e in
+                          store.read(self.data / codebook.CODEBOOK)],
+                         [("T_HIGH_INCOME", "1"), ("T_LOW_INCOME", "1")])
+
+    def test_the_summary_lists_what_the_codebook_cannot_serve(self):
+        self.go()
+        self.config["x"]["columns"] = {"T": "1T"}              # the published rows lose their column
+        report = self.go()
+        self.assertEqual(report.new_holds, ["x"])
+        self.assertEqual(report.codebook, ["x: T: the column name '1T' is not a valid name (a "
+                                           "letter, then letters, digits and _)"])
+        text = run_module.summary(report)
+        self.assertIn("### Codebook (1)", text)
+        self.assertIn("- x: T: the column name '1T' is not a valid name", text)
+        self.assertNotIn("### Codebook", run_module.summary(run_module.Report(date="2026-01-01")))
+
+
 if __name__ == "__main__":
     unittest.main()
