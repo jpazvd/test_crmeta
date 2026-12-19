@@ -63,9 +63,10 @@ M49_FIELDS = (("country code", "country_iso3"), ("country name", "name_en"))
 
 #: Seconds a source may take, retries included, when sources.toml sets no
 #: `budget_seconds`. Every source answers in seconds on a normal day. One URL
-#: that fails all three attempts takes 210 seconds (http.get), so this leaves
-#: room for that and still bounds the run.
-DEFAULT_BUDGET = 300
+#: that fails all five attempts takes 400 seconds (http.worst_case_seconds), so
+#: this leaves room for that and still bounds the run. A budget shorter than
+#: that would hold a source as too slow before its retries are spent.
+DEFAULT_BUDGET = 480
 
 
 class OverBudget(TimeoutError):
