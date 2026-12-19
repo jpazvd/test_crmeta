@@ -207,8 +207,21 @@ AIIB_KINDS = {
 AIIB_TOTALS = ("Total Regional", "Total Non-Regional", "Grand Total")
 
 
+def _aiib_names(kind: str, entry: str) -> list[str]:
+    """The names in one entry of a list.
+
+    In the two members lists an entry is one member, its name first and then
+    its date, subscriptions and voting power. In the prospective list an
+    entry is one row of the page's two-column table, "Regional" and
+    "Non-regional", so every field is a name and either may be empty:
+    "Lebanon|Bolivia", then "|Colombia".
+    """
+    fields = entry.split("|")
+    return fields if kind == "Prospective Members" else fields[:1]
+
+
 def parse_aiib(payload: bytes, known: dict[str, str]) -> list[dict]:
-    """The lists behind the members page: one entry per member, name first."""
+    """The lists behind the members page: members by kind, and prospective members."""
     script = payload.decode("utf-8", errors="replace")
     out, seen = [], set()
     for variable, block in AIIB_LIST.findall(script):
@@ -216,7 +229,8 @@ def parse_aiib(payload: bytes, known: dict[str, str]) -> list[dict]:
         if kind is None:
             continue                  # not a list of members
         seen.add(kind)
-        members = [entry.split("|")[0].strip() for entry in AIIB_ENTRY.findall(block)]
+        members = [name.strip() for entry in AIIB_ENTRY.findall(block)
+                   for name in _aiib_names(kind, entry)]
         members = [m for m in members if m and m not in AIIB_TOTALS]
         out += rows_for("AIIB", "AIIB_MEMBERS", "Asian Infrastructure Investment Bank members",
                         kind, members, known)
