@@ -593,6 +593,11 @@ class NameChecks(unittest.TestCase):
                          [{"source": "a", "country_iso3": "COD", "name": "Congo", "name_is": "COG"}])
         self.assertEqual([(o["country_iso3"], o["name"]) for o in result.not_matched],
                          [("BRN", "Negara Brunei Darussalam")])
+        crosswalk = {(r["country_iso3"], r["native_country_name"]): (r["match"], r["name_is"])
+                     for r in name_check.crosswalk({"a": self.rows(("COD", "Congo"), ("ALB", "Albania"))},
+                                                   self.REFERENCE)}
+        self.assertEqual(crosswalk, {("COD", "Congo"): ("another country's name", "COG"),
+                                     ("ALB", "Albania"): ("M49 name", "ALB")})
 
     def test_the_hint_for_an_orphan_is_the_name_it_begins_not_the_most_alike_letters(self):
         official = {code: entry["name_en"] for code, entry in self.REFERENCE.items()}
@@ -885,6 +890,21 @@ class Runs(unittest.TestCase):
         self.assertIn("**One name, different codes: none.**", summary)
         saved = json.loads(json.dumps(report.to_dict()))          # as report.json has it
         self.assertEqual(saved["names"]["counts"]["who"]["not matched"], 2)
+
+    def test_every_published_name_is_written_with_how_it_matched(self):
+        self.with_m49(lambda s: m49.parse(M49), returning(WHO), "2026-01-01")
+        path = self.data / "reference" / "country_names.csv"
+        rows = store.read(path)
+        self.assertEqual(tuple(rows[0]), name_check.CROSSWALK_COLUMNS)
+        found = {(r["source"], r["country_iso3"]): (r["country_m49"], r["m49_name"], r["match"],
+                                                    r["name_is"]) for r in rows}
+        self.assertEqual(len(found), 7)
+        self.assertEqual(found[("who", "KEN")], ("404", "Kenya", "M49 name", "KEN"))
+        self.assertEqual(found[("world_bank", "BRA")], ("", "", "not matched", ""))
+        before = path.read_bytes()
+        again = self.with_m49(lambda s: m49.parse(M49), returning(WHO), "2026-01-02")
+        self.assertFalse(again.files_changed)                     # rewritten only on a change
+        self.assertEqual(path.read_bytes(), before)
 
     def test_without_the_m49_list_there_is_no_name_check(self):
         report = self.go(returning(WHO))

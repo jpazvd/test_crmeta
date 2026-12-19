@@ -149,6 +149,16 @@ One more query runs every day: the **UN M49 country list**. It is not a
 grouping. It stamps every row of every source with the country's M49 code,
 and it is kept at `reference/m49.csv`.
 
+**Every published country name is checked against that list each day.** The
+last section of the run's summary counts, for each source, the distinct pairs
+of country code and name whose name is the M49 name for the code, another
+spelling `pipeline/names.py` gives the same code, another country's name (one
+of the two is wrong), or not matched. It lists every name that is another
+country's or not matched, with the closest M49 name as a hint for a person,
+and any name that is given two codes. It is a report and holds nothing. The
+same pairs are kept at `reference/country_names.csv`, so a list that has names
+and no codes can be matched the same way.
+
 Endpoints and thresholds are in [`sources.toml`](sources.toml). Every one is
 public and needs no key.
 

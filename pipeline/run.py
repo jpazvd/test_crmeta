@@ -33,6 +33,8 @@ from .schema import COLUMNS, key, sort_rows
 
 SOURCES_DIR = "sources"
 REFERENCE_DIR = "reference"
+#: Every published country name with its code and how it matched the M49 list.
+COUNTRY_NAMES = "country_names.csv"
 M49 = "m49"
 COMBINED = "country_groupings.csv"
 ALERTS = "alerts.json"
@@ -415,6 +417,9 @@ def run(config: dict, data_dir: Path, fetchers: dict, today: str,
     report.total = _agency("all agencies", published, combined)
     if reference:
         report.names = name_check.check(by_source, reference)
+        wrote |= store.write_if_changed(
+            data_dir / REFERENCE_DIR / COUNTRY_NAMES,
+            store.dumps_table(name_check.crosswalk(by_source, reference), name_check.CROSSWALK_COLUMNS))
     wrote |= store.write_if_changed(data_dir / COMBINED, store.dumps(combined))
     wrote |= store.write_if_changed(data_dir / ALERTS, store.dumps_json(alerts))
     wrote |= store.write_if_changed(data_dir / PROVENANCE, store.dumps_json(provenance))

@@ -17,7 +17,9 @@ a source is put in one of four bins:
 Across all sources it also lists any name that is given two different codes.
 
 It is a report. It never holds a source, and it does not change the run's
-exit code.
+exit code. The same pairs are published as reference/country_names.csv: every
+name each source uses, with its code, the M49 name and how the two matched,
+so a list that has names and no codes can be matched the same way.
 """
 from __future__ import annotations
 
@@ -52,44 +54,64 @@ class NameCheck:
         return {b: sum(c[b] for c in self.counts.values()) for b in BINS}
 
 
-def check(by_source: dict[str, list[dict]], reference: dict[str, dict]) -> NameCheck:
-    """`by_source`: the published rows of each source; `reference`: the M49 list."""
+CROSSWALK_COLUMNS = ("source", "country_iso3", "country_m49", "native_country_name", "m49_name",
+                     "match", "name_is")
+
+
+def _classify(by_source: dict[str, list[dict]], reference: dict[str, dict]):
+    """(source, code, name, bin, the name's code) for every distinct pair, in order."""
     official = {iso3: entry.get("name_en", "") for iso3, entry in reference.items()}
     known = names.index_names(official.items())
-    folded_official = {names.fold(name): iso3 for iso3, name in official.items() if name}
-    result = NameCheck()
-    codes_by_name: dict[str, dict[str, set[str]]] = {}
-    spelling: dict[str, str] = {}
     for source, rows in sorted(by_source.items()):
-        counts = dict.fromkeys(BINS, 0)
         pairs = {((r.get("country_iso3") or "").strip(),
                   " ".join((r.get("native_country_name") or "").split())) for r in rows}
         for code, name in sorted(pairs):
             if not code or not name:
                 continue                       # a blank shows in "missing fields"
             key = names.fold(name)
-            if key:                            # a name in another script folds to nothing
-                codes_by_name.setdefault(key, {}).setdefault(code, set()).add(source)
-                spelling.setdefault(key, name)
             if key and code in official and key == names.fold(official[code]):
-                counts[M49_NAME] += 1
+                yield source, code, name, M49_NAME, code
                 continue
             resolved = names.resolve(name, known)
-            if resolved == code:
-                counts[OTHER_SPELLING] += 1
-            elif resolved:
-                counts[ANOTHER_COUNTRY] += 1
-                result.another_country.append(
-                    {"source": source, "country_iso3": code, "name": name, "name_is": resolved})
-            else:
-                counts[NOT_MATCHED] += 1
-                result.not_matched.append({"source": source, "country_iso3": code, "name": name,
-                                           "closest": _closest(key, folded_official, official)})
-        result.counts[source] = counts
+            found = (OTHER_SPELLING if resolved == code else
+                     ANOTHER_COUNTRY if resolved else NOT_MATCHED)
+            yield source, code, name, found, resolved
+
+
+def check(by_source: dict[str, list[dict]], reference: dict[str, dict]) -> NameCheck:
+    """`by_source`: the published rows of each source; `reference`: the M49 list."""
+    official = {iso3: entry.get("name_en", "") for iso3, entry in reference.items()}
+    folded_official = {names.fold(name): iso3 for iso3, name in official.items() if name}
+    result = NameCheck()
+    codes_by_name: dict[str, dict[str, set[str]]] = {}
+    spelling: dict[str, str] = {}
+    for source in sorted(by_source):
+        result.counts[source] = dict.fromkeys(BINS, 0)
+    for source, code, name, found, resolved in _classify(by_source, reference):
+        result.counts[source][found] += 1
+        key = names.fold(name)
+        if key:                                # a name in another script folds to nothing
+            codes_by_name.setdefault(key, {}).setdefault(code, set()).add(source)
+            spelling.setdefault(key, name)
+        if found == ANOTHER_COUNTRY:
+            result.another_country.append(
+                {"source": source, "country_iso3": code, "name": name, "name_is": resolved})
+        elif found == NOT_MATCHED:
+            result.not_matched.append({"source": source, "country_iso3": code, "name": name,
+                                       "closest": _closest(key, folded_official, official)})
     result.one_name_two_codes = [
         {"name": spelling[key], "codes": {code: sorted(sources) for code, sources in sorted(codes.items())}}
         for key, codes in sorted(codes_by_name.items()) if len(codes) > 1]
     return result
+
+
+def crosswalk(by_source: dict[str, list[dict]], reference: dict[str, dict]) -> list[dict]:
+    """The rows of reference/country_names.csv, in CROSSWALK_COLUMNS."""
+    return [{"source": source, "country_iso3": code,
+             "country_m49": reference.get(code, {}).get("country_m49", ""),
+             "native_country_name": name, "m49_name": reference.get(code, {}).get("name_en", ""),
+             "match": found, "name_is": resolved}
+            for source, code, name, found, resolved in _classify(by_source, reference)]
 
 
 def _closest(key: str, folded_official: dict[str, str], official: dict[str, str]) -> str:
