@@ -2,13 +2,16 @@
 
 Run from the repository root:  python -m unittest discover -s tests
 """
+import io
 import json
 import sqlite3
 import sys
 import tempfile
 import threading
 import unittest
+import urllib.error
 from pathlib import Path
+from unittest import mock
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
@@ -39,7 +42,7 @@ def returning(rows):
 
 
 def raising(settings):
-    raise FetchError("who:// failed after 3 attempts (HTTP 503)")
+    raise FetchError("who:// failed after 5 attempts (HTTP 503)")
 
 
 class Parsers(unittest.TestCase):
@@ -99,7 +102,7 @@ class Parsers(unittest.TestCase):
         def get(url):
             if any(url == f"wb://group/{code}" for code in broken) or (
                     list_broken and url == "wb://groups"):
-                raise FetchError(f"{url} failed after 3 attempts (HTTP 502)")
+                raise FetchError(f"{url} failed after 5 attempts (HTTP 502)")
             return pages[url]
 
         config = {"url": "wb://countries", "groups_list_url": "wb://groups",
@@ -504,6 +507,61 @@ class MoreParsers(unittest.TestCase):
             uis.fetch(config, get=outage, today=day)
 
 
+class Retries(unittest.TestCase):
+    """http.get: what is tried again, how often, and how long that can take."""
+
+    def go(self, answers):
+        """Run http.get against `answers`, one per attempt: an exception or a body."""
+        calls, pauses = [], []
+
+        def urlopen(request, timeout):
+            calls.append(timeout)
+            answer = answers[len(calls) - 1]
+            if isinstance(answer, BaseException):
+                raise answer
+            return io.BytesIO(answer)
+
+        with mock.patch.object(http.urllib.request, "urlopen", urlopen), \
+                mock.patch.object(http.time, "sleep", pauses.append):
+            try:
+                result = http.get("https://example.org/x")
+            except FetchError as exc:
+                result = exc
+        return result, calls, pauses
+
+    def test_a_timeout_is_tried_five_times_with_growing_pauses(self):
+        result, calls, pauses = self.go([TimeoutError("The read operation timed out")] * 5)
+        self.assertIsInstance(result, FetchError)
+        self.assertIn("failed after 5 attempts (TimeoutError", str(result))
+        self.assertEqual((calls, pauses), ([60] * 5, [10, 20, 30, 40]))
+
+    def test_an_answer_on_the_last_attempt_is_used(self):
+        server_error = urllib.error.HTTPError("u", 503, "Service Unavailable", {}, None)
+        result, calls, _ = self.go([ConnectionResetError("reset"), server_error,
+                                    TimeoutError("slow"), urllib.error.URLError("down"), b"body"])
+        self.assertEqual((result, len(calls)), (b"body", 5))
+
+    def test_a_client_error_is_an_answer_and_not_tried_again(self):
+        for code, kind in ((400, FetchError), (404, http.NotFound)):
+            with self.subTest(code=code):
+                result, calls, _ = self.go([urllib.error.HTTPError("u", code, "x", {}, None)])
+                self.assertIsInstance(result, kind)
+                self.assertEqual(len(calls), 1)
+
+    def test_every_budget_outlasts_one_url_that_fails_every_attempt(self):
+        # 5 x 60 seconds of waiting, and 10 + 20 + 30 + 40 of pauses.
+        self.assertEqual(http.worst_case_seconds(), 400)
+        self.assertGreater(run_module.DEFAULT_BUDGET, http.worst_case_seconds())
+        config = run_module.load_config(ROOT / "sources.toml")
+        for source, settings in config.items():
+            with self.subTest(source=source):
+                self.assertGreater(float(settings.get("budget_seconds", run_module.DEFAULT_BUDGET)),
+                                   http.worst_case_seconds())
+        # The World Bank's groups share its budget after two queries made one by one.
+        self.assertGreaterEqual(float(config["world_bank"]["budget_seconds"]),
+                                http.worst_case_seconds() + 120)
+
+
 class GetAll(unittest.TestCase):
     def test_bodies_come_back_in_the_order_asked_whatever_finishes_first(self):
         first_may_finish = threading.Event()
@@ -535,7 +593,7 @@ class GetAll(unittest.TestCase):
         def get(url):
             asked.append(url)
             if url == "b":
-                raise FetchError("b failed after 3 attempts (HTTP 503)")
+                raise FetchError("b failed after 5 attempts (HTTP 503)")
             return url.encode()
 
         with self.assertRaisesRegex(FetchError, "b failed"):
@@ -551,7 +609,7 @@ class GetAll(unittest.TestCase):
         def get(url):
             asked.append(url)
             if url == "b":
-                raise FetchError("b failed after 3 attempts (HTTP 503)")
+                raise FetchError("b failed after 5 attempts (HTTP 503)")
             return url.encode()
 
         answers = http.get_all(["a", "b", "c"], get=get, workers=1, return_exceptions=True)
@@ -709,7 +767,7 @@ class Runs(unittest.TestCase):
         before = self.snapshot()
 
         def down(settings):
-            raise FetchError("m49:// failed after 3 attempts (HTTP 503)")
+            raise FetchError("m49:// failed after 5 attempts (HTTP 503)")
 
         report = self.with_m49(down, returning(WHO), "2026-01-02")
         self.assertEqual(report.new_holds, ["m49"])
@@ -1026,7 +1084,7 @@ class Runs(unittest.TestCase):
                         alert["reasons"])
 
     def test_a_fetch_error_inside_the_budget_keeps_its_own_name(self):
-        report = self.assert_held(raising, "FetchError: who:// failed after 3 attempts")
+        report = self.assert_held(raising, "FetchError: who:// failed after 5 attempts")
         self.assertEqual(report.new_holds, ["who"])
 
     def test_each_source_logs_one_line_when_it_finishes(self):
