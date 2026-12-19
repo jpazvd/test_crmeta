@@ -208,11 +208,9 @@ These were settled with the owner; keep them when adding anything.
   ESCWA, IDB, the OECD, M49 and UNSD (un.org) and UIS (unesco.org) refuse a
   program; ESCAP and NDB link no terms. The licence of the World malaria
   report is not checked either. They need a person with a browser.
-- **Faults found while writing the fact sheets,** each recorded in its sheet,
-  none fixed yet:
-  - AIIB: the reader keeps only the first column of the prospective members'
-    table, so Bolivia, Colombia, Nigeria and Venezuela are missing (107 rows;
-    AIIB states 111 members).
+- **Faults found while writing the fact sheets,** each recorded in its sheet.
+  AIIB's was fixed in PR #56 (its reader now takes both columns of the
+  prospective members' table: 111 rows, as AIIB states). Not fixed yet:
   - IDB: a name nobody has declared is skipped, not left empty, so up to two
     members could vanish within its 5% limit without a hold.
   - World Bank Group: the check against the number the page states is
@@ -243,8 +241,8 @@ These were settled with the owner; keep them when adding anything.
 ## Next step
 
 Decide the four unmatched names. Merge crmeta-dev#10 and port the public
-route to the Stata client. Fix the faults the fact sheets found (AIIB's
-prospective members first: four members are missing). Check the 12 sources
+route to the Stata client. Fix the faults the fact sheets found (AIIB's is
+fixed; the others remain). Check the 12 sources
 whose terms are not yet checked, and decide on the terms that restrict
 reuse, before the transfer.
 
