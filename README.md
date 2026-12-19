@@ -3,7 +3,9 @@
 Which groupings each country belongs to, as the agencies that define them
 publish it: World Bank income level and region, WHO region, SDG region, least
 developed countries, UNICEF region and more. One long table, refreshed daily
-from the agencies' public APIs.
+from what the agencies publish: their APIs wherever they have one, otherwise
+their web pages and data files, and a few lists kept by hand in this
+repository ([how each source is contacted](docs/SOURCES.md)).
 
 > **Prototype.** This is not an official product of any agency. Each grouping
 > belongs to the agency that publishes it; this repository only collects them.
@@ -116,35 +118,68 @@ that by running the workflow by hand and naming the source in `accept`. An
 empty answer can never be accepted. To retire a source, set `enabled = false`
 in `sources.toml` and delete its file from the `data` branch.
 
+**Each run's summary says what was read, how, and what came of it.** It is
+on the run's page under Actions, and each release carries it as its notes.
+In order:
+
+1. one row per source: how the agency was contacted (API, HTML, static or
+   other, as below), its status (new, changed, unchanged, held), what the
+   agency identifies a country by, rows published, groups, unique country
+   codes, countries with a group, blank fields, rows added and removed, and
+   why a source was held;
+2. which sources are held and which recovered;
+3. **how each source is contacted**: the four ways explained, how many
+   sources use each, and for each source its format and main address;
+4. the same counts by agency, with the ways its sources are contacted;
+5. every published country name checked against the UN M49 list.
+
 ## Sources
 
-| source | read from | groupings |
+Every source is contacted in one of four ways. The table below names the way
+for each; [`docs/SOURCES.md`](docs/SOURCES.md) lists every source with its
+format and every address it reads.
+
+| contacted by | what it means |
+| --- | --- |
+| **API** | a data service the agency runs for programs. The pipeline sends a query and gets data back, as JSON, XML or CSV (SDMX for BIS, OECD and UNICEF). |
+| **HTML** | a web page written for people. The pipeline reads the list out of the page's HTML. A change to the page's layout can break the reading; the source is then held, not emptied. |
+| **static** | not contacted during the run: a list kept by hand in this repository, `static/<name>.csv`, with `static/<name>.md` saying where it was copied from and when. It changes only when a person edits it. |
+| **other** | a file the agency publishes for download (CSV, Excel, a zip of CSV files), or the data file behind one of its web pages. The pipeline downloads and reads it. |
+
+An API is used wherever the agency has one that gives the same information.
+A web page or a file is read only when the agency publishes the list no
+other way, and a list is kept by hand only when a program cannot read it at
+all. The way of contact comes from `read_from` in `sources.toml`;
+`docs/SOURCES.md` is written from that file by `python -m pipeline
+sources-doc`, and the offline tests fail if the two disagree.
+
+| source | contacted by | groupings |
 | --- | --- | --- |
-| World Bank | API | region, income level, lending status (IBRD, Blend, IDA), administrative region, and 31 analytical groups as membership indicators: FCV situations, HIPC, small states, OECD members, European Union, euro area, Arab World, demographic-dividend groups and others |
-| WHO | API (reference data, xMart REFMART) | the six WHO regions, coded AFR, AMR, EUR, EMR, SEAR and WPR, with every country, territory and area WHO places in one |
-| WHO | API (reference data, xMart REFMART) | the 194 WHO Member States and the three Associate Members (Faroe Islands, Puerto Rico, Tokelau), each as a membership indicator (the regions also cover territories that are neither) |
-| WHO World malaria report | file (Annex 3A of the latest edition) | malaria-endemic countries and areas, as a membership indicator |
-| Gavi, the Vaccine Alliance | web pages | countries eligible for Gavi support, by phase: initial self-financing, preparatory transition, accelerated transition; and Gavi's partner countries (eligible now or formerly), by region |
-| UNFPA | list kept by hand | the six UNFPA regions |
-| UNICEF (nutrition) | list kept by hand | vitamin A supplementation priority countries, as a membership indicator |
-| UN regional commissions (ECA, ECE, ECLAC, ESCAP, ESCWA) | lists kept by hand | members and associate members of ECE, ECLAC, ESCAP and ESCWA; the subregions ECA, ESCAP and ESCWA publish |
-| UN Statistics Division | API | SDG regions, continental (M49) regions, the older MDG regions, LDC, LLDC, SIDS and their sub-groups |
-| UNICEF | API (data warehouse) | reporting regions, programme regions, two Strategic Plan groups |
-| OECD | API | fragile contexts |
-| UNESCO Institute for Statistics | bulk file | UIS regions, UNESCO's SIDS list |
-| BIS | API | advanced economies, emerging market and developing economies, offshore centres, and their regional sub-groups |
-| UNCTAD | file | developing and developed economies by region, LDCs, LLDCs, SIDS, and the membership of the OECD, G20, G-77, European Union, BRICS, MERCOSUR and others (78 groups) |
-| African Union | web page | the five African Union regions |
-| World Bank Group | web page | member countries of IBRD, IDA, IFC, MIGA and ICSID |
-| Inter-American Development Bank | web page | borrowing and non-borrowing member countries |
-| EBRD | web page | shareholders |
-| Asian Infrastructure Investment Bank | data file behind its members page | regional, non-regional and prospective members |
-| Islamic Development Bank | web page | member countries |
-| Caribbean Development Bank | web page | borrowing and non-borrowing members |
-| New Development Bank | web page | founding, new and prospective members |
-| Asian Development Bank | list kept by hand | regional and nonregional members |
-| African Development Bank | list kept by hand | regional and non-regional member countries |
-| FAO | web page | Low-Income Food-Deficit Countries |
+| World Bank | API (JSON) | region, income level, lending status (IBRD, Blend, IDA), administrative region, and 31 analytical groups as membership indicators: FCV situations, HIPC, small states, OECD members, European Union, euro area, Arab World, demographic-dividend groups and others |
+| WHO | API (JSON; reference data, xMart REFMART) | the six WHO regions, coded AFR, AMR, EUR, EMR, SEAR and WPR, with every country, territory and area WHO places in one |
+| WHO | API (JSON; reference data, xMart REFMART) | the 194 WHO Member States and the three Associate Members (Faroe Islands, Puerto Rico, Tokelau), each as a membership indicator (the regions also cover territories that are neither) |
+| WHO World malaria report | other (Excel file: Annex 3A of the latest edition) | malaria-endemic countries and areas, as a membership indicator |
+| Gavi, the Vaccine Alliance | HTML (two web pages) | countries eligible for Gavi support, by phase: initial self-financing, preparatory transition, accelerated transition; and Gavi's partner countries (eligible now or formerly), by region |
+| UNFPA | static (list kept by hand) | the six UNFPA regions |
+| UNICEF (nutrition) | static (list kept by hand) | vitamin A supplementation priority countries, as a membership indicator |
+| UN regional commissions (ECA, ECE, ECLAC, ESCAP, ESCWA) | static (lists kept by hand) | members and associate members of ECE, ECLAC, ESCAP and ESCWA; the subregions ECA, ESCAP and ESCWA publish |
+| UN Statistics Division | API (JSON) | SDG regions, continental (M49) regions, the older MDG regions, LDC, LLDC, SIDS and their sub-groups |
+| UNICEF | API (SDMX, as CSV; data warehouse) | reporting regions, programme regions, two Strategic Plan groups |
+| OECD | API (SDMX, as XML) | fragile contexts |
+| UNESCO Institute for Statistics | other (zip of CSV files, the bulk download) | UIS regions, UNESCO's SIDS list |
+| BIS | API (SDMX, as JSON) | advanced economies, emerging market and developing economies, offshore centres, and their regional sub-groups |
+| UNCTAD | other (CSV file) | developing and developed economies by region, LDCs, LLDCs, SIDS, and the membership of the OECD, G20, G-77, European Union, BRICS, MERCOSUR and others (78 groups) |
+| African Union | HTML | the five African Union regions |
+| World Bank Group | HTML | member countries of IBRD, IDA, IFC, MIGA and ICSID |
+| Inter-American Development Bank | HTML (two web pages) | borrowing and non-borrowing member countries |
+| EBRD | HTML | shareholders |
+| Asian Infrastructure Investment Bank | other (JavaScript data file behind its members page) | regional, non-regional and prospective members |
+| Islamic Development Bank | HTML | member countries |
+| Caribbean Development Bank | HTML (two web pages) | borrowing and non-borrowing members |
+| New Development Bank | HTML | founding, new and prospective members |
+| Asian Development Bank | static (list kept by hand) | regional and nonregional members |
+| African Development Bank | static (list kept by hand) | regional and non-regional member countries |
+| FAO | HTML | Low-Income Food-Deficit Countries |
 
 One more query runs every day: the **UN M49 country list**. It is not a
 grouping. It stamps every row of every source with the country's M49 code,
@@ -160,8 +195,9 @@ and any name that is given two codes. It is a report and holds nothing. The
 same pairs are kept at `reference/country_names.csv`, so a list that has names
 and no codes can be matched the same way.
 
-Endpoints and thresholds are in [`sources.toml`](sources.toml). Every one is
-public and needs no key.
+Endpoints and thresholds are in [`sources.toml`](sources.toml), and every
+address, by way of contact, in [`docs/SOURCES.md`](docs/SOURCES.md). Every one
+is public and needs no key.
 
 **The Asian Development Bank and the African Development Bank are kept by
 hand.** Their sites answer a program with a browser check instead of the
@@ -232,6 +268,7 @@ python -m unittest discover -s tests     # offline, no network
 python -m pipeline check                 # the published data is intact
 python -m pipeline run                   # fetch and write what changed
 python -m pipeline build-db build/country_groupings.db
+python -m pipeline sources-doc           # rewrite docs/SOURCES.md from sources.toml
 ```
 
 `run` exits 3 on the day a hold starts and 0 otherwise. Without the first
@@ -242,8 +279,13 @@ line it starts from an empty `data/` folder and writes everything afresh.
 1. Add `pipeline/sources/<id>.py` with `parse(payload)` and `fetch(config)`,
    returning rows with the columns above.
 2. Register it in `pipeline/sources/__init__.py`.
-3. Add its table to `sources.toml` with `min_rows` and `max_shrink`.
-4. Add a small recorded payload under `tests/fixtures/` and a test of `parse`.
+3. Add its table to `sources.toml` with `min_rows` and `max_shrink`, its
+   `agency`, its `country_id` (what the agency identifies a country by) and
+   its `read_from` (how it is read: one of the values in `READ_FROM` in
+   `pipeline/run.py`, which also gives its way of contact). Prefer the
+   agency's API whenever it has one.
+4. Run `python -m pipeline sources-doc` and commit `docs/SOURCES.md` with it.
+5. Add a small recorded payload under `tests/fixtures/` and a test of `parse`.
 
 Entries an agency lists that are not current countries are excluded by a
 declared list in the source's module, never by guessing from the shape of a
@@ -253,6 +295,7 @@ code. An entry nobody has declared fails the checks and holds the source.
 
 ```
 sources.toml                 the sources, their endpoints and thresholds
+docs/SOURCES.md              how each source is contacted, written from sources.toml
 pipeline/run.py              one run: fetch, check, hold or write
 pipeline/validate.py         the checks
 pipeline/store.py            deterministic CSV and JSON
@@ -261,6 +304,7 @@ static/                      the hand-kept lists, each with a note of its origin
 pipeline/names.py            country names to ISO codes, by declared spellings only
 pipeline/alerts.py           holds as GitHub issues
 pipeline/sqlite_build.py     the SQLite file, built from the CSV
+pipeline/sources_doc.py      writes docs/SOURCES.md
 tests/                       offline tests and recorded payloads
 .github/workflows/daily.yml  the daily run
 ```

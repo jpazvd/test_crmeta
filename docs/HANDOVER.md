@@ -15,6 +15,7 @@ up next.
 | the table | <https://raw.githubusercontent.com/jpazvd/test_crmeta/data/country_groupings.csv> |
 | releases | one per day the data changes, tagged `data-YYYY-MM-DD`: the CSV, a SQLite file, `provenance.json`, `alerts.json` |
 | daily run | `.github/workflows/daily.yml`, every day at 05:23 UTC, and by hand |
+| how each source is contacted | [`SOURCES.md`](SOURCES.md): API, HTML, static or other, with every address; written from `sources.toml` by `python -m pipeline sources-doc` |
 | a client that reads the table | the crmeta clients, `source="public"`: [jpazvd/crmeta-dev#10](https://github.com/jpazvd/crmeta-dev/pull/10), open, Python and R only |
 
 On 18 December 2026 the table held **10,782 rows in 76 classifications**,

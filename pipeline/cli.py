@@ -1,4 +1,4 @@
-"""python -m pipeline run | check | build-db | alerts"""
+"""python -m pipeline run | check | build-db | alerts | sources-doc"""
 from __future__ import annotations
 
 import argparse
@@ -9,7 +9,7 @@ from pathlib import Path
 
 from . import alerts as alerts_module
 from . import run as run_module
-from . import sqlite_build, store
+from . import sources_doc, sqlite_build, store
 from .sources import FETCHERS
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -36,6 +36,13 @@ def main(argv: list[str] | None = None) -> int:
 
     alert = commands.add_parser("alerts", help="open and close GitHub issues for a run report")
     alert.add_argument("report", type=Path)
+
+    doc = commands.add_parser("sources-doc",
+                              help=f"write {sources_doc.PAGE}, how each source is contacted")
+    doc.add_argument("--config", type=Path, default=ROOT / "sources.toml")
+    doc.add_argument("--page", type=Path, default=ROOT / sources_doc.PAGE)
+    doc.add_argument("--check", action="store_true",
+                     help="write nothing; exit 1 if the page differs from what sources.toml gives")
 
     args = parser.parse_args(argv)
 
@@ -78,6 +85,19 @@ def main(argv: list[str] | None = None) -> int:
         current = store.read_json(args.data / run_module.ALERTS, {})
         for action in alerts_module.sync(report, current):
             print(action)
+        return 0
+
+    if args.command == "sources-doc":
+        text = sources_doc.page(run_module.load_config(args.config))
+        current = args.page.read_text(encoding="utf-8") if args.page.is_file() else None
+        if args.check:
+            print(f"{args.page.name}: " + ("ok" if current == text else
+                                           "differs from sources.toml; run "
+                                           "python -m pipeline sources-doc"))
+            return 0 if current == text else 1
+        args.page.parent.mkdir(parents=True, exist_ok=True)
+        args.page.write_bytes(text.encode("utf-8"))
+        print(f"{args.page.name}: " + ("unchanged" if current == text else "written"))
         return 0
 
     return 2
