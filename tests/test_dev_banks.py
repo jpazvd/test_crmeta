@@ -136,6 +136,17 @@ class Banks(unittest.TestCase):
         with self.assertRaises(ValueError):
             dev_banks.parse_aiib(b'var regional_members = ["China| x| 1"];', KNOWN)
 
+    def test_aiib_reads_both_columns_of_the_prospective_table(self):
+        # AIIB's file: one row per line of a two-column table, regional then non-regional,
+        # with the regional cell empty once its column runs out.
+        script = ('var regional_members = ["China| Dec 25, 2015| 1"]; '
+                  'var nonregional_members = ["Brazil| Nov 2, 2020| 5"]; '
+                  'var prospective_members = ["Egypt|Bolivia", "|Nigeria", "|Dominica", ];').encode()
+        self.assertEqual(self.pairs(dev_banks.parse_aiib(script, KNOWN)),
+                         [("Non-Regional Members", "BRA"), ("Prospective Members", "BOL"),
+                          ("Prospective Members", "DMA"), ("Prospective Members", "EGY"),
+                          ("Prospective Members", "NGA"), ("Regional Members", "CHN")])
+
     def wbg_page(self, ida_stated):
         def table(cells):
             return "<table><tr><td>Country / Date of Membership</td></tr>" + "".join(
