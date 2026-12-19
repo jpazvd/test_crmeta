@@ -13,6 +13,13 @@ THE RULE IS: NEVER GUESS. A name resolves only if it is
      ("Kingdom of", "Islamic Republic of"), or in the "Egypt, Arab Republic
      of" form.
 
+Before that, a name is tidied in two ways that change no country: "St" is
+read as "Saint" ("St Lucia"), and an ISO-style "(the)" at the end is dropped
+("Philippines (the)"). A "the" at the start is dropped only before a name
+matched as it stands ("the Bahamas"), not before a formal opening: the IDB
+names its members in running text and keeps the first form of each that
+matches, so "the People's Republic of China" must not match whole.
+
 "Democratic Republic of" is deliberately NOT a formal opening: stripping it
 would turn the Democratic Republic of the Congo into the Congo, which is a
 different country. Those spellings are declared one by one instead.
@@ -28,49 +35,88 @@ import re
 import unicodedata
 
 #: Spellings in use that are neither an M49 name nor reachable by the rules.
+#: The daily run's summary lists every published name that is still neither:
+#: that list is where a spelling to declare here is found.
 ALIASES = {
     "Bolivia": "BOL",
     "Bosnia & Herzegovina": "BIH",
+    "Brunei": "BRN",
     "Cape Verde": "CPV",
+    "China, Hong Kong SAR": "HKG",
+    "China, Macao SAR": "MAC",
     "Congo, DR": "COD",
+    "Congo, Dem. Rep.": "COD",
     "Congo, Democratic Republic of": "COD",
     "Congo, Democratic Republic of the": "COD",
     "Congo, Republic of": "COG",
     "Congo, Republic of the": "COG",
     "Czech Republic": "CZE",
     "DR Congo": "COD",
+    "Dem. People's Rep. of Korea": "PRK",
+    "Dem. Rep. of the Congo": "COD",
     "Democratic Republic of Congo": "COD",
+    "Democratic Republic of Sao Tome and Principe": "STP",
+    "East Timor": "TLS",
+    "Egypt, Arab Rep.": "EGY",
+    "Faeroe Islands": "FRO",
     "Gabonese Republic": "GAB",
+    "Hong Kong SAR": "HKG",
+    "Hong Kong SAR, China": "HKG",
     "Hong Kong, China": "HKG",
+    "Iran, Islamic Rep.": "IRN",
     "Korea": "KOR",
     "Korea, DPR": "PRK",
+    "Korea, Dem. People's Rep.": "PRK",
     "Korea, Democratic People's Republic of": "PRK",
     "Korea, Republic of": "KOR",
     "Kosovo": "XKX",
+    "Kosovo (UNSCR 1244)": "XKX",
     "Kyrgyz Republic": "KGZ",
     "Lao PDR": "LAO",
+    "Lao People's Dem. Rep.": "LAO",
     "Laos": "LAO",
+    "Lebanese Republic": "LBN",
+    "Macao SAR": "MAC",
+    "Macao SAR, China": "MAC",
     "Macao, China": "MAC",
     "Micronesia": "FSM",
+    "Micronesia, Fed. Sts.": "FSM",
     "Moldova": "MDA",
     "Naoero": "NRU",
+    "the Republic of Naoero": "NRU",
     "Netherlands": "NLD",
+    "North Korea": "PRK",
+    "Occupied Palestinian territory, including east Jerusalem": "PSE",
+    "Palestine": "PSE",
+    "Palestinian Authority or West Bank and Gaza Strip": "PSE",
+    "Palestinian Territory": "PSE",
+    "Puerto Rico (US)": "PRI",
     "Russia": "RUS",
+    "Saint Helena, Ascension and Tristan da Cunha": "SHN",
     "Slovak Republic": "SVK",
+    "Somalia, Fed. Rep.": "SOM",
     "South Korea": "KOR",
+    "Svalbard and Jan Mayen": "SJM",
+    "Swaziland": "SWZ",
     "Syria": "SYR",
     "Tanzania": "TZA",
     "Tanzania, UR": "TZA",
     "Togolese Republic": "TGO",
+    "Tokelau Islands": "TKL",
     "Turkey": "TUR",
     "Turkiye": "TUR",
     "UAE": "ARE",
     "UR Tanzania": "TZA",
     "United Kingdom": "GBR",
     "United States": "USA",
+    "Vatican City State": "VAT",
     "Venezuela": "VEN",
+    "Venezuela (Bolivarian Rep. of)": "VEN",
     "Venezuela, Republica Bolivariana de": "VEN",
     "Vietnam": "VNM",
+    "Virgin Islands (U.S.)": "VIR",
+    "Wallis and Futuna": "WLF",
+    "West Bank and Gaza": "PSE",
 }
 
 #: Formal openings that may be dropped: what follows is the country's name.
@@ -89,7 +135,7 @@ FORMAL = (
 
 def fold(name: str) -> str:
     """Letters only, unaccented, lower case: how two spellings are compared."""
-    name = re.sub(r"\bSt\.", "Saint", name)
+    name = re.sub(r"\bSt\b\.?", "Saint", name)
     plain = unicodedata.normalize("NFKD", name).encode("ascii", "ignore").decode("ascii")
     return re.sub(r"[^a-z]", "", plain.lower())
 
@@ -120,7 +166,7 @@ def index_names(entries) -> dict[str, str]:
 
 def resolve(name: str, known: dict[str, str]) -> str:
     """The ISO alpha-3 code for `name`, or "" if nothing declared matches."""
-    name = " ".join(name.split())
+    name = re.sub(r"\s*\(the\)$", "", " ".join(name.split()), flags=re.IGNORECASE)
     key = fold(name)
     if not key:
         return ""

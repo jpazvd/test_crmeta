@@ -13,8 +13,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 
-from pipeline import (alerts, http, name_check, run as run_module, sqlite_build,  # noqa: E402
-                      store, validate)
+from pipeline import (alerts, http, name_check, names, run as run_module,  # noqa: E402
+                      sqlite_build, store, validate)
 from pipeline.http import FetchError  # noqa: E402
 from pipeline.schema import COLUMNS, Partial, sort_rows  # noqa: E402
 from pipeline.sources import (au, bis, fao, m49, oecd, static, uis, unctad, unicef, unsd,  # noqa: E402
@@ -585,25 +585,39 @@ class NameChecks(unittest.TestCase):
     def test_each_code_and_name_goes_in_one_of_four_bins_once(self):
         result = name_check.check({"a": self.rows(
             ("ALB", "Albania"), ("ALB", "Albania"),           # one pair, counted once
-            ("ALB", "Republic of Albania"), ("COD", "Congo"), ("BRN", "Brunei"),
+            ("ALB", "Republic of Albania"), ("COD", "Congo"), ("BRN", "Negara Brunei Darussalam"),
             ("", "Albania"), ("ALB", " "))}, self.REFERENCE)  # blanks show in "missing fields"
         self.assertEqual(result.counts["a"], {"M49 name": 1, "other spelling": 1,
                                               "another country's name": 1, "not matched": 1})
         self.assertEqual(result.another_country,
                          [{"source": "a", "country_iso3": "COD", "name": "Congo", "name_is": "COG"}])
         self.assertEqual([(o["country_iso3"], o["name"]) for o in result.not_matched],
-                         [("BRN", "Brunei")])
+                         [("BRN", "Negara Brunei Darussalam")])
 
     def test_the_hint_for_an_orphan_is_the_name_it_begins_not_the_most_alike_letters(self):
-        result = name_check.check({"a": self.rows(("BRN", "Brunei"), ("COG", "Congo (the)"),
-                                                  ("HKG", "China, Hong Kong SAR"), ("BDI", "Bur"))},
-                                  self.REFERENCE)
-        hints = {o["country_iso3"]: o["closest"] for o in result.not_matched}
+        official = {code: entry["name_en"] for code, entry in self.REFERENCE.items()}
+        folded = {names.fold(name): code for code, name in official.items()}
+        hint = lambda name: name_check._closest(names.fold(name), folded, official)
         # Letters alone would offer Burundi for Brunei. Beginning with an M49 name
         # is a hint only with little left over: Hong Kong is not China. Too short
         # a name gets no hint.
-        self.assertEqual(hints, {"BRN": "Brunei Darussalam (BRN)", "COG": "Congo (COG)",
-                                 "HKG": "", "BDI": ""})
+        self.assertEqual([hint(n) for n in ("Brunei", "Congo (the)", "China, Hong Kong SAR", "Bur")],
+                         ["Brunei Darussalam (BRN)", "Congo (COG)", "", ""])
+
+    def test_st_and_the_at_either_end_are_tidied_before_a_name_is_matched(self):
+        known = names.index_names([("LCA", "Saint Lucia"), ("PHL", "Philippines"), ("COG", "Congo"),
+                                   ("COD", "Democratic Republic of the Congo")])
+        self.assertEqual([names.resolve(n, known) for n in (
+            "St Lucia", "St. Lucia", "Stlucia", "Philippines (the)", "the Republic of Naoero",
+            "Congo, Dem. Rep.")], ["LCA", "LCA", "", "PHL", "NRU", "COD"])
+
+    def test_the_idb_keeps_a_name_without_the_before_a_formal_opening(self):
+        # The IDB keeps the first form of each stretch that matches: whole, then
+        # without "the". A name published before the matching rules grew must not change.
+        from pipeline.sources import dev_banks
+        known = names.index_names([("BHS", "Bahamas"), ("CHN", "China"), ("HRV", "Croatia")])
+        self.assertEqual(dev_banks.names_in("the Bahamas, the People's Republic of China, Croatia", known),
+                         ["the Bahamas", "People's Republic of China", "Croatia"])
 
     def test_one_name_given_two_codes_is_listed(self):
         result = name_check.check({"a": self.rows(("COD", "Congo")), "b": self.rows(("COG", "Congo"))},
