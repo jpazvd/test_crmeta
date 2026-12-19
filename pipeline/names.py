@@ -99,9 +99,14 @@ _FORMAL = sorted((fold(opening) for opening in FORMAL), key=len, reverse=True)
 
 def index(m49_payload: bytes) -> dict[str, str]:
     """Folded spelling -> ISO alpha-3, from the M49 list and ALIASES."""
+    return index_names((entry.get("isoAlpha3"), entry.get("nameEN") or "")
+                       for entry in json.loads(m49_payload))
+
+
+def index_names(entries) -> dict[str, str]:
+    """Folded spelling -> ISO alpha-3, from (ISO alpha-3, M49 name) pairs and ALIASES."""
     found = {}
-    for entry in json.loads(m49_payload):
-        iso3, name = entry.get("isoAlpha3"), entry.get("nameEN") or ""
+    for iso3, name in entries:
         if not iso3 or not name:
             continue
         found[fold(name)] = iso3

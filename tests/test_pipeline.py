@@ -13,7 +13,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 
-from pipeline import alerts, http, run as run_module, sqlite_build, store, validate  # noqa: E402
+from pipeline import (alerts, http, name_check, run as run_module, sqlite_build,  # noqa: E402
+                      store, validate)
 from pipeline.http import FetchError  # noqa: E402
 from pipeline.schema import COLUMNS, Partial, sort_rows  # noqa: E402
 from pipeline.sources import (au, bis, fao, m49, oecd, static, uis, unctad, unicef, unsd,  # noqa: E402
@@ -572,6 +573,64 @@ class Checks(unittest.TestCase):
         self.assertEqual(validate.against_previous(sort_rows(WHO), sort_rows(one_moved), 0.3), [])
 
 
+class NameChecks(unittest.TestCase):
+    REFERENCE = {code: {"name_en": name} for code, name in (
+        ("ALB", "Albania"), ("BDI", "Burundi"), ("BRN", "Brunei Darussalam"), ("CHN", "China"),
+        ("COD", "Democratic Republic of the Congo"), ("COG", "Congo"))}
+
+    @staticmethod
+    def rows(*pairs):
+        return [{"country_iso3": code, "native_country_name": name} for code, name in pairs]
+
+    def test_each_code_and_name_goes_in_one_of_four_bins_once(self):
+        result = name_check.check({"a": self.rows(
+            ("ALB", "Albania"), ("ALB", "Albania"),           # one pair, counted once
+            ("ALB", "Republic of Albania"), ("COD", "Congo"), ("BRN", "Brunei"),
+            ("", "Albania"), ("ALB", " "))}, self.REFERENCE)  # blanks show in "missing fields"
+        self.assertEqual(result.counts["a"], {"M49 name": 1, "other spelling": 1,
+                                              "another country's name": 1, "not matched": 1})
+        self.assertEqual(result.another_country,
+                         [{"source": "a", "country_iso3": "COD", "name": "Congo", "name_is": "COG"}])
+        self.assertEqual([(o["country_iso3"], o["name"]) for o in result.not_matched],
+                         [("BRN", "Brunei")])
+
+    def test_the_hint_for_an_orphan_is_the_name_it_begins_not_the_most_alike_letters(self):
+        result = name_check.check({"a": self.rows(("BRN", "Brunei"), ("COG", "Congo (the)"),
+                                                  ("HKG", "China, Hong Kong SAR"), ("BDI", "Bur"))},
+                                  self.REFERENCE)
+        hints = {o["country_iso3"]: o["closest"] for o in result.not_matched}
+        # Letters alone would offer Burundi for Brunei. Beginning with an M49 name
+        # is a hint only with little left over: Hong Kong is not China. Too short
+        # a name gets no hint.
+        self.assertEqual(hints, {"BRN": "Brunei Darussalam (BRN)", "COG": "Congo (COG)",
+                                 "HKG": "", "BDI": ""})
+
+    def test_one_name_given_two_codes_is_listed(self):
+        result = name_check.check({"a": self.rows(("COD", "Congo")), "b": self.rows(("COG", "Congo"))},
+                                  self.REFERENCE)
+        self.assertEqual(result.one_name_two_codes,
+                         [{"name": "Congo", "codes": {"COD": ["a"], "COG": ["b"]}}])
+        self.assertEqual(result.total()["another country's name"], 1)
+
+    def test_names_in_another_script_are_orphans_and_not_one_name(self):
+        result = name_check.check({"a": self.rows(("JPN", "日本")), "b": self.rows(("KOR", "한국"))},
+                                  self.REFERENCE)
+        self.assertEqual(result.one_name_two_codes, [])
+        self.assertEqual([(o["country_iso3"], o["closest"]) for o in result.not_matched],
+                         [("JPN", ""), ("KOR", "")])
+
+    def test_the_summary_lists_each_problem_name(self):
+        check = name_check.check({"a": self.rows(("COD", "Congo"), ("ALB", "Albania | Shqipëria")),
+                                  "b": self.rows(("COG", "Congo"))}, self.REFERENCE)
+        summary = run_module.summary(run_module.Report(date="2026-01-01", names=check))
+        self.assertIn("**Another country's name (1).**", summary)
+        self.assertIn("| a | COD | Congo | COG |", summary)
+        self.assertIn("**One name, different codes (1).**", summary)
+        self.assertIn("| Congo | COD (a); COG (b) |", summary)
+        self.assertIn("**Not matched (1).**", summary)
+        self.assertIn("| a | ALB | Albania \\| Shqipëria |", summary)   # a | in a name is escaped
+
+
 class Runs(unittest.TestCase):
     def setUp(self):
         self._tmp = tempfile.TemporaryDirectory()
@@ -717,13 +776,21 @@ class Runs(unittest.TestCase):
         self.assertEqual((outcome.countries, outcome.countries_with_group, outcome.missing),
                          (4, 3, {"country code": 1, "group code": 1}))
 
-    def agency_table(self, report):
-        """The summary's table by agency: {agency: {column: cell}}."""
+    def section_table(self, report, heading):
+        """The first table under a heading of the summary: {first cell: {column: cell}}."""
         lines = run_module.summary(report).splitlines()
-        table = [l for l in lines[lines.index("### By agency"):] if l.startswith("|")]
+        section = lines[lines.index(heading) + 1:]
+        section = section[:next((i for i, l in enumerate(section) if l.startswith("#")), len(section))]
+        start = next(i for i, l in enumerate(section) if l.startswith("|"))
+        table = section[start:start + next((i for i, l in enumerate(section[start:])
+                                            if not l.startswith("|")), len(section) - start)]
         cells = lambda line: [c.strip() for c in line.strip().strip("|").split("|")]
         header = cells(table[0])
         return {row[0]: dict(zip(header, row)) for row in map(cells, table[2:])}
+
+    def agency_table(self, report):
+        """The summary's table by agency: {agency: {column: cell}}."""
+        return self.section_table(report, "### By agency")
 
     def test_the_summary_counts_each_agency_and_the_whole_table(self):
         report = self.go(returning(WHO))
@@ -786,6 +853,29 @@ class Runs(unittest.TestCase):
     def test_the_m49_list_is_not_an_agency_in_the_table(self):
         report = self.with_m49(lambda s: m49.parse(M49), returning(WHO), "2026-01-01")
         self.assertEqual(list(self.agency_table(report)), ["WHO", "WORLD_BANK", "**all agencies**"])
+
+    def test_the_summary_ends_with_every_name_against_the_m49_list(self):
+        report = self.with_m49(lambda s: m49.parse(M49), returning(WHO), "2026-01-01")
+        summary = run_module.summary(report)
+        heading = "### Country names against the master list"
+        self.assertGreater(summary.index(heading), summary.index("### By agency"))
+        columns = ("names", "M49 name", "other spelling", "another country's name", "not matched")
+        table = self.section_table(report, heading)
+        self.assertEqual({source: tuple(row[c] for c in columns) for source, row in table.items()},
+                         {"who": ("4", "2", "0", "0", "2"), "world_bank": ("3", "1", "0", "0", "2"),
+                          "**all sources**": ("7", "3", "0", "0", "4")})
+        # The fixture's M49 list has no Brazil or Switzerland: those names are the orphans.
+        self.assertIn("**Not matched (4).**", summary)
+        self.assertIn("| world_bank | CHE | Switzerland |  |", summary)
+        self.assertIn("**Another country's name: none.**", summary)
+        self.assertIn("**One name, different codes: none.**", summary)
+        saved = json.loads(json.dumps(report.to_dict()))          # as report.json has it
+        self.assertEqual(saved["names"]["counts"]["who"]["not matched"], 2)
+
+    def test_without_the_m49_list_there_is_no_name_check(self):
+        report = self.go(returning(WHO))
+        self.assertIsNone(report.names)
+        self.assertNotIn("### Country names", run_module.summary(report))
 
     def assert_held(self, failing_fetch, reason_part):
         self.go(returning(WHO))

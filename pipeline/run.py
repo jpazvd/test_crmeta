@@ -28,7 +28,7 @@ import tomllib
 from dataclasses import asdict, dataclass, field
 from pathlib import Path
 
-from . import store, validate
+from . import name_check, store, validate
 from .schema import COLUMNS, key, sort_rows
 
 SOURCES_DIR = "sources"
@@ -146,6 +146,8 @@ class Report:
     #: The published table by agency, and the whole table ("all agencies").
     agencies: list[Agency] = field(default_factory=list)
     total: Agency | None = None
+    #: Every published country name against the M49 list; None with no M49 list.
+    names: name_check.NameCheck | None = None
 
     @property
     def exit_code(self) -> int:
@@ -397,11 +399,13 @@ def run(config: dict, data_dir: Path, fetchers: dict, today: str,
     # summary's table by agency is counted on the same rows.
     combined, published = [], set()
     by_agency: dict[str, tuple[set[str], list[dict]]] = {}
+    by_source: dict[str, list[dict]] = {}
     for path in sorted(sources_dir.glob("*.csv")):
         rows = store.read(path) or []
         combined.extend(rows)
         if rows:
             published.add(path.stem)
+            by_source[path.stem] = rows
         for row in rows:
             sources, agency_rows = by_agency.setdefault(row.get("source_agency") or "", (set(), []))
             sources.add(path.stem)
@@ -409,6 +413,8 @@ def run(config: dict, data_dir: Path, fetchers: dict, today: str,
     report.agencies = [_agency(name, sources, rows)
                        for name, (sources, rows) in sorted(by_agency.items())]
     report.total = _agency("all agencies", published, combined)
+    if reference:
+        report.names = name_check.check(by_source, reference)
     wrote |= store.write_if_changed(data_dir / COMBINED, store.dumps(combined))
     wrote |= store.write_if_changed(data_dir / ALERTS, store.dumps_json(alerts))
     wrote |= store.write_if_changed(data_dir / PROVENANCE, store.dumps_json(provenance))
@@ -496,7 +502,57 @@ def summary(report: Report) -> str:
             missing = "; ".join(f"{label}: {n}" for label, n in a.missing.items()) or "none"
             lines.append(f"| {name} | {sources} | {a.rows} | {a.groups} | {a.countries} "
                          f"| {a.countries_with_group} | {missing} |")
+    if report.names:
+        lines += _name_lines(report.names)
     return "\n".join(lines) + "\n"
+
+
+def _cell(text: str) -> str:
+    return text.replace("|", "\\|")
+
+
+def _name_lines(check: name_check.NameCheck) -> list[str]:
+    """The summary's last section: every published country name against the M49 list."""
+    bins = name_check.BINS
+    lines = ["", "### Country names against the master list", "",
+             "The master list is the UN M49 list with the spellings declared in "
+             "`pipeline/names.py`. Each distinct pair of country code and country name is "
+             "counted once per source. Names are compared ignoring case, spaces, accents and "
+             "punctuation. This is a report: it holds nothing.", "",
+             "| source | names | " + " | ".join(bins) + " |",
+             "| --- | ---: | " + " | ".join("---:" for _ in bins) + " |"]
+    for source, counts in list(check.counts.items()) + [("**all sources**", check.total())]:
+        lines.append(f"| {source} | {sum(counts.values())} | "
+                     + " | ".join(str(counts[b]) for b in bins) + " |")
+    if check.another_country:
+        lines += ["", f"**Another country's name ({len(check.another_country)}).** The row's "
+                      "country code and its name are two different countries: one is wrong.", "",
+                  "| source | country code | name | the name is |", "| --- | --- | --- | --- |"]
+        lines += [f"| {m['source']} | {m['country_iso3']} | {_cell(m['name'])} | {m['name_is']} |"
+                  for m in check.another_country]
+    else:
+        lines += ["", "**Another country's name: none.** Every name the master list knows "
+                      "has its row's country code."]
+    if check.one_name_two_codes:
+        lines += ["", f"**One name, different codes ({len(check.one_name_two_codes)}).**", "",
+                  "| name | codes |", "| --- | --- |"]
+        lines += [f"| {_cell(n['name'])} | "
+                  + "; ".join(f"{code} ({', '.join(sources)})" for code, sources in n["codes"].items())
+                  + " |" for n in check.one_name_two_codes]
+    else:
+        lines += ["", "**One name, different codes: none.** No name is given two codes."]
+    if check.not_matched:
+        lines += ["", f"**Not matched ({len(check.not_matched)}).** Names the master list does "
+                      "not know. A source that publishes codes needs no match; declaring the "
+                      "spelling in `pipeline/names.py` matches it from then on. The closest M49 "
+                      "name is a hint for a person, never applied.", "",
+                  "| source | country code | name | closest M49 name |",
+                  "| --- | --- | --- | --- |"]
+        lines += [f"| {o['source']} | {o['country_iso3']} | {_cell(o['name'])} "
+                  f"| {_cell(o['closest'])} |" for o in check.not_matched]
+    else:
+        lines += ["", "**Not matched: none.** The master list knows every published name."]
+    return lines
 
 
 def commit_message(report: Report) -> str:
