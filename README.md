@@ -19,8 +19,11 @@ writes to.
 | --- | --- |
 | `country_groupings.csv` | every source in one table |
 | `sources/<source>.csv` | the same rows, one file per source |
-| `provenance.json` | per source: URL, row count, sha256, date it last changed |
+| `provenance.json` | per published source (not the M49 list): URL, row count, sha256, date it last changed |
 | `alerts.json` | sources currently held, with the reason and the start date |
+| `reference/m49.csv` | the UN M49 country list the run stamps every row with |
+| `reference/country_names.csv` | every published country name, with its code and how it matched the M49 list |
+| `catalogue.json`, `catalogue.csv`, `catalogue_classifications.csv` | every source: the agency, the grouping, its licence, terms, update cycle and citation, how it is read, and what is published for it (see below) |
 
 The table can be read straight from its address, with no account or key:
 
@@ -30,6 +33,22 @@ https://raw.githubusercontent.com/jpazvd/test_crmeta/data/country_groupings.csv
 
 Each release also carries the table as a SQLite file, built from the CSV.
 
+**The catalogue is for programs.** A client in R, Stata or Python reads it
+to show a grouping's licence and citation, or what a source carries, without
+reading this README or the fact sheets. The same content comes in three
+files, so that each language reads it with what it has built in:
+
+| file | one row or entry per | read with |
+| --- | --- | --- |
+| `catalogue.json` | source, with every address and classification | Python `json`; R `jsonlite` |
+| `catalogue.csv` | source; every value is text, with no line break inside it | Stata `import delimited`; R `read.csv`; Python `csv` |
+| `catalogue_classifications.csv` | source and classification, with its groups and countries | the same |
+
+Its columns and keys are fixed: a field may be added, never renamed or
+removed, and `schema_version` in `catalogue.json` goes up when one is added.
+A test pins them. It is written by every run from `sources.toml` and the
+published files, so it changes only when one of those does.
+
 Columns:
 
 | column | meaning |
@@ -37,7 +56,7 @@ Columns:
 | `source_agency` | who publishes the grouping |
 | `aggregate_type_id`, `aggregate_type` | the classification, as an id and as a name |
 | `native_aggregate_code`, `native_aggregate_name` | the group, in the agency's own code and words |
-| `country_iso3` | the country, as the agency identifies it |
+| `country_iso3` | the country's ISO alpha-3 code: the agency's own where it gives one, otherwise matched from the code or name it gives (see "agency's country id" on each source's fact sheet) |
 | `country_iso2`, `country_m49` | its ISO alpha-2 and UN M49 codes, from the UN M49 list; empty for an area that list does not carry |
 | `native_country_name` | the country's name as the agency writes it |
 
@@ -145,6 +164,16 @@ Every source is contacted in one of four ways. The table below names the way
 for each; [`docs/SOURCES.md`](docs/SOURCES.md) lists every source with its
 format and every address it reads.
 
+**Each source has a fact sheet**, `docs/sources/<source>.md`, linked in the
+table below: what the agency publishes, what this table carries of it, how
+it is read and checked, the decisions taken for it, how to check it by hand,
+the agency's update cycle, terms of use and citation, related sources here,
+and its history. Its "At a glance" block is written from `sources.toml` by
+`python -m pipeline sources-doc`, and a dated snapshot of the published
+groups by the same command with `--snapshot`; the rest is written by hand.
+The offline tests fail when a source has no sheet, a sheet has a section
+still to write, or its "At a glance" block is out of date.
+
 | contacted by | what it means |
 | --- | --- |
 | **API** | a data service the agency runs for programs. The pipeline sends a query and gets data back, as JSON, XML or CSV (SDMX for BIS, OECD and UNICEF). |
@@ -197,8 +226,8 @@ _Written from the `about` records in [`sources.toml`](sources.toml) by `python -
 | World Health Organization | [wmr](docs/sources/wmr.md) | other (Excel file) | malaria-endemic countries and areas, as a membership indicator |
 <!-- sources table: end -->
 
-One more query runs every day: the **UN M49 country list**. It is not a
-grouping. It stamps every row of every source with the country's M49 code,
+One more query runs every day: the **UN M49 country list**
+([m49](docs/sources/m49.md)). It is not a grouping. It stamps every row of every source with the country's M49 code,
 and it is kept at `reference/m49.csv`.
 
 **Every published country name is checked against that list each day.** The
@@ -221,10 +250,15 @@ page. Getting past that would mean pretending to be a browser, which this
 pipeline does not do, so their member lists are hand-kept files (see below).
 
 **Sources that give names, not codes.** The bank pages, the African Union,
-FAO, Gavi and the World malaria report name countries without coding them. Names are matched to ISO codes by
-`pipeline/names.py`, which never guesses: a spelling it has not been told
-about leaves the country code empty, the checks fail, and the source is held
-until a person declares the spelling. "Prospective members" are kept as their
+FAO, Gavi and the World malaria report name countries without coding them.
+Names are matched to ISO codes without guessing. The banks, Gavi and the
+World malaria report use `pipeline/names.py`. The African Union uses its own
+table of member names in `pipeline/sources/au.py`. FAO takes the code from
+each country's link (`iso3=`), or else from the exact M49 name. A spelling
+nobody has declared leaves the country code empty, the checks fail, and the
+source is held until a person declares the spelling. One exception, for now:
+on the IDB's pages a name that nobody has declared is skipped, not left
+empty (see [its fact sheet](docs/sources/idb.md)). "Prospective members" are kept as their
 own group, under the bank's own heading, and are not members.
 
 **Not read from the UN tree:** its "Custom groupings of data providers" (DAC
@@ -284,7 +318,8 @@ python -m unittest discover -s tests     # offline, no network
 python -m pipeline check                 # the published data is intact
 python -m pipeline run                   # fetch and write what changed
 python -m pipeline build-db build/country_groupings.db
-python -m pipeline sources-doc           # rewrite docs/SOURCES.md from sources.toml
+python -m pipeline sources-doc           # rewrite docs/SOURCES.md and the sheets' At a glance
+python -m pipeline sources-doc --snapshot   # also recount each sheet's snapshot from ./data
 ```
 
 `run` exits 3 on the day a hold starts and 0 otherwise. Without the first
@@ -300,27 +335,50 @@ line it starts from an empty `data/` folder and writes everything afresh.
    its `read_from` (how it is read: one of the values in `READ_FROM` in
    `pipeline/run.py`, which also gives its way of contact). Prefer the
    agency's API whenever it has one.
-4. Run `python -m pipeline sources-doc` and commit `docs/SOURCES.md` with it.
+4. Run `python -m pipeline sources-doc`. It rewrites `docs/SOURCES.md` and
+   gives the source a fact sheet, `docs/sources/<id>.md`, with its "At a
+   glance" block written and each other section marked to write. Write them,
+   and add the source to the table under "Sources" with a link to its sheet;
+   the tests fail until every section is written. Commit both pages.
 5. Add a small recorded payload under `tests/fixtures/` and a test of `parse`.
 
-Entries an agency lists that are not current countries are excluded by a
-declared list in the source's module, never by guessing from the shape of a
-code. An entry nobody has declared fails the checks and holds the source.
+Entries an agency lists that are not current countries are left out in one
+of two ways, never by guessing from the shape of a code:
+
+- **By name**, where the agency gives names: the banks declare them in
+  `NOT_COUNTRIES` (`pipeline/sources/dev_banks.py`). A name nobody has
+  declared leaves the country code empty, fails the checks and holds the
+  source.
+- **By the M49 list**, where the agency gives codes in a tree (UNSD, UNCTAD,
+  BIS): an area the M49 list gives no ISO alpha-3 is left out, and the count
+  of those is capped by `max_unmapped` in `sources.toml`. Beyond the cap the
+  source is held, so a broken join cannot empty it quietly.
+
+One entry is kept for now: UIS lists "Sudan (pre-secession)" (`XDN`) beside
+Sudan and South Sudan (see [its fact sheet](docs/sources/uis.md)).
 
 ## Layout
 
 ```
 sources.toml                 the sources, their endpoints and thresholds
 docs/SOURCES.md              how each source is contacted, written from sources.toml
-pipeline/run.py              one run: fetch, check, hold or write
+docs/sources/                one fact sheet per source
+docs/HANDOVER.md             where the project stands, its rules and open decisions
+pipeline/cli.py              the commands: run, check, build-db, alerts, sources-doc
+pipeline/run.py              one run: fetch, check, hold or write, and its summary
+pipeline/http.py             every request: five attempts, doubling pauses
 pipeline/validate.py         the checks
+pipeline/schema.py           the columns every source is written in
 pipeline/store.py            deterministic CSV and JSON
+pipeline/sdmx.py             names from an SDMX codelist
 pipeline/sources/            one module per source, plus the M49 list and hand-kept lists
 static/                      the hand-kept lists, each with a note of its origin
 pipeline/names.py            country names to ISO codes, by declared spellings only
+pipeline/name_check.py       every published name against the M49 list
 pipeline/alerts.py           holds as GitHub issues
 pipeline/sqlite_build.py     the SQLite file, built from the CSV
 pipeline/sources_doc.py      writes docs/SOURCES.md
+pipeline/fact_sheets.py      writes and checks the generated blocks of docs/sources/
 tests/                       offline tests and recorded payloads
 .github/workflows/daily.yml  the daily run
 ```
@@ -337,7 +395,10 @@ terms of use. Cite the agency for any grouping you use.
 
 ## Open points
 
-- **Each agency's terms of use** have not yet been reviewed one by one.
+- **Each agency's terms of use** are recorded in its `about` record and its
+  fact sheet, as read on 19 December 2026. For 12 sources they are not yet
+  checked, and some agencies allow only personal or non-commercial use (see
+  [`docs/HANDOVER.md`](docs/HANDOVER.md)).
 - **Names of ids.** `WB_LENDING` and `WB_ADMIN_REGION` are this repository's
   choice and may need aligning with ids used elsewhere.
 - **Schedules pause on quiet repositories.** GitHub disables a scheduled

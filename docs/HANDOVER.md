@@ -2,7 +2,7 @@
 
 Where this project stands, the rules it keeps, what is still open, and what
 to do next. Written 9 December 2026, at the end of the session that built it,
-and brought up to date on 18 December 2026. The [README](../README.md) is the
+and brought up to date on 18 and 19 December 2026. The [README](../README.md) is the
 reference for how the pipeline works; this note is for whoever picks the work
 up next.
 
@@ -16,19 +16,23 @@ up next.
 | releases | one per day the data changes, tagged `data-YYYY-MM-DD`: the CSV, a SQLite file, `provenance.json`, `alerts.json` |
 | daily run | `.github/workflows/daily.yml`, every day at 05:23 UTC, and by hand |
 | how each source is contacted | [`SOURCES.md`](SOURCES.md): API, HTML, static or other, with every address; written from `sources.toml` by `python -m pipeline sources-doc` |
+| one fact sheet per source | [`sources/`](sources/): what the agency publishes, what is carried, how it is read and checked, decisions, how to check by hand, terms and citation, history |
 | a client that reads the table | the crmeta clients, `source="public"`: [jpazvd/crmeta-dev#10](https://github.com/jpazvd/crmeta-dev/pull/10), open, Python and R only |
 
-On 18 December 2026 the table held **10,782 rows in 76 classifications**,
-from 31 sources and the UN M49 list:
+On 19 December 2026 the table held **10,782 rows in 76 classifications**
+(the same as on 18 December), from 31 sources and the UN M49 list. By the
+way each is contacted ([`SOURCES.md`](SOURCES.md)):
 
-- **Read daily (22):** World Bank (API); WHO regions, WHO Member States and
-  WHO Associate Members (WHO's reference data API); UNSD SDG/M49/LDC/LLDC/SIDS
-  (API); UNICEF (SDMX); OECD (SDMX); UIS (bulk file); BIS (SDMX); UNCTAD
-  (file); African Union, FAO, World Bank Group, EBRD, IDB, CDB, IsDB, NDB,
-  AIIB, Gavi eligibility, Gavi partner countries, WHO World malaria report.
-- **Kept by hand (9), in `static/`:** ADB, AfDB, UNFPA, UNICEF vitamin A
-  priority countries, ECA, ECE, ECLAC, ESCAP, ESCWA.
-  Each has a `.md` note beside it: sources, date last checked, how to update.
+- **API (8, and the M49 list):** World Bank; WHO regions, WHO Member States
+  and WHO Associate Members (WHO's reference data API); UNSD; UNICEF, OECD
+  and BIS (SDMX).
+- **HTML (10):** African Union, FAO, World Bank Group, EBRD, IDB, CDB, IsDB,
+  NDB, Gavi eligibility, Gavi partner countries.
+- **Other (4):** the World malaria report (an Excel file), UIS (a zip of
+  CSV files), UNCTAD (a CSV file), AIIB (the data file behind its page).
+- **Static, kept by hand (9), in `static/`:** ADB, AfDB, UNFPA, UNICEF
+  vitamin A priority countries, ECA, ECE, ECLAC, ESCAP, ESCWA. Each has a
+  `.md` note beside it: sources, date last checked, how to update.
 
 ## What changed on 18 December 2026
 
@@ -68,6 +72,51 @@ The README describes how each piece works.
 - **EBRD's `shareholders.table.html`** was checked: it serves the same list
   as `shareholders.html`, the page read, so nothing changed.
 
+## What changed on 19 December 2026
+
+Seven pull requests into `dev` (the first two late on 18 December, after the
+section above was written), each released to `main` and confirmed by a run
+by hand, and one more that adds the fact sheets.
+
+- **The run summary counts and checks every source** (#37 and #39, late on
+  18 December): per source, its groups, unique country codes, countries with
+  a group, what the agency identifies a country by (`country_id` in
+  `sources.toml`) and any blank field.
+- **A table by agency** (#41): the same counts once per agency, over all of
+  its sources, and for the whole table.
+- **Every published country name is checked against the UN M49 list**
+  (#45): each pair of code and name is the M49 name, another spelling,
+  another country's name, or not matched; the unmatched are listed with the
+  closest M49 name as a hint. 39 spellings were declared in
+  `pipeline/names.py`. Every pair is kept at `reference/country_names.csv`.
+  It reports and holds nothing. Four names remain unmatched (see below).
+- **Each address is tried five times, with doubling pauses** (#48, #50):
+  15, 30, 60 and 120 seconds, so at most 525 seconds for an address that
+  never answers. The default time budget is 600 seconds, the World Bank's
+  720, and the job limit 60 minutes.
+- **The summary says how each agency is contacted** (#51): API, HTML,
+  static or other, with a section that explains the four and gives each
+  source's format and address. [`SOURCES.md`](SOURCES.md) is written from
+  `sources.toml` by `python -m pipeline sources-doc`.
+- **One fact sheet per source**, in [`sources/`](sources/). Its "At a
+  glance" block is written from `sources.toml`, its snapshot of the published
+  groups from the data branch, and the rest by hand. The offline tests check
+  the sheets; in the daily run that check only warns, so documentation never
+  stops the data.
+- **An `about` record per source, and a catalogue for programs.** Each
+  table in `sources.toml` has an `[<source>.about]` table: the agency's
+  name, the grouping, its page, licence, terms, update cycle and citation,
+  and the date they were checked (19 December 2026 for all). The run
+  publishes them, with how each source is read and what is published for
+  it, as `catalogue.json`, `catalogue.csv` and
+  `catalogue_classifications.csv` on the data branch, for R, Stata and
+  Python to read with what they have built in. The README's table of
+  sources is written from the same records.
+- **Holds that day, all cleared by the next run:** EBRD (it dropped the
+  connection, #43) and the World malaria report (its file came back broken,
+  #44), then the World Bank's South Asia group (`world_bank:WB_CSA`, timed
+  out, #47). No published row was lost.
+
 ## The rules this project keeps
 
 These were settled with the owner; keep them when adding anything.
@@ -94,7 +143,8 @@ These were settled with the owner; keep them when adding anything.
 7. **No getting past bot checks.** A site that answers a program with a
    browser check is not read by the pipeline; its list is kept by hand. Copies
    from the Internet Archive were used only where the owner approved it, case
-   by case, and each note says so.
+   by case. Each note names the archive copy it was read from, and its date;
+   the approvals themselves are not recorded in the notes.
 8. **Hold a list to the number its source states** wherever the source
    states one (World Bank Group, Gavi), and every hand-kept list states
    its row count in `sources.toml`. WHO's reference data API states no
@@ -123,12 +173,58 @@ These were settled with the owner; keep them when adding anything.
   not have it yet.
 - **Transfer** of this repository to the organisation that will own it is
   planned, not done.
+- **Four country names the M49 list does not match:** ADB's "Taipei,China"
+  (`TWN`), the African Union's "Sahrawi Arab Democratic Republic" (`ESH`),
+  UIS's "Sudan (pre-secession)" (`XDN`) and the World Bank's "Channel
+  Islands" (`CHI`). None is in the M49 list, so matching them would need
+  declared additions to the master list. Not yet decided.
+- **The malaria report's file sometimes comes back broken.** On 19 December
+  the file read twice was not a valid Excel file (issue #44, and a test run),
+  though its address served the file on the next try. Trying again when the
+  answer is not a valid file was offered, not decided.
+- **Some agencies' terms restrict reuse.** The terms read on 19 December
+  allow only personal or non-commercial use, or no redistribution, for AIIB,
+  the AU, the EBRD, ECA (the UN site terms), FAO, the IsDB, UNFPA, UNICEF and
+  the World Bank Group. This repository republishes their member lists, and
+  whether a list of members falls under those terms is for the owner to
+  decide. Each source's terms are in its `about` record and fact sheet.
+- **Groupings that restate other agencies' groupings.** The World Bank
+  `groups` include its copies of LDC, OECD members, European Union, euro area
+  and Arab World, which rule 4 would leave to the agency that decides them.
+  Kept for now; not decided.
+- **Labels the agency does not write that way.** FAO's title is
+  "Low-Income Food-Deficit Countries"; `pipeline/sources/fao.py` drops the
+  hyphens. UIS's classifications are labelled "UIS" and "UNESCO", and its
+  "World" group (every country) is kept, while UNSD, UNCTAD and BIS leave
+  their totals out. The OECD's group falls back to this repository's own
+  label when the names query fails. Changing any of these changes published
+  rows.
 
 ## Loose ends
 
 - **Hand-kept lists age.** None follows its source; each is as current as the
   date in its note. Check them against their sources from time to time.
-- **Terms of use** of each agency have not been reviewed one by one.
+- **Terms of use not yet checked** for 12 sources: ADB, AfDB, ECE, ECLAC,
+  ESCWA, IDB, the OECD, M49 and UNSD (un.org) and UIS (unesco.org) refuse a
+  program; ESCAP and NDB link no terms. The licence of the World malaria
+  report is not checked either. They need a person with a browser.
+- **Faults found while writing the fact sheets,** each recorded in its sheet,
+  none fixed yet:
+  - AIIB: the reader keeps only the first column of the prospective members'
+    table, so Bolivia, Colombia, Nigeria and Venezuela are missing (107 rows;
+    AIIB states 111 members).
+  - IDB: a name nobody has declared is skipped, not left empty, so up to two
+    members could vanish within its 5% limit without a hold.
+  - World Bank Group: the check against the number the page states is
+    skipped, without a word, if the page stops stating it.
+  - `provenance.json` keeps the address templates of `uis` (`{month}`) and
+    `wmr` (`{edition}`) unfilled, so it does not record which release was
+    read; the M49 list has no entry.
+  - UNICEF: if the codelist query fails, every group name is empty and the
+    source is held. The code's comment said the names were a courtesy; it now
+    says what happens.
+- **Loss limits with no reason recorded:** `max_shrink` is 10% for CDB, 30%
+  for NDB, and 25% for FAO and the OECD, against 5% for most sources.
 - **GitHub pauses scheduled workflows** in a public repository after 60 days
   without activity; because the run commits only on change, a quiet stretch
   can trigger it. Watch for it, or re-enable the workflow when it happens.
@@ -146,8 +242,11 @@ These were settled with the owner; keep them when adding anything.
 
 ## Next step
 
-Merge crmeta-dev#10 and port the public route to the Stata client; then
-review the agencies' terms of use before the transfer.
+Decide the four unmatched names. Merge crmeta-dev#10 and port the public
+route to the Stata client. Fix the faults the fact sheets found (AIIB's
+prospective members first: four members are missing). Check the 12 sources
+whose terms are not yet checked, and decide on the terms that restrict
+reuse, before the transfer.
 
 ## Running it
 
@@ -158,6 +257,7 @@ git worktree add data data
 python -m unittest discover -s tests
 python -m pipeline check
 python -m pipeline run --only "who gavi"   # space-separated source ids
+python -m pipeline sources-doc             # docs/SOURCES.md and the fact sheets' At a glance
 ```
 
 To try a change against the published data without touching it, copy the
