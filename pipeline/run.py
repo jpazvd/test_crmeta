@@ -49,12 +49,39 @@ EXIT_NEW_HOLD = 3
 #: in a hand-kept list.
 COUNTRY_IDS = ("ISO3", "ISO2", "M49", "name", "ISO3, else name", "name, coded by hand")
 
-#: The values `read_from` may take in sources.toml: how a source is read. A
+#: How the pipeline contacts an agency, as the run summary and
+#: docs/SOURCES.md name it. Every source falls in one of these four.
+CONTACT = {
+    "API": "a data service the agency runs for programs. The pipeline sends it a query and "
+           "gets data back, as JSON, XML or CSV.",
+    "HTML": "a web page written for people. The pipeline downloads the page and reads the "
+            "list out of its HTML. A change to the page's layout can break the reading, and "
+            "the source is then held.",
+    "static": "not contacted during the run. The list is kept by hand in this repository, as "
+              "`static/<source>.csv`, and `static/<source>.md` says where it was copied from "
+              "and when. It changes only when a person edits it.",
+    "other": "a file the agency publishes for download (CSV, Excel, a zip of CSV files) or the "
+             "data file behind one of its web pages. The pipeline downloads the file and reads it.",
+}
+
+#: The values `read_from` may take in sources.toml, each with the way of
+#: contact (a key of CONTACT) and the format, as the summary shows them. A
 #: list kept by hand is a file in this repository, static/<name>.csv, with
 #: where it came from in static/<name>.md.
-READ_FROM = ("API (JSON)", "API (SDMX, JSON)", "API (SDMX, XML)", "API (SDMX, CSV)", "file (CSV)",
-             "file (zip of CSV)", "file (Excel)", "file (JavaScript)", "web page (HTML)",
-             "list kept by hand")
+READ_FROM = {
+    "API (JSON)": ("API", "JSON"),
+    "API (SDMX, JSON)": ("API", "SDMX, as JSON"),
+    "API (SDMX, XML)": ("API", "SDMX, as XML"),
+    "API (SDMX, CSV)": ("API", "SDMX, as CSV"),
+    "web page (HTML)": ("HTML", "web page"),
+    "list kept by hand": ("static", "CSV file in this repository"),
+    "file (CSV)": ("other", "CSV file"),
+    "file (zip of CSV)": ("other", "zip of CSV files"),
+    "file (Excel)": ("other", "Excel file"),
+    "file (JavaScript)": ("other", "JavaScript data file behind a web page"),
+}
+#: A source whose `read_from` is missing or not one of READ_FROM.
+NOT_STATED = "not stated"
 
 #: The fields the run summary checks for blanks, as (label, column).
 FIELDS = (("country code", "country_iso3"), ("country name", "native_country_name"),
@@ -107,16 +134,46 @@ def _within(fetch, settings: dict, published: list[dict] | None = None):
 
 
 @dataclass
+class Contact:
+    """How a source is contacted, from its table in sources.toml."""
+    by: str = NOT_STATED               # a key of CONTACT
+    format: str = ""                   # e.g. "SDMX, as XML", "Excel file"
+    #: Every address in the source's table, `url` first, as {key: URL}. For a
+    #: list kept by hand, `url` is where it was copied from, not an address the
+    #: run contacts. An address with {braces} is filled in by the run.
+    addresses: dict[str, str] = field(default_factory=dict)
+    #: A list kept by hand: its file, static/<name>.csv. Empty otherwise.
+    file: str = ""
+
+    @property
+    def notes(self) -> str:
+        """A hand-kept list's note of where it came from, static/<name>.md."""
+        return self.file[:-len(".csv")] + ".md" if self.file.endswith(".csv") else ""
+
+
+def contact(settings: dict) -> Contact:
+    """How a source is contacted: its way (API, HTML, static, other), format and addresses."""
+    by, form = READ_FROM.get(settings.get("read_from", ""),
+                             (NOT_STATED, settings.get("read_from", "")))
+    keys = sorted((k for k in settings if k == "url" or k.endswith("_url")),
+                  key=lambda k: (k != "url", k))
+    return Contact(by=by, format=form, addresses={k: str(settings[k]) for k in keys},
+                   file=settings.get("file", ""))
+
+
+@dataclass
 class Outcome:
     source: str
     status: str                      # new | changed | unchanged | held
     rows: int = 0                    # rows now published for this source
     added: int = 0
     removed: int = 0
+    #: The agency, as `agency` in sources.toml gives it.
+    agency: str = ""
     #: What the agency identifies a country by (`country_id` in sources.toml).
     country_id: str = ""
-    #: How it is read (`read_from` in sources.toml); a hand-kept list names its files.
-    read_from: str = ""
+    #: How the agency is contacted, from `read_from` and the addresses in sources.toml.
+    contact: Contact = field(default_factory=Contact)
     #: In the rows now published: groups (a code within a classification),
     #: distinct country codes (ISO alpha-3), and how many of those countries
     #: have a group code. The M49 list has no groups: None.
@@ -144,6 +201,8 @@ class Agency:
     countries: int
     countries_with_group: int
     missing: dict[str, int] = field(default_factory=dict)
+    #: How its sources are contacted: {way of contact: number of sources}.
+    contacted_by: dict[str, int] = field(default_factory=dict)
 
 
 @dataclass
@@ -183,8 +242,8 @@ def _m49_reference(settings: dict, data_dir: Path, fetch, today: str,
     list is used as it stands and the hold is recorded.
     """
     path = data_dir / REFERENCE_DIR / "m49.csv"
-    outcome = Outcome(source=M49, status="held", country_id=settings.get("country_id", ""),
-                      read_from=_read_from(settings))
+    outcome = Outcome(source=M49, status="held", agency=settings.get("agency", ""),
+                      country_id=settings.get("country_id", ""), contact=contact(settings))
     wrote = False
     try:
         entries = sorted(_within(fetch, settings), key=lambda e: e["country_iso3"])
@@ -230,15 +289,6 @@ def _stamp(rows: list[dict], reference: dict) -> list[dict]:
     return rows
 
 
-def _read_from(settings: dict) -> str:
-    """How a source is read, for the summary. A hand-kept list names its two files."""
-    how, kept = settings.get("read_from", ""), settings.get("file", "")
-    if kept:
-        notes = kept[:-len(".csv")] + ".md" if kept.endswith(".csv") else ""
-        return f"{how}: `{kept}`" + (f", `{notes}`" if notes else "")
-    return how
-
-
 def _blank(value) -> bool:
     return not (value or "").strip()
 
@@ -265,9 +315,17 @@ def _count(outcome: Outcome, rows: list[dict]) -> None:
         _counts(rows)
 
 
-def _agency(name: str, sources: set[str], rows: list[dict]) -> Agency:
+def _ways(config: dict, sources) -> dict[str, int]:
+    """How many of these sources are contacted each way, in the order of CONTACT."""
+    ways = [contact(config.get(source, {})).by for source in sources]
+    order = list(CONTACT) + [NOT_STATED]
+    return {way: ways.count(way) for way in order if way in ways}
+
+
+def _agency(name: str, sources: set[str], rows: list[dict], config: dict | None = None) -> Agency:
     groups, countries, with_group, missing = _counts(rows)
-    return Agency(name, sorted(sources), len(rows), groups, countries, with_group, missing)
+    return Agency(name, sorted(sources), len(rows), groups, countries, with_group, missing,
+                  _ways(config or {}, sources))
 
 
 def _keep_held_parts(answer: list[dict], previous: list[dict] | None) -> tuple[list[dict], dict]:
@@ -340,8 +398,8 @@ def run(config: dict, data_dir: Path, fetchers: dict, today: str,
         path = sources_dir / f"{source}.csv"
         previous = store.read(path)
         outcome = Outcome(source=source, status="held", rows=len(previous or []),
-                          country_id=settings.get("country_id", ""),
-                          read_from=_read_from(settings))
+                          agency=settings.get("agency", ""),
+                          country_id=settings.get("country_id", ""), contact=contact(settings))
 
         try:
             fetch = fetchers.get(source) or (fetchers.get("static") if settings.get("file") else None)
@@ -433,9 +491,9 @@ def run(config: dict, data_dir: Path, fetchers: dict, today: str,
             sources, agency_rows = by_agency.setdefault(row.get("source_agency") or "", (set(), []))
             sources.add(path.stem)
             agency_rows.append(row)
-    report.agencies = [_agency(name, sources, rows)
+    report.agencies = [_agency(name, sources, rows, config)
                        for name, (sources, rows) in sorted(by_agency.items())]
-    report.total = _agency("all agencies", published, combined)
+    report.total = _agency("all agencies", published, combined, config)
     if reference:
         report.names = name_check.check(by_source, reference)
         wrote |= store.write_if_changed(
@@ -492,7 +550,7 @@ def check(data_dir: Path) -> list[str]:
 def summary(report: Report) -> str:
     """The run in Markdown, for the job summary and the release notes."""
     lines = [f"## Country groupings refresh, {report.date}", "",
-             "| source | read from | status | agency's country id | rows published | groups "
+             "| source | contacted by | status | agency's country id | rows published | groups "
              "| unique country codes | countries with a group | missing fields | added "
              "| removed | note |",
              "| --- | --- | --- | --- | ---: | ---: | ---: | ---: | --- | ---: | ---: | --- |"]
@@ -502,7 +560,7 @@ def summary(report: Report) -> str:
         groups = "" if o.groups is None else o.groups
         with_group = "" if o.countries_with_group is None else o.countries_with_group
         missing = "; ".join(f"{label}: {n}" for label, n in o.missing.items()) or "none"
-        lines.append(f"| {o.source} | {o.read_from} | {o.status} | {o.country_id} | {o.rows} | {groups} "
+        lines.append(f"| {o.source} | {o.contact.by} | {o.status} | {o.country_id} | {o.rows} | {groups} "
                      f"| {o.countries} | {with_group} | {missing} | {o.added} | {o.removed} "
                      f"| {note} |")
     if report.new_holds or report.still_held:
@@ -514,19 +572,23 @@ def summary(report: Report) -> str:
         lines += ["", f"Recovered: {', '.join(report.recovered)}."]
     if not report.files_changed:
         lines += ["", "Nothing changed, so nothing is committed."]
+    if report.outcomes:
+        lines += _contact_lines(report.outcomes)
     if report.agencies:
         lines += ["", "### By agency", "",
                   "Counted on the published table, once over all of an agency's sources: a country "
                   "in two of them is one country code.", "",
-                  "| agency | sources | rows published | groups | unique country codes "
+                  "| agency | sources | contacted by | rows published | groups | unique country codes "
                   "| countries with a group | missing fields |",
-                  "| --- | --- | ---: | ---: | ---: | ---: | --- |"]
+                  "| --- | --- | --- | ---: | ---: | ---: | ---: | --- |"]
         for a in report.agencies + ([report.total] if report.total else []):
             name, sources = a.agency, ", ".join(a.sources)
+            ways = ", ".join(a.contacted_by)
             if a is report.total:
                 name, sources = f"**{a.agency}**", f"{len(a.sources)} sources"
+                ways = ways_count(a.contacted_by)
             missing = "; ".join(f"{label}: {n}" for label, n in a.missing.items()) or "none"
-            lines.append(f"| {name} | {sources} | {a.rows} | {a.groups} | {a.countries} "
+            lines.append(f"| {name} | {sources} | {ways} | {a.rows} | {a.groups} | {a.countries} "
                          f"| {a.countries_with_group} | {missing} |")
     if report.names:
         lines += _name_lines(report.names)
@@ -535,6 +597,52 @@ def summary(report: Report) -> str:
 
 def _cell(text: str) -> str:
     return text.replace("|", "\\|")
+
+
+def ways_count(ways: dict[str, int]) -> str:
+    """{"API": 9, "HTML": 10} as "API 9, HTML 10"."""
+    return ", ".join(f"{way} {n}" for way, n in ways.items())
+
+
+def host(url: str) -> str:
+    """The host of an address, to name it in a table: "api.worldbank.org"."""
+    return url.split("://", 1)[-1].split("/", 1)[0]
+
+
+def address(url: str) -> str:
+    """An address as a link named by its host; one the run fills in is shown as text."""
+    if "{" in url:
+        return f"{host(url)} (the full address is filled in by the run)"
+    return f"[{host(url)}]({url})"
+
+
+def contact_address(c: Contact) -> str:
+    """Where a source is read, for the summary: its main address, or a hand-kept list's files."""
+    main = c.addresses.get("url", "")
+    if c.file:
+        kept = ", ".join(f"`{f}`" for f in (c.file, c.notes) if f)
+        return kept + (f"; copied from {address(main)}" if main else "")
+    more = len(c.addresses) - (1 if main else 0)
+    return (address(main) if main else "none given") + (f" and {more} more" if more else "")
+
+
+def _contact_lines(outcomes: list[Outcome]) -> list[str]:
+    """The summary's section on how each source in this run was contacted."""
+    order = list(CONTACT) + [NOT_STATED]
+    ranked = sorted(outcomes, key=lambda o: order.index(o.contact.by) if o.contact.by in order
+                    else len(order))
+    ways = {way: sum(1 for o in outcomes if o.contact.by == way) for way in CONTACT}
+    if any(o.contact.by == NOT_STATED for o in outcomes):
+        ways[NOT_STATED] = sum(1 for o in outcomes if o.contact.by == NOT_STATED)
+    lines = ["", "### How each source is contacted", "",
+             f"{len(outcomes)} sources: {ways_count(ways)}. Every address is public and needs no "
+             "key. `docs/SOURCES.md` lists every address of every source.", ""]
+    lines += [f"- **{way}**: {text}" for way, text in CONTACT.items()]
+    lines += ["", "| source | agency | contacted by | format | address |",
+              "| --- | --- | --- | --- | --- |"]
+    lines += [f"| {o.source} | {o.agency} | {o.contact.by} | {o.contact.format} "
+              f"| {contact_address(o.contact)} |" for o in ranked]
+    return lines
 
 
 def _name_lines(check: name_check.NameCheck) -> list[str]:
