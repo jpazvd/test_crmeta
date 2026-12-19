@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use this software or the table it produces, please cite it as below, and cite the agency that publishes each grouping you use."
 type: software
 title: "country-groupings: country groupings as published by international agencies, refreshed daily"
-abstract: "A pipeline that queries international agencies' public APIs every day and records which groupings each country belongs to. It commits a new extraction only when it differs from the published one, and holds a source that fails instead of removing its data."
+abstract: "A pipeline that reads what international agencies publish every day (their APIs wherever they have one, otherwise their web pages and data files, and a few lists kept by hand) and records which groupings each country belongs to. It commits a new extraction only when it differs from the published one, and holds a source that fails instead of removing its data."
 authors:
   - family-names: Azevedo
     given-names: "João Pedro"
