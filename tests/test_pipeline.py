@@ -27,9 +27,9 @@ WHO = who.parse_regions(json.loads((FIXTURES / "who_groups.json").read_bytes())[
 
 CONFIG = {
     "who": {"agency": "WHO", "enabled": True, "url": "who://", "min_rows": 2, "max_shrink": 0.3,
-            "country_id": "M49"},
+            "country_id": "M49", "read_from": "API (JSON)"},
     "world_bank": {"agency": "WORLD_BANK", "enabled": True, "url": "wb://", "min_rows": 2,
-                   "max_shrink": 0.3, "country_id": "ISO3"},
+                   "max_shrink": 0.3, "country_id": "ISO3", "read_from": "API (JSON)"},
     "planned": {"agency": "X", "enabled": False, "url": "x://"},
 }
 
@@ -396,6 +396,25 @@ class MoreParsers(unittest.TestCase):
                 # A hand-kept list is coded by hand, and only a hand-kept list is.
                 self.assertEqual(settings["country_id"] == "name, coded by hand",
                                  bool(settings.get("file")))
+
+    def test_every_source_in_sources_toml_says_how_it_is_read(self):
+        config = run_module.load_config(ROOT / "sources.toml")
+        for source, settings in config.items():
+            with self.subTest(source=source):
+                self.assertIn(settings.get("read_from"), run_module.READ_FROM)
+                # A list kept by hand is a file here with its notes beside it, and
+                # only a list kept by hand is.
+                kept = settings.get("file")
+                self.assertEqual(settings["read_from"] == "list kept by hand", bool(kept))
+                if kept:
+                    self.assertTrue((ROOT / kept).is_file())
+                    self.assertTrue((ROOT / kept).with_suffix(".md").is_file())
+
+    def test_a_hand_kept_list_names_its_files_in_the_summary(self):
+        self.assertEqual(run_module._read_from({"read_from": "list kept by hand",
+                                                "file": "static/adb.csv"}),
+                         "list kept by hand: `static/adb.csv`, `static/adb.md`")
+        self.assertEqual(run_module._read_from({"read_from": "web page (HTML)"}), "web page (HTML)")
 
     def test_a_world_bank_group_with_no_members_is_refused(self):
         with self.assertRaises(ValueError):
@@ -775,7 +794,7 @@ class Runs(unittest.TestCase):
         report = self.go(returning(WHO))
         who_row = self.summary_row(report, "who")
         self.assertEqual((who_row["agency's country id"], who_row["countries with a group"],
-                          who_row["missing fields"]), ("M49", "4", "none"))
+                          who_row["missing fields"], who_row["read from"]), ("M49", "4", "none", "API (JSON)"))
         self.assertEqual(self.summary_row(report, "world_bank")["agency's country id"], "ISO3")
 
     def test_a_blank_country_name_is_published_and_counted(self):

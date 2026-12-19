@@ -49,6 +49,13 @@ EXIT_NEW_HOLD = 3
 #: in a hand-kept list.
 COUNTRY_IDS = ("ISO3", "ISO2", "M49", "name", "ISO3, else name", "name, coded by hand")
 
+#: The values `read_from` may take in sources.toml: how a source is read. A
+#: list kept by hand is a file in this repository, static/<name>.csv, with
+#: where it came from in static/<name>.md.
+READ_FROM = ("API (JSON)", "API (SDMX, JSON)", "API (SDMX, XML)", "API (SDMX, CSV)", "file (CSV)",
+             "file (zip of CSV)", "file (Excel)", "file (JavaScript)", "web page (HTML)",
+             "list kept by hand")
+
 #: The fields the run summary checks for blanks, as (label, column).
 FIELDS = (("country code", "country_iso3"), ("country name", "native_country_name"),
           ("group code", "native_aggregate_code"), ("group name", "native_aggregate_name"))
@@ -107,6 +114,8 @@ class Outcome:
     removed: int = 0
     #: What the agency identifies a country by (`country_id` in sources.toml).
     country_id: str = ""
+    #: How it is read (`read_from` in sources.toml); a hand-kept list names its files.
+    read_from: str = ""
     #: In the rows now published: groups (a code within a classification),
     #: distinct country codes (ISO alpha-3), and how many of those countries
     #: have a group code. The M49 list has no groups: None.
@@ -173,7 +182,8 @@ def _m49_reference(settings: dict, data_dir: Path, fetch, today: str,
     list is used as it stands and the hold is recorded.
     """
     path = data_dir / REFERENCE_DIR / "m49.csv"
-    outcome = Outcome(source=M49, status="held", country_id=settings.get("country_id", ""))
+    outcome = Outcome(source=M49, status="held", country_id=settings.get("country_id", ""),
+                      read_from=_read_from(settings))
     wrote = False
     try:
         entries = sorted(_within(fetch, settings), key=lambda e: e["country_iso3"])
@@ -217,6 +227,15 @@ def _stamp(rows: list[dict], reference: dict) -> list[dict]:
             if not row.get("country_iso2"):
                 row["country_iso2"] = entry["country_iso2"]
     return rows
+
+
+def _read_from(settings: dict) -> str:
+    """How a source is read, for the summary. A hand-kept list names its two files."""
+    how, kept = settings.get("read_from", ""), settings.get("file", "")
+    if kept:
+        notes = kept[:-len(".csv")] + ".md" if kept.endswith(".csv") else ""
+        return f"{how}: `{kept}`" + (f", `{notes}`" if notes else "")
+    return how
 
 
 def _blank(value) -> bool:
@@ -320,7 +339,8 @@ def run(config: dict, data_dir: Path, fetchers: dict, today: str,
         path = sources_dir / f"{source}.csv"
         previous = store.read(path)
         outcome = Outcome(source=source, status="held", rows=len(previous or []),
-                          country_id=settings.get("country_id", ""))
+                          country_id=settings.get("country_id", ""),
+                          read_from=_read_from(settings))
 
         try:
             fetch = fetchers.get(source) or (fetchers.get("static") if settings.get("file") else None)
@@ -471,17 +491,17 @@ def check(data_dir: Path) -> list[str]:
 def summary(report: Report) -> str:
     """The run in Markdown, for the job summary and the release notes."""
     lines = [f"## Country groupings refresh, {report.date}", "",
-             "| source | status | agency's country id | rows published | groups "
+             "| source | read from | status | agency's country id | rows published | groups "
              "| unique country codes | countries with a group | missing fields | added "
              "| removed | note |",
-             "| --- | --- | --- | ---: | ---: | ---: | ---: | --- | ---: | ---: | --- |"]
+             "| --- | --- | --- | --- | ---: | ---: | ---: | ---: | --- | ---: | ---: | --- |"]
     for o in report.outcomes:
         notes = list(o.reasons) + [f"{t} held: {r}" for t, r in sorted(o.held_parts.items())]
         note = "; ".join(notes)
         groups = "" if o.groups is None else o.groups
         with_group = "" if o.countries_with_group is None else o.countries_with_group
         missing = "; ".join(f"{label}: {n}" for label, n in o.missing.items()) or "none"
-        lines.append(f"| {o.source} | {o.status} | {o.country_id} | {o.rows} | {groups} "
+        lines.append(f"| {o.source} | {o.read_from} | {o.status} | {o.country_id} | {o.rows} | {groups} "
                      f"| {o.countries} | {with_group} | {missing} | {o.added} | {o.removed} "
                      f"| {note} |")
     if report.new_holds or report.still_held:
