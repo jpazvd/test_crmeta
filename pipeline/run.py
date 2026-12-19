@@ -28,11 +28,13 @@ import tomllib
 from dataclasses import asdict, dataclass, field
 from pathlib import Path
 
-from . import store, validate
+from . import name_check, store, validate
 from .schema import COLUMNS, key, sort_rows
 
 SOURCES_DIR = "sources"
 REFERENCE_DIR = "reference"
+#: Every published country name with its code and how it matched the M49 list.
+COUNTRY_NAMES = "country_names.csv"
 M49 = "m49"
 COMBINED = "country_groupings.csv"
 ALERTS = "alerts.json"
@@ -46,6 +48,13 @@ EXIT_NEW_HOLD = 3
 #: a country by. A name is matched to ISO3 by the pipeline, or coded by hand
 #: in a hand-kept list.
 COUNTRY_IDS = ("ISO3", "ISO2", "M49", "name", "ISO3, else name", "name, coded by hand")
+
+#: The values `read_from` may take in sources.toml: how a source is read. A
+#: list kept by hand is a file in this repository, static/<name>.csv, with
+#: where it came from in static/<name>.md.
+READ_FROM = ("API (JSON)", "API (SDMX, JSON)", "API (SDMX, XML)", "API (SDMX, CSV)", "file (CSV)",
+             "file (zip of CSV)", "file (Excel)", "file (JavaScript)", "web page (HTML)",
+             "list kept by hand")
 
 #: The fields the run summary checks for blanks, as (label, column).
 FIELDS = (("country code", "country_iso3"), ("country name", "native_country_name"),
@@ -105,6 +114,8 @@ class Outcome:
     removed: int = 0
     #: What the agency identifies a country by (`country_id` in sources.toml).
     country_id: str = ""
+    #: How it is read (`read_from` in sources.toml); a hand-kept list names its files.
+    read_from: str = ""
     #: In the rows now published: groups (a code within a classification),
     #: distinct country codes (ISO alpha-3), and how many of those countries
     #: have a group code. The M49 list has no groups: None.
@@ -146,6 +157,8 @@ class Report:
     #: The published table by agency, and the whole table ("all agencies").
     agencies: list[Agency] = field(default_factory=list)
     total: Agency | None = None
+    #: Every published country name against the M49 list; None with no M49 list.
+    names: name_check.NameCheck | None = None
 
     @property
     def exit_code(self) -> int:
@@ -169,7 +182,8 @@ def _m49_reference(settings: dict, data_dir: Path, fetch, today: str,
     list is used as it stands and the hold is recorded.
     """
     path = data_dir / REFERENCE_DIR / "m49.csv"
-    outcome = Outcome(source=M49, status="held", country_id=settings.get("country_id", ""))
+    outcome = Outcome(source=M49, status="held", country_id=settings.get("country_id", ""),
+                      read_from=_read_from(settings))
     wrote = False
     try:
         entries = sorted(_within(fetch, settings), key=lambda e: e["country_iso3"])
@@ -213,6 +227,15 @@ def _stamp(rows: list[dict], reference: dict) -> list[dict]:
             if not row.get("country_iso2"):
                 row["country_iso2"] = entry["country_iso2"]
     return rows
+
+
+def _read_from(settings: dict) -> str:
+    """How a source is read, for the summary. A hand-kept list names its two files."""
+    how, kept = settings.get("read_from", ""), settings.get("file", "")
+    if kept:
+        notes = kept[:-len(".csv")] + ".md" if kept.endswith(".csv") else ""
+        return f"{how}: `{kept}`" + (f", `{notes}`" if notes else "")
+    return how
 
 
 def _blank(value) -> bool:
@@ -316,7 +339,8 @@ def run(config: dict, data_dir: Path, fetchers: dict, today: str,
         path = sources_dir / f"{source}.csv"
         previous = store.read(path)
         outcome = Outcome(source=source, status="held", rows=len(previous or []),
-                          country_id=settings.get("country_id", ""))
+                          country_id=settings.get("country_id", ""),
+                          read_from=_read_from(settings))
 
         try:
             fetch = fetchers.get(source) or (fetchers.get("static") if settings.get("file") else None)
@@ -397,11 +421,13 @@ def run(config: dict, data_dir: Path, fetchers: dict, today: str,
     # summary's table by agency is counted on the same rows.
     combined, published = [], set()
     by_agency: dict[str, tuple[set[str], list[dict]]] = {}
+    by_source: dict[str, list[dict]] = {}
     for path in sorted(sources_dir.glob("*.csv")):
         rows = store.read(path) or []
         combined.extend(rows)
         if rows:
             published.add(path.stem)
+            by_source[path.stem] = rows
         for row in rows:
             sources, agency_rows = by_agency.setdefault(row.get("source_agency") or "", (set(), []))
             sources.add(path.stem)
@@ -409,6 +435,11 @@ def run(config: dict, data_dir: Path, fetchers: dict, today: str,
     report.agencies = [_agency(name, sources, rows)
                        for name, (sources, rows) in sorted(by_agency.items())]
     report.total = _agency("all agencies", published, combined)
+    if reference:
+        report.names = name_check.check(by_source, reference)
+        wrote |= store.write_if_changed(
+            data_dir / REFERENCE_DIR / COUNTRY_NAMES,
+            store.dumps_table(name_check.crosswalk(by_source, reference), name_check.CROSSWALK_COLUMNS))
     wrote |= store.write_if_changed(data_dir / COMBINED, store.dumps(combined))
     wrote |= store.write_if_changed(data_dir / ALERTS, store.dumps_json(alerts))
     wrote |= store.write_if_changed(data_dir / PROVENANCE, store.dumps_json(provenance))
@@ -460,17 +491,17 @@ def check(data_dir: Path) -> list[str]:
 def summary(report: Report) -> str:
     """The run in Markdown, for the job summary and the release notes."""
     lines = [f"## Country groupings refresh, {report.date}", "",
-             "| source | status | agency's country id | rows published | groups "
+             "| source | read from | status | agency's country id | rows published | groups "
              "| unique country codes | countries with a group | missing fields | added "
              "| removed | note |",
-             "| --- | --- | --- | ---: | ---: | ---: | ---: | --- | ---: | ---: | --- |"]
+             "| --- | --- | --- | --- | ---: | ---: | ---: | ---: | --- | ---: | ---: | --- |"]
     for o in report.outcomes:
         notes = list(o.reasons) + [f"{t} held: {r}" for t, r in sorted(o.held_parts.items())]
         note = "; ".join(notes)
         groups = "" if o.groups is None else o.groups
         with_group = "" if o.countries_with_group is None else o.countries_with_group
         missing = "; ".join(f"{label}: {n}" for label, n in o.missing.items()) or "none"
-        lines.append(f"| {o.source} | {o.status} | {o.country_id} | {o.rows} | {groups} "
+        lines.append(f"| {o.source} | {o.read_from} | {o.status} | {o.country_id} | {o.rows} | {groups} "
                      f"| {o.countries} | {with_group} | {missing} | {o.added} | {o.removed} "
                      f"| {note} |")
     if report.new_holds or report.still_held:
@@ -496,7 +527,57 @@ def summary(report: Report) -> str:
             missing = "; ".join(f"{label}: {n}" for label, n in a.missing.items()) or "none"
             lines.append(f"| {name} | {sources} | {a.rows} | {a.groups} | {a.countries} "
                          f"| {a.countries_with_group} | {missing} |")
+    if report.names:
+        lines += _name_lines(report.names)
     return "\n".join(lines) + "\n"
+
+
+def _cell(text: str) -> str:
+    return text.replace("|", "\\|")
+
+
+def _name_lines(check: name_check.NameCheck) -> list[str]:
+    """The summary's last section: every published country name against the M49 list."""
+    bins = name_check.BINS
+    lines = ["", "### Country names against the master list", "",
+             "The master list is the UN M49 list with the spellings declared in "
+             "`pipeline/names.py`. Each distinct pair of country code and country name is "
+             "counted once per source. Names are compared ignoring case, spaces, accents and "
+             "punctuation. This is a report: it holds nothing.", "",
+             "| source | names | " + " | ".join(bins) + " |",
+             "| --- | ---: | " + " | ".join("---:" for _ in bins) + " |"]
+    for source, counts in list(check.counts.items()) + [("**all sources**", check.total())]:
+        lines.append(f"| {source} | {sum(counts.values())} | "
+                     + " | ".join(str(counts[b]) for b in bins) + " |")
+    if check.another_country:
+        lines += ["", f"**Another country's name ({len(check.another_country)}).** The row's "
+                      "country code and its name are two different countries: one is wrong.", "",
+                  "| source | country code | name | the name is |", "| --- | --- | --- | --- |"]
+        lines += [f"| {m['source']} | {m['country_iso3']} | {_cell(m['name'])} | {m['name_is']} |"
+                  for m in check.another_country]
+    else:
+        lines += ["", "**Another country's name: none.** Every name the master list knows "
+                      "has its row's country code."]
+    if check.one_name_two_codes:
+        lines += ["", f"**One name, different codes ({len(check.one_name_two_codes)}).**", "",
+                  "| name | codes |", "| --- | --- |"]
+        lines += [f"| {_cell(n['name'])} | "
+                  + "; ".join(f"{code} ({', '.join(sources)})" for code, sources in n["codes"].items())
+                  + " |" for n in check.one_name_two_codes]
+    else:
+        lines += ["", "**One name, different codes: none.** No name is given two codes."]
+    if check.not_matched:
+        lines += ["", f"**Not matched ({len(check.not_matched)}).** Names the master list does "
+                      "not know. A source that publishes codes needs no match; declaring the "
+                      "spelling in `pipeline/names.py` matches it from then on. The closest M49 "
+                      "name is a hint for a person, never applied.", "",
+                  "| source | country code | name | closest M49 name |",
+                  "| --- | --- | --- | --- |"]
+        lines += [f"| {o['source']} | {o['country_iso3']} | {_cell(o['name'])} "
+                  f"| {_cell(o['closest'])} |" for o in check.not_matched]
+    else:
+        lines += ["", "**Not matched: none.** The master list knows every published name."]
+    return lines
 
 
 def commit_message(report: Report) -> str:
