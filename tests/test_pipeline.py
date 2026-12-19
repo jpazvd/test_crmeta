@@ -4,6 +4,7 @@ Run from the repository root:  python -m unittest discover -s tests
 """
 import io
 import json
+import os
 import sqlite3
 import sys
 import tempfile
@@ -16,14 +17,19 @@ from unittest import mock
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 
-from pipeline import (alerts, cli, http, name_check, names, run as run_module,  # noqa: E402
-                      sources_doc, sqlite_build, store, validate)
+from pipeline import (alerts, catalogue, cli, http, name_check, names,  # noqa: E402
+                      run as run_module, sources_doc, sqlite_build, store, validate)
 from pipeline.http import FetchError  # noqa: E402
 from pipeline.schema import COLUMNS, Partial, sort_rows  # noqa: E402
 from pipeline.sources import (au, bis, fao, m49, oecd, static, uis, unctad, unicef, unsd,  # noqa: E402
                               who, world_bank)
 
 FIXTURES = ROOT / "tests" / "fixtures"
+
+#: The daily workflow sets this: there documentation that lags sources.toml
+#: warns, in a step of its own, instead of stopping the data refresh.
+SKIP_DOC_CHECKS = unittest.skipIf(os.environ.get("SKIP_DOC_CHECKS"),
+                                  "the daily run checks the documentation in a step that warns")
 WB = world_bank.parse((FIXTURES / "world_bank.json").read_bytes())
 WHO = who.parse_regions(json.loads((FIXTURES / "who_groups.json").read_bytes())["value"],
                         json.loads((FIXTURES / "who_countries.json").read_bytes())["value"])
@@ -1342,7 +1348,7 @@ class Runs(unittest.TestCase):
         self.assertTrue(lines[-1].startswith("world_bank: changed in "), lines)
         self.assertTrue(lines[-1].endswith("; held: WB_LENDING"), lines)
 
-    def test_a_new_address_with_the_same_rows_updates_only_the_provenance_url(self):
+    def test_a_new_address_with_the_same_rows_updates_only_where_addresses_are_kept(self):
         self.go(returning(WHO))
         before = self.snapshot()
         config = dict(CONFIG, who=dict(CONFIG["who"], url="who-api://"))
@@ -1352,7 +1358,9 @@ class Runs(unittest.TestCase):
         self.assertFalse(report.data_changed)
         self.assertTrue(report.files_changed)
         after = self.snapshot()
-        self.assertEqual({k for k in after if after[k] != before[k]}, {"provenance.json"})
+        # provenance.json and the catalogue keep each source's address; nothing else changes.
+        self.assertEqual({k for k in after if after[k] != before[k]},
+                         {"provenance.json", "catalogue.json", "catalogue.csv"})
         old = json.loads(before["provenance.json"])["who"]
         new = json.loads(after["provenance.json"])["who"]
         self.assertEqual(new, dict(old, url="who-api://"))
@@ -1410,6 +1418,115 @@ class Runs(unittest.TestCase):
         finally:
             connection.close()
         self.assertEqual((count, in_db, sources), (len(WHO) + len(WB),) * 2 + (2,))
+
+
+class Catalogue(unittest.TestCase):
+    """catalogue.json, catalogue.csv and catalogue_classifications.csv on the data branch."""
+
+    ABOUT = {"name": "World Health Organization", "title": "WHO regions",
+             "groupings": "the six WHO regions", "page": "https://www.who.int/about",
+             "licence": "CC BY-NC-SA 3.0 IGO", "terms": "https://www.who.int/terms",
+             "update_cycle": catalogue.NOT_CHECKED, "citation": "WHO, \"Regions\",\n2026.",
+             "checked": __import__("datetime").date(2026, 12, 19)}
+
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.data = Path(self.tmp.name) / "data"
+
+    def tearDown(self):
+        self.tmp.cleanup()
+
+    def go(self, config):
+        fetchers = {"who": returning(WHO), "world_bank": returning(WB)}
+        return run_module.run(config, self.data, fetchers, "2026-01-01")
+
+    def test_the_run_writes_every_source_in_three_files(self):
+        self.go(dict(CONFIG, who=dict(CONFIG["who"], about=self.ABOUT)))
+        whole = json.loads((self.data / "catalogue.json").read_text(encoding="utf-8"))
+        self.assertEqual(whole["schema_version"], 1)
+        self.assertEqual([e["source"] for e in whole["sources"]], ["planned", "who", "world_bank"])
+        who_entry = whole["sources"][1]
+        self.assertEqual((who_entry["name"], who_entry["checked"], who_entry["contacted_by"],
+                          who_entry["rows"], who_entry["last_changed"], who_entry["read_daily"]),
+                         ("World Health Organization", "2026-12-19", "API", 4, "2026-01-01", True))
+        self.assertEqual(who_entry["classifications"],
+                         [{"aggregate_type_id": "WHO_REG_GLOBAL", "aggregate_type": "WHO regions",
+                           "groups": 3, "countries": 4}])
+        self.assertEqual(whole["sources"][0]["read_daily"], False)
+        rows = store.read(self.data / "catalogue.csv")
+        self.assertEqual(tuple(rows[0]), catalogue.CSV_COLUMNS)
+        row = next(r for r in rows if r["source"] == "who")
+        self.assertEqual((row["read_daily"], row["rows"], row["url"], row["classifications"],
+                          row["citation"]), ("yes", "4", "who://", "1", 'WHO, "Regions", 2026.'))
+        kinds = store.read(self.data / "catalogue_classifications.csv")
+        self.assertEqual(tuple(kinds[0]), catalogue.CLASSIFICATION_COLUMNS)
+        self.assertEqual({(k["source"], k["aggregate_type_id"]) for k in kinds} >=
+                         {("who", "WHO_REG_GLOBAL"), ("world_bank", "WB_INCOME")}, True)
+
+    def test_the_m49_list_is_in_the_catalogue_with_its_rows(self):
+        config = dict(CONFIG, m49={"agency": "UNSD", "enabled": True, "url": "m49://",
+                                   "min_rows": 2})
+        fetchers = {"m49": lambda s: m49.parse(M49), "who": returning(WHO),
+                    "world_bank": returning(WB)}
+        run_module.run(config, self.data, fetchers, "2026-01-01")
+        whole = json.loads((self.data / "catalogue.json").read_text(encoding="utf-8"))
+        entry = next(e for e in whole["sources"] if e["source"] == "m49")
+        self.assertEqual((entry["rows"], entry["published_file"], entry["classifications"]),
+                         (3, "reference/m49.csv", []))
+
+    def test_the_csv_gives_the_main_address_once(self):
+        settings = dict(CONFIG["who"], about=self.ABOUT, names_url="https://n.example/")
+        row = catalogue._row(catalogue.entry("who", settings, WHO, {}))
+        self.assertEqual((row["url"], row["other_addresses"]),
+                         ("who://", "names_url: https://n.example/"))
+
+    def test_no_value_breaks_a_line_of_the_csv(self):
+        self.go(dict(CONFIG, who=dict(CONFIG["who"], about=self.ABOUT)))
+        raw = (self.data / "catalogue.csv").read_bytes()
+        self.assertEqual(raw.count(b"\n"), 4)               # the header and three sources
+        self.assertNotIn(b"\r", raw)
+
+    def test_the_files_a_client_reads_keep_their_columns(self):
+        # A client in R, Stata or Python relies on these. Add a field, never rename or
+        # remove one, and raise SCHEMA_VERSION when you add one.
+        self.assertEqual(catalogue.SCHEMA_VERSION, 1)
+        self.assertEqual(catalogue.CSV_COLUMNS, (
+            "source", "source_agency", "name", "title", "groupings", "page", "licence", "terms",
+            "update_cycle", "citation", "checked", "read_daily", "contacted_by", "format", "url",
+            "other_addresses", "hand_kept_file", "country_id", "fact_sheet", "published_file",
+            "rows", "last_changed", "classifications"))
+        self.assertEqual(catalogue.CLASSIFICATION_COLUMNS,
+                         ("source", "aggregate_type_id", "aggregate_type", "groups", "countries"))
+        entry = catalogue.entry("who", dict(CONFIG["who"], about=self.ABOUT), WHO, {})
+        self.assertEqual(sorted(entry), sorted([
+            "source", "source_agency", *catalogue.ABOUT, "read_daily", "contacted_by", "format",
+            "addresses", "hand_kept_file", "country_id", "fact_sheet", "published_file", "rows",
+            "last_changed", "classifications"]))
+
+    def test_a_second_run_leaves_the_catalogue_as_it_was(self):
+        config = dict(CONFIG, who=dict(CONFIG["who"], about=self.ABOUT))
+        self.go(config)
+        first = {n: (self.data / n).read_bytes() for n in
+                 ("catalogue.json", "catalogue.csv", "catalogue_classifications.csv")}
+        self.go(config)
+        self.assertEqual({n: (self.data / n).read_bytes() for n in first}, first)
+
+    def test_the_about_check_finds_each_kind_of_mistake(self):
+        good = dict(self.ABOUT)
+        self.assertEqual(catalogue.problems({"who": {"about": good}}), [])
+        self.assertEqual(catalogue.problems({"who": {}}), ["who: has no `about` table"])
+        bad = dict(good, page="http://who.int", terms="soon", checked="19 Dec", extra="x")
+        del bad["citation"]
+        self.assertEqual(catalogue.problems({"who": {"about": bad}}), [
+            "who: about.citation is missing",
+            "who: about.extra is not a field of the about record",
+            "who: about.page is not an https address",
+            'who: about.terms is neither an https address nor "not yet checked"',
+            "who: about.checked is not a date (write it as 2026-12-19)"])
+
+    @SKIP_DOC_CHECKS
+    def test_every_source_in_sources_toml_has_a_complete_about_record(self):
+        self.assertEqual(catalogue.problems(run_module.load_config(ROOT / "sources.toml")), [])
 
 
 class Issues(unittest.TestCase):

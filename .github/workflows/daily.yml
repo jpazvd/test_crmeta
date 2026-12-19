@@ -110,7 +110,7 @@ jobs:
         run: |
           python -m pipeline build-db build/country_groupings.db
           tag="data-$(date -u +%Y-%m-%d)"
-          files="data/country_groupings.csv build/country_groupings.db data/provenance.json data/alerts.json"
+          files="data/country_groupings.csv build/country_groupings.db data/provenance.json data/alerts.json data/catalogue.json data/catalogue.csv data/catalogue_classifications.csv"
           if gh release view "$tag" >/dev/null 2>&1; then
             gh release upload "$tag" $files --clobber
           else
