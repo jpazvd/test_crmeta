@@ -184,7 +184,11 @@ connection, or answers 429 or a 5xx error, with a pause before each new try
 that doubles the one before: 15, 30, 60, then 120 seconds. An address that
 never answers so takes at most 525 seconds (five waits of 60 seconds and the
 pauses), which every time budget allows for. Any other error, such as a 404,
-is not tried again.
+is not tried again. An answer that is not the file a source asks for is
+tried again the same way: the World malaria report's annex must be a whole
+zip file, as an `.xlsx` file is, and a web page or a cut-off file in its
+place is tried again. If every try fails, the hold's reason says how the
+last answer began.
 
 **One classification can be held while the rest of its source updates.** The
 World Bank's analytical groups are read one query each. A group that fails

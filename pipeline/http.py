@@ -1,11 +1,14 @@
 """One GET, with retries for the failures that are worth retrying."""
 from __future__ import annotations
 
+import io
 import queue
+import re
 import threading
 import time
 import urllib.error
 import urllib.request
+import zipfile
 
 USER_AGENT = "country-groupings-prototype/0.1"
 
@@ -37,13 +40,28 @@ class NotFound(FetchError):
     """The address answered 404: nothing is published there."""
 
 
+def is_zip(body: bytes) -> bool:
+    """Whether a body is a whole zip file, as an .xlsx file is: a web page or a cut-off file is not."""
+    return zipfile.is_zipfile(io.BytesIO(body))
+
+
+def glimpse(body: bytes, length: int = 40) -> str:
+    """How a body begins, as plain text that is safe in a Markdown table cell."""
+    text = " ".join(body[:length].decode("utf-8", "replace").split())
+    return re.sub(r"[^A-Za-z0-9 <>!/=.:;,_-]", "?", text)
+
+
 def get(url: str, timeout: float = TIMEOUT, attempts: int = ATTEMPTS, pause: float = PAUSE,
-        headers: dict | None = None) -> bytes:
+        headers: dict | None = None, valid=None) -> bytes:
     """The body of `url`.
 
     A timeout, a connection error, a 429 or a 5xx is tried again. Any other
     HTTP status is an answer, not a hiccup, and raises at once. An empty body
     raises too: no bytes is not a response to parse.
+
+    With `valid` (such as is_zip), a body it refuses is tried again like a
+    server error. If every attempt is refused, the error says how the last
+    body began. The attempts and pauses are the same, so the worst case is too.
     """
     request = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, **(headers or {})})
     last = "no attempt made"
@@ -53,7 +71,10 @@ def get(url: str, timeout: float = TIMEOUT, attempts: int = ATTEMPTS, pause: flo
                 body = response.read()
             if not body:
                 raise FetchError(f"{url} answered with an empty body")
-            return body
+            if valid is None or valid(body):
+                return body
+            last = (f"the body ({len(body):,} bytes) is not the file expected; it begins "
+                    f"'{glimpse(body)}'")
         except urllib.error.HTTPError as exc:
             if exc.code == 404:
                 raise NotFound(f"{url} answered HTTP 404") from exc

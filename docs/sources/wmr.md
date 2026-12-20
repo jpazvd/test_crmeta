@@ -89,9 +89,12 @@ All of it is read by
    An address that answers 404 is passed over; if neither edition is found,
    the source is held. A report comes out in December, so until then last
    year's edition is current.
-3. `cells` opens the Excel file with the standard library (an `.xlsx` file
-   is a zip of XML parts) and takes, from the first worksheet, the first
-   filled cell of each row.
+3. The annex is asked for as a whole zip file (`http.is_zip`; an `.xlsx`
+   file is a zip of XML parts). An answer that is not one, such as a web
+   page, is tried again like a server error: up to five tries, with pauses
+   of 15, 30, 60 and 120 seconds. `cells` then opens the Excel file with the
+   standard library and takes, from the first worksheet, the first filled
+   cell of each row.
 4. `parse` checks that the first line is the annex's title, "Malaria endemic
    countries and areas". It then reads each line: a line that begins "WHO"
    and contains "REGION" is a region heading; the list stops at the first
@@ -119,15 +122,18 @@ source.
 | --- | --- | --- | --- |
 | #23 | 16 December 2026 | 17 December 2026 | `BadZipFile: File is not a zip file` |
 | #44 | 19 December 2026 | 19 December 2026 | `BadZipFile: File is not a zip file` |
+| #58 | 20 December 2026 | 20 December 2026 | `BadZipFile: File is not a zip file` |
+| #63 | 20 December 2026 | open on 20 December 2026 | `BadZipFile: File is not a zip file` |
 
-Both times the address answered, but with something that was not a valid
-Excel file, and the next run read it. On 19 December a test run hit the same
+Each time the address answered, but with something that was not a valid
+Excel file, and a later run read it. On 19 December a test run hit the same
 error, and the address returned the real file on three tries straight
-afterwards (pull request #51). The cause is not recorded. Such an answer is
-not tried again within the run: [`pipeline/http.py`](../../pipeline/http.py)
-retries only time-outs, dropped connections, 429 and 5xx answers. Trying
-again when the answer is not a valid file was offered, not decided
-([`docs/HANDOVER.md`](../HANDOVER.md)).
+afterwards (pull request #51). On 20 December, after #63, two tries each
+returned the real file of the 2026 edition (19,582 bytes) and a 404 for the
+2025 edition. What the address sent instead was not recorded, so the cause
+is not known. Since pull request #64, such an answer is tried again within
+the run, like a server error, and if every try fails, the hold's reason
+gives its size and how it began.
 
 ## Decisions and caveats
 
@@ -207,3 +213,5 @@ report, so the record's citation leaves them out.
 
 - PR #8, merged 9 December 2026: added, read daily; 80 countries and areas
   from the 2026 edition.
+- PR #64, 20 December 2026: an answer that is not a whole zip file is tried
+  again within the run, and a hold says how the last answer began.
