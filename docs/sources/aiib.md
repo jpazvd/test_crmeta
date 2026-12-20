@@ -81,9 +81,9 @@ and are not members.
   the lines that are sums of the two tables ("Total Regional", "Total
   Non-Regional", "Grand Total");
 - the date the data file gives for its update;
-- four of AIIB's five prospective members, by a fault, not by choice: the
-  reader takes only the first column of the prospective table (see
-  "Decisions and caveats").
+- which column of the prospective table a name sits in, "Regional" or
+  "Non-regional": all five are in one group, `Prospective Members`, as
+  AIIB's tab names them.
 
 ## How it is read
 
@@ -97,8 +97,13 @@ and are not members.
    `nonregional_members` (or `non_regional_members`) "Non-Regional Members",
    and `prospective_members` "Prospective Members". Other variables are
    ignored.
-3. Each entry is a string of fields separated by `|`. The first field is
-   taken as the member's name. The sums in `AIIB_TOTALS` are dropped.
+3. Each entry is a string of fields separated by `|`. In the two members
+   lists an entry is one member: the first field is its name, and the
+   others (date, subscriptions, voting power) are left out. In the
+   prospective list an entry is one row of the page's two-column table,
+   so every field is a name, and an empty one is skipped: "Lebanon|Bolivia"
+   gives two names, "|Colombia" one. `_aiib_names` makes this choice. The
+   sums in `AIIB_TOTALS` are dropped.
 4. `rows_for` writes one row per name. `names.resolve` gives the ISO alpha-3
    code; it never guesses, so a spelling it does not know leaves the code
    empty, which fails the checks and holds the source. Shareholders in
@@ -113,12 +118,16 @@ and are not members.
   regional and the non-regional list. A failure holds the source.
 - **Unknown names hold the source,** as above.
 - **The usual checks:** at least 90 rows, no blank code or label, no
-  membership listed twice, no more than 5% of the published rows lost (107
-  rows today, so up to five may go), and no group that loses every member.
-- **A prospective member that joins** moves from one group to another. If
-  Lebanon, today the only prospective member read, joins, the group
-  `Prospective Members` loses every member and the source is held until a
+  membership listed twice, no more than 5% of the published rows lost (111
+  rows when read on 19 December 2026, so up to five may go), and no group
+  that loses every member.
+- **A prospective member that joins** moves from `Prospective Members` to
+  `Regional Members` or `Non-Regional Members`. The number of rows does not
+  change, and nothing is held. Only if all five joined at once would
+  `Prospective Members` lose every member, and the source be held until a
   person accepts the change in a run by hand.
+- **Nothing checks the number AIIB states** (111 approved members). The
+  data file does not carry it; only the page's text does.
 
 **Past holds:** none so far. No `source-alert` issue names `aiib`.
 
@@ -129,13 +138,17 @@ and are not members.
   and the way of contact is "other" (a file), not HTML.
 - **Prospective members are kept apart,** under AIIB's own heading, and are
   not members ([`README.md`](../../README.md)).
-- **Four prospective members are missing (a fault).** In the data file each
+- **Both columns of the prospective table are read.** In the data file each
   prospective entry is one row of a two-column table: "Lebanon|Bolivia",
-  "|Colombia", "|Nigeria", "|Venezuela". `parse_aiib` keeps only the first
-  field of each entry (`entry.split("|")[0]`), so it reads Lebanon and drops
-  the non-regional column: Bolivia, Colombia, Nigeria and Venezuela. The
-  table has 107 rows where AIIB states 111 approved members. This is
-  reported, not yet fixed.
+  "|Colombia", "|Nigeria", "|Venezuela". Until PR #56 the reader kept only
+  the first field of each entry, as for members, and so read Lebanon and
+  dropped Bolivia, Colombia, Nigeria and Venezuela: 107 rows where AIIB
+  states 111 approved members. It now reads every field of a prospective
+  entry, and the table has the 111.
+- **The two columns are not kept apart.** The page heads them "Regional"
+  and "Non-regional", but the data file does not name them, and AIIB's tab
+  is one: "Prospective Members". Splitting them would add two groups and
+  remove one, and would rest on the column order alone.
 - **Names are AIIB's own** and often short: "UAE", "Russia", "Korea", "Lao
   PDR", "Iran", "Naoero", "Hong Kong, China". Each is a spelling declared in
   `pipeline/names.py` or matched by its rules. Join on the codes, not the
@@ -152,8 +165,8 @@ and are not members.
    (<https://raw.githubusercontent.com/jpazvd/test_crmeta/data/sources/aiib.csv>).
    Count the rows for each value of `native_aggregate_code` and compare them
    with the snapshot above and with the page.
-3. Compare the names, group by group. Until the fault above is fixed, expect
-   only the regional column of Prospective Members in the table.
+3. Compare the names, group by group. `Prospective Members` holds the names
+   of both columns of the page's Prospective Members table.
 
 ## Update cycle, terms of use and citation
 
@@ -213,6 +226,9 @@ _Written from the `about` record of this source in [`sources.toml`](../../source
 - PR #51, merged 2026-12-19: the run summary and
   [`docs/SOURCES.md`](../SOURCES.md) show the source as "other", a
   JavaScript data file behind a web page.
+- PR #56, 2026-12-19: both columns of the prospective table read, so
+  Bolivia, Colombia, Nigeria and Venezuela are published with Lebanon
+  (111 rows, as AIIB states).
 
-The published rows have not changed since they were first published on
-9 December 2026.
+The published rows did not change from their first publication on
+9 December 2026 until PR #56 added the four prospective members.

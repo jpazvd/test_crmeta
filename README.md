@@ -24,6 +24,7 @@ writes to.
 | `reference/m49.csv` | the UN M49 country list the run stamps every row with |
 | `reference/country_names.csv` | every published country name, with its code and how it matched the M49 list |
 | `catalogue.json`, `catalogue.csv`, `catalogue_classifications.csv` | every source: the agency, the grouping, its licence, terms, update cycle and citation, how it is read, and what is published for it (see below) |
+| `codebook.csv` | every published group: the column and value it has in a wide table, one row per country, with its labels (see below) |
 
 The table can be read straight from its address, with no account or key:
 
@@ -48,6 +49,39 @@ Its columns and keys are fixed: a field may be added, never renamed or
 removed, and `schema_version` in `catalogue.json` goes up when one is added.
 A test pins them. It is written by every run from `sources.toml` and the
 published files, so it changes only when one of those does.
+
+**The codebook is for a wide table.** The table is long: one row per
+classification, group and country. A wide table has one row per country and
+a column per classification, and its column names and values must be ones R,
+Stata and Python all accept. Many agencies give a group no code, so its name
+is its code ("Non-Regional Members"). `codebook.csv` gives every published
+group a code that serves, the column it goes in, and its labels, one row per
+group:
+
+| column | meaning |
+| --- | --- |
+| `column` | the column of a wide table the group goes in |
+| `value` | what that column holds for a member of the group: its `code`, or `1` |
+| `source`, `source_agency` | where the group comes from |
+| `aggregate_type_id`, `aggregate_type` | the classification, as an id and as its label |
+| `groups_per_country` | as the published rows show. `one`: each country is in one group, so the classification is one column, named by its id, that holds the group's code. `several`: some country is in more than one group, a hierarchy (M49's region, sub-region and intermediate region) or lists that overlap (UNCTAD's groups), so each group is a column of its own, `<id>_<code>`, that holds 1 for a member |
+| `native_aggregate_code`, `native_aggregate_name` | the group, in the agency's own code and words: its label |
+| `code` | the group's code: the agency's code with accents dropped, every run of other characters made `_`, and capitals (`LIC` and `002` stay; "Non-Regional Members" becomes `NON_REGIONAL_MEMBERS`), or a code declared in `sources.toml`. A code that is empty, is `NA` or `NULL`, or is another group's gets a fingerprint (below) |
+| `code_from` | `rule` or `sources.toml` |
+| `countries` | how many countries are in the group |
+
+Every code and column name follows fixed rules (`pipeline/codebook.py`), so
+the same published rows always give the same codebook, and no source is
+held for it. No column name has more than 32 characters, Stata's limit: a
+longer one keeps its first characters and ends with `_` and a fingerprint,
+the first four hexadecimal digits of the SHA-256 of the whole name, in
+capitals. No code is one that R or pandas reads as missing (`NA`, `NULL`).
+Two classifications whose columns would have one name each get their own
+fingerprint. The run summary notes every name made this way, and every
+classification whose shape has changed since the last codebook. Where the
+rule's name is hard to read, a code, or a shorter start for the column
+names, may be declared in `sources.toml`. The codebook's columns are fixed
+like the catalogue's: one may be added, never renamed or removed.
 
 Columns:
 
