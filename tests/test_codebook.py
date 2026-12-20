@@ -236,6 +236,7 @@ class Declarations(unittest.TestCase):
         config = run_module.load_config(ROOT / "sources.toml")
         self.assertEqual(codebook.problems(config), [])
         for source, settings in config.items():
+            self.assertNotIn("several_groups", settings, source)    # the shape is the data's
             for type_id, table in settings.get("codes", {}).items():
                 for c in table.values():          # each declared code makes a column that fits
                     self.assertLessEqual(len(f"{settings.get('columns', {}).get(type_id, type_id)}"

@@ -34,20 +34,19 @@
 # publishes these records, with how each source is read and what is
 # published for it, as catalogue.json and catalogue.csv on the data branch.
 #
-# For the codebook (codebook.csv on the data branch; pipeline/codebook.py
-# gives the rule for codes), a source may also declare:
+# For the codebook (codebook.csv on the data branch), pipeline/codebook.py
+# makes every code and column name by fixed rules, so no source is held for
+# it. A source may also declare a name easier to read than the rule's:
 #
-#   several_groups         the classifications that may put a country in
-#                          several groups at once: a hierarchy, or lists that
-#                          overlap. In a wide table each of their groups is a
-#                          column of its own. In any other classification, a
-#                          country in two groups holds the source.
 #   [<source>.codes.<id>]  a group's native code = the code to use instead of
-#                          the rule's, where the rule's does not serve (it
-#                          would make a column name over 32 characters)
+#                          the rule's
 #   [<source>.columns]     a classification's id = the start of its column
-#                          names instead of the id, where the id makes them
-#                          too long
+#                          names instead of the id
+#
+# The rule cuts a column name over 32 characters and ends it with a
+# fingerprint of the whole name; these declarations keep such names easy to
+# read. A declaration that does not serve is not used, and
+# `python -m pipeline sources-doc --check` names it.
 #
 # The run summary shows the way of contact for every source, and
 # docs/SOURCES.md lists every source with every address. Each source also has
@@ -100,7 +99,6 @@ m49_url = "https://unstats.un.org/UNSDWebsiteAPI/Home/get-m49"
 max_unmapped = 60
 min_rows = 300
 max_shrink = 0.05
-several_groups = ["BIS_COUNTRY_GROUP"]
 
 [bis.about]
 name = "Bank for International Settlements"
@@ -269,7 +267,6 @@ url = "https://download.uis.unesco.org/bdds/{month}/SCN-SDG.zip"
 versions_url = "https://api.uis.unesco.org/api/public/versions"
 min_rows = 350
 max_shrink = 0.05
-several_groups = ["unesco_uis_region"]
 
 [uis.about]
 name = "UNESCO Institute for Statistics"
@@ -289,9 +286,9 @@ citation = """\
 checked = 2026-12-19
 
 # The codebook's codes for six regions: the rule's, made from their names,
-# give column names over 32 characters. The abbreviations are chosen here;
-# the other three regions keep the rule's code (ARAB_STATES, CENTRAL_ASIA,
-# WORLD).
+# give column names over 32 characters, which the rule would cut and end
+# with a fingerprint. The abbreviations are chosen here; the other three
+# regions keep the rule's code (ARAB_STATES, CENTRAL_ASIA, WORLD).
 [uis.codes.unesco_uis_region]
 "Central and Eastern Europe" = "CEE"
 "East Asia and the Pacific" = "EAP"
@@ -311,7 +308,6 @@ m49_url = "https://unstats.un.org/UNSDWebsiteAPI/Home/get-m49"
 max_unmapped = 60
 min_rows = 2500
 max_shrink = 0.05
-several_groups = ["UNCTAD_GROUP"]
 
 [unctad.about]
 name = "United Nations Conference on Trade and Development"
@@ -369,7 +365,6 @@ url = "https://sdmx.data.unicef.org/sdmx/v2/data/dataflow/UNICEF/UNICEF_REGIONS_
 names_url = "https://sdmx.data.unicef.org/ws/public/sdmxapi/rest/codelist/UNICEF/CL_COUNTRY/latest/"
 min_rows = 400
 max_shrink = 0.05
-several_groups = ["UNICEF_REP_REG_GLOBAL"]
 
 [unicef.about]
 name = "United Nations Children's Fund"
@@ -393,8 +388,9 @@ checked = 2026-12-19
 
 # The codebook's column names for the reporting regions start shorter than
 # the id, so that UNICEF's own codes fit within 32 characters
-# (UNICEF_REP_REG_UNICEF_EECA). Dropping the codes' UNICEF_ prefix instead
-# would give North America the code NA, which R and pandas read as missing.
+# (UNICEF_REP_REG_UNICEF_EECA); from the id, two would be cut and end with a
+# fingerprint. Dropping the codes' UNICEF_ prefix instead would give North
+# America the code NA, which R and pandas read as missing.
 [unicef.columns]
 UNICEF_REP_REG_GLOBAL = "UNICEF_REP_REG"
 
@@ -410,14 +406,6 @@ m49_url = "https://unstats.un.org/UNSDWebsiteAPI/Home/get-m49"
 max_unmapped = 40
 min_rows = 1500
 max_shrink = 0.05
-several_groups = [
-  "UNSD_LDC",
-  "UNSD_LLDC",
-  "UNSD_M49_REGION",
-  "UNSD_MDG_REGION",
-  "UNSD_SDG_REGION",
-  "UNSD_SIDS",
-]
 
 [unsd.about]
 name = "United Nations Statistics Division"
@@ -671,7 +659,6 @@ url = "https://www.worldbank.org/en/about/leadership/members"
 m49_url = "https://unstats.un.org/UNSDWebsiteAPI/Home/get-m49"
 min_rows = 850
 max_shrink = 0.02
-several_groups = ["WBG_MEMBERS"]
 
 [wbg.about]
 name = "World Bank Group"
@@ -1021,7 +1008,6 @@ url = "https://www.unescwa.org/about/member-states"
 rows = 68
 min_rows = 68
 max_shrink = 0.05
-several_groups = ["ESCWA_ASDR_SUBREGIONS"]
 
 [escwa.about]
 name = "Economic and Social Commission for Western Asia"
@@ -1046,8 +1032,9 @@ citation = """\
 checked = 2026-12-19
 
 # The codebook's codes for the subregions: the rule's, made from their names,
-# give column names over 32 characters. GCC, LDC and MIC are taken from the
-# names; ARAB and CONFLICT are chosen here.
+# give column names over 32 characters, which the rule would cut and end
+# with a fingerprint. GCC, LDC and MIC are taken from the names; ARAB and
+# CONFLICT are chosen here.
 [escwa.codes.ESCWA_ASDR_SUBREGIONS]
 "Arab region" = "ARAB"
 "Countries in conflict subregion" = "CONFLICT"
