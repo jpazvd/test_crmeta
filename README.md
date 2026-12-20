@@ -24,7 +24,8 @@ writes to.
 | `reference/m49.csv` | the UN M49 country list the run stamps every row with |
 | `reference/country_names.csv` | every published country name, with its code and how it matched the M49 list |
 | `catalogue.json`, `catalogue.csv`, `catalogue_classifications.csv` | every source: the agency, the grouping, its licence, terms, update cycle and citation, how it is read, and what is published for it (see below) |
-| `codebook.csv` | every published group: the column and value it has in a wide table, one row per country, with its labels (see below) |
+| `codebook.csv` | every published group: the column and value it has in the wide table, with its labels (see below) |
+| `country_groupings_wide.csv` | the same groupings, one row per country and a column per classification or group, named and coded by the codebook (see below) |
 
 The table can be read straight from its address, with no account or key:
 
@@ -50,17 +51,17 @@ removed, and `schema_version` in `catalogue.json` goes up when one is added.
 A test pins them. It is written by every run from `sources.toml` and the
 published files, so it changes only when one of those does.
 
-**The codebook is for a wide table.** The table is long: one row per
-classification, group and country. A wide table has one row per country and
-a column per classification, and its column names and values must be ones R,
-Stata and Python all accept. Many agencies give a group no code, so its name
+**The codebook is for the wide table.** The table is long: one row per
+classification, group and country. The wide table has one row per country
+and a column per classification, and its column names and values must be
+ones R, Stata and Python all accept. Many agencies give a group no code, so its name
 is its code ("Non-Regional Members"). `codebook.csv` gives every published
 group a code that serves, the column it goes in, and its labels, one row per
 group:
 
 | column | meaning |
 | --- | --- |
-| `column` | the column of a wide table the group goes in |
+| `column` | the column of the wide table the group goes in |
 | `value` | what that column holds for a member of the group: its `code`, or `1` |
 | `source`, `source_agency` | where the group comes from |
 | `aggregate_type_id`, `aggregate_type` | the classification, as an id and as its label |
@@ -76,14 +77,45 @@ held for it. No column name has more than 32 characters, Stata's limit: a
 longer one keeps its first characters and ends with `_` and a fingerprint,
 the first four hexadecimal digits of the SHA-256 of the whole name, in
 capitals. No code is one that R or pandas reads as missing (`NA`, `NULL`).
-Two classifications whose columns would have one name each get their own
-fingerprint. The run summary notes every name made this way, and every
+Two classifications whose columns would have one name, in the same
+capitals or not, each get their own fingerprint, and so does a column whose
+name R or Stata reserves (`if`, `in`, `NA`, `TRUE`, `byte`, `str1` and the
+like) or that is one of the wide table's own. The run summary notes every
+name made this way, and every
 classification whose shape has changed since the last codebook. Where the
 rule's name is hard to read, a code, or a shorter start for the column
 names, may be declared in `sources.toml`. The codebook's columns are fixed
 like the catalogue's: one may be added, never renamed or removed.
 
-Columns:
+**The wide table is for analysis.** `country_groupings_wide.csv` has one row
+per country: every country in the UN M49 list, and every other code a source
+publishes (Kosovo's `XKX`, for one), in the order of `country_iso3`. Its
+first four columns are the country's own, and they are fixed:
+`country_iso3`, `country_iso2`, `country_m49` and `country_name`. They come
+from the M49 list, or for a code the list does not have, from the value the
+published rows give most often. Every other column is one of
+`codebook.csv`'s, in its order. A classification with one group per country
+holds the group's `code` (`WB_INCOME` holds `LIC`, `LMC`, `UMC` or `HIC`);
+the column of a group of a classification with several holds `1` for a
+member. A cell is empty where the long table has no row. To label a column
+or a value, look it up in `codebook.csv` by `column` and `value`. The table
+is built from the published rows and the codebook alone, so it changes only
+when they do, and its columns come and go with the groupings.
+
+Read every value as text, as with the long table: otherwise Namibia's `NA`
+becomes a missing value, and `004`, Afghanistan's M49 code, becomes `4`.
+
+| language | read it with |
+| --- | --- |
+| R | `read.csv(url, colClasses = "character", na.strings = character(0), fileEncoding = "UTF-8")` |
+| Stata | `import delimited using "url", stringcols(_all) case(preserve) varnames(1) encoding("utf-8") clear` |
+| Python | `pandas.read_csv(url, dtype=str, keep_default_na=False)` |
+
+Stata makes the names lower case without `case(preserve)`; they stay
+different from one another either way.
+
+The long table's columns, in `country_groupings.csv` and every
+`sources/<source>.csv`:
 
 | column | meaning |
 | --- | --- |
@@ -409,6 +441,9 @@ pipeline/sources/            one module per source, plus the M49 list and hand-k
 static/                      the hand-kept lists, each with a note of its origin
 pipeline/names.py            country names to ISO codes, by declared spellings only
 pipeline/name_check.py       every published name against the M49 list
+pipeline/catalogue.py        the catalogue: catalogue.json and its two CSV files
+pipeline/codebook.py         codebook.csv: a code, a column and labels for every group
+pipeline/wide.py             country_groupings_wide.csv, from the codebook
 pipeline/alerts.py           holds as GitHub issues
 pipeline/sqlite_build.py     the SQLite file, built from the CSV
 pipeline/sources_doc.py      writes docs/SOURCES.md
