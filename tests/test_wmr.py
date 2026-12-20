@@ -9,6 +9,7 @@ import sys
 import unittest
 import zipfile
 from pathlib import Path
+from unittest import mock
 from xml.sax.saxutils import escape
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -79,10 +80,11 @@ class WorldMalariaReport(unittest.TestCase):
         self.assertTrue(any("empty country_iso3" in p for p in validate.structural(sort_rows(rows))))
 
     def test_this_years_edition_first_then_last_years(self):
-        asked = []
+        asked, checks = [], []
 
-        def get(url):
+        def get(url, valid=None):
             asked.append(url)
+            checks.append(valid)
             if url == "m49://":
                 return json.dumps([{"isoAlpha3": "AGO", "nameEN": "Angola"}]).encode()
             if "2027" in url:
@@ -93,13 +95,32 @@ class WorldMalariaReport(unittest.TestCase):
         rows = wmr.fetch(config, get, datetime.date(2027, 1, 15))
         self.assertEqual([r["country_iso3"] for r in rows], ["AGO"])
         self.assertEqual(asked[1:], ["wmr://wmr2027_annex_3a.xlsx", "wmr://wmr2026_annex_3a.xlsx"])
+        self.assertEqual(checks, [None, http.is_zip, http.is_zip])    # the annex must be a zip
 
-        def nothing(url):
+        def nothing(url, valid=None):
             if url == "m49://":
                 return b"[]"
             raise http.NotFound(url)
         with self.assertRaises(http.FetchError):
             wmr.fetch(config, nothing, datetime.date(2027, 1, 15))
+
+
+    def test_a_page_in_place_of_the_annex_is_tried_again(self):
+        """The real http.get: a web page first, then the workbook, as the host has answered."""
+        answers = [json.dumps([{"isoAlpha3": "AGO", "nameEN": "Angola"}]).encode(),
+                   b"<!DOCTYPE html><html><body>Please wait</body></html>",
+                   workbook([ANNEX[0], "WHO AFRICAN REGION", "Angola"])]
+        pauses = []
+
+        def urlopen(request, timeout):
+            return io.BytesIO(answers.pop(0))
+
+        config = {"url": "https://wmr.example/wmr{edition}_annex_3a.xlsx",
+                  "m49_url": "https://m49.example/"}
+        with mock.patch.object(http.urllib.request, "urlopen", urlopen), \
+                mock.patch.object(http.time, "sleep", pauses.append):
+            rows = wmr.fetch(config, http.get, datetime.date(2026, 12, 20))
+        self.assertEqual(([r["country_iso3"] for r in rows], pauses, answers), (["AGO"], [15], []))
 
 
 if __name__ == "__main__":

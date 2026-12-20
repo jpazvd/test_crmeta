@@ -11,6 +11,7 @@ import tempfile
 import threading
 import unittest
 import urllib.error
+import zipfile
 from pathlib import Path
 from unittest import mock
 
@@ -775,10 +776,21 @@ class FactSheets(unittest.TestCase):
         self.assertIn("1 group in", fact_sheets.snapshot("who", WHO[:1], {}))
 
 
+def _zip_file() -> bytes:
+    buffer = io.BytesIO()
+    with zipfile.ZipFile(buffer, "w") as archive:
+        archive.writestr("a.txt", "a")
+    return buffer.getvalue()
+
+
+#: A whole zip file, as an .xlsx file is.
+ZIP_FILE = _zip_file()
+
+
 class Retries(unittest.TestCase):
     """http.get: what is tried again, how often, and how long that can take."""
 
-    def go(self, answers):
+    def go(self, answers, valid=None):
         """Run http.get against `answers`, one per attempt: an exception or a body."""
         calls, pauses = [], []
 
@@ -792,7 +804,7 @@ class Retries(unittest.TestCase):
         with mock.patch.object(http.urllib.request, "urlopen", urlopen), \
                 mock.patch.object(http.time, "sleep", pauses.append):
             try:
-                result = http.get("https://example.org/x")
+                result = http.get("https://example.org/x", valid=valid)
             except FetchError as exc:
                 result = exc
         return result, calls, pauses
@@ -815,6 +827,33 @@ class Retries(unittest.TestCase):
                 result, calls, _ = self.go([urllib.error.HTTPError("u", code, "x", {}, None)])
                 self.assertIsInstance(result, kind)
                 self.assertEqual(len(calls), 1)
+
+    def test_a_body_that_is_not_the_file_expected_is_tried_again(self):
+        page = b"<!DOCTYPE html>\n<html>"
+        result, calls, pauses = self.go([page, page, ZIP_FILE], valid=http.is_zip)
+        self.assertEqual((result, len(calls), pauses), (ZIP_FILE, 3, [15, 30]))
+
+    def test_a_body_refused_every_time_says_how_it_began(self):
+        page = b'<!DOCTYPE html>\n<html lang="en">'
+        result, calls, pauses = self.go([page] * 5, valid=http.is_zip)
+        self.assertIsInstance(result, FetchError)
+        self.assertEqual(str(result), "https://example.org/x failed after 5 attempts (the body "
+                                      "(32 bytes) is not the file expected; it begins "
+                                      "'<!DOCTYPE html> <html lang=?en?>')")
+        self.assertEqual((len(calls), pauses), (5, [15, 30, 60, 120]))
+
+    def test_without_a_check_any_body_is_taken(self):
+        result, calls, _ = self.go([b"<html>"])
+        self.assertEqual((result, len(calls)), (b"<html>", 1))
+
+    def test_a_zip_file_is_whole_or_it_is_not_one(self):
+        self.assertTrue(http.is_zip(ZIP_FILE))
+        for body in (ZIP_FILE[:len(ZIP_FILE) // 2], ZIP_FILE[:4], b"<html></html>", b""):
+            self.assertFalse(http.is_zip(body), body[:8])
+
+    def test_a_glimpse_is_short_and_safe_in_a_table(self):
+        self.assertEqual(http.glimpse(b"<p>a|b</p>\r\n\t<b>\xff"), "<p>a?b</p> <b>?")
+        self.assertEqual(http.glimpse(b"x" * 100), "x" * 40)
 
     def test_every_budget_outlasts_one_url_that_fails_every_attempt(self):
         # 5 x 60 seconds of waiting, and 15 + 30 + 60 + 120 of pauses.

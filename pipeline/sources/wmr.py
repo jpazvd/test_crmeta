@@ -12,7 +12,9 @@ indicator: a row means the country is endemic in that edition. The WHO region
 is not carried, since the WHO source already gives it.
 
 The spreadsheet is read with the standard library: an .xlsx file is a zip of
-XML parts.
+XML parts. An answer that is not a whole zip file is tried again like a
+server error (http.is_zip): the file's host has more than once answered with
+something else, and served the file soon after.
 """
 from __future__ import annotations
 
@@ -92,7 +94,7 @@ def fetch(config: dict, get=http.get, today: datetime.date | None = None) -> lis
     known = names.index(get(config["m49_url"]))
     for edition in (today.year, today.year - 1):
         try:
-            payload = get(config["url"].format(edition=edition))
+            payload = get(config["url"].format(edition=edition), valid=http.is_zip)
         except http.NotFound:
             continue
         return parse(payload, known, edition)
