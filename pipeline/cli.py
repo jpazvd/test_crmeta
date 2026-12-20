@@ -9,7 +9,7 @@ from pathlib import Path
 
 from . import alerts as alerts_module
 from . import run as run_module
-from . import catalogue, fact_sheets, sources_doc, sqlite_build, store
+from . import catalogue, codebook, fact_sheets, sources_doc, sqlite_build, store
 from .sources import FETCHERS
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -109,7 +109,7 @@ def main(argv: list[str] | None = None) -> int:
             print(f"{sources_doc.README}: " + ("ok" if readme_ok else
                                               "its table of sources is not what sources.toml "
                                               "gives; run python -m pipeline sources-doc"))
-            problems = catalogue.problems(config)
+            problems = catalogue.problems(config) + codebook.problems(config)
             for problem in problems:
                 print(f"sources.toml: {problem}")
             sheets = fact_sheets.problems(config, args.root)

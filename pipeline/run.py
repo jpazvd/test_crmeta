@@ -19,6 +19,12 @@ many separate queries (the World Bank's groups) returns a schema.Partial
 naming the classifications it could not read. Those keep their published
 rows and are held one by one, as `<source>:<aggregate_type_id>`, with their
 own alert and issue; the rest of the source is checked and written as usual.
+
+THE CODEBOOK HOLDS NOTHING. Every published group gets a code and a column
+name that R, Stata and Python accept, by fixed rules (pipeline/codebook.py),
+so the same published rows always give the same codebook. Where the plain
+rule does not give a name that serves, a fixed fallback does, and the run
+summary notes it.
 """
 from __future__ import annotations
 
@@ -28,7 +34,7 @@ import tomllib
 from dataclasses import asdict, dataclass, field
 from pathlib import Path
 
-from . import name_check, store, validate
+from . import codebook, name_check, store, validate
 from .schema import COLUMNS, key, sort_rows
 
 SOURCES_DIR = "sources"
@@ -219,6 +225,9 @@ class Report:
     total: Agency | None = None
     #: Every published country name against the M49 list; None with no M49 list.
     names: name_check.NameCheck | None = None
+    #: Where the codebook used a fallback for a name, and the classifications
+    #: whose shape changed since it was last written: a report, it holds nothing.
+    codebook: list[str] = field(default_factory=list)
 
     @property
     def exit_code(self) -> int:
@@ -507,6 +516,9 @@ def run(config: dict, data_dir: Path, fetchers: dict, today: str,
     m49_rows = store.read(data_dir / REFERENCE_DIR / f"{M49}.csv") or []
     for name, data in catalogue.files(config, {**by_source, M49: m49_rows}, provenance).items():
         wrote |= store.write_if_changed(data_dir / name, data)
+    data, report.codebook = codebook.dumps(config, by_source,
+                                           store.read(data_dir / codebook.CODEBOOK))
+    wrote |= store.write_if_changed(data_dir / codebook.CODEBOOK, data)
     report.files_changed = wrote
     return report
 
@@ -595,6 +607,13 @@ def summary(report: Report) -> str:
             missing = "; ".join(f"{label}: {n}" for label, n in a.missing.items()) or "none"
             lines.append(f"| {name} | {sources} | {ways} | {a.rows} | {a.groups} | {a.countries} "
                          f"| {a.countries_with_group} | {missing} |")
+    if report.codebook:
+        lines += ["", f"### Codebook ({len(report.codebook)})", "",
+                  "Where `codebook.csv` used a fixed fallback for a code or a column name, "
+                  "and the classifications whose shape changed since it was last written. A "
+                  "name easier to read can be declared in `sources.toml`. This is a report: it "
+                  "holds nothing.", ""]
+        lines += [f"- {p}" for p in report.codebook]
     if report.names:
         lines += _name_lines(report.names)
     return "\n".join(lines) + "\n"

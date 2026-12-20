@@ -117,6 +117,27 @@ by hand, and one more that adds the fact sheets.
   #44), then the World Bank's South Asia group (`world_bank:WB_CSA`, timed
   out, #47). No published row was lost.
 
+## What changed on 20 December 2026
+
+- **A codebook for a wide table.** `codebook.csv` on the data branch gives
+  every published group a code and a column name that R, Stata and Python
+  all accept (at most 32 characters, Stata's limit), with its labels, and
+  says whether its classification puts each country in one group (one
+  column, holding the code) or some country in several (a column per group,
+  holding 1), as the published rows show. `pipeline/codebook.py` makes
+  every code and column name by fixed rules, so the same rows always give
+  the same codebook and no source is held for it: where the plain rule's
+  name does not serve (over 32 characters, `NA`, empty, or another's), a
+  fallback cuts it or adds a fingerprint from its SHA-256, and the run
+  summary notes it. For names easier to read, the codes of ESCWA's
+  subregions and of six UIS regions are declared in `sources.toml`, and
+  UNICEF's reporting regions have a shorter start for their columns
+  (`UNICEF_REP_REG`); without them, 13 column names would end with a
+  fingerprint. On the published data of 19 December: 336 groups, 275
+  columns (64 classifications with one group per country, 211 columns for
+  the 12 with several), and nothing to note. The wide table itself is the
+  next step.
+
 ## The rules this project keeps
 
 These were settled with the owner; keep them when adding anything.
@@ -228,7 +249,9 @@ These were settled with the owner; keep them when adding anything.
   can trigger it. Watch for it, or re-enable the workflow when it happens.
 - **Ids are this repository's choice** in places (`WB_LENDING`,
   `WB_ADMIN_REGION`, `WMR_ENDEMIC`, the hand-kept ones) and may need aligning
-  with ids used elsewhere.
+  with ids used elsewhere. So are the codebook's declared codes: `ARAB` and
+  `CONFLICT` for ESCWA, and `CEE`, `EAP`, `LAC`, `NAWE`, `SWA` and `SSA` for
+  UIS's regions.
 - **Sources looked at and not added:** Eurostat and IMF (memberships only in
   free text), WTO, UNDP and HDX (need a key), Gavi's catalytic phase (a rule,
   not a list), and the other groupings in WHO's reference data (its
@@ -245,6 +268,9 @@ route to the Stata client. Fix the faults the fact sheets found (AIIB's is
 fixed; the others remain). Check the 12 sources
 whose terms are not yet checked, and decide on the terms that restrict
 reuse, before the transfer.
+
+Then build the wide table from the codebook: one row per country, and the
+columns `codebook.csv` names.
 
 ## Running it
 
