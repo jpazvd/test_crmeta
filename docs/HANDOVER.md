@@ -135,8 +135,27 @@ by hand, and one more that adds the fact sheets.
   (`UNICEF_REP_REG`); without them, 13 column names would end with a
   fingerprint. On the published data of 19 December: 336 groups, 275
   columns (64 classifications with one group per country, 211 columns for
-  the 12 with several), and nothing to note. The wide table itself is the
-  next step.
+  the 12 with several), and nothing to note.
+- **The wide table.** `country_groupings_wide.csv` on the data branch has
+  one row per country (every country in the M49 list and every other
+  published code: 252 rows, with CHI, TWN, XDN and XKX), then the country's
+  own columns (`country_iso3`, `country_iso2`, `country_m49`,
+  `country_name`), then the codebook's 275 columns in its order. A cell
+  holds the group's code, or 1 for a column per group, where the long
+  table has the row, and is empty where it has none; every row of the long
+  table is a filled cell, and every filled cell a row (10,786 on the data
+  of 20 December). `pipeline/wide.py` builds it from the codebook the run
+  has just written, and the daily release attaches it. For it, the
+  codebook now also keeps column names off the wide table's own, off names
+  R or Stata reserves (`in`, `NA`, `byte`, `str1`), and apart when capitals
+  are ignored, since Stata's `import delimited` makes names lower case by
+  default. None of these applied to the published data, so the codebook
+  did not change. Read in R (`read.csv`), Stata (`import delimited`) and
+  Python (pandas) as the README says: 252 rows and 279 columns in each,
+  names unchanged, `NA` and `004` kept.
+- **Held that day and cleared by the next run:** the World malaria report
+  (its file was not a zip file, #58), from the scheduled run to the
+  release's run. No published row was lost.
 
 ## The rules this project keeps
 
@@ -269,8 +288,10 @@ fixed; the others remain). Check the 12 sources
 whose terms are not yet checked, and decide on the terms that restrict
 reuse, before the transfer.
 
-Then build the wide table from the codebook: one row per country, and the
-columns `codebook.csv` names.
+Then decide two things about the wide table: whether a non-member's cell
+of a column per group should read 0 rather than be empty (an empty cell
+says only that the long table has no row), and whether the SQLite file
+should carry the wide table too.
 
 ## Running it
 

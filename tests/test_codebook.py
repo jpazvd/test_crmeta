@@ -179,6 +179,67 @@ class Entries(unittest.TestCase):
             f"is {b}"])
 
 
+    def test_columns_that_differ_only_in_capitals_each_get_their_own_fingerprint(self):
+        found, notes = codebook.codebook({}, {"a": [row("ab", "A", "NER")],
+                                              "b": [row("AB", "B", "NER")],
+                                              "c": [row("Ab_C", "C", "NER")]})
+        a, b = "ab_" + fingerprint("a\tab"), "AB_" + fingerprint("b\tAB")
+        self.assertEqual([e["column"] for e in found], [a, b, "Ab_C"])
+        self.assertEqual(notes, [
+            f"a: ab: another classification or group has the column ab in other capitals; its "
+            f"column is {a}",
+            f"b: AB: another classification or group has the column AB in other capitals; its "
+            f"column is {b}"])
+
+
+class Reserved(unittest.TestCase):
+    """No column is a name R or Stata reserves, or one of the wide table's own."""
+
+    def test_the_names_reserved_in_any_capitals(self):
+        for name in sorted(codebook.RESERVED) + list(codebook.IDENTIFIERS):
+            for written in (name, name.upper(), name.capitalize()):
+                self.assertTrue(codebook.reserved(written), written)
+        for name in ("str1", "STR2045", "strL", "NA", "TRUE", "Inf"):
+            self.assertTrue(codebook.reserved(name), name)
+        for name in ("string", "str", "str1a", "strength", "in_", "INCOME", "NAM", "country",
+                     "country_iso", "country_names", "X_byte"):
+            self.assertFalse(codebook.reserved(name), name)
+
+    def test_every_word_r_and_stata_reserve_is_reserved(self):
+        """Listed here from R's ?Reserved and Stata's [U] 11.3, apart from the module."""
+        r = ("if", "else", "repeat", "while", "function", "for", "in", "next", "break", "TRUE",
+             "FALSE", "NULL", "Inf", "NaN", "NA", "NA_integer_", "NA_real_", "NA_character_",
+             "NA_complex_")
+        stata = ("byte", "double", "float", "int", "long", "str1", "str2045", "strL", "using",
+                 "with", "if", "in")
+        for name in r + stata:
+            self.assertTrue(codebook.reserved(name), name)
+
+    def test_a_reserved_column_gets_a_fingerprint_and_a_note(self):
+        published = {"x": [row(t, "A", "NER") for t in ("in", "NA", "STR12", "country_name",
+                                                         "COUNTRY_ISO3", "strength")]}
+        found, notes = codebook.codebook({}, published)
+        made = {t: f"{t}_{fingerprint('x' + chr(9) + t)}"
+                for t in ("in", "NA", "STR12", "country_name", "COUNTRY_ISO3")}
+        self.assertEqual({e["aggregate_type_id"]: e["column"] for e in found},
+                         {**made, "strength": "strength"})
+        self.assertEqual(notes, [
+            f"x: {t}: the column {t} is a name R or Stata reserves, or one of the wide table's "
+            f"own; its column is {made[t]}" for t in sorted(made)])
+
+    def test_a_column_per_group_is_kept_off_reserved_names_too(self):
+        found, notes = codebook.codebook({}, {"x": [row("STR", "1", "NER"), row("STR", "2", "NER"),
+                                                    row("STR", "A", "EGY")]})
+        made = {"1": "STR_1", "2": "STR_2", "A": "STR_A"}       # "_" keeps them off str1, str2
+        self.assertEqual({e["native_aggregate_code"]: e["column"] for e in found}, made)
+        self.assertEqual(notes, [])
+
+    def test_a_reserved_word_may_be_a_code(self):
+        """Codes are values, not names: IN stays IN; only NA and NULL are read as missing."""
+        found, notes = codebook.entries("x", {}, [row("T", "IN", "IND"), row("T", "IF", "NER")])
+        self.assertEqual((columns(found), notes), ([("IF", "T", "IF"), ("IN", "T", "IN")], []))
+
+
 class Apart(unittest.TestCase):
     """Names still the same after one fingerprint get a longer one; it never depends on order."""
 
