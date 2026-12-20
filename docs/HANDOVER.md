@@ -153,9 +153,17 @@ by hand, and one more that adds the fact sheets.
   did not change. Read in R (`read.csv`), Stata (`import delimited`) and
   Python (pandas) as the README says: 252 rows and 279 columns in each,
   names unchanged, `NA` and `004` kept.
-- **Held that day and cleared by the next run:** the World malaria report
-  (its file was not a zip file, #58), from the scheduled run to the
-  release's run. No published row was lost.
+- **Held that day:** the World malaria report, twice, each time because
+  its file was not a zip file: #58, from the scheduled run to the AIIB
+  release's run, and #63, from the wide table's release run (14:35 UTC).
+  No published row was lost.
+- **The malaria report's annex is tried again when it is not a zip file.**
+  `http.get` takes a check of the body (`valid`); a body it refuses is
+  tried again like a server error, with the same attempts and pauses, and
+  if every try fails the hold's reason gives the body's size and how it
+  began. The malaria report asks for a whole zip file (`http.is_zip`).
+  The cause of the bad answers is still unknown: the address served the
+  real file on the tries made by hand.
 
 ## The rules this project keeps
 
@@ -218,10 +226,10 @@ These were settled with the owner; keep them when adding anything.
   UIS's "Sudan (pre-secession)" (`XDN`) and the World Bank's "Channel
   Islands" (`CHI`). None is in the M49 list, so matching them would need
   declared additions to the master list. Not yet decided.
-- **The malaria report's file sometimes comes back broken.** On 19 December
-  the file read twice was not a valid Excel file (issue #44, and a test run),
-  though its address served the file on the next try. Trying again when the
-  answer is not a valid file was offered, not decided.
+- **The malaria report's file sometimes comes back broken** (#23, #44, #58,
+  #63). Since 20 December such an answer is tried again within the run, and
+  a hold that still happens says what came back. If the holds go on, that
+  reason shows whether the host sends a web page in place of the file.
 - **Some agencies' terms restrict reuse.** The terms read on 19 December
   allow only personal or non-commercial use, or no redistribution, for AIIB,
   the AU, the EBRD, ECA (the UN site terms), FAO, the IsDB, UNFPA, UNICEF and
