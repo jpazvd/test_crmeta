@@ -24,7 +24,7 @@ _Written from [`sources.toml`](../../sources.toml) and the code by `python -m pi
 | published as | `sources/unicef.csv` on the `data` branch, and its rows in `country_groupings.csv` |
 | read by | `pipeline/sources/unicef.py`, function `fetch` |
 | tested in | `tests/test_pipeline.py` |
-| checks | at least 400 rows; no more than 5% of its published rows lost in one run, unless a person accepts the loss; each country in one group of each classification, except in `UNICEF_REP_REG_GLOBAL` (declared in `several_groups`); for every group, a code and a column name of at most 32 characters in the codebook; an answer within 600 seconds, retries included (the default) |
+| checks | at least 400 rows; no more than 5% of its published rows lost in one run, unless a person accepts the loss; an answer within 600 seconds, retries included (the default) |
 | read daily | yes |
 <!-- facts: end -->
 

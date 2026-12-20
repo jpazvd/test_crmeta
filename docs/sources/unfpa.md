@@ -24,7 +24,7 @@ _Written from [`sources.toml`](../../sources.toml) and the code by `python -m pi
 | published as | `sources/unfpa.csv` on the `data` branch, and its rows in `country_groupings.csv` |
 | read by | `pipeline/sources/static.py`, function `fetch` |
 | tested in | `tests/test_pipeline.py` |
-| checks | exactly 153 rows, the number its table states; at least 153 rows; no more than 5% of its published rows lost in one run, unless a person accepts the loss; each country in one group of each classification; for every group, a code and a column name of at most 32 characters in the codebook |
+| checks | exactly 153 rows, the number its table states; at least 153 rows; no more than 5% of its published rows lost in one run, unless a person accepts the loss |
 | read daily | yes |
 <!-- facts: end -->
 

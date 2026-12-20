@@ -28,7 +28,6 @@ import json
 import re
 from pathlib import Path
 
-from . import codebook
 from .catalogue import about
 from .run import DEFAULT_BUDGET, M49, REFERENCE_DIR, SOURCES_DIR, contact
 
@@ -117,13 +116,6 @@ def _checks(source: str, settings: dict) -> list[str]:
     if "max_unmapped" in settings:
         checks.append(f"no more than {settings['max_unmapped']} entries that the UN M49 list "
                       "cannot give an ISO code")
-    if source != M49:     # the M49 list is not a grouping: the codebook has no entry for it
-        several = [t for t in settings.get("several_groups", []) if isinstance(t, str)]
-        checks.append("each country in one group of each classification"
-                      + (f", except in {', '.join(f'`{t}`' for t in several)} "
-                         "(declared in `several_groups`)" if several else ""))
-        checks.append("for every group, a code and a column name of at most "
-                      f"{codebook.MAX_NAME} characters in the codebook")
     if not settings.get("file"):    # a file in the repository needs no time budget
         budget = settings.get("budget_seconds", DEFAULT_BUDGET)
         checks.append(f"an answer within {budget} seconds, retries included"
