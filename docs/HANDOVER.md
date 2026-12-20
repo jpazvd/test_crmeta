@@ -123,18 +123,20 @@ by hand, and one more that adds the fact sheets.
   every published group a code and a column name that R, Stata and Python
   all accept (at most 32 characters, Stata's limit), with its labels, and
   says whether its classification puts each country in one group (one
-  column, holding the code) or in several (a column per group, holding 1).
-  `pipeline/codebook.py` gives the rule for codes. Twelve classifications
-  are declared `several_groups` in `sources.toml`: BIS's groups, ESCWA's
-  subregions, UIS's regions, UNCTAD's groups, UNICEF's reporting regions,
-  six of UNSD's, and the World Bank Group's institutions. The codes of
-  ESCWA's subregions and of six UIS regions are declared, because the rule's
-  give names over 32 characters, and UNICEF's reporting regions have a
-  shorter start for their columns (`UNICEF_REP_REG`). A source whose rows
-  the codebook cannot serve is held. On the published data of 19 December:
-  336 groups, 275 columns (64 classifications with one group per country,
-  211 columns for the 12 with several), no problem. The wide table itself
-  is the next step.
+  column, holding the code) or some country in several (a column per group,
+  holding 1), as the published rows show. `pipeline/codebook.py` makes
+  every code and column name by fixed rules, so the same rows always give
+  the same codebook and no source is held for it: where the plain rule's
+  name does not serve (over 32 characters, `NA`, empty, or another's), a
+  fallback cuts it or adds a fingerprint from its SHA-256, and the run
+  summary notes it. For names easier to read, the codes of ESCWA's
+  subregions and of six UIS regions are declared in `sources.toml`, and
+  UNICEF's reporting regions have a shorter start for their columns
+  (`UNICEF_REP_REG`); without them, 13 column names would end with a
+  fingerprint. On the published data of 19 December: 336 groups, 275
+  columns (64 classifications with one group per country, 211 columns for
+  the 12 with several), and nothing to note. The wide table itself is the
+  next step.
 
 ## The rules this project keeps
 

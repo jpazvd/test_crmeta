@@ -64,19 +64,24 @@ group:
 | `value` | what that column holds for a member of the group: its `code`, or `1` |
 | `source`, `source_agency` | where the group comes from |
 | `aggregate_type_id`, `aggregate_type` | the classification, as an id and as its label |
-| `groups_per_country` | `one`: each country is in one group, so the classification is one column, named by its id, that holds the group's code. `several`: a country may be in several groups at once, a hierarchy (M49's region, sub-region and intermediate region) or lists that overlap (UNCTAD's groups), so each group is a column of its own, `<id>_<code>`, that holds 1 for a member |
+| `groups_per_country` | as the published rows show. `one`: each country is in one group, so the classification is one column, named by its id, that holds the group's code. `several`: some country is in more than one group, a hierarchy (M49's region, sub-region and intermediate region) or lists that overlap (UNCTAD's groups), so each group is a column of its own, `<id>_<code>`, that holds 1 for a member |
 | `native_aggregate_code`, `native_aggregate_name` | the group, in the agency's own code and words: its label |
-| `code` | the group's code: the agency's code with accents dropped, every run of other characters made `_`, and capitals (`LIC` and `002` stay; "Non-Regional Members" becomes `NON_REGIONAL_MEMBERS`), or a code declared in `sources.toml` |
+| `code` | the group's code: the agency's code with accents dropped, every run of other characters made `_`, and capitals (`LIC` and `002` stay; "Non-Regional Members" becomes `NON_REGIONAL_MEMBERS`), or a code declared in `sources.toml`. A code that is empty, is `NA` or `NULL`, or is another group's gets a fingerprint (below) |
 | `code_from` | `rule` or `sources.toml` |
 | `countries` | how many countries are in the group |
 
-No column name has more than 32 characters, Stata's limit, and no code is
-one that R or pandas reads as missing (`NA`). A source whose rows the
-codebook cannot serve is held, as for any failed check, until a person
-declares in `sources.toml` what is needed: a code, a shorter start for the
-column names, or the classification in `several_groups`. The codebook's
-columns are fixed like the catalogue's: one may be added, never renamed or
-removed.
+Every code and column name follows fixed rules (`pipeline/codebook.py`), so
+the same published rows always give the same codebook, and no source is
+held for it. No column name has more than 32 characters, Stata's limit: a
+longer one keeps its first characters and ends with `_` and a fingerprint,
+the first four hexadecimal digits of the SHA-256 of the whole name, in
+capitals. No code is one that R or pandas reads as missing (`NA`, `NULL`).
+Two classifications whose columns would have one name each get their own
+fingerprint. The run summary notes every name made this way, and every
+classification whose shape has changed since the last codebook. Where the
+rule's name is hard to read, a code, or a shorter start for the column
+names, may be declared in `sources.toml`. The codebook's columns are fixed
+like the catalogue's: one may be added, never renamed or removed.
 
 Columns:
 
