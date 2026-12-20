@@ -220,6 +220,11 @@ class Workflow(unittest.TestCase):
         self.assertIn('git push --force origin "$commit:refs/heads/status"', step)
         self.assertNotIn("-p ", step)                                    # one commit, no parent
 
+    def test_the_readme_shows_the_badge_and_the_card(self):
+        readme = (ROOT / "README.md").read_text(encoding="utf-8")
+        self.assertIn("actions/workflows/daily.yml/badge.svg", readme)
+        self.assertIn("raw.githubusercontent.com/jpazvd/test_crmeta/status/" + status.SVG, readme)
+
 
 if __name__ == "__main__":
     unittest.main()
