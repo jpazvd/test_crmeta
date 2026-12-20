@@ -1,4 +1,4 @@
-"""python -m pipeline run | check | build-db | alerts | sources-doc"""
+"""python -m pipeline run | check | build-db | alerts | sources-doc | status"""
 from __future__ import annotations
 
 import argparse
@@ -9,7 +9,7 @@ from pathlib import Path
 
 from . import alerts as alerts_module
 from . import run as run_module
-from . import catalogue, codebook, fact_sheets, sources_doc, sqlite_build, store
+from . import catalogue, codebook, fact_sheets, sources_doc, sqlite_build, status, store
 from .sources import FETCHERS
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -49,6 +49,11 @@ def main(argv: list[str] | None = None) -> int:
     doc.add_argument("--check", action="store_true",
                      help="write nothing; exit 1 if the page or a fact sheet is not what "
                           "sources.toml gives, or a sheet is missing or unwritten")
+
+    card = commands.add_parser("status", help=f"write the README's status card ({status.JSON}, "
+                                              f"{status.SVG}) from the published data")
+    card.add_argument("--out", type=Path, required=True, help="the directory to write them in")
+    card.add_argument("--release", default="", help="the tag of the latest data release")
 
     args = parser.parse_args(argv)
 
@@ -135,6 +140,13 @@ def main(argv: list[str] | None = None) -> int:
                 path.write_bytes(sheet.encode("utf-8"))
                 written += 1
         print(f"{fact_sheets.SHEETS}: {written} written")
+        return 0
+
+    if args.command == "status":
+        now = datetime.datetime.now(datetime.timezone.utc)
+        card_status = status.status(args.data, now, args.release)
+        status.write(args.out, card_status)
+        print(f"{args.out / status.SVG}: {status.verdict(card_status)}")
         return 0
 
     return 2

@@ -5,7 +5,8 @@
 #
 # The code runs from main, which takes changes by pull request only. The
 # published files live on the data branch, checked out at ./data; this
-# workflow is the only thing that writes to it.
+# workflow is the only thing that writes to it. It also replaces the status
+# branch, which holds only the README's status card, at the end of a full run.
 #
 # A source that fails its checks is HELD: its published file is not touched,
 # alerts.json records the hold, and an issue is opened. The job goes red on
@@ -28,7 +29,7 @@ on:
         default: ""
 
 permissions:
-  contents: write               # push to the data branch, create the data release
+  contents: write               # push to the data and status branches, create the data release
   issues: write                 # open and close source-alert issues
 
 concurrency:
@@ -129,6 +130,27 @@ jobs:
 
       - name: Open or close source alerts
         run: python -m pipeline alerts build/report.json
+
+      # The status card at the top of the README, drawn again by every full
+      # run from the data just published (a run with `only` checks some
+      # sources, so it leaves the card alone). It gives the time of the
+      # check, so it changes every run: it is kept on the status branch, not
+      # on the data branch, which commits only on change. Each run replaces
+      # the status branch with one commit, which has no parent, so the branch
+      # never grows a history. The commit is built from blobs, with the
+      # credentials the checkout keeps for origin.
+      - name: Publish the status card to the status branch
+        if: ${{ !inputs.only }}
+        run: |
+          release="$(gh release view --json tagName --jq .tagName 2>/dev/null || true)"
+          python -m pipeline status --out build/status --release "$release"
+          json="$(git hash-object -w build/status/status.json)"
+          svg="$(git hash-object -w build/status/status.svg)"
+          tree="$(printf '100644 blob %s\tstatus.json\n100644 blob %s\tstatus.svg\n' "$json" "$svg" | git mktree)"
+          commit="$(git -c user.name="github-actions[bot]" \
+            -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+            commit-tree "$tree" -m "Status card of the run at $(date -u +%Y-%m-%dT%H:%MZ)")"
+          git push --force origin "$commit:refs/heads/status"
 
       - name: Red on the day a hold starts
         if: steps.run.outputs.exit_code != '0'
