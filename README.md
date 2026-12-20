@@ -1,5 +1,17 @@
 # country-groupings
 
+[![Daily refresh](https://github.com/jpazvd/test_crmeta/actions/workflows/daily.yml/badge.svg?branch=main)](https://github.com/jpazvd/test_crmeta/actions/workflows/daily.yml)
+
+[![Status of the daily refresh: the latest check, the sources held, the latest release and what is tracked](https://raw.githubusercontent.com/jpazvd/test_crmeta/status/status.svg)](https://github.com/jpazvd/test_crmeta/blob/status/status.json)
+
+The badge is GitHub's own and says whether the latest run passed. The card
+is drawn again by every full daily run, from the data it has just published,
+and gives the time of that check, the sources held, the latest release and
+what is tracked. The same figures are in
+[`status.json`](https://github.com/jpazvd/test_crmeta/blob/status/status.json).
+A badge that says failing beside a card that is not from today means the
+latest run stopped before it drew the card.
+
 Which groupings each country belongs to, as the agencies that define them
 publish it: World Bank income level and region, WHO region, SDG region, least
 developed countries, UNICEF region and more. One long table, refreshed daily
@@ -163,7 +175,10 @@ Labels are kept exactly as the agency publishes them.
 **It commits only when something changed.** Files are written in a fixed
 column and row order with no timestamp inside, so an unchanged source gives
 byte-identical files and no commit. The history of the `data` branch is
-therefore the history of real changes, and each one is a readable diff.
+therefore the history of real changes, and each one is a readable diff. The
+status card is the one file a run writes every day, since it gives the time of
+the check, so it is kept apart: on the `status` branch, which each full run
+replaces with a single commit.
 
 **A source that does not answer is held, not removed.** If a source errors,
 does not answer within its time budget (600 seconds, retries included, unless
@@ -377,6 +392,7 @@ date in its note.
 | `main` | the code; the daily run executes from here | pull requests only |
 | `dev` | work in progress, merged into `main` by pull request | contributors |
 | `data` | the published files and their history | the daily run only |
+| `status` | the status card at the top of this page, `status.svg`, and its figures, `status.json`: one commit, replaced by every full run | the daily run only |
 
 ## Running it yourself
 
@@ -390,6 +406,7 @@ python -m pipeline run                   # fetch and write what changed
 python -m pipeline build-db build/country_groupings.db
 python -m pipeline sources-doc           # rewrite docs/SOURCES.md and the sheets' At a glance
 python -m pipeline sources-doc --snapshot   # also recount each sheet's snapshot from ./data
+python -m pipeline status --out build/status  # draw the status card from ./data
 ```
 
 `run` exits 3 on the day a hold starts and 0 otherwise. Without the first
@@ -434,7 +451,7 @@ sources.toml                 the sources, their endpoints and thresholds
 docs/SOURCES.md              how each source is contacted, written from sources.toml
 docs/sources/                one fact sheet per source
 docs/HANDOVER.md             where the project stands, its rules and open decisions
-pipeline/cli.py              the commands: run, check, build-db, alerts, sources-doc
+pipeline/cli.py              the commands: run, check, build-db, alerts, sources-doc, status
 pipeline/run.py              one run: fetch, check, hold or write, and its summary
 pipeline/http.py             every request: five attempts, doubling pauses
 pipeline/validate.py         the checks
@@ -452,6 +469,7 @@ pipeline/alerts.py           holds as GitHub issues
 pipeline/sqlite_build.py     the SQLite file, built from the CSV
 pipeline/sources_doc.py      writes docs/SOURCES.md
 pipeline/fact_sheets.py      writes and checks the generated blocks of docs/sources/
+pipeline/status.py           the status card at the top of this page, from the published data
 tests/                       offline tests and recorded payloads
 .github/workflows/daily.yml  the daily run
 ```
