@@ -161,6 +161,7 @@ aiib,BEN,204,Benin,Benin,M49 name,BEN
 aiib,BGD,050,Bangladesh,Bangladesh,M49 name,BGD
 aiib,BHR,048,Bahrain,Bahrain,M49 name,BHR
 aiib,BLR,112,Belarus,Belarus,M49 name,BLR
+aiib,BOL,068,Bolivia,Bolivia (Plurinational State of),other spelling,BOL
 aiib,BRA,076,Brazil,Brazil,M49 name,BRA
 aiib,BRN,096,Brunei Darussalam,Brunei Darussalam,M49 name,BRN
 aiib,CAN,124,Canada,Canada,M49 name,CAN
@@ -169,6 +170,7 @@ aiib,CHL,152,Chile,Chile,M49 name,CHL
 aiib,CHN,156,China,China,M49 name,CHN
 aiib,CIV,384,Côte d'Ivoire,Côte d’Ivoire,M49 name,CIV
 aiib,COK,184,Cook Islands,Cook Islands,M49 name,COK
+aiib,COL,170,Colombia,Colombia,M49 name,COL
 aiib,CYP,196,Cyprus,Cyprus,M49 name,CYP
 aiib,DEU,276,Germany,Germany,M49 name,DEU
 aiib,DJI,262,Djibouti,Djibouti,M49 name,DJI
@@ -218,6 +220,7 @@ aiib,MMR,104,Myanmar,Myanmar,M49 name,MMR
 aiib,MNG,496,Mongolia,Mongolia,M49 name,MNG
 aiib,MRT,478,Mauritania,Mauritania,M49 name,MRT
 aiib,MYS,458,Malaysia,Malaysia,M49 name,MYS
+aiib,NGA,566,Nigeria,Nigeria,M49 name,NGA
 aiib,NLD,528,Netherlands,Netherlands (Kingdom of the),other spelling,NLD
 aiib,NOR,578,Norway,Norway,M49 name,NOR
 aiib,NPL,524,Nepal,Nepal,M49 name,NPL
@@ -252,6 +255,7 @@ aiib,TUR,792,Türkiye,Türkiye,M49 name,TUR
 aiib,TZA,834,Tanzania,United Republic of Tanzania,other spelling,TZA
 aiib,URY,858,Uruguay,Uruguay,M49 name,URY
 aiib,UZB,860,Uzbekistan,Uzbekistan,M49 name,UZB
+aiib,VEN,862,Venezuela,Venezuela (Bolivarian Republic of),other spelling,VEN
 aiib,VNM,704,Viet Nam,Viet Nam,M49 name,VNM
 aiib,VUT,548,Vanuatu,Vanuatu,M49 name,VUT
 aiib,WSM,882,Samoa,Samoa,M49 name,WSM

@@ -1,9 +1,1 @@
-{
-  "wmr": {
-    "published_rows": 80,
-    "reasons": [
-      "fetch failed: BadZipFile: File is not a zip file"
-    ],
-    "since": "2026-12-20"
-  }
-}
+{}

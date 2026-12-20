@@ -1,0 +1,337 @@
+column,value,source,source_agency,aggregate_type_id,aggregate_type,groups_per_country,native_aggregate_code,native_aggregate_name,code,code_from,countries
+ADB_MEMBERS,NONREGIONAL_MEMBERS,adb,ADB,ADB_MEMBERS,Asian Development Bank members,one,Nonregional Members,Nonregional Members,NONREGIONAL_MEMBERS,rule,19
+ADB_MEMBERS,REGIONAL_MEMBERS,adb,ADB,ADB_MEMBERS,Asian Development Bank members,one,Regional Members,Regional Members,REGIONAL_MEMBERS,rule,50
+AFDB_MEMBERS,NON_REGIONAL_MEMBER_COUNTRIES,afdb,AFDB,AFDB_MEMBERS,African Development Bank member countries,one,Non-regional member countries,Non-regional member countries,NON_REGIONAL_MEMBER_COUNTRIES,rule,27
+AFDB_MEMBERS,REGIONAL_MEMBER_COUNTRIES,afdb,AFDB,AFDB_MEMBERS,African Development Bank member countries,one,Regional member countries,Regional member countries,REGIONAL_MEMBER_COUNTRIES,rule,54
+AIIB_MEMBERS,NON_REGIONAL_MEMBERS,aiib,AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,one,Non-Regional Members,Non-Regional Members,NON_REGIONAL_MEMBERS,rule,54
+AIIB_MEMBERS,PROSPECTIVE_MEMBERS,aiib,AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,one,Prospective Members,Prospective Members,PROSPECTIVE_MEMBERS,rule,5
+AIIB_MEMBERS,REGIONAL_MEMBERS,aiib,AIIB,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,one,Regional Members,Regional Members,REGIONAL_MEMBERS,rule,52
+AU_AFRICA,CENTRAL_AFRICA,au,AU,AU_AFRICA,African Union Regions,one,Central Africa,Central Africa,CENTRAL_AFRICA,rule,9
+AU_AFRICA,EASTERN_AFRICA,au,AU,AU_AFRICA,African Union Regions,one,Eastern Africa,Eastern Africa,EASTERN_AFRICA,rule,14
+AU_AFRICA,NORTHERN_AFRICA,au,AU,AU_AFRICA,African Union Regions,one,Northern Africa,Northern Africa,NORTHERN_AFRICA,rule,7
+AU_AFRICA,SOUTHERN_AFRICA,au,AU,AU_AFRICA,African Union Regions,one,Southern Africa,Southern Africa,SOUTHERN_AFRICA,rule,10
+AU_AFRICA,WESTERN_AFRICA,au,AU,AU_AFRICA,African Union Regions,one,Western Africa,Western Africa,WESTERN_AFRICA,rule,15
+BIS_COUNTRY_GROUP_1N,1,bis,BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),several,1N,Offshore centres,1N,rule,21
+BIS_COUNTRY_GROUP_1O,1,bis,BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),several,1O,Caribbean offshore,1O,rule,9
+BIS_COUNTRY_GROUP_1P,1,bis,BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),several,1P,Asian offshore,1P,rule,3
+BIS_COUNTRY_GROUP_1R,1,bis,BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),several,1R,European offshore,1R,rule,4
+BIS_COUNTRY_GROUP_1T,1,bis,BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),several,1T,Other offshore,1T,rule,5
+BIS_COUNTRY_GROUP_3C,1,bis,BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),several,3C,Emerging Europe,3C,rule,18
+BIS_COUNTRY_GROUP_4L,1,bis,BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),several,4L,Other advanced,4L,rule,5
+BIS_COUNTRY_GROUP_4T,1,bis,BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),several,4T,Emerging market and developing economies,4T,rule,159
+BIS_COUNTRY_GROUP_4U,1,bis,BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),several,4U,Emerging Latin America and Caribbean,4U,rule,31
+BIS_COUNTRY_GROUP_4W,1,bis,BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),several,4W,Emerging Africa and Middle East,4W,rule,67
+BIS_COUNTRY_GROUP_4Y,1,bis,BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),several,4Y,Emerging Asia and Pacific,4Y,rule,43
+BIS_COUNTRY_GROUP_5C,1,bis,BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),several,5C,Euro area,5C,rule,17
+BIS_COUNTRY_GROUP_5K,1,bis,BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),several,5K,Advanced Europe,5K,rule,30
+BIS_COUNTRY_GROUP_5R,1,bis,BIS,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),several,5R,Advanced economies,5R,rule,35
+CDB_MEMBERS,BORROWING_MEMBERS,cdb,CDB,CDB_MEMBERS,Caribbean Development Bank members,one,Borrowing Members,Borrowing Members,BORROWING_MEMBERS,rule,19
+CDB_MEMBERS,NON_BORROWING_MEMBERS,cdb,CDB,CDB_MEMBERS,Caribbean Development Bank members,one,Non-Borrowing Members,Non-Borrowing Members,NON_BORROWING_MEMBERS,rule,9
+EBRD_MEMBERS,SHAREHOLDERS,ebrd,EBRD,EBRD_MEMBERS,EBRD shareholders,one,Shareholders,Shareholders,SHAREHOLDERS,rule,77
+ECA_SUBREGIONS,CENTRAL_AFRICA,eca,ECA,ECA_SUBREGIONS,ECA subregions (subregional offices),one,Central Africa,Central Africa,CENTRAL_AFRICA,rule,7
+ECA_SUBREGIONS,EASTERN_AFRICA,eca,ECA,ECA_SUBREGIONS,ECA subregions (subregional offices),one,Eastern Africa,Eastern Africa,EASTERN_AFRICA,rule,14
+ECA_SUBREGIONS,NORTH_AFRICA,eca,ECA,ECA_SUBREGIONS,ECA subregions (subregional offices),one,North Africa,North Africa,NORTH_AFRICA,rule,7
+ECA_SUBREGIONS,SOUTHERN_AFRICA,eca,ECA,ECA_SUBREGIONS,ECA subregions (subregional offices),one,Southern Africa,Southern Africa,SOUTHERN_AFRICA,rule,11
+ECE_MEMBERS,MEMBER_STATES,ece,ECE,ECE_MEMBERS,UNECE member States,one,Member States,Member States,MEMBER_STATES,rule,56
+ECLAC_MEMBERS,ASSOCIATE_MEMBERS,eclac,ECLAC,ECLAC_MEMBERS,ECLAC member States and associate members,one,Associate members,Associate members,ASSOCIATE_MEMBERS,rule,14
+ECLAC_MEMBERS,MEMBER_STATES,eclac,ECLAC,ECLAC_MEMBERS,ECLAC member States and associate members,one,Member States,Member States,MEMBER_STATES,rule,46
+ESCAP_MEMBERS,ASSOCIATE_MEMBERS,escap,ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,one,Associate Members,Associate Members,ASSOCIATE_MEMBERS,rule,9
+ESCAP_MEMBERS,MEMBERS,escap,ESCAP,ESCAP_MEMBERS,ESCAP members and associate members,one,Members,Members,MEMBERS,rule,52
+ESCAP_SUBREGIONS,EAST_AND_NORTH_EAST_ASIA,escap,ESCAP,ESCAP_SUBREGIONS,ESCAP subregions (subregional offices),one,East and North-East Asia,East and North-East Asia,EAST_AND_NORTH_EAST_ASIA,rule,7
+ESCAP_SUBREGIONS,NORTH_AND_CENTRAL_ASIA,escap,ESCAP,ESCAP_SUBREGIONS,ESCAP subregions (subregional offices),one,North and Central Asia,North and Central Asia,NORTH_AND_CENTRAL_ASIA,rule,9
+ESCAP_SUBREGIONS,PACIFIC,escap,ESCAP,ESCAP_SUBREGIONS,ESCAP subregions (subregional offices),one,Pacific,Pacific,PACIFIC,rule,21
+ESCAP_SUBREGIONS,SOUTH_AND_SOUTH_WEST_ASIA,escap,ESCAP,ESCAP_SUBREGIONS,ESCAP subregions (subregional offices),one,South and South-West Asia,South and South-West Asia,SOUTH_AND_SOUTH_WEST_ASIA,rule,10
+ESCAP_SUBREGIONS,SOUTH_EAST_ASIA,escap,ESCAP,ESCAP_SUBREGIONS,ESCAP subregions (subregional offices),one,South-East Asia,South-East Asia,SOUTH_EAST_ASIA,rule,11
+ESCWA_ASDR_SUBREGIONS_ARAB,1,escwa,ESCWA,ESCWA_ASDR_SUBREGIONS,Arab region and subregions of the Arab Sustainable Development Report 2024,several,Arab region,Arab region,ARAB,sources.toml,22
+ESCWA_ASDR_SUBREGIONS_CONFLICT,1,escwa,ESCWA,ESCWA_ASDR_SUBREGIONS,Arab region and subregions of the Arab Sustainable Development Report 2024,several,Countries in conflict subregion,Countries in conflict subregion,CONFLICT,sources.toml,7
+ESCWA_ASDR_SUBREGIONS_GCC,1,escwa,ESCWA,ESCWA_ASDR_SUBREGIONS,Arab region and subregions of the Arab Sustainable Development Report 2024,several,Gulf Cooperation Council (GCC) subregion,Gulf Cooperation Council (GCC) subregion,GCC,sources.toml,6
+ESCWA_ASDR_SUBREGIONS_LDC,1,escwa,ESCWA,ESCWA_ASDR_SUBREGIONS,Arab region and subregions of the Arab Sustainable Development Report 2024,several,Least developed countries (LDCs) subregion,Least developed countries (LDCs) subregion,LDC,sources.toml,6
+ESCWA_ASDR_SUBREGIONS_MIC,1,escwa,ESCWA,ESCWA_ASDR_SUBREGIONS,Arab region and subregions of the Arab Sustainable Development Report 2024,several,Middle-income countries (MICs) subregion,Middle-income countries (MICs) subregion,MIC,sources.toml,6
+ESCWA_MEMBERS,MEMBER_STATES,escwa,ESCWA,ESCWA_MEMBERS,ESCWA member States,one,Member States,Member States,MEMBER_STATES,rule,21
+FAO_LIFDC,LIFDC,fao,FAO,FAO_LIFDC,Low Income Food Deficit Countries (LIFDCs),one,LIFDC,Low Income Food Deficit Countries (LIFDCs),LIFDC,rule,39
+GAVI_ELIGIBILITY,ACCELERATED_TRANSITION_PHASE,gavi,GAVI,GAVI_ELIGIBILITY,Gavi eligibility and transition phase,one,Accelerated transition phase,Accelerated transition phase,ACCELERATED_TRANSITION_PHASE,rule,7
+GAVI_ELIGIBILITY,INITIAL_SELF_FINANCING,gavi,GAVI,GAVI_ELIGIBILITY,Gavi eligibility and transition phase,one,Initial self-financing,Initial self-financing,INITIAL_SELF_FINANCING,rule,26
+GAVI_ELIGIBILITY,PREPARATORY_TRANSITION_PHASE,gavi,GAVI,GAVI_ELIGIBILITY,Gavi eligibility and transition phase,one,Preparatory transition phase,Preparatory transition phase,PREPARATORY_TRANSITION_PHASE,rule,23
+GAVI_PARTNER_COUNTRIES,AFRICA,gavi_partners,GAVI,GAVI_PARTNER_COUNTRIES,"Gavi partner countries, by region",one,Africa,Africa,AFRICA,rule,37
+GAVI_PARTNER_COUNTRIES,AMERICAS,gavi_partners,GAVI,GAVI_PARTNER_COUNTRIES,"Gavi partner countries, by region",one,Americas,Americas,AMERICAS,rule,6
+GAVI_PARTNER_COUNTRIES,EASTERN_MEDITERRANEAN,gavi_partners,GAVI,GAVI_PARTNER_COUNTRIES,"Gavi partner countries, by region",one,Eastern Mediterranean,Eastern Mediterranean,EASTERN_MEDITERRANEAN,rule,6
+GAVI_PARTNER_COUNTRIES,EUROPE,gavi_partners,GAVI,GAVI_PARTNER_COUNTRIES,"Gavi partner countries, by region",one,Europe,Europe,EUROPE,rule,11
+GAVI_PARTNER_COUNTRIES,SOUTH_EAST_ASIA,gavi_partners,GAVI,GAVI_PARTNER_COUNTRIES,"Gavi partner countries, by region",one,South-East Asia,South-East Asia,SOUTH_EAST_ASIA,rule,8
+GAVI_PARTNER_COUNTRIES,WESTERN_PACIFIC,gavi_partners,GAVI,GAVI_PARTNER_COUNTRIES,"Gavi partner countries, by region",one,Western Pacific,Western Pacific,WESTERN_PACIFIC,rule,9
+IDB_MEMBERS,BORROWING_MEMBER_COUNTRIES,idb,IDB,IDB_MEMBERS,IDB member countries,one,Borrowing Member Countries,Borrowing Member Countries,BORROWING_MEMBER_COUNTRIES,rule,26
+IDB_MEMBERS,NON_BORROWING_MEMBER_COUNTRIES,idb,IDB,IDB_MEMBERS,IDB member countries,one,Non-Borrowing Member Countries,Non-Borrowing Member Countries,NON_BORROWING_MEMBER_COUNTRIES,rule,22
+ISDB_MEMBERS,MEMBER_COUNTRIES,isdb,ISDB,ISDB_MEMBERS,Islamic Development Bank member countries,one,Member Countries,Member Countries,MEMBER_COUNTRIES,rule,57
+NDB_MEMBERS,FOUNDING_MEMBER_COUNTRIES,ndb,NDB,NDB_MEMBERS,New Development Bank members,one,Founding Member Countries,Founding Member Countries,FOUNDING_MEMBER_COUNTRIES,rule,5
+NDB_MEMBERS,NEW_MEMBERS,ndb,NDB,NDB_MEMBERS,New Development Bank members,one,New Members,New Members,NEW_MEMBERS,rule,5
+NDB_MEMBERS,PROSPECTIVE_MEMBERS,ndb,NDB,NDB_MEMBERS,New Development Bank members,one,Prospective Members,Prospective Members,PROSPECTIVE_MEMBERS,rule,6
+OECD_FRAGILEANY,FSCAC,oecd,OECD,OECD_FRAGILEANY,OECD Fragile Contexts,one,FSCAC,Contexts in high and extreme fragility,FSCAC,rule,61
+unesco_uis_region_ARAB_STATES,1,uis,UNESCO_UIS,unesco_uis_region,UIS,several,Arab States,Arab States,ARAB_STATES,rule,21
+unesco_uis_region_CENTRAL_ASIA,1,uis,UNESCO_UIS,unesco_uis_region,UIS,several,Central Asia,Central Asia,CENTRAL_ASIA,rule,9
+unesco_uis_region_CEE,1,uis,UNESCO_UIS,unesco_uis_region,UIS,several,Central and Eastern Europe,Central and Eastern Europe,CEE,sources.toml,21
+unesco_uis_region_EAP,1,uis,UNESCO_UIS,unesco_uis_region,UIS,several,East Asia and the Pacific,East Asia and the Pacific,EAP,sources.toml,34
+unesco_uis_region_LAC,1,uis,UNESCO_UIS,unesco_uis_region,UIS,several,Latin America and the Caribbean,Latin America and the Caribbean,LAC,sources.toml,43
+unesco_uis_region_NAWE,1,uis,UNESCO_UIS,unesco_uis_region,UIS,several,North America and Western Europe,North America and Western Europe,NAWE,sources.toml,31
+unesco_uis_region_SWA,1,uis,UNESCO_UIS,unesco_uis_region,UIS,several,South and West Asia,South and West Asia,SWA,sources.toml,9
+unesco_uis_region_SSA,1,uis,UNESCO_UIS,unesco_uis_region,UIS,several,Sub-Saharan Africa,Sub-Saharan Africa,SSA,sources.toml,46
+unesco_uis_region_WORLD,1,uis,UNESCO_UIS,unesco_uis_region,UIS,several,World,World,WORLD,rule,214
+unesco_uis_sids,SIDS,uis,UNESCO_UIS,unesco_uis_sids,UNESCO,one,SIDS,SIDS,SIDS,rule,47
+UNCTAD_GROUP_1400,1,unctad,UNCTAD,UNCTAD_GROUP,"UNCTADstat economic, regional and membership groups",several,1400,Developing economies,1400,rule,180
+UNCTAD_GROUP_1410,1,unctad,UNCTAD,UNCTAD_GROUP,"UNCTADstat economic, regional and membership groups",several,1410,Developing economies: Africa,1410,rule,60
+UNCTAD_GROUP_1411,1,unctad,UNCTAD,UNCTAD_GROUP,"UNCTADstat economic, regional and membership groups",several,1411,Developing economies: Northern Africa,1411,rule,7
+UNCTAD_GROUP_1412,1,unctad,UNCTAD,UNCTAD_GROUP,"UNCTADstat economic, regional and membership groups",several,1412,Developing economies: Sub-Saharan Africa,1412,rule,53
+UNCTAD_GROUP_1420,1,unctad,UNCTAD,UNCTAD_GROUP,"UNCTADstat economic, regional and membership groups",several,1420,Developing economies: Americas,1420,rule,52
+UNCTAD_GROUP_1430,1,unctad,UNCTAD,UNCTAD_GROUP,"UNCTADstat economic, regional and membership groups",several,1430,Developing economies: Asia,1430,rule,46
+UNCTAD_GROUP_1431,1,unctad,UNCTAD,UNCTAD_GROUP,"UNCTADstat economic, regional and membership groups",several,1431,Developing economies: Central Asia,1431,rule,5
+UNCTAD_GROUP_1432,1,unctad,UNCTAD,UNCTAD_GROUP,"UNCTADstat economic, regional and membership groups",several,1432,Developing economies: Southern Asia,1432,rule,9
+UNCTAD_GROUP_1433,1,unctad,UNCTAD,UNCTAD_GROUP,"UNCTADstat economic, regional and membership groups",several,1433,Developing economies: Eastern Asia,1433,rule,5
+UNCTAD_GROUP_1434,1,unctad,UNCTAD,UNCTAD_GROUP,"UNCTADstat economic, regional and membership groups",several,1434,Developing economies: Western Asia,1434,rule,16
+UNCTAD_GROUP_1435,1,unctad,UNCTAD,UNCTAD_GROUP,"UNCTADstat economic, regional and membership groups",several,1435,Developing economies: South-eastern Asia,1435,rule,11
+UNCTAD_GROUP_1450,1,unctad,UNCTAD,UNCTAD_GROUP,"UNCTADstat economic, regional and membership groups",several,1450,Developing economies: Oceania,1450,rule,22
+UNCTAD_GROUP_1460,1,unctad,UNCTAD,UNCTAD_GROUP,"UNCTADstat economic, regional and membership groups",several,1460,Developing economies: Asia and Oceania,1460,rule,68
+UNCTAD_GROUP_1500,1,unctad,UNCTAD,UNCTAD_GROUP,"UNCTADstat economic, regional and membership groups",several,1500,Developed economies,1500,rule,67
+UNCTAD_GROUP_1520,1,unctad,UNCTAD,UNCTAD_GROUP,"UNCTADstat economic, regional and membership groups",several,1520,Developed economies: Americas,1520,rule,5
+UNCTAD_GROUP_1530,1,unctad,UNCTAD,UNCTAD_GROUP,"UNCTADstat economic, regional and membership groups",several,1530,Developed economies: Asia,1530,rule,3
+UNCTAD_GROUP_1540,1,unctad,UNCTAD,UNCTAD_GROUP,"UNCTADstat economic, regional and membership groups",several,1540,Developed economies: Europe,1540,rule,52
+UNCTAD_GROUP_1550,1,unctad,UNCTAD,UNCTAD_GROUP,"UNCTADstat economic, regional and membership groups",several,1550,Developed economies: Oceania,1550,rule,7
+UNCTAD_GROUP_1560,1,unctad,UNCTAD,UNCTAD_GROUP,"UNCTADstat economic, regional and membership groups",several,1560,Developed economies: Asia and Oceania,1560,rule,10
+UNCTAD_GROUP_1600,1,unctad,UNCTAD,UNCTAD_GROUP,"UNCTADstat economic, regional and membership groups",several,1600,Developing economies excluding China,1600,rule,179
+UNCTAD_GROUP_1601,1,unctad,UNCTAD,UNCTAD_GROUP,"UNCTADstat economic, regional and membership groups",several,1601,Developing economies excluding LDCs,1601,rule,136
+UNCTAD_GROUP_1610,1,unctad,UNCTAD,UNCTAD_GROUP,"UNCTADstat economic, regional and membership groups",several,1610,LDCs (Least developed countries),1610,rule,44
+UNCTAD_GROUP_1612,1,unctad,UNCTAD,UNCTAD_GROUP,"UNCTADstat economic, regional and membership groups",several,1612,LDCs: Asia,1612,rule,7
+UNCTAD_GROUP_1614,1,unctad,UNCTAD,UNCTAD_GROUP,"UNCTADstat economic, regional and membership groups",several,1614,LDCs: Africa,1614,rule,31
+UNCTAD_GROUP_1615,1,unctad,UNCTAD,UNCTAD_GROUP,"UNCTADstat economic, regional and membership groups",several,1615,LDCs: Islands and Haiti,1615,rule,6
+UNCTAD_GROUP_1620,1,unctad,UNCTAD,UNCTAD_GROUP,"UNCTADstat economic, regional and membership groups",several,1620,LLDCs (Landlocked developing countries),1620,rule,32
+UNCTAD_GROUP_1640,1,unctad,UNCTAD,UNCTAD_GROUP,"UNCTADstat economic, regional and membership groups",several,1640,SIDS (Small island developing States) (UN-OHRLLS),1640,rule,57
+UNCTAD_GROUP_1641,1,unctad,UNCTAD,UNCTAD_GROUP,"UNCTADstat economic, regional and membership groups",several,1641,SIDS: Atlantic and Indian Ocean,1641,rule,9
+UNCTAD_GROUP_1642,1,unctad,UNCTAD,UNCTAD_GROUP,"UNCTADstat economic, regional and membership groups",several,1642,SIDS: Caribbean,1642,rule,28
+UNCTAD_GROUP_1643,1,unctad,UNCTAD,UNCTAD_GROUP,"UNCTADstat economic, regional and membership groups",several,1643,SIDS: Pacific,1643,rule,20
+UNCTAD_GROUP_2711,1,unctad,UNCTAD,UNCTAD_GROUP,"UNCTADstat economic, regional and membership groups",several,2711,BRICS,2711,rule,10
+UNCTAD_GROUP_3380,1,unctad,UNCTAD,UNCTAD_GROUP,"UNCTADstat economic, regional and membership groups",several,3380,CBD (Convention on Biological Diversity),3380,rule,202
+UNCTAD_GROUP_3381,1,unctad,UNCTAD,UNCTAD_GROUP,"UNCTADstat economic, regional and membership groups",several,3381,CITES (Convention on International Trade in Endangered Species of Wild Fauna and Flora),3381,rule,193
+UNCTAD_GROUP_3382,1,unctad,UNCTAD,UNCTAD_GROUP,"UNCTADstat economic, regional and membership groups",several,3382,Nagoya Protocol on Access and Benefit Sharing,3382,rule,149
+UNCTAD_GROUP_3383,1,unctad,UNCTAD,UNCTAD_GROUP,"UNCTADstat economic, regional and membership groups",several,3383,LMMC (Like-Minded Megadiverse Countries),3383,rule,20
+UNCTAD_GROUP_3384,1,unctad,UNCTAD,UNCTAD_GROUP,"UNCTADstat economic, regional and membership groups",several,3384,BioTrade countries,3384,rule,76
+UNCTAD_GROUP_3412,1,unctad,UNCTAD,UNCTAD_GROUP,"UNCTADstat economic, regional and membership groups",several,3412,European Union (2020 …),3412,rule,33
+UNCTAD_GROUP_3905,1,unctad,UNCTAD,UNCTAD_GROUP,"UNCTADstat economic, regional and membership groups",several,3905,OECD (Organisation for Economic Cooperation and Development),3905,rule,45
+UNCTAD_GROUP_3910,1,unctad,UNCTAD,UNCTAD_GROUP,"UNCTADstat economic, regional and membership groups",several,3910,GSTP (Global System of Trade Preferences) participants,3910,rule,43
+UNCTAD_GROUP_3911,1,unctad,UNCTAD,UNCTAD_GROUP,"UNCTADstat economic, regional and membership groups",several,3911,GSTP Sao Paulo Round signatories,3911,rule,11
+UNCTAD_GROUP_3912,1,unctad,UNCTAD,UNCTAD_GROUP,"UNCTADstat economic, regional and membership groups",several,3912,GSTP Sao Paulo Round ratifying participants,3912,rule,3
+UNCTAD_GROUP_3913,1,unctad,UNCTAD,UNCTAD_GROUP,"UNCTADstat economic, regional and membership groups",several,3913,MERCOSUR (Southern Common Market),3913,rule,4
+UNCTAD_GROUP_3916,1,unctad,UNCTAD,UNCTAD_GROUP,"UNCTADstat economic, regional and membership groups",several,3916,G20 (Group of Twenty),3916,rule,19
+UNCTAD_GROUP_3919,1,unctad,UNCTAD,UNCTAD_GROUP,"UNCTADstat economic, regional and membership groups",several,3919,G-77 (Group of 77),3919,rule,134
+UNCTAD_GROUP_5100,1,unctad,UNCTAD,UNCTAD_GROUP,"UNCTADstat economic, regional and membership groups",several,5100,Africa,5100,rule,60
+UNCTAD_GROUP_5110,1,unctad,UNCTAD,UNCTAD_GROUP,"UNCTADstat economic, regional and membership groups",several,5110,Northern Africa,5110,rule,7
+UNCTAD_GROUP_5120,1,unctad,UNCTAD,UNCTAD_GROUP,"UNCTADstat economic, regional and membership groups",several,5120,Sub-Saharan Africa,5120,rule,53
+UNCTAD_GROUP_5121,1,unctad,UNCTAD,UNCTAD_GROUP,"UNCTADstat economic, regional and membership groups",several,5121,Eastern Africa,5121,rule,22
+UNCTAD_GROUP_5122,1,unctad,UNCTAD,UNCTAD_GROUP,"UNCTADstat economic, regional and membership groups",several,5122,Middle Africa,5122,rule,9
+UNCTAD_GROUP_5123,1,unctad,UNCTAD,UNCTAD_GROUP,"UNCTADstat economic, regional and membership groups",several,5123,Southern Africa,5123,rule,5
+UNCTAD_GROUP_5124,1,unctad,UNCTAD,UNCTAD_GROUP,"UNCTADstat economic, regional and membership groups",several,5124,Western Africa,5124,rule,17
+UNCTAD_GROUP_5200,1,unctad,UNCTAD,UNCTAD_GROUP,"UNCTADstat economic, regional and membership groups",several,5200,Americas,5200,rule,57
+UNCTAD_GROUP_5210,1,unctad,UNCTAD,UNCTAD_GROUP,"UNCTADstat economic, regional and membership groups",several,5210,Northern America,5210,rule,5
+UNCTAD_GROUP_5220,1,unctad,UNCTAD,UNCTAD_GROUP,"UNCTADstat economic, regional and membership groups",several,5220,Latin America and the Caribbean,5220,rule,52
+UNCTAD_GROUP_5221,1,unctad,UNCTAD,UNCTAD_GROUP,"UNCTADstat economic, regional and membership groups",several,5221,Caribbean,5221,rule,28
+UNCTAD_GROUP_5222,1,unctad,UNCTAD,UNCTAD_GROUP,"UNCTADstat economic, regional and membership groups",several,5222,Central America,5222,rule,8
+UNCTAD_GROUP_5223,1,unctad,UNCTAD,UNCTAD_GROUP,"UNCTADstat economic, regional and membership groups",several,5223,South America,5223,rule,16
+UNCTAD_GROUP_5300,1,unctad,UNCTAD,UNCTAD_GROUP,"UNCTADstat economic, regional and membership groups",several,5300,Asia,5300,rule,49
+UNCTAD_GROUP_5310,1,unctad,UNCTAD,UNCTAD_GROUP,"UNCTADstat economic, regional and membership groups",several,5310,Central Asia,5310,rule,5
+UNCTAD_GROUP_5320,1,unctad,UNCTAD,UNCTAD_GROUP,"UNCTADstat economic, regional and membership groups",several,5320,Southern Asia,5320,rule,9
+UNCTAD_GROUP_5330,1,unctad,UNCTAD,UNCTAD_GROUP,"UNCTADstat economic, regional and membership groups",several,5330,Eastern Asia,5330,rule,7
+UNCTAD_GROUP_5340,1,unctad,UNCTAD,UNCTAD_GROUP,"UNCTADstat economic, regional and membership groups",several,5340,Western Asia,5340,rule,17
+UNCTAD_GROUP_5350,1,unctad,UNCTAD,UNCTAD_GROUP,"UNCTADstat economic, regional and membership groups",several,5350,South-eastern Asia,5350,rule,11
+UNCTAD_GROUP_5400,1,unctad,UNCTAD,UNCTAD_GROUP,"UNCTADstat economic, regional and membership groups",several,5400,Europe,5400,rule,52
+UNCTAD_GROUP_5410,1,unctad,UNCTAD,UNCTAD_GROUP,"UNCTADstat economic, regional and membership groups",several,5410,Eastern Europe,5410,rule,10
+UNCTAD_GROUP_5420,1,unctad,UNCTAD,UNCTAD_GROUP,"UNCTADstat economic, regional and membership groups",several,5420,Northern Europe,5420,rule,16
+UNCTAD_GROUP_5430,1,unctad,UNCTAD,UNCTAD_GROUP,"UNCTADstat economic, regional and membership groups",several,5430,Southern Europe,5430,rule,17
+UNCTAD_GROUP_5440,1,unctad,UNCTAD,UNCTAD_GROUP,"UNCTADstat economic, regional and membership groups",several,5440,Western Europe,5440,rule,9
+UNCTAD_GROUP_5500,1,unctad,UNCTAD,UNCTAD_GROUP,"UNCTADstat economic, regional and membership groups",several,5500,Oceania,5500,rule,29
+UNCTAD_GROUP_5510,1,unctad,UNCTAD,UNCTAD_GROUP,"UNCTADstat economic, regional and membership groups",several,5510,Oceania excluding Australia and New Zealand,5510,rule,27
+UNCTAD_GROUP_5520,1,unctad,UNCTAD,UNCTAD_GROUP,"UNCTADstat economic, regional and membership groups",several,5520,Australia and New Zealand,5520,rule,2
+UNCTAD_GROUP_5600,1,unctad,UNCTAD,UNCTAD_GROUP,"UNCTADstat economic, regional and membership groups",several,5600,Asia and Oceania,5600,rule,78
+UNCTAD_GROUP_5702,1,unctad,UNCTAD,UNCTAD_GROUP,"UNCTADstat economic, regional and membership groups",several,5702,Northern America and Europe,5702,rule,57
+UNCTAD_GROUP_5703,1,unctad,UNCTAD,UNCTAD_GROUP,"UNCTADstat economic, regional and membership groups",several,5703,Central and Southern Asia,5703,rule,14
+UNCTAD_GROUP_5704,1,unctad,UNCTAD,UNCTAD_GROUP,"UNCTADstat economic, regional and membership groups",several,5704,Eastern and South-Eastern Asia,5704,rule,18
+UNCTAD_GROUP_5705,1,unctad,UNCTAD,UNCTAD_GROUP,"UNCTADstat economic, regional and membership groups",several,5705,Western Asia and Northern Africa,5705,rule,24
+UNCTAD_GROUP_5706,1,unctad,UNCTAD,UNCTAD_GROUP,"UNCTADstat economic, regional and membership groups",several,5706,"Europe, Northern America, Australia and New Zealand",5706,rule,59
+UNCTAD_GROUP_5900,1,unctad,UNCTAD,UNCTAD_GROUP,"UNCTADstat economic, regional and membership groups",several,5900,Other territories,5900,rule,1
+UNFPA_REGIONS,ARAB_STATES,unfpa,UNFPA,UNFPA_REGIONS,UNFPA regions,one,Arab States,Arab States,ARAB_STATES,rule,14
+UNFPA_REGIONS,ASIA_AND_THE_PACIFIC,unfpa,UNFPA,UNFPA_REGIONS,UNFPA regions,one,Asia and the Pacific,Asia and the Pacific,ASIA_AND_THE_PACIFIC,rule,37
+UNFPA_REGIONS,EAST_AND_SOUTHERN_AFRICA,unfpa,UNFPA,UNFPA_REGIONS,UNFPA regions,one,East and Southern Africa,East and Southern Africa,EAST_AND_SOUTHERN_AFRICA,rule,22
+UNFPA_REGIONS,EASTERN_EUROPE_AND_CENTRAL_ASIA,unfpa,UNFPA,UNFPA_REGIONS,UNFPA regions,one,Eastern Europe and Central Asia,Eastern Europe and Central Asia,EASTERN_EUROPE_AND_CENTRAL_ASIA,rule,16
+UNFPA_REGIONS,LATIN_AMERICA_AND_THE_CARIBBEAN,unfpa,UNFPA,UNFPA_REGIONS,UNFPA regions,one,Latin America and the Caribbean,Latin America and the Caribbean,LATIN_AMERICA_AND_THE_CARIBBEAN,rule,41
+UNFPA_REGIONS,WEST_AND_CENTRAL_AFRICA,unfpa,UNFPA,UNFPA_REGIONS,UNFPA regions,one,West and Central Africa,West and Central Africa,WEST_AND_CENTRAL_AFRICA,rule,23
+UNICEF_PROG_REG_GLOBAL,UNICEF_EAPRO,unicef,UNICEF,UNICEF_PROG_REG_GLOBAL,Programme Region,one,UNICEF_EAPRO,East Asia and Pacific (UNICEF Prog.regions),UNICEF_EAPRO,rule,27
+UNICEF_PROG_REG_GLOBAL,UNICEF_ECARO,unicef,UNICEF,UNICEF_PROG_REG_GLOBAL,Programme Region,one,UNICEF_ECARO,Europe and Central Asia (UNICEF Prog.regions),UNICEF_ECARO,rule,22
+UNICEF_PROG_REG_GLOBAL,UNICEF_ESARO,unicef,UNICEF,UNICEF_PROG_REG_GLOBAL,Programme Region,one,UNICEF_ESARO,Eastern and Southern Africa (UNICEF Prog.regions),UNICEF_ESARO,rule,21
+UNICEF_PROG_REG_GLOBAL,UNICEF_LACRO,unicef,UNICEF,UNICEF_PROG_REG_GLOBAL,Programme Region,one,UNICEF_LACRO,Latin America and the Caribbean (UNICEF Prog.regions),UNICEF_LACRO,rule,36
+UNICEF_PROG_REG_GLOBAL,UNICEF_MENARO,unicef,UNICEF,UNICEF_PROG_REG_GLOBAL,Programme Region,one,UNICEF_MENARO,Middle East and North Africa (UNICEF Prog.regions),UNICEF_MENARO,rule,20
+UNICEF_PROG_REG_GLOBAL,UNICEF_ROSA,unicef,UNICEF,UNICEF_PROG_REG_GLOBAL,Programme Region,one,UNICEF_ROSA,South Asia (UNICEF Prog.regions),UNICEF_ROSA,rule,8
+UNICEF_PROG_REG_GLOBAL,UNICEF_WCARO,unicef,UNICEF,UNICEF_PROG_REG_GLOBAL,Programme Region,one,UNICEF_WCARO,West and Central Africa (UNICEF Prog.regions),UNICEF_WCARO,rule,24
+UNICEF_REP_REG_UNICEF_EAP,1,unicef,UNICEF,UNICEF_REP_REG_GLOBAL,Reporting Region,several,UNICEF_EAP,East Asia and Pacific (UNICEF Rep.Regions),UNICEF_EAP,rule,33
+UNICEF_REP_REG_UNICEF_ECA,1,unicef,UNICEF,UNICEF_REP_REG_GLOBAL,Reporting Region,several,UNICEF_ECA,Europe and Central Asia (UNICEF Rep.Regions),UNICEF_ECA,rule,55
+UNICEF_REP_REG_UNICEF_EECA,1,unicef,UNICEF,UNICEF_REP_REG_GLOBAL,Reporting Region,several,UNICEF_EECA,Eastern Europe and Central Asia (UNICEF Rep.Regions),UNICEF_EECA,rule,22
+UNICEF_REP_REG_UNICEF_ESA,1,unicef,UNICEF,UNICEF_REP_REG_GLOBAL,Reporting Region,several,UNICEF_ESA,Eastern and Southern Africa (UNICEF Rep.Regions),UNICEF_ESA,rule,25
+UNICEF_REP_REG_UNICEF_LAC,1,unicef,UNICEF,UNICEF_REP_REG_GLOBAL,Reporting Region,several,UNICEF_LAC,Latin America and the Caribbean (UNICEF Rep.Regions),UNICEF_LAC,rule,37
+UNICEF_REP_REG_UNICEF_MENA,1,unicef,UNICEF,UNICEF_REP_REG_GLOBAL,Reporting Region,several,UNICEF_MENA,Middle East and North Africa (UNICEF Rep.Regions),UNICEF_MENA,rule,19
+UNICEF_REP_REG_UNICEF_NA,1,unicef,UNICEF,UNICEF_REP_REG_GLOBAL,Reporting Region,several,UNICEF_NA,North America (UNICEF Rep.Regions),UNICEF_NA,rule,2
+UNICEF_REP_REG_UNICEF_SA,1,unicef,UNICEF,UNICEF_REP_REG_GLOBAL,Reporting Region,several,UNICEF_SA,South Asia (UNICEF Rep.Regions),UNICEF_SA,rule,8
+UNICEF_REP_REG_UNICEF_SSA,1,unicef,UNICEF,UNICEF_REP_REG_GLOBAL,Reporting Region,several,UNICEF_SSA,Sub-Saharan Africa (UNICEF Rep.Regions),UNICEF_SSA,rule,49
+UNICEF_REP_REG_UNICEF_WCA,1,unicef,UNICEF,UNICEF_REP_REG_GLOBAL,Reporting Region,several,UNICEF_WCA,West and Central Africa (UNICEF Rep.Regions),UNICEF_WCA,rule,24
+UNICEF_REP_REG_UNICEF_WE,1,unicef,UNICEF,UNICEF_REP_REG_GLOBAL,Reporting Region,several,UNICEF_WE,Western Europe (UNICEF Rep.Regions),UNICEF_WE,rule,33
+UNICEF_SP_HIGHBURDEN,UNICEF_SP_HIGHBURDEN,unicef,UNICEF,UNICEF_SP_HIGHBURDEN,UNICEF SP High burden,one,UNICEF_SP_HIGHBURDEN,UNICEF SP High burden,UNICEF_SP_HIGHBURDEN,rule,19
+UNICEF_SP_HUMANITARIAN,UNICEF_SP_HUMANITARIAN,unicef,UNICEF,UNICEF_SP_HUMANITARIAN,UNICEF SP Humanitarian,one,UNICEF_SP_HUMANITARIAN,UNICEF SP Humanitarian,UNICEF_SP_HUMANITARIAN,rule,34
+UNSD_LDC_199,1,unsd,UNSD,UNSD_LDC,Least Developed Countries (LDC),several,199,Least Developed Countries (LDC),199,rule,43
+UNSD_LDC_927,1,unsd,UNSD,UNSD_LDC,Least Developed Countries (LDC),several,927,LDC Africa,927,rule,32
+UNSD_LDC_928,1,unsd,UNSD,UNSD_LDC,Least Developed Countries (LDC),several,928,LDC Americas,928,rule,1
+UNSD_LDC_929,1,unsd,UNSD,UNSD_LDC,Least Developed Countries (LDC),several,929,LDC Asia,929,rule,7
+UNSD_LDC_930,1,unsd,UNSD,UNSD_LDC,Least Developed Countries (LDC),several,930,LDC Oceania,930,rule,3
+UNSD_LLDC_432,1,unsd,UNSD,UNSD_LLDC,Land Locked Developing Countries (LLDC),several,432,Land Locked Developing Countries (LLDC),432,rule,32
+UNSD_LLDC_923,1,unsd,UNSD,UNSD_LLDC,Land Locked Developing Countries (LLDC),several,923,LLDC Africa,923,rule,16
+UNSD_LLDC_924,1,unsd,UNSD,UNSD_LLDC,Land Locked Developing Countries (LLDC),several,924,LLDC Americas,924,rule,2
+UNSD_LLDC_925,1,unsd,UNSD,UNSD_LLDC,Land Locked Developing Countries (LLDC),several,925,LLDC Asia,925,rule,12
+UNSD_LLDC_926,1,unsd,UNSD,UNSD_LLDC,Land Locked Developing Countries (LLDC),several,926,LLDC Europe,926,rule,2
+UNSD_M49_REGION_002,1,unsd,UNSD,UNSD_M49_REGION,World (total) by continental regions,several,002,Africa,002,rule,60
+UNSD_M49_REGION_005,1,unsd,UNSD,UNSD_M49_REGION,World (total) by continental regions,several,005,South America,005,rule,16
+UNSD_M49_REGION_009,1,unsd,UNSD,UNSD_M49_REGION,World (total) by continental regions,several,009,Oceania,009,rule,29
+UNSD_M49_REGION_011,1,unsd,UNSD,UNSD_M49_REGION,World (total) by continental regions,several,011,Western Africa,011,rule,17
+UNSD_M49_REGION_013,1,unsd,UNSD,UNSD_M49_REGION,World (total) by continental regions,several,013,Central America,013,rule,8
+UNSD_M49_REGION_014,1,unsd,UNSD,UNSD_M49_REGION,World (total) by continental regions,several,014,Eastern Africa,014,rule,22
+UNSD_M49_REGION_015,1,unsd,UNSD,UNSD_M49_REGION,World (total) by continental regions,several,015,Northern Africa,015,rule,7
+UNSD_M49_REGION_017,1,unsd,UNSD,UNSD_M49_REGION,World (total) by continental regions,several,017,Middle Africa,017,rule,9
+UNSD_M49_REGION_018,1,unsd,UNSD,UNSD_M49_REGION,World (total) by continental regions,several,018,Southern Africa,018,rule,5
+UNSD_M49_REGION_019,1,unsd,UNSD,UNSD_M49_REGION,World (total) by continental regions,several,019,Americas,019,rule,57
+UNSD_M49_REGION_021,1,unsd,UNSD,UNSD_M49_REGION,World (total) by continental regions,several,021,Northern America,021,rule,5
+UNSD_M49_REGION_029,1,unsd,UNSD,UNSD_M49_REGION,World (total) by continental regions,several,029,Caribbean,029,rule,28
+UNSD_M49_REGION_030,1,unsd,UNSD,UNSD_M49_REGION,World (total) by continental regions,several,030,Eastern Asia,030,rule,7
+UNSD_M49_REGION_034,1,unsd,UNSD,UNSD_M49_REGION,World (total) by continental regions,several,034,Southern Asia,034,rule,9
+UNSD_M49_REGION_035,1,unsd,UNSD,UNSD_M49_REGION,World (total) by continental regions,several,035,South-Eastern Asia,035,rule,11
+UNSD_M49_REGION_039,1,unsd,UNSD,UNSD_M49_REGION,World (total) by continental regions,several,039,Southern Europe,039,rule,16
+UNSD_M49_REGION_053,1,unsd,UNSD,UNSD_M49_REGION,World (total) by continental regions,several,053,Australia and New Zealand,053,rule,6
+UNSD_M49_REGION_054,1,unsd,UNSD,UNSD_M49_REGION,World (total) by continental regions,several,054,Melanesia,054,rule,5
+UNSD_M49_REGION_057,1,unsd,UNSD,UNSD_M49_REGION,World (total) by continental regions,several,057,Micronesia,057,rule,8
+UNSD_M49_REGION_061,1,unsd,UNSD,UNSD_M49_REGION,World (total) by continental regions,several,061,Polynesia,061,rule,10
+UNSD_M49_REGION_142,1,unsd,UNSD,UNSD_M49_REGION,World (total) by continental regions,several,142,Asia,142,rule,50
+UNSD_M49_REGION_143,1,unsd,UNSD,UNSD_M49_REGION,World (total) by continental regions,several,143,Central Asia,143,rule,5
+UNSD_M49_REGION_145,1,unsd,UNSD,UNSD_M49_REGION,World (total) by continental regions,several,145,Western Asia,145,rule,18
+UNSD_M49_REGION_150,1,unsd,UNSD,UNSD_M49_REGION,World (total) by continental regions,several,150,Europe,150,rule,51
+UNSD_M49_REGION_151,1,unsd,UNSD,UNSD_M49_REGION,World (total) by continental regions,several,151,Eastern Europe,151,rule,10
+UNSD_M49_REGION_154,1,unsd,UNSD,UNSD_M49_REGION,World (total) by continental regions,several,154,Northern Europe,154,rule,16
+UNSD_M49_REGION_155,1,unsd,UNSD,UNSD_M49_REGION,World (total) by continental regions,several,155,Western Europe,155,rule,9
+UNSD_M49_REGION_202,1,unsd,UNSD,UNSD_M49_REGION,World (total) by continental regions,several,202,Sub-Saharan Africa,202,rule,53
+UNSD_M49_REGION_419,1,unsd,UNSD,UNSD_M49_REGION,World (total) by continental regions,several,419,Latin America and the Caribbean,419,rule,52
+UNSD_MDG_REGION_005,1,unsd,UNSD,UNSD_MDG_REGION,World (total) by MDG regions,several,005,South America,005,rule,16
+UNSD_MDG_REGION_013,1,unsd,UNSD,UNSD_MDG_REGION,World (total) by MDG regions,several,013,Central America,013,rule,8
+UNSD_MDG_REGION_029,1,unsd,UNSD,UNSD_MDG_REGION,World (total) by MDG regions,several,029,Caribbean,029,rule,28
+UNSD_MDG_REGION_034,1,unsd,UNSD,UNSD_MDG_REGION,World (total) by MDG regions,several,034,Southern Asia,034,rule,9
+UNSD_MDG_REGION_035,1,unsd,UNSD,UNSD_MDG_REGION,World (total) by MDG regions,several,035,South-Eastern Asia,035,rule,11
+UNSD_MDG_REGION_135,1,unsd,UNSD,UNSD_MDG_REGION,World (total) by MDG regions,several,135,Caucasus and Central Asia,135,rule,8
+UNSD_MDG_REGION_223,1,unsd,UNSD,UNSD_MDG_REGION,World (total) by MDG regions,several,223,Eastern Asia (excluding Japan and China),223,rule,3
+UNSD_MDG_REGION_419,1,unsd,UNSD,UNSD_MDG_REGION,World (total) by MDG regions,several,419,Latin America and the Caribbean,419,rule,52
+UNSD_MDG_REGION_485,1,unsd,UNSD,UNSD_MDG_REGION,World (total) by MDG regions,several,485,"Western Asia (exc. Armenia, Azerbaijan, Cyprus, Israel and Georgia)",485,rule,13
+UNSD_MDG_REGION_514,1,unsd,UNSD,UNSD_MDG_REGION,World (total) by MDG regions,several,514,"Developed regions (Europe, Cyprus, Israel, Northern America, Japan, Australia & New Zealand)",514,rule,65
+UNSD_MDG_REGION_515,1,unsd,UNSD,UNSD_MDG_REGION,World (total) by MDG regions,several,515,Developing regions,515,rule,182
+UNSD_MDG_REGION_518,1,unsd,UNSD,UNSD_MDG_REGION,World (total) by MDG regions,several,518,Eastern Asia (excluding Japan),518,rule,6
+UNSD_MDG_REGION_543,1,unsd,UNSD,UNSD_MDG_REGION,World (total) by MDG regions,several,543,Oceania (exc. Australia and New Zealand),543,rule,23
+UNSD_MDG_REGION_738,1,unsd,UNSD,UNSD_MDG_REGION,World (total) by MDG regions,several,738,Sub-Saharan Africa (inc. Sudan),738,rule,54
+UNSD_MDG_REGION_746,1,unsd,UNSD,UNSD_MDG_REGION,World (total) by MDG regions,several,746,Northern Africa (exc. Sudan),746,rule,6
+UNSD_SDG_REGION_005,1,unsd,UNSD,UNSD_SDG_REGION,World (total) by SDG regions,several,005,South America,005,rule,16
+UNSD_SDG_REGION_009,1,unsd,UNSD,UNSD_SDG_REGION,World (total) by SDG regions,several,009,Oceania,009,rule,29
+UNSD_SDG_REGION_011,1,unsd,UNSD,UNSD_SDG_REGION,World (total) by SDG regions,several,011,Western Africa,011,rule,17
+UNSD_SDG_REGION_013,1,unsd,UNSD,UNSD_SDG_REGION,World (total) by SDG regions,several,013,Central America,013,rule,8
+UNSD_SDG_REGION_014,1,unsd,UNSD,UNSD_SDG_REGION,World (total) by SDG regions,several,014,Eastern Africa,014,rule,22
+UNSD_SDG_REGION_015,1,unsd,UNSD,UNSD_SDG_REGION,World (total) by SDG regions,several,015,Northern Africa,015,rule,7
+UNSD_SDG_REGION_017,1,unsd,UNSD,UNSD_SDG_REGION,World (total) by SDG regions,several,017,Middle Africa,017,rule,9
+UNSD_SDG_REGION_018,1,unsd,UNSD,UNSD_SDG_REGION,World (total) by SDG regions,several,018,Southern Africa,018,rule,5
+UNSD_SDG_REGION_021,1,unsd,UNSD,UNSD_SDG_REGION,World (total) by SDG regions,several,021,Northern America,021,rule,5
+UNSD_SDG_REGION_029,1,unsd,UNSD,UNSD_SDG_REGION,World (total) by SDG regions,several,029,Caribbean,029,rule,28
+UNSD_SDG_REGION_030,1,unsd,UNSD,UNSD_SDG_REGION,World (total) by SDG regions,several,030,Eastern Asia,030,rule,7
+UNSD_SDG_REGION_034,1,unsd,UNSD,UNSD_SDG_REGION,World (total) by SDG regions,several,034,Southern Asia,034,rule,9
+UNSD_SDG_REGION_035,1,unsd,UNSD,UNSD_SDG_REGION,World (total) by SDG regions,several,035,South-Eastern Asia,035,rule,11
+UNSD_SDG_REGION_039,1,unsd,UNSD,UNSD_SDG_REGION,World (total) by SDG regions,several,039,Southern Europe,039,rule,16
+UNSD_SDG_REGION_053,1,unsd,UNSD,UNSD_SDG_REGION,World (total) by SDG regions,several,053,Australia and New Zealand,053,rule,6
+UNSD_SDG_REGION_054,1,unsd,UNSD,UNSD_SDG_REGION,World (total) by SDG regions,several,054,Melanesia,054,rule,5
+UNSD_SDG_REGION_057,1,unsd,UNSD,UNSD_SDG_REGION,World (total) by SDG regions,several,057,Micronesia,057,rule,8
+UNSD_SDG_REGION_061,1,unsd,UNSD,UNSD_SDG_REGION,World (total) by SDG regions,several,061,Polynesia,061,rule,10
+UNSD_SDG_REGION_062,1,unsd,UNSD,UNSD_SDG_REGION,World (total) by SDG regions,several,062,Central and Southern Asia,062,rule,14
+UNSD_SDG_REGION_143,1,unsd,UNSD,UNSD_SDG_REGION,World (total) by SDG regions,several,143,Central Asia,143,rule,5
+UNSD_SDG_REGION_145,1,unsd,UNSD,UNSD_SDG_REGION,World (total) by SDG regions,several,145,Western Asia,145,rule,18
+UNSD_SDG_REGION_150,1,unsd,UNSD,UNSD_SDG_REGION,World (total) by SDG regions,several,150,Europe,150,rule,51
+UNSD_SDG_REGION_151,1,unsd,UNSD,UNSD_SDG_REGION,World (total) by SDG regions,several,151,Eastern Europe,151,rule,10
+UNSD_SDG_REGION_154,1,unsd,UNSD,UNSD_SDG_REGION,World (total) by SDG regions,several,154,Northern Europe,154,rule,16
+UNSD_SDG_REGION_155,1,unsd,UNSD,UNSD_SDG_REGION,World (total) by SDG regions,several,155,Western Europe,155,rule,9
+UNSD_SDG_REGION_202,1,unsd,UNSD,UNSD_SDG_REGION,World (total) by SDG regions,several,202,Sub-Saharan Africa,202,rule,53
+UNSD_SDG_REGION_419,1,unsd,UNSD,UNSD_SDG_REGION,World (total) by SDG regions,several,419,Latin America and the Caribbean,419,rule,52
+UNSD_SDG_REGION_513,1,unsd,UNSD,UNSD_SDG_REGION,World (total) by SDG regions,several,513,Europe and Northern America,513,rule,56
+UNSD_SDG_REGION_747,1,unsd,UNSD,UNSD_SDG_REGION,World (total) by SDG regions,several,747,Northern Africa and Western Asia,747,rule,25
+UNSD_SDG_REGION_753,1,unsd,UNSD,UNSD_SDG_REGION,World (total) by SDG regions,several,753,Eastern and South-Eastern Asia,753,rule,18
+UNSD_SIDS_722,1,unsd,UNSD,UNSD_SIDS,Small Island Developing States (SIDS),several,722,Small Island Developing States (SIDS),722,rule,53
+UNSD_SIDS_931,1,unsd,UNSD,UNSD_SIDS,Small Island Developing States (SIDS),several,931,SIDS Africa,931,rule,6
+UNSD_SIDS_932,1,unsd,UNSD,UNSD_SIDS,Small Island Developing States (SIDS),several,932,SIDS Americas,932,rule,25
+UNSD_SIDS_933,1,unsd,UNSD,UNSD_SIDS,Small Island Developing States (SIDS),several,933,SIDS Asia,933,rule,3
+UNSD_SIDS_934,1,unsd,UNSD,UNSD_SIDS,Small Island Developing States (SIDS),several,934,SIDS Oceania,934,rule,19
+VAS_PRIORITY,PRIORITY,vas_priority,UNICEF,VAS_PRIORITY,UNICEF vitamin A supplementation priority countries,one,PRIORITY,Vitamin A supplementation priority countries,PRIORITY,rule,64
+WBG_MEMBERS_IBRD,1,wbg,WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,several,IBRD,International Bank for Reconstruction and Development,IBRD,rule,189
+WBG_MEMBERS_ICSID,1,wbg,WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,several,ICSID,International Centre for Settlement of Investment Disputes (ICSID),ICSID,rule,159
+WBG_MEMBERS_IDA,1,wbg,WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,several,IDA,International Development Association (IDA),IDA,rule,175
+WBG_MEMBERS_IFC,1,wbg,WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,several,IFC,International Finance Corporation (IFC),IFC,rule,186
+WBG_MEMBERS_MIGA,1,wbg,WORLD_BANK,WBG_MEMBERS,World Bank Group member countries,several,MIGA,Multilateral Investment Guarantee Agency (MIGA),MIGA,rule,182
+WHO_REG_GLOBAL,AFR,who,WHO,WHO_REG_GLOBAL,WHO regions,one,AFR,Africa,AFR,rule,51
+WHO_REG_GLOBAL,AMR,who,WHO,WHO_REG_GLOBAL,WHO regions,one,AMR,Americas,AMR,rule,54
+WHO_REG_GLOBAL,EMR,who,WHO,WHO_REG_GLOBAL,WHO regions,one,EMR,Eastern Mediterranean,EMR,rule,22
+WHO_REG_GLOBAL,EUR,who,WHO,WHO_REG_GLOBAL,WHO regions,one,EUR,Europe,EUR,rule,62
+WHO_REG_GLOBAL,SEAR,who,WHO,WHO_REG_GLOBAL,WHO regions,one,SEAR,South-East Asia,SEAR,rule,10
+WHO_REG_GLOBAL,WPR,who,WHO,WHO_REG_GLOBAL,WHO regions,one,WPR,Western Pacific,WPR,rule,39
+WHO_ASSOCIATE_MEMBERS,A,who_associates,WHO,WHO_ASSOCIATE_MEMBERS,WHO Associate Members,one,A,Associate Member,A,rule,3
+WHO_MEMBERS,M,who_members,WHO,WHO_MEMBERS,WHO Member States,one,M,Member State,M,rule,194
+WMR_ENDEMIC,ENDEMIC,wmr,WHO,WMR_ENDEMIC,World malaria report: malaria-endemic countries and areas,one,ENDEMIC,Malaria endemic countries and areas,ENDEMIC,rule,80
+WB_ADMIN_REGION,EAP,world_bank,WORLD_BANK,WB_ADMIN_REGION,Administrative Region,one,EAP,East Asia & Pacific (excluding high income),EAP,rule,22
+WB_ADMIN_REGION,ECA,world_bank,WORLD_BANK,WB_ADMIN_REGION,Administrative Region,one,ECA,Europe & Central Asia (excluding high income),ECA,rule,18
+WB_ADMIN_REGION,LAC,world_bank,WORLD_BANK,WB_ADMIN_REGION,Administrative Region,one,LAC,Latin America & Caribbean (excluding high income),LAC,rule,23
+WB_ADMIN_REGION,MNA,world_bank,WORLD_BANK,WB_ADMIN_REGION,Administrative Region,one,MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",MNA,rule,15
+WB_ADMIN_REGION,SAS,world_bank,WORLD_BANK,WB_ADMIN_REGION,Administrative Region,one,SAS,South Asia,SAS,rule,6
+WB_ADMIN_REGION,SSA,world_bank,WORLD_BANK,WB_ADMIN_REGION,Administrative Region,one,SSA,Sub-Saharan Africa (excluding high income),SSA,rule,47
+WB_AFE,AFE,world_bank,WORLD_BANK,WB_AFE,Africa Eastern and Southern,one,AFE,Africa Eastern and Southern,AFE,rule,26
+WB_AFR,AFR,world_bank,WORLD_BANK,WB_AFR,Africa,one,AFR,Africa,AFR,rule,54
+WB_AFW,AFW,world_bank,WORLD_BANK,WB_AFW,Africa Western and Central,one,AFW,Africa Western and Central,AFW,rule,22
+WB_ARB,ARB,world_bank,WORLD_BANK,WB_ARB,Arab World,one,ARB,Arab World,ARB,rule,22
+WB_CAA,CAA,world_bank,WORLD_BANK,WB_CAA,Sub-Saharan Africa (IFC classification),one,CAA,Sub-Saharan Africa (IFC classification),CAA,rule,49
+WB_CEA,CEA,world_bank,WORLD_BANK,WB_CEA,East Asia and the Pacific (IFC classification),one,CEA,East Asia and the Pacific (IFC classification),CEA,rule,33
+WB_CEB,CEB,world_bank,WORLD_BANK,WB_CEB,Central Europe and the Baltics,one,CEB,Central Europe and the Baltics,CEB,rule,11
+WB_CEU,CEU,world_bank,WORLD_BANK,WB_CEU,Europe and Central Asia (IFC classification),one,CEU,Europe and Central Asia (IFC classification),CEU,rule,31
+WB_CLA,CLA,world_bank,WORLD_BANK,WB_CLA,Latin America and the Caribbean (IFC classification),one,CLA,Latin America and the Caribbean (IFC classification),CLA,rule,39
+WB_CME,CME,world_bank,WORLD_BANK,WB_CME,Middle East and North Africa (IFC classification),one,CME,Middle East and North Africa (IFC classification),CME,rule,20
+WB_CSA,CSA,world_bank,WORLD_BANK,WB_CSA,South Asia (IFC classification),one,CSA,South Asia (IFC classification),CSA,rule,6
+WB_CSS,CSS,world_bank,WORLD_BANK,WB_CSS,Caribbean small states,one,CSS,Caribbean small states,CSS,rule,12
+WB_EAR,EAR,world_bank,WORLD_BANK,WB_EAR,Early-demographic dividend,one,EAR,Early-demographic dividend,EAR,rule,62
+WB_EMU,EMU,world_bank,WORLD_BANK,WB_EMU,Euro area,one,EMU,Euro area,EMU,rule,21
+WB_EUU,EUU,world_bank,WORLD_BANK,WB_EUU,European Union,one,EUU,European Union,EUU,rule,27
+WB_FCV,FCV,world_bank,WORLD_BANK,WB_FCV,"Fragility, Conflict, and Violence (FCV) situations",one,FCV,"Fragility, Conflict, and Violence (FCV) situations",FCV,rule,24
+WB_HPC,HPC,world_bank,WORLD_BANK,WB_HPC,Heavily indebted poor countries (HIPC),one,HPC,Heavily indebted poor countries (HIPC),HPC,rule,39
+WB_INCOME,HIC,world_bank,WORLD_BANK,WB_INCOME,Income Level,one,HIC,High income,HIC,rule,86
+WB_INCOME,LIC,world_bank,WORLD_BANK,WB_INCOME,Income Level,one,LIC,Low income,LIC,rule,25
+WB_INCOME,LMC,world_bank,WORLD_BANK,WB_INCOME,Income Level,one,LMC,Lower middle income,LMC,rule,47
+WB_INCOME,UMC,world_bank,WORLD_BANK,WB_INCOME,Income Level,one,UMC,Upper middle income,UMC,rule,59
+WB_LDC,LDC,world_bank,WORLD_BANK,WB_LDC,Least developed countries: UN classification,one,LDC,Least developed countries: UN classification,LDC,rule,44
+WB_LENDING,IBD,world_bank,WORLD_BANK,WB_LENDING,Lending Type,one,IBD,IBRD,IBD,rule,67
+WB_LENDING,IDB,world_bank,WORLD_BANK,WB_LENDING,Lending Type,one,IDB,Blend,IDB,rule,19
+WB_LENDING,IDX,world_bank,WORLD_BANK,WB_LENDING,Lending Type,one,IDX,IDA,IDX,rule,59
+WB_LENDING,LNX,world_bank,WORLD_BANK,WB_LENDING,Lending Type,one,LNX,Not classified,LNX,rule,72
+WB_LTE,LTE,world_bank,WORLD_BANK,WB_LTE,Late-demographic dividend,one,LTE,Late-demographic dividend,LTE,rule,54
+WB_MDE,MDE,world_bank,WORLD_BANK,WB_MDE,Middle East (developing only),one,MDE,Middle East (developing only),MDE,rule,8
+WB_NAF,NAF,world_bank,WORLD_BANK,WB_NAF,North Africa,one,NAF,North Africa,NAF,rule,5
+WB_NRS,NRS,world_bank,WORLD_BANK,WB_NRS,Non-resource rich Sub-Saharan Africa countries,one,NRS,Non-resource rich Sub-Saharan Africa countries,NRS,rule,27
+WB_OED,OED,world_bank,WORLD_BANK,WB_OED,OECD members,one,OED,OECD members,OED,rule,38
+WB_OSS,OSS,world_bank,WORLD_BANK,WB_OSS,Other small states,one,OSS,Other small states,OSS,rule,17
+WB_PRE,PRE,world_bank,WORLD_BANK,WB_PRE,Pre-demographic dividend,one,PRE,Pre-demographic dividend,PRE,rule,37
+WB_PSS,PSS,world_bank,WORLD_BANK,WB_PSS,Pacific island small states,one,PSS,Pacific island small states,PSS,rule,11
+WB_PST,PST,world_bank,WORLD_BANK,WB_PST,Post-demographic dividend,one,PST,Post-demographic dividend,PST,rule,38
+WB_REG_GLOBAL,EAS,world_bank,WORLD_BANK,WB_REG_GLOBAL,Region,one,EAS,East Asia & Pacific,EAS,rule,37
+WB_REG_GLOBAL,ECS,world_bank,WORLD_BANK,WB_REG_GLOBAL,Region,one,ECS,Europe & Central Asia,ECS,rule,58
+WB_REG_GLOBAL,LCN,world_bank,WORLD_BANK,WB_REG_GLOBAL,Region,one,LCN,Latin America & Caribbean,LCN,rule,42
+WB_REG_GLOBAL,MEA,world_bank,WORLD_BANK,WB_REG_GLOBAL,Region,one,MEA,"Middle East, North Africa, Afghanistan & Pakistan",MEA,rule,23
+WB_REG_GLOBAL,NAC,world_bank,WORLD_BANK,WB_REG_GLOBAL,Region,one,NAC,North America,NAC,rule,3
+WB_REG_GLOBAL,SAS,world_bank,WORLD_BANK,WB_REG_GLOBAL,Region,one,SAS,South Asia,SAS,rule,6
+WB_REG_GLOBAL,SSF,world_bank,WORLD_BANK,WB_REG_GLOBAL,Region,one,SSF,Sub-Saharan Africa,SSF,rule,48
+WB_RRS,RRS,world_bank,WORLD_BANK,WB_RRS,Resource rich Sub-Saharan Africa countries,one,RRS,Resource rich Sub-Saharan Africa countries,RRS,rule,11
+WB_SST,SST,world_bank,WORLD_BANK,WB_SST,Small states,one,SST,Small states,SST,rule,40
+WB_SXZ,SXZ,world_bank,WORLD_BANK,WB_SXZ,Sub-Saharan Africa excluding South Africa,one,SXZ,Sub-Saharan Africa excluding South Africa,SXZ,rule,47
+WB_XZN,XZN,world_bank,WORLD_BANK,WB_XZN,Sub-Saharan Africa excluding South Africa and Nigeria,one,XZN,Sub-Saharan Africa excluding South Africa and Nigeria,XZN,rule,46

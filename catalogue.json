@@ -79,7 +79,7 @@
         {
           "aggregate_type": "Asian Infrastructure Investment Bank members",
           "aggregate_type_id": "AIIB_MEMBERS",
-          "countries": 107,
+          "countries": 111,
           "groups": 3
         }
       ],
@@ -89,13 +89,13 @@
       "format": "JavaScript data file behind a web page",
       "groupings": "regional, non-regional and prospective members",
       "hand_kept_file": "",
-      "last_changed": "2026-12-09",
+      "last_changed": "2026-12-20",
       "licence": "CC BY-NC-ND 3.0 IGO: personal and non-commercial use with attribution to the AIIB; derivative works and commercial use need its written consent",
       "name": "Asian Infrastructure Investment Bank",
       "page": "https://www.aiib.org/en/about-aiib/governance/members-of-bank/index.html",
       "published_file": "sources/aiib.csv",
       "read_daily": true,
-      "rows": 107,
+      "rows": 111,
       "source": "aiib",
       "source_agency": "AIIB",
       "terms": "https://www.aiib.org/en/general/copyright/index.html",

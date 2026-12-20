@@ -1,7 +1,7 @@
 source,aggregate_type_id,aggregate_type,groups,countries
 adb,ADB_MEMBERS,Asian Development Bank members,2,69
 afdb,AFDB_MEMBERS,African Development Bank member countries,2,81
-aiib,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,3,107
+aiib,AIIB_MEMBERS,Asian Infrastructure Investment Bank members,3,111
 au,AU_AFRICA,African Union Regions,5,55
 bis,BIS_COUNTRY_GROUP,BIS country groups (international banking statistics),14,215
 cdb,CDB_MEMBERS,Caribbean Development Bank members,2,28
