@@ -2,7 +2,7 @@
 
 Where this project stands, the rules it keeps, what is still open, and what
 to do next. Written 9 December 2026, at the end of the session that built it,
-and brought up to date on 18 and 19 December 2026. The [README](../README.md) is the
+and brought up to date on 18, 19 and 20 December 2026. The [README](../README.md) is the
 reference for how the pipeline works; this note is for whoever picks the work
 up next.
 
@@ -13,15 +13,17 @@ up next.
 | code | branch `main` (pull requests only, admins included); `dev` is the integration branch |
 | published data | branch `data`, written only by the daily workflow |
 | the table | <https://raw.githubusercontent.com/jpazvd/test_crmeta/data/country_groupings.csv> |
-| releases | one per day the data changes, tagged `data-YYYY-MM-DD`: the CSV, a SQLite file, `provenance.json`, `alerts.json` |
+| the wide table | <https://raw.githubusercontent.com/jpazvd/test_crmeta/data/country_groupings_wide.csv>, one row per country, built from `codebook.csv` beside it |
+| releases | one per day the data changes, tagged `data-YYYY-MM-DD`: the table, the wide table, a SQLite file, the codebook, the catalogue, `provenance.json`, `alerts.json` |
 | daily run | `.github/workflows/daily.yml`, every day at 05:23 UTC, and by hand |
 | how each source is contacted | [`SOURCES.md`](SOURCES.md): API, HTML, static or other, with every address; written from `sources.toml` by `python -m pipeline sources-doc` |
 | one fact sheet per source | [`sources/`](sources/): what the agency publishes, what is carried, how it is read and checked, decisions, how to check by hand, terms and citation, history |
 | a client that reads the table | the crmeta clients, `source="public"`: [jpazvd/crmeta-dev#10](https://github.com/jpazvd/crmeta-dev/pull/10), open, Python and R only |
 
-On 19 December 2026 the table held **10,782 rows in 76 classifications**
-(the same as on 18 December), from 31 sources and the UN M49 list. By the
-way each is contacted ([`SOURCES.md`](SOURCES.md)):
+On 20 December 2026 the table held **10,786 rows in 76 classifications**
+(four more than on 19 December: AIIB's prospective members), from 31
+sources and the UN M49 list. By the way each is contacted
+([`SOURCES.md`](SOURCES.md)):
 
 - **API (8, and the M49 list):** World Bank; WHO regions, WHO Member States
   and WHO Associate Members (WHO's reference data API); UNSD; UNICEF, OECD
@@ -119,7 +121,16 @@ by hand, and one more that adds the fact sheets.
 
 ## What changed on 20 December 2026
 
-- **A codebook for a wide table.** `codebook.csv` on the data branch gives
+Five pull requests into `dev` (#56, #57, #60, #61 and #64), released to
+`main` three times (#59, #62 and #65), each release followed by a run by
+hand.
+
+- **AIIB's prospective members are all read** (#56). Its reader took only
+  the first column of the prospective members' table, so four countries
+  were missing (BOL, COL, NGA and VEN). It now reads both columns, and
+  the list has 111 rows, as AIIB states. The fact sheet's snapshot was
+  recounted (#60).
+- **A codebook for a wide table** (#57). `codebook.csv` on the data branch gives
   every published group a code and a column name that R, Stata and Python
   all accept (at most 32 characters, Stata's limit), with its labels, and
   says whether its classification puts each country in one group (one
@@ -136,7 +147,7 @@ by hand, and one more that adds the fact sheets.
   fingerprint. On the published data of 19 December: 336 groups, 275
   columns (64 classifications with one group per country, 211 columns for
   the 12 with several), and nothing to note.
-- **The wide table.** `country_groupings_wide.csv` on the data branch has
+- **The wide table** (#61). `country_groupings_wide.csv` on the data branch has
   one row per country (every country in the M49 list and every other
   published code: 252 rows, with CHI, TWN, XDN and XKX), then the country's
   own columns (`country_iso3`, `country_iso2`, `country_m49`,
@@ -154,16 +165,19 @@ by hand, and one more that adds the fact sheets.
   Python (pandas) as the README says: 252 rows and 279 columns in each,
   names unchanged, `NA` and `004` kept.
 - **Held that day:** the World malaria report, twice, each time because
-  its file was not a zip file: #58, from the scheduled run to the AIIB
-  release's run, and #63, from the wide table's release run (14:35 UTC).
-  No published row was lost.
-- **The malaria report's annex is tried again when it is not a zip file.**
+  its file was not a zip file: #58, from the scheduled run until the run
+  after the first release (#59), and #63, from the run after the second
+  release (#62, 14:35 UTC) until the run after the third (#65, 15:11
+  UTC). No published row was lost.
+- **The malaria report's annex is tried again when it is not a zip file**
+  (#64).
   `http.get` takes a check of the body (`valid`); a body it refuses is
   tried again like a server error, with the same attempts and pauses, and
   if every try fails the hold's reason gives the body's size and how it
   began. The malaria report asks for a whole zip file (`http.is_zip`).
   The cause of the bad answers is still unknown: the address served the
-  real file on the tries made by hand.
+  real file on the tries made by hand, and at the first try in the run
+  after the release, which closed #63.
 
 ## The rules this project keeps
 
@@ -269,6 +283,16 @@ These were settled with the owner; keep them when adding anything.
   - UNICEF: if the codelist query fails, every group name is empty and the
     source is held. The code's comment said the names were a courtesy; it now
     says what happens.
+- **The data branch's README is out of date.** It describes four of the
+  files there (the table, the files per source, `provenance.json` and
+  `alerts.json`), not the catalogue, the codebook, the wide table or
+  `reference/`. The pipeline does not write it, and the data branch is
+  written only by the daily workflow, so bringing it up to date means
+  either the pipeline writing it or one commit to the data branch by hand.
+  Not decided.
+- **UIS also reads a zip file,** and could ask for a whole one in the same
+  way (`valid=http.is_zip`), as the malaria report does since #64. Not
+  done.
 - **Loss limits with no reason recorded:** `max_shrink` is 10% for CDB, 30%
   for NDB, and 25% for FAO and the OECD, against 5% for most sources.
 - **GitHub pauses scheduled workflows** in a public repository after 60 days
