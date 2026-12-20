@@ -16,6 +16,7 @@ up next.
 | the wide table | <https://raw.githubusercontent.com/jpazvd/test_crmeta/data/country_groupings_wide.csv>, one row per country, built from `codebook.csv` beside it |
 | releases | one per day the data changes, tagged `data-YYYY-MM-DD`: the table, the wide table, a SQLite file, the codebook, the catalogue, `provenance.json`, `alerts.json` |
 | daily run | `.github/workflows/daily.yml`, every day at 05:23 UTC, and by hand |
+| status card | the top of the README: GitHub's badge for the run, and `status.svg` from branch `status`, with its figures in `status.json`; one commit, replaced by every full run |
 | how each source is contacted | [`SOURCES.md`](SOURCES.md): API, HTML, static or other, with every address; written from `sources.toml` by `python -m pipeline sources-doc` |
 | one fact sheet per source | [`sources/`](sources/): what the agency publishes, what is carried, how it is read and checked, decisions, how to check by hand, terms and citation, history |
 | a client that reads the table | the crmeta clients, `source="public"`: [jpazvd/crmeta-dev#10](https://github.com/jpazvd/crmeta-dev/pull/10), open, Python and R only |
@@ -123,7 +124,7 @@ by hand, and one more that adds the fact sheets.
 
 Five pull requests into `dev` (#56, #57, #60, #61 and #64), released to
 `main` three times (#59, #62 and #65), each release followed by a run by
-hand.
+hand. Then #66, which adds a status card to the README.
 
 - **AIIB's prospective members are all read** (#56). Its reader took only
   the first column of the prospective members' table, so four countries
@@ -178,13 +179,25 @@ hand.
   The cause of the bad answers is still unknown: the address served the
   real file on the tries made by hand, and at the first try in the run
   after the release, which closed #63.
+- **A status card at the top of the README** (#66). GitHub's own badge
+  says whether the latest run passed. Below it, a card drawn by
+  `pipeline/status.py` from the data just published gives the time of the
+  latest full check, the sources held, the latest release, and the
+  institutions, sources, classifications, groups, and countries and
+  territories tracked. Since it gives the time, it changes every run, so it
+  is not kept on the data branch (rule 1) but on the `status` branch,
+  which each full run replaces with one commit that has no parent. A run
+  with `only` leaves it alone. The owner chose this branch and this layout
+  on 20 December.
 
 ## The rules this project keeps
 
 These were settled with the owner; keep them when adding anything.
 
 1. **Commit only on change.** Files are written byte-for-byte reproducibly; an
-   unchanged source makes no commit.
+   unchanged source makes no commit. The README's status card, which gives
+   the time of each check, is kept apart for this reason, on the `status`
+   branch.
 2. **Hold, never delete.** A source that fails, returns nothing or fails a
    check keeps its last published rows; the hold goes to `alerts.json` and a
    `source-alert` issue. No answer never means "the grouping is gone". A
