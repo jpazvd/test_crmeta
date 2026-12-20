@@ -226,9 +226,11 @@ _Written from the `about` record of this source in [`sources.toml`](../../source
 - PR #51, merged 2026-12-19: the run summary and
   [`docs/SOURCES.md`](../SOURCES.md) show the source as "other", a
   JavaScript data file behind a web page.
-- PR #56, 2026-12-19: both columns of the prospective table read, so
-  Bolivia, Colombia, Nigeria and Venezuela are published with Lebanon
-  (111 rows, as AIIB states).
+- PR #56, merged 2026-12-20: both columns of the prospective table read,
+  so Bolivia, Colombia, Nigeria and Venezuela are published with Lebanon
+  (111 rows, as AIIB states). Released to `main` in PR #59 and first
+  published by the run of the same day.
 
 The published rows did not change from their first publication on
-9 December 2026 until PR #56 added the four prospective members.
+9 December 2026 until 20 December 2026, when PR #56 added the four
+prospective members.
