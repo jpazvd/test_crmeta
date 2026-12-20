@@ -20,11 +20,11 @@ naming the classifications it could not read. Those keep their published
 rows and are held one by one, as `<source>:<aggregate_type_id>`, with their
 own alert and issue; the rest of the source is checked and written as usual.
 
-A SOURCE THE CODEBOOK CANNOT SERVE IS HELD. Every published group needs a
-code and a column name that R, Stata and Python accept (pipeline/codebook.py).
-A source whose rows give a group none, or put a country in two groups of a
-classification not declared in `several_groups`, is held until a person
-declares what is needed in sources.toml.
+THE CODEBOOK HOLDS NOTHING. Every published group gets a code and a column
+name that R, Stata and Python accept, by fixed rules (pipeline/codebook.py),
+so the same published rows always give the same codebook. Where the plain
+rule does not give a name that serves, a fixed fallback does, and the run
+summary notes it.
 """
 from __future__ import annotations
 
@@ -225,10 +225,8 @@ class Report:
     total: Agency | None = None
     #: Every published country name against the M49 list; None with no M49 list.
     names: name_check.NameCheck | None = None
-    #: What the codebook cannot serve in the published table, a report. A source
-    #: whose new rows it cannot serve is held, so this lists only what is left:
-    #: a held source's published rows after sources.toml changed, or two
-    #: classifications whose columns share a name.
+    #: Where the codebook used a fallback for a name, and the classifications
+    #: whose shape changed since it was last written: a report, it holds nothing.
     codebook: list[str] = field(default_factory=list)
 
     @property
@@ -419,8 +417,6 @@ def run(config: dict, data_dir: Path, fetchers: dict, today: str,
             rows, outcome.held_parts = _keep_held_parts(_within(fetch, settings, previous), previous)
             rows = sort_rows(_stamp(rows, reference))
             outcome.reasons = validate.structural(rows, int(settings.get("min_rows", 1)))
-            if not outcome.reasons:
-                outcome.reasons = codebook.check(source, settings, rows)
         except Exception as exc:                      # held, whatever went wrong
             rows = []
             outcome.reasons = [f"fetch failed: {type(exc).__name__}: {exc}"]
@@ -520,7 +516,8 @@ def run(config: dict, data_dir: Path, fetchers: dict, today: str,
     m49_rows = store.read(data_dir / REFERENCE_DIR / f"{M49}.csv") or []
     for name, data in catalogue.files(config, {**by_source, M49: m49_rows}, provenance).items():
         wrote |= store.write_if_changed(data_dir / name, data)
-    data, report.codebook = codebook.dumps(config, by_source)
+    data, report.codebook = codebook.dumps(config, by_source,
+                                           store.read(data_dir / codebook.CODEBOOK))
     wrote |= store.write_if_changed(data_dir / codebook.CODEBOOK, data)
     report.files_changed = wrote
     return report
@@ -612,9 +609,10 @@ def summary(report: Report) -> str:
                          f"| {a.countries_with_group} | {missing} |")
     if report.codebook:
         lines += ["", f"### Codebook ({len(report.codebook)})", "",
-                  "What `codebook.csv` cannot serve in the published table. These groups have "
-                  "no column there until a person declares what is needed in `sources.toml`. "
-                  "This is a report: it holds nothing.", ""]
+                  "Where `codebook.csv` used a fixed fallback for a code or a column name, "
+                  "and the classifications whose shape changed since it was last written. A "
+                  "name easier to read can be declared in `sources.toml`. This is a report: it "
+                  "holds nothing.", ""]
         lines += [f"- {p}" for p in report.codebook]
     if report.names:
         lines += _name_lines(report.names)
