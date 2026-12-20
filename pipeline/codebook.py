@@ -45,9 +45,15 @@ group the id, "_" and the code. The fallbacks:
     make.names does;
   - a name over 32 characters keeps its first characters and ends with "_"
     and the fingerprint of the whole name, 32 in all (fit());
-  - two classifications, or two groups, whose columns would have one name
-    each get "_" and their own fingerprint: that of the source, the
-    classification and, for a column per group, the group.
+  - two classifications, or two groups, whose columns would have one name,
+    in the same capitals or not, each get "_" and their own fingerprint:
+    that of the source, the classification and, for a column per group, the
+    group. Capitals are ignored because Stata's import delimited makes names
+    lower case unless told not to, and SQLite ignores them;
+  - a name that R or Stata reserves (RESERVED: if, in, NA, TRUE, byte, str1
+    and the like), or that is one of the wide table's own columns
+    (IDENTIFIERS), whatever its capitals, gets "_" and its fingerprint the
+    same way (reserved()).
 
 THE FINGERPRINT (tag()). The first 4 hexadecimal digits of the text's
 SHA-256, in capitals. If two names are still the same, theirs grow by 4
@@ -101,6 +107,19 @@ ONE, SEVERAL = "one", "several"
 BY_RULE, DECLARED = "rule", "sources.toml"
 #: The value of a column of a classification with a column per group, for a member.
 MEMBER = "1"
+#: The wide table's own columns, before the groups': no group's column may be one.
+IDENTIFIERS = ("country_iso3", "country_iso2", "country_m49", "country_name")
+#: Words that R or Stata reserves, in lower case. Neither accepts one as a column
+#: name. Stata also reserves str1, str2 and so on (reserved()). Its reserved names
+#: that start with "_" are left out: every column starts with a letter.
+RESERVED = frozenset((
+    # R: ?Reserved
+    "if", "else", "repeat", "while", "function", "for", "in", "next", "break", "true",
+    "false", "null", "inf", "nan", "na", "na_integer_", "na_real_", "na_character_",
+    "na_complex_",
+    # Stata: [U] 11.3 Naming conventions
+    "byte", "double", "float", "int", "long", "strl", "using", "with",
+))
 
 #: The columns of codebook.csv, one row per published group.
 COLUMNS = ("column", "value", "source", "source_agency", "aggregate_type_id", "aggregate_type",
@@ -140,21 +159,29 @@ def fit(name: str) -> str:
     return name if len(name) <= MAX_NAME else marked(name, name)
 
 
-def _apart(base: dict, remake) -> dict:
-    """Each key's name, made different from every other key's.
+def reserved(name: str) -> bool:
+    """Whether R or Stata reserves the name, or the wide table has it, whatever its capitals."""
+    folded = name.lower()
+    return folded in RESERVED or folded in IDENTIFIERS or bool(re.fullmatch(r"str[0-9]+", folded))
 
-    Every key whose name another key shares is given remake(key, length),
-    with a fingerprint 4 digits longer each round, until no name is shared.
-    All the keys that share a name are treated alike, so the names do not
-    depend on the keys' order.
+
+def _apart(base: dict, remake, taken=lambda name: False) -> dict:
+    """Each key's name, made different from every other key's, capitals ignored.
+
+    Every key whose name another key shares, in the same capitals or not, or
+    whose name is taken(name), is given remake(key, length), with a
+    fingerprint 4 digits longer each round, until no name is shared or
+    taken. All the keys that share a name are treated alike, so the names do
+    not depend on the keys' order.
     """
     length = dict.fromkeys(base, 0)
     made = dict(base)
     while True:
         users: dict[str, list] = defaultdict(list)
         for key, name in made.items():
-            users[name].append(key)
-        shared = [key for keys in users.values() if len(keys) > 1 for key in keys]
+            users[name.lower()].append(key)
+        shared = [key for keys in users.values() if len(keys) > 1 or taken(made[keys[0]])
+                  for key in keys]
         if not shared:
             return made
         for key in shared:
@@ -277,8 +304,9 @@ def _owner(entry: dict) -> tuple[str, ...]:
 def codebook(config: dict, published: dict[str, list[dict]]) -> tuple[list[dict], list[str]]:
     """Every published group's entry, and notes on the fallbacks used, for every source.
 
-    Two classifications, or groups, whose columns would have one name each
-    get "_" and their own fingerprint.
+    Two classifications, or groups, whose columns would have one name, in
+    the same capitals or not, each get "_" and their own fingerprint; so
+    does a column whose name R or Stata reserves, or the wide table has.
     """
     out, notes = [], []
     for source, rows in sorted(published.items()):
@@ -286,13 +314,25 @@ def codebook(config: dict, published: dict[str, list[dict]]) -> tuple[list[dict]
         out += found
         notes += [f"{source}: {s}" for s in said]
     base = {_owner(e): e["column"] for e in out}
-    apart = _apart(base, lambda owner, length: marked(base[owner], "\t".join(owner), length))
+    apart = _apart(base, lambda owner, length: marked(base[owner], "\t".join(owner), length),
+                   reserved)
     notes += [": ".join(owner[:2]) + "".join(f": group {g!r}" for g in owner[2:])
-              + f": another classification or group has the column {base[owner]}; its column "
-              f"is {apart[owner]}" for owner in sorted(apart) if apart[owner] != base[owner]]
+              + f": {_why(owner, base)}; its column is {apart[owner]}"
+              for owner in sorted(apart) if apart[owner] != base[owner]]
     for e in out:
         e["column"] = apart[_owner(e)]
     return out, notes
+
+
+def _why(owner: tuple, base: dict) -> str:
+    """Why an owner's column was given a fingerprint, for the note."""
+    name = base[owner]
+    if reserved(name):
+        return f"the column {name} is a name R or Stata reserves, or one of the wide table's own"
+    others = [base[o] for o in base if o != owner]
+    if name not in others and any(o.lower() == name.lower() for o in others):
+        return f"another classification or group has the column {name} in other capitals"
+    return f"another classification or group has the column {name}"
 
 
 def changes(previous: list[dict], now: list[dict]) -> list[str]:

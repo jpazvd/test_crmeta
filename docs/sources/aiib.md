@@ -55,18 +55,18 @@ Who decides membership, on what basis, and what makes a member
 <!-- snapshot: begin -->
 _Counted on the published file by `python -m pipeline --data data sources-doc --snapshot`. The data changes on its own schedule: the daily run's summary has today's counts._
 
-107 rows: 3 groups in 1 classification, covering 107 countries and areas. The rows last changed on 2026-12-09.
+111 rows: 3 groups in 1 classification, covering 111 countries and areas. The rows last changed on 2026-12-20.
 
 | classification | its name | groups | countries and areas | rows |
 | --- | --- | ---: | ---: | ---: |
-| `AIIB_MEMBERS` | Asian Infrastructure Investment Bank members | 3 | 107 | 107 |
+| `AIIB_MEMBERS` | Asian Infrastructure Investment Bank members | 3 | 111 | 111 |
 
 Every group:
 
 | classification | group code | group name | countries and areas |
 | --- | --- | --- | ---: |
 | `AIIB_MEMBERS` | `Non-Regional Members` | Non-Regional Members | 54 |
-| `AIIB_MEMBERS` | `Prospective Members` | Prospective Members | 1 |
+| `AIIB_MEMBERS` | `Prospective Members` | Prospective Members | 5 |
 | `AIIB_MEMBERS` | `Regional Members` | Regional Members | 52 |
 <!-- snapshot: end -->
 
@@ -226,9 +226,11 @@ _Written from the `about` record of this source in [`sources.toml`](../../source
 - PR #51, merged 2026-12-19: the run summary and
   [`docs/SOURCES.md`](../SOURCES.md) show the source as "other", a
   JavaScript data file behind a web page.
-- PR #56, 2026-12-19: both columns of the prospective table read, so
-  Bolivia, Colombia, Nigeria and Venezuela are published with Lebanon
-  (111 rows, as AIIB states).
+- PR #56, merged 2026-12-20: both columns of the prospective table read,
+  so Bolivia, Colombia, Nigeria and Venezuela are published with Lebanon
+  (111 rows, as AIIB states). Released to `main` in PR #59 and first
+  published by the run of the same day.
 
 The published rows did not change from their first publication on
-9 December 2026 until PR #56 added the four prospective members.
+9 December 2026 until 20 December 2026, when PR #56 added the four
+prospective members.

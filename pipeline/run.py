@@ -24,7 +24,8 @@ THE CODEBOOK HOLDS NOTHING. Every published group gets a code and a column
 name that R, Stata and Python accept, by fixed rules (pipeline/codebook.py),
 so the same published rows always give the same codebook. Where the plain
 rule does not give a name that serves, a fixed fallback does, and the run
-summary notes it.
+summary notes it. The wide table, one row per country (pipeline/wide.py),
+takes its columns and values from the codebook the run has just written.
 """
 from __future__ import annotations
 
@@ -34,7 +35,7 @@ import tomllib
 from dataclasses import asdict, dataclass, field
 from pathlib import Path
 
-from . import codebook, name_check, store, validate
+from . import codebook, name_check, store, validate, wide
 from .schema import COLUMNS, key, sort_rows
 
 SOURCES_DIR = "sources"
@@ -519,6 +520,8 @@ def run(config: dict, data_dir: Path, fetchers: dict, today: str,
     data, report.codebook = codebook.dumps(config, by_source,
                                            store.read(data_dir / codebook.CODEBOOK))
     wrote |= store.write_if_changed(data_dir / codebook.CODEBOOK, data)
+    wrote |= store.write_if_changed(data_dir / wide.WIDE, wide.dumps(
+        by_source, store.read(data_dir / codebook.CODEBOOK) or [], m49_rows))
     report.files_changed = wrote
     return report
 
