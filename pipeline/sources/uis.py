@@ -11,6 +11,13 @@ and the twenty-four before it. Only "not found" moves on to an older month.
 A timeout or a server error is not "no release here"; it raises, so an
 outage can never be mistaken for an older release being current.
 
+A WHOLE ZIP. The file is asked for with http.is_zip: an answer that is not a
+whole zip, such as a web page or a cut-off file, is tried again like a server
+error, as the malaria report's annex is. A missing folder is not affected: it
+answers 404 (a short "WebContentNotFound" page, checked 21 December 2026),
+which raises NotFound before the body is looked at, so the walk moves on at
+once.
+
 WHICH GROUPS. The table also restates other agencies' groupings (World Bank,
 UNICEF, SDG and more). Those belong to their own agencies. Only UNESCO's own
 are kept, by a declared allow-list.
@@ -96,7 +103,7 @@ def fetch(config: dict, get=http.get, today: datetime.date | None = None) -> lis
         versions = None               # the folder walk does not depend on it
     for month in candidate_months(versions, today):
         try:
-            return parse(get(config["url"].format(month=month)))
+            return parse(get(config["url"].format(month=month), valid=http.is_zip))
         except http.NotFound:
             continue
     raise http.FetchError("UIS: no release folder found in the months tried")

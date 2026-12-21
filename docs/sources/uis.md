@@ -109,11 +109,17 @@ belong to their own agencies ([`docs/HANDOVER.md`](../HANDOVER.md), rule
    error holds the source, so an outage is never taken for an older
    release being current. If the versions endpoint fails, the walk back
    still runs.
-2. **Reading it.** `parse` opens the zip and requires exactly one file
+2. **A whole zip.** The file is asked for as a whole zip file
+   (`http.is_zip`). An answer that is not one, such as a web page or a
+   cut-off file, is tried again like a server error: up to five tries, with
+   pauses of 15, 30, 60 and 120 seconds. A folder that is not there still
+   answers 404 (a 321-byte "WebContentNotFound" page on 21 December 2026),
+   so it is passed over at once, without a retry.
+3. **Reading it.** `parse` opens the zip and requires exactly one file
    ending `_REGION.csv`, with the columns `REGION_ID`, `COUNTRY_ID` and
    `COUNTRY_NAME_EN`. It splits `REGION_ID` at the colon and keeps the
    lines whose prefix is `UIS` or `UNESCO` (`ALLOWED`).
-3. `COUNTRY_ID` is the ISO alpha-3 code, taken as given, and
+4. `COUNTRY_ID` is the ISO alpha-3 code, taken as given, and
    `COUNTRY_NAME_EN` the name. The run fills the ISO alpha-2 and M49 codes
    from the M49 list. No name is matched.
 
@@ -121,6 +127,9 @@ belong to their own agencies ([`docs/HANDOVER.md`](../HANDOVER.md), rule
 
 - **One region table.** A zip with no `*_REGION.csv`, or more than one,
   holds the source; so does a table without the three columns.
+- **Not a whole zip.** A file that is still not a whole zip after five
+  tries holds the source, and the hold's reason gives its size and how it
+  began.
 - **No release found** in the months tried holds the source.
 - The usual checks: at least 350 rows, no more than 5% of the rows lost,
   and no group losing every member.
@@ -208,3 +217,6 @@ _Written from the `about` record of this source in [`sources.toml`](../../source
 - PR #39, merged 18 December 2026: `country_id = "ISO3"` declared.
 - PR #45, merged 19 December 2026: `read_from = "file (zip of CSV)"`
   declared.
+- PR #69, 21 December 2026: the file is asked for as a whole zip file; an
+  answer that is not one is tried again within the run, as the malaria
+  report's annex is since #64.
