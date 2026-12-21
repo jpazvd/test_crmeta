@@ -580,6 +580,29 @@ class MoreParsers(unittest.TestCase):
         self.assertEqual(pauses, [15])               # one pause, before the second try
         self.assertTrue(all(not left for left in answers.values()))
 
+    def test_uis_holds_when_a_folder_never_sends_a_zip_and_reads_no_older_one(self):
+        """Only a 404 means 'no release here': a page on every try must not let November pass for current."""
+        import datetime
+        page = b"<!DOCTYPE html><html><body>Please wait</body></html>"
+        answers = {"https://uis.example/v": [b"[]"],
+                   "https://uis.example/202612/f.zip": [page] * 5,
+                   "https://uis.example/202611/f.zip": [uis_zip(UIS_TABLE)]}
+        asked, pauses = [], []
+
+        def urlopen(request, timeout):
+            asked.append(request.full_url)
+            return io.BytesIO(answers[request.full_url].pop(0))
+
+        config = {"url": "https://uis.example/{month}/f.zip",
+                  "versions_url": "https://uis.example/v"}
+        with mock.patch.object(http.urllib.request, "urlopen", urlopen), \
+                mock.patch.object(http.time, "sleep", pauses.append), \
+                self.assertRaises(FetchError) as caught:
+            uis.fetch(config, http.get, datetime.date(2026, 12, 21))
+        self.assertIn("is not the file expected; it begins '<!DOCTYPE html>", str(caught.exception))
+        self.assertNotIn("https://uis.example/202611/f.zip", asked)
+        self.assertEqual(pauses, [15, 30, 60, 120])
+
 
 class SourcesPage(unittest.TestCase):
     """docs/SOURCES.md is written from sources.toml and never edited by hand."""

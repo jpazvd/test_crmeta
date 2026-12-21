@@ -16,7 +16,8 @@ whole zip, such as a web page or a cut-off file, is tried again like a server
 error, as the malaria report's annex is. A missing folder is not affected: it
 answers 404 (a short "WebContentNotFound" page, checked 21 December 2026),
 which raises NotFound before the body is looked at, so the walk moves on at
-once.
+once. A folder that never sends a whole zip is not "no release here" either:
+it raises after the last try, so an older release is never read in its place.
 
 WHICH GROUPS. The table also restates other agencies' groupings (World Bank,
 UNICEF, SDG and more). Those belong to their own agencies. Only UNESCO's own

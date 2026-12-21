@@ -114,7 +114,9 @@ belong to their own agencies ([`docs/HANDOVER.md`](../HANDOVER.md), rule
    cut-off file, is tried again like a server error: up to five tries, with
    pauses of 15, 30, 60 and 120 seconds. A folder that is not there still
    answers 404 (a 321-byte "WebContentNotFound" page on 21 December 2026),
-   so it is passed over at once, without a retry.
+   so it is passed over at once, without a retry. Only a 404 moves on: a
+   folder that never sends a whole zip holds the source, so an older
+   release is never read in its place.
 3. **Reading it.** `parse` opens the zip and requires exactly one file
    ending `_REGION.csv`, with the columns `REGION_ID`, `COUNTRY_ID` and
    `COUNTRY_NAME_EN`. It splits `REGION_ID` at the colon and keeps the
@@ -129,7 +131,9 @@ belong to their own agencies ([`docs/HANDOVER.md`](../HANDOVER.md), rule
   holds the source; so does a table without the three columns.
 - **Not a whole zip.** A file that is still not a whole zip after five
   tries holds the source, and the hold's reason gives its size and how it
-  began.
+  began. The tries take about 225 seconds of pauses; if the versions
+  endpoint is failing at the same time, the source can run out of its 600
+  seconds first, and the hold's reason then says only that.
 - **No release found** in the months tried holds the source.
 - The usual checks: at least 350 rows, no more than 5% of the rows lost,
   and no group losing every member.
