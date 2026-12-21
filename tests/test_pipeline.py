@@ -527,10 +527,11 @@ class MoreParsers(unittest.TestCase):
         from pipeline.http import NotFound
         day = datetime.date(2026, 12, 9)
         config = {"url": "x/{month}/f.zip", "versions_url": "v"}
-        asked = []
+        asked, checks = [], []
 
-        def get(url):
+        def get(url, valid=None):
             asked.append(url)
+            checks.append(valid)
             if url == "v":
                 return b"[]"
             if "202612" in url:
@@ -539,14 +540,68 @@ class MoreParsers(unittest.TestCase):
 
         self.assertEqual(len(uis.fetch(config, get=get, today=day)), 3)
         self.assertEqual(asked, ["v", "x/202612/f.zip", "x/202611/f.zip"])
+        self.assertEqual(checks, [None, http.is_zip, http.is_zip])    # each file must be a zip
 
-        def outage(url):
+        def outage(url, valid=None):
             if url == "v":
                 return b"[]"
             raise FetchError("timed out")
 
         with self.assertRaises(FetchError):
             uis.fetch(config, get=outage, today=day)
+
+    def test_uis_tries_a_page_again_but_moves_past_a_missing_folder_at_once(self):
+        """The real http.get: 404 for December, then a web page and the zip for November."""
+        import datetime
+        answers = {"https://uis.example/v": [b"[]"],
+                   "https://uis.example/202612/f.zip": [urllib.error.HTTPError(
+                       "https://uis.example/202612/f.zip", 404, "Not Found", {}, None)],
+                   "https://uis.example/202611/f.zip": [
+                       b"<!DOCTYPE html><html><body>Please wait</body></html>",
+                       uis_zip(UIS_TABLE)]}
+        asked, pauses = [], []
+
+        def urlopen(request, timeout):
+            asked.append(request.full_url)
+            answer = answers[request.full_url].pop(0)
+            if isinstance(answer, BaseException):
+                raise answer
+            return io.BytesIO(answer)
+
+        config = {"url": "https://uis.example/{month}/f.zip",
+                  "versions_url": "https://uis.example/v"}
+        with mock.patch.object(http.urllib.request, "urlopen", urlopen), \
+                mock.patch.object(http.time, "sleep", pauses.append):
+            rows = uis.fetch(config, http.get, datetime.date(2026, 12, 21))
+        self.assertEqual(len(rows), 3)
+        self.assertEqual(asked, ["https://uis.example/v", "https://uis.example/202612/f.zip",
+                                 "https://uis.example/202611/f.zip",
+                                 "https://uis.example/202611/f.zip"])
+        self.assertEqual(pauses, [15])               # one pause, before the second try
+        self.assertTrue(all(not left for left in answers.values()))
+
+    def test_uis_holds_when_a_folder_never_sends_a_zip_and_reads_no_older_one(self):
+        """Only a 404 means 'no release here': a page on every try must not let November pass for current."""
+        import datetime
+        page = b"<!DOCTYPE html><html><body>Please wait</body></html>"
+        answers = {"https://uis.example/v": [b"[]"],
+                   "https://uis.example/202612/f.zip": [page] * 5,
+                   "https://uis.example/202611/f.zip": [uis_zip(UIS_TABLE)]}
+        asked, pauses = [], []
+
+        def urlopen(request, timeout):
+            asked.append(request.full_url)
+            return io.BytesIO(answers[request.full_url].pop(0))
+
+        config = {"url": "https://uis.example/{month}/f.zip",
+                  "versions_url": "https://uis.example/v"}
+        with mock.patch.object(http.urllib.request, "urlopen", urlopen), \
+                mock.patch.object(http.time, "sleep", pauses.append), \
+                self.assertRaises(FetchError) as caught:
+            uis.fetch(config, http.get, datetime.date(2026, 12, 21))
+        self.assertIn("is not the file expected; it begins '<!DOCTYPE html>", str(caught.exception))
+        self.assertNotIn("https://uis.example/202611/f.zip", asked)
+        self.assertEqual(pauses, [15, 30, 60, 120])
 
 
 class SourcesPage(unittest.TestCase):
