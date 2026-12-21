@@ -175,7 +175,9 @@ hand. Then #66, which adds a status card to the README.
   `http.get` takes a check of the body (`valid`); a body it refuses is
   tried again like a server error, with the same attempts and pauses, and
   if every try fails the hold's reason gives the body's size and how it
-  began. The malaria report asks for a whole zip file (`http.is_zip`).
+  began. The malaria report asks for a whole zip file (`http.is_zip`), and
+  so does UIS since #69 (21 December), whose missing release folders still
+  answer 404 and are passed over at once.
   The cause of the bad answers is still unknown: the address served the
   real file on the tries made by hand, and at the first try in the run
   after the release, which closed #63.
@@ -303,9 +305,6 @@ These were settled with the owner; keep them when adding anything.
   written only by the daily workflow, so bringing it up to date means
   either the pipeline writing it or one commit to the data branch by hand.
   Not decided.
-- **UIS also reads a zip file,** and could ask for a whole one in the same
-  way (`valid=http.is_zip`), as the malaria report does since #64. Not
-  done.
 - **Loss limits with no reason recorded:** `max_shrink` is 10% for CDB, 30%
   for NDB, and 25% for FAO and the OECD, against 5% for most sources.
 - **GitHub pauses scheduled workflows** in a public repository after 60 days
