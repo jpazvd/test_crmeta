@@ -1,1 +1,9 @@
-{}
+{
+  "idb": {
+    "published_rows": 48,
+    "reasons": [
+      "fetch failed: ValueError: IDB: the sentence beginning 'These countries include' is not on the page"
+    ],
+    "since": "2026-12-23"
+  }
+}
