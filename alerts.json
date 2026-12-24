@@ -1,4 +1,18 @@
 {
+  "bis": {
+    "published_rows": 447,
+    "reasons": [
+      "fetch failed: FetchError: https://stats.bis.org/api/v2/structure/codelist/BIS/CL_BIS_IF_REF_AREA/+?detail=full failed after 5 attempts (HTTP 503)"
+    ],
+    "since": "2026-12-24"
+  },
+  "fao": {
+    "published_rows": 39,
+    "reasons": [
+      "fetch failed: NotFound: https://www.fao.org/countryprofiles/lifdc/en/ answered HTTP 404"
+    ],
+    "since": "2026-12-24"
+  },
   "idb": {
     "published_rows": 48,
     "reasons": [
