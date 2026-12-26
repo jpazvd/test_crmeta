@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="236" viewBox="0 0 840 236" role="img" aria-labelledby="title desc">
+<title id="title">Country groupings: status of the daily refresh</title>
+<desc id="desc">3 of 31 sources held: bis, fao, idb. Latest check 26 Dec 2026, 05:30 UTC. Latest release data-2026-12-20. Institutions 25; Sources 31; Classifications 76; Groups 336; Countries and territories 252. Contacted by API 8 · HTML 10 · static 9 · other 4. 10,786 rows.</desc>
+<g font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<rect x="0.5" y="0.5" width="839" height="235" rx="8" fill="#ffffff" stroke="#0b0b0b" stroke-opacity="0.1"/>
+<text x="24" y="36" font-size="15" font-weight="600" fill="#191919">Country groupings<tspan fill="#666666" font-weight="400"> · daily refresh</tspan></text>
+<text x="816" y="36" text-anchor="end" font-size="12" fill="#666666">Runs daily at 05:23 UTC</text>
+<circle cx="33" cy="66" r="9" fill="#fbb315"/><text x="33" y="71" text-anchor="middle" font-size="14" font-weight="700" fill="#0b0b0b">!</text>
+<text x="50" y="71" font-size="14" font-weight="600" fill="#191919">3 of 31 sources held: bis, fao, idb</text>
+<text x="24" y="96" font-size="13" fill="#666666">Latest check <tspan fill="#191919">26 Dec 2026, 05:30 UTC</tspan><tspan dx="20">Latest release </tspan><tspan fill="#191919">data-2026-12-20</tspan></text>
+<line x1="24" y1="114.5" x2="816" y2="114.5" stroke="#e7e7e7"/>
+<text x="24.0" y="152" font-size="26" font-weight="600" fill="#191919">25</text><text x="24.0" y="174" font-size="12" fill="#666666">Institutions</text><text x="182.4" y="152" font-size="26" font-weight="600" fill="#191919">31</text><text x="182.4" y="174" font-size="12" fill="#666666">Sources</text><text x="340.8" y="152" font-size="26" font-weight="600" fill="#191919">76</text><text x="340.8" y="174" font-size="12" fill="#666666">Classifications</text><text x="499.2" y="152" font-size="26" font-weight="600" fill="#191919">336</text><text x="499.2" y="174" font-size="12" fill="#666666">Groups</text><text x="657.6" y="152" font-size="26" font-weight="600" fill="#191919">252</text><text x="657.6" y="174" font-size="12" fill="#666666">Countries and territories</text>
+<line x1="24" y1="192.5" x2="816" y2="192.5" stroke="#e7e7e7"/>
+<text x="24" y="216" font-size="12" fill="#666666">Contacted by <tspan fill="#191919">API 8 · HTML 10 · static 9 · other 4</tspan></text>
+<text x="816" y="216" text-anchor="end" font-size="12" fill="#666666"><tspan fill="#191919">10,786</tspan> rows in the table</text>
+</g>
+</svg>

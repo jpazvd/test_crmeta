@@ -1,0 +1,32 @@
+{
+  "checked_at": "2026-12-26T05:30Z",
+  "classifications": 76,
+  "contacted_by": {
+    "API": 8,
+    "HTML": 10,
+    "other": 4,
+    "static": 9
+  },
+  "countries": 252,
+  "groups": 336,
+  "held": [
+    {
+      "part": "bis",
+      "since": "2026-12-24"
+    },
+    {
+      "part": "fao",
+      "since": "2026-12-24"
+    },
+    {
+      "part": "idb",
+      "since": "2026-12-23"
+    }
+  ],
+  "institutions": 25,
+  "latest_release": "data-2026-12-20",
+  "rows": 10786,
+  "schema_version": 1,
+  "sources": 31,
+  "sources_held": 3
+}
